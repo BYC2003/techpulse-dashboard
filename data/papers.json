@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:51:42.679385+00:00",
+  "generated_at": "2026-11-29T19:12:24.925707+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -467,9 +467,9 @@
           "Xiang Bai"
         ],
         "published_at": "2026-11-25T00:00:00+00:00",
-        "upvotes": 80,
+        "upvotes": 82,
         "comments": 2,
-        "discussion_score": 804.77,
+        "discussion_score": 824.77,
         "summary": "A Mixture-of-Loops Transformer reuses key-value memory across loops and depths, and its U-shaped variant improves pretraining efficiency and inference latency.",
         "keywords": [
           "Looped Transformers",
