@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:29:03.920883+00:00",
+  "generated_at": "2026-11-30T08:16:28.517200+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -65,7 +65,7 @@
       "items_scanned": 50,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-11-24T19:30:00+00:00"
+      "latest_at": "2026-11-30T05:00:00+00:00"
     },
     {
       "id": "bair",
@@ -129,6 +129,21 @@
     }
   ],
   "items": [
+    {
+      "id": "6f7b6c8423fdd82a",
+      "title": "A new model helps AI and humans team up effectively",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+      "published_at": "2026-11-30T05:00:00+00:00",
+      "source_id": "mit_ai",
+      "source_name": "MIT News · AI",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
     {
       "id": "7384add2a0c2f99e",
       "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
@@ -278,21 +293,6 @@
       "trust_label": "研究机构",
       "verification": "研究机构原文，以论文或原文为准",
       "is_opinion": false
-    },
-    {
-      "id": "e6dadb77e65fd4d2",
-      "title": "Q&A: Enabling more human-like interactions and understanding in multimodal foundation models",
-      "url": "https://news.mit.edu/2026/qa-enabling-more-human-interactions-understanding-multimodal-foundation-models-1120",
-      "summary": "Senior Research Scientist Jim Glass discusses how his MIT-IBM Computing Research Lab collaboration connects perception and language, and addresses the shortcoming of current models.",
-      "published_at": "2026-11-20T21:00:00+00:00",
-      "source_id": "mit_ai",
-      "source_name": "MIT News · AI",
-      "source_kind": "research",
-      "category": "interview",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
     },
     {
       "id": "b476f208e2203bf2",
