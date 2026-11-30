@@ -5,8 +5,16 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 30 Nov 2026 21:27:07 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 23:38:07 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
+<item>
+<title>Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026</title>
+<link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
+<guid isPermaLink="true">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Mon, 30 Nov 2026 22:15:02 +0000</pubDate>
+</item>
 <item>
 <title>Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026</title>
 <link>https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026</link>
@@ -14,14 +22,6 @@
 <description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Mon, 30 Nov 2026 21:12:27 +0000</pubDate>
-</item>
-<item>
-<title>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
-<link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
-<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Mon, 30 Nov 2026 15:10:01 +0000</pubDate>
 </item>
 <item>
 <title>更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review</title>
@@ -32,7 +32,7 @@
 <pubDate>Mon, 30 Nov 2026 17:30:00 +0000</pubDate>
 </item>
 <item>
-<title>How agents are reshaping software engineering</title>
+<title>代理如何重塑软件工程 / How agents are reshaping software engineering</title>
 <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan</guid>
 <description>Google AI Blog</description>
@@ -48,20 +48,20 @@
 <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
+<link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Mon, 30 Nov 2026 15:10:01 +0000</pubDate>
+</item>
+<item>
 <title>GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains</title>
 <link>https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains</link>
 <guid isPermaLink="true">https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Mon, 30 Nov 2026 19:59:59 +0000</pubDate>
-</item>
-<item>
-<title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
-<link>https://huggingface.co/blog/allenai/olmicro</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/olmicro</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Mon, 30 Nov 2026 16:17:39 +0000</pubDate>
 </item>
 <item>
 <title>We're rolling out a new model training control for Search Services History.</title>
@@ -72,20 +72,28 @@
 <pubDate>Mon, 30 Nov 2026 15:00:00 +0000</pubDate>
 </item>
 <item>
-<title>AutoFA: Towards Targeted AI Improvement</title>
-<link>https://huggingface.co/blog/nvidia/autofa</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/autofa</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Mon, 30 Nov 2026 13:56:10 +0000</pubDate>
+<title>继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限</title>
+<link>https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2</link>
+<guid isPermaLink="true">https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2</guid>
+<description>IT之家·人工智能</description>
+<category>行业动态</category>
+<pubDate>Mon, 30 Nov 2026 22:45:15 +0000</pubDate>
 </item>
 <item>
-<title>GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes</title>
-<link>https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes</link>
-<guid isPermaLink="true">https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes</guid>
+<title>弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps</title>
+<link>https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps</link>
+<guid isPermaLink="true">https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Mon, 30 Nov 2026 19:41:45 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 23:04:03 +0000</pubDate>
+</item>
+<item>
+<title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
+<link>https://huggingface.co/blog/allenai/olmicro</link>
+<guid isPermaLink="true">https://huggingface.co/blog/allenai/olmicro</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Mon, 30 Nov 2026 16:17:39 +0000</pubDate>
 </item>
 <item>
 <title>Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志</title>
@@ -104,20 +112,20 @@
 <pubDate>Mon, 30 Nov 2026 17:30:00 +0000</pubDate>
 </item>
 <item>
-<title>Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程</title>
-<link>https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp</link>
-<guid isPermaLink="true">https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp</guid>
-<description>Google Blog：AI</description>
-<category>行业动态</category>
-<pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
-</item>
-<item>
 <title>Smart Biz iT builds a cyber coach for small businesses with dots</title>
 <link>https://openai.com/business/customer-stories/smart-biz-it-dots</link>
 <guid isPermaLink="true">https://openai.com/business/customer-stories/smart-biz-it-dots</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程</title>
+<link>https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp</link>
+<guid isPermaLink="true">https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp</guid>
+<description>Google Blog：AI</description>
+<category>行业动态</category>
+<pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Philipp Schmid 解析 Agent Swarm 的四个核心组件与 /swarm 实践用法</title>
@@ -141,7 +149,7 @@
 <guid isPermaLink="true">https://www.aibase.com/news/32612</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Mon, 30 Nov 2026 17:27:07 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 17:38:07 +0000</pubDate>
 </item>
 <item>
 <title>Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸</title>
@@ -152,20 +160,12 @@
 <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Edge AI in wonderland</title>
-<link>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</link>
-<guid isPermaLink="true">https://huggingface.co/blog/Arm/edge-ai-in-wonderland</guid>
+<title>AutoFA: Towards Targeted AI Improvement</title>
+<link>https://huggingface.co/blog/nvidia/autofa</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/autofa</guid>
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
-<pubDate>Mon, 30 Nov 2026 11:16:32 +0000</pubDate>
-</item>
-<item>
-<title>npm 批量批准发布暂存包 / npm batch approval releases for staged packages</title>
-<link>https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages</link>
-<guid isPermaLink="true">https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Mon, 30 Nov 2026 17:36:51 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 13:56:10 +0000</pubDate>
 </item>
 </channel>
 </rss>

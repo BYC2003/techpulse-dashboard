@@ -1,8 +1,137 @@
 {
-  "generated_at": "2026-11-30T21:27:07.760910Z",
+  "generated_at": "2026-11-30T23:38:07.535851Z",
   "window_hours": 48,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_8c3e721b15c9",
+      "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "primary_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "801d85cce492324102bb178c3b491cdc19b2893f",
+          "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
+          "title_zh": "Hushing Face 上的开源现状：2026 年秋季",
+          "title_en": "State of Open Source on Hugging Face: Fall 2026",
+          "title_original": "State of Open Source on Hugging Face: Fall 2026",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-11-30T22:15:02Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "801d85cce492324102bb178c3b491cdc19b2893f",
+          "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
+          "title_zh": "Hushing Face 上的开源现状：2026 年秋季",
+          "title_en": "State of Open Source on Hugging Face: Fall 2026",
+          "title_original": "State of Open Source on Hugging Face: Fall 2026",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-11-30T22:15:02Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8564,
+      "importance": 0.8564,
+      "importance_score": 0.8564,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.9802,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T22:15:02Z",
+      "latest_at": "2026-11-30T22:15:02Z",
+      "primary_item": {
+        "id": "801d85cce492324102bb178c3b491cdc19b2893f",
+        "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
+        "title_zh": "Hushing Face 上的开源现状：2026 年秋季",
+        "title_en": "State of Open Source on Hugging Face: Fall 2026",
+        "title_original": "State of Open Source on Hugging Face: Fall 2026",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Hugging Face Blog",
+          "site_id": "official_ai",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
+          "claim_type": "confirmed",
+          "basis_source": "Hugging Face Blog",
+          "basis_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
     {
       "story_id": "story_2e1151571456",
       "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
@@ -58,15 +187,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8514,
-      "importance": 0.8514,
-      "importance_score": 0.8514,
+      "score": 0.8458,
+      "importance": 0.8458,
+      "importance_score": 0.8458,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9965,
+        "recency": 0.9655,
         "story_heat": 0.0
       },
       "category": "official",
@@ -133,136 +262,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_2d2045b2a6d2",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "primary_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "e7e8b9c69e1e321e76e5a8182e2d65d464bd0ca6",
-          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-          "title_zh": null,
-          "title_en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-          "title_original": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T15:10:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "e7e8b9c69e1e321e76e5a8182e2d65d464bd0ca6",
-          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-          "title_zh": null,
-          "title_en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-          "title_original": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T15:10:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8504,
-      "importance": 0.8504,
-      "importance_score": 0.8504,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.9132,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T15:10:01Z",
-      "latest_at": "2026-11-30T15:10:01Z",
-      "primary_item": {
-        "id": "e7e8b9c69e1e321e76e5a8182e2d65d464bd0ca6",
-        "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-        "title_zh": null,
-        "title_en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-        "title_original": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Hugging Face Blog",
-          "site_id": "official_ai",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-          "claim_type": "confirmed",
-          "basis_source": "Hugging Face Blog",
-          "basis_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_3f9b121f2322",
       "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
       "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
@@ -317,15 +316,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.842,
-      "importance": 0.842,
-      "importance_score": 0.842,
+      "score": 0.8367,
+      "importance": 0.8367,
+      "importance_score": 0.8367,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9445,
+        "recency": 0.9152,
         "story_heat": 0.0
       },
       "category": "official",
@@ -393,7 +392,7 @@
     },
     {
       "story_id": "story_060f03fb825e",
-      "title": "How agents are reshaping software engineering",
+      "title": "代理如何重塑软件工程 / How agents are reshaping software engineering",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
       "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
       "source": "Google AI Blog",
@@ -401,8 +400,8 @@
       "sources": [
         {
           "id": "1f3a44d92812d638355d53c896c2725f932aa03f",
-          "title": "How agents are reshaping software engineering",
-          "title_zh": null,
+          "title": "代理如何重塑软件工程 / How agents are reshaping software engineering",
+          "title_zh": "代理如何重塑软件工程",
           "title_en": "How agents are reshaping software engineering",
           "title_original": "How agents are reshaping software engineering",
           "summary": null,
@@ -426,8 +425,8 @@
       "items": [
         {
           "id": "1f3a44d92812d638355d53c896c2725f932aa03f",
-          "title": "How agents are reshaping software engineering",
-          "title_zh": null,
+          "title": "代理如何重塑软件工程 / How agents are reshaping software engineering",
+          "title_zh": "代理如何重塑软件工程",
           "title_en": "How agents are reshaping software engineering",
           "title_original": "How agents are reshaping software engineering",
           "summary": null,
@@ -446,15 +445,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8328,
-      "importance": 0.8328,
-      "importance_score": 0.8328,
+      "score": 0.8276,
+      "importance": 0.8276,
+      "importance_score": 0.8276,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9377,
+        "recency": 0.9086,
         "story_heat": 0.0
       },
       "category": "official",
@@ -467,8 +466,8 @@
       "latest_at": "2026-11-30T17:00:00Z",
       "primary_item": {
         "id": "1f3a44d92812d638355d53c896c2725f932aa03f",
-        "title": "How agents are reshaping software engineering",
-        "title_zh": null,
+        "title": "代理如何重塑软件工程 / How agents are reshaping software engineering",
+        "title_zh": "代理如何重塑软件工程",
         "title_en": "How agents are reshaping software engineering",
         "title_original": "How agents are reshaping software engineering",
         "summary": null,
@@ -496,7 +495,7 @@
           "source": "Google AI Blog",
           "site_id": "official_ai",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-          "title": "How agents are reshaping software engineering",
+          "title": "代理如何重塑软件工程 / How agents are reshaping software engineering",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -505,7 +504,7 @@
       ],
       "key_claims": [
         {
-          "claim": "How agents are reshaping software engineering",
+          "claim": "代理如何重塑软件工程 / How agents are reshaping software engineering",
           "claim_type": "confirmed",
           "basis_source": "Google AI Blog",
           "basis_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
@@ -575,15 +574,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8202,
-      "importance": 0.8202,
-      "importance_score": 0.8202,
+      "score": 0.8156,
+      "importance": 0.8156,
+      "importance_score": 0.8156,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8234,
+        "recency": 0.7979,
         "story_heat": 0.0
       },
       "category": "official",
@@ -650,6 +649,136 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_2d2045b2a6d2",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "primary_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "e7e8b9c69e1e321e76e5a8182e2d65d464bd0ca6",
+          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "title_zh": null,
+          "title_en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "title_original": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-11-30T15:10:01Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "e7e8b9c69e1e321e76e5a8182e2d65d464bd0ca6",
+          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "title_zh": null,
+          "title_en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "title_original": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-11-30T15:10:01Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8453,
+      "importance": 0.8453,
+      "importance_score": 0.8453,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.8849,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T15:10:01Z",
+      "latest_at": "2026-11-30T15:10:01Z",
+      "primary_item": {
+        "id": "e7e8b9c69e1e321e76e5a8182e2d65d464bd0ca6",
+        "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "title_zh": null,
+        "title_en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "title_original": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Hugging Face Blog",
+          "site_id": "official_ai",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "claim_type": "confirmed",
+          "basis_source": "Hugging Face Blog",
+          "basis_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_169880b435d9",
       "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
       "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
@@ -704,15 +833,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8483,
-      "importance": 0.8483,
-      "importance_score": 0.8483,
+      "score": 0.8428,
+      "importance": 0.8428,
+      "importance_score": 0.8428,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9792,
+        "recency": 0.9489,
         "story_heat": 0.0
       },
       "category": "official",
@@ -779,136 +908,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_d109af70338d",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "primary_url": "https://huggingface.co/blog/allenai/olmicro",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
-          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "title_zh": null,
-          "title_en": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "title_original": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/olmicro",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T16:17:39Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
-          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "title_zh": null,
-          "title_en": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "title_original": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/olmicro",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T16:17:39Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8471,
-      "importance": 0.8471,
-      "importance_score": 0.8471,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.9282,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T16:17:39Z",
-      "latest_at": "2026-11-30T16:17:39Z",
-      "primary_item": {
-        "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
-        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-        "title_zh": null,
-        "title_en": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-        "title_original": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/allenai/olmicro",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://huggingface.co/blog/allenai/olmicro",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Hugging Face Blog",
-          "site_id": "official_ai",
-          "url": "https://huggingface.co/blog/allenai/olmicro",
-          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "claim_type": "confirmed",
-          "basis_source": "Hugging Face Blog",
-          "basis_url": "https://huggingface.co/blog/allenai/olmicro",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_1fb737137bac",
       "title": "We're rolling out a new model training control for Search Services History.",
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
@@ -963,15 +962,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.828,
-      "importance": 0.828,
-      "importance_score": 0.828,
+      "score": 0.8229,
+      "importance": 0.8229,
+      "importance_score": 0.8229,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.911,
+        "recency": 0.8828,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1039,69 +1038,198 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_cfb68dc83f58",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "primary_url": "https://huggingface.co/blog/nvidia/autofa",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_135e3e5a4417",
+      "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
+      "url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
+      "primary_url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
+      "source": "IT之家·人工智能",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
-          "title": "AutoFA: Towards Targeted AI Improvement",
-          "title_zh": null,
-          "title_en": "AutoFA: Towards Targeted AI Improvement",
-          "title_original": "AutoFA: Towards Targeted AI Improvement",
+          "id": "2fcb2e19b737b8ec5689a68f303d93a9aef5d0b4",
+          "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
+          "title_zh": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
+          "title_en": null,
+          "title_original": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/autofa",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T13:56:10Z",
+          "url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
+          "source": "IT之家·人工智能",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-11-30T22:45:15Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Hugging Face Blog"
+        "IT之家·人工智能"
       ],
       "items": [
         {
-          "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
-          "title": "AutoFA: Towards Targeted AI Improvement",
-          "title_zh": null,
-          "title_en": "AutoFA: Towards Targeted AI Improvement",
-          "title_original": "AutoFA: Towards Targeted AI Improvement",
+          "id": "2fcb2e19b737b8ec5689a68f303d93a9aef5d0b4",
+          "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
+          "title_zh": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
+          "title_en": null,
+          "title_original": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/autofa",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T13:56:10Z",
+          "url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
+          "source": "IT之家·人工智能",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-11-30T22:45:15Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8415,
-      "importance": 0.8415,
-      "importance_score": 0.8415,
+      "score": 0.7833,
+      "importance": 0.7833,
+      "importance_score": 0.7833,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.78,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9874,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T22:45:15Z",
+      "latest_at": "2026-11-30T22:45:15Z",
+      "primary_item": {
+        "id": "2fcb2e19b737b8ec5689a68f303d93a9aef5d0b4",
+        "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
+        "title_zh": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
+        "title_en": null,
+        "title_original": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
+        "source": "IT之家·人工智能",
+        "source_name": "AI HOT",
+        "site_id": "aihot",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "IT之家·人工智能",
+          "site_id": "aihot",
+          "url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
+          "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "aggregator",
+          "is_aggregator": true
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
+          "claim_type": "reported",
+          "basis_source": "IT之家·人工智能",
+          "basis_url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_d8bf4ce38350",
+      "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
+      "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "primary_url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "5fc53949e64eb48bdd5c130f9113bb632ed505dd",
+          "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "title_zh": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段",
+          "title_en": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "title_original": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-11-30T23:04:03Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "5fc53949e64eb48bdd5c130f9113bb632ed505dd",
+          "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "title_zh": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段",
+          "title_en": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "title_original": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-11-30T23:04:03Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8425,
+      "importance": 0.8425,
+      "importance_score": 0.8425,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.8971,
+        "ai_relevance": 0.87,
+        "recency": 0.9918,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1110,18 +1238,18 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T13:56:10Z",
-      "latest_at": "2026-11-30T13:56:10Z",
+      "earliest_at": "2026-11-30T23:04:03Z",
+      "latest_at": "2026-11-30T23:04:03Z",
       "primary_item": {
-        "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
-        "title": "AutoFA: Towards Targeted AI Improvement",
-        "title_zh": null,
-        "title_en": "AutoFA: Towards Targeted AI Improvement",
-        "title_original": "AutoFA: Towards Targeted AI Improvement",
+        "id": "5fc53949e64eb48bdd5c130f9113bb632ed505dd",
+        "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
+        "title_zh": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段",
+        "title_en": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+        "title_original": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/nvidia/autofa",
-        "source": "Hugging Face Blog",
+        "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+        "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
         "source_tier": "official",
@@ -1132,7 +1260,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://huggingface.co/blog/nvidia/autofa",
+      "primary_source_url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -1140,10 +1268,10 @@
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "Hugging Face Blog",
+          "source": "GitHub Changelog",
           "site_id": "official_ai",
-          "url": "https://huggingface.co/blog/nvidia/autofa",
-          "title": "AutoFA: Towards Targeted AI Improvement",
+          "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+          "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1152,10 +1280,10 @@
       ],
       "key_claims": [
         {
-          "claim": "AutoFA: Towards Targeted AI Improvement",
+          "claim": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
           "claim_type": "confirmed",
-          "basis_source": "Hugging Face Blog",
-          "basis_url": "https://huggingface.co/blog/nvidia/autofa",
+          "basis_source": "GitHub Changelog",
+          "basis_url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -1168,69 +1296,69 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_0121a07132e2",
-      "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
-      "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-      "primary_url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-      "source": "GitHub Changelog",
+      "story_id": "story_d109af70338d",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "primary_url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "26a967519707cddc7cc66a032d8b17a7d54e0f56",
-          "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
-          "title_zh": "GitHub 代码质量启用和禁用修复",
-          "title_en": "GitHub Code Quality enablement and disablement fixes",
-          "title_original": "GitHub Code Quality enablement and disablement fixes",
+          "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
+          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "title_zh": null,
+          "title_en": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "title_original": "Introducing Olmicro: Small, efficient hybrid models built in the open",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-          "source": "GitHub Changelog",
+          "url": "https://huggingface.co/blog/allenai/olmicro",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-11-30T19:41:45Z",
+          "published_at": "2026-11-30T16:17:39Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "GitHub Changelog"
+        "Hugging Face Blog"
       ],
       "items": [
         {
-          "id": "26a967519707cddc7cc66a032d8b17a7d54e0f56",
-          "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
-          "title_zh": "GitHub 代码质量启用和禁用修复",
-          "title_en": "GitHub Code Quality enablement and disablement fixes",
-          "title_original": "GitHub Code Quality enablement and disablement fixes",
+          "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
+          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "title_zh": null,
+          "title_en": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "title_original": "Introducing Olmicro: Small, efficient hybrid models built in the open",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-          "source": "GitHub Changelog",
+          "url": "https://huggingface.co/blog/allenai/olmicro",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-11-30T19:41:45Z",
+          "published_at": "2026-11-30T16:17:39Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8395,
-      "importance": 0.8395,
-      "importance_score": 0.8395,
+      "score": 0.8419,
+      "importance": 0.8419,
+      "importance_score": 0.8419,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.975,
+        "ai_relevance": 0.95,
+        "recency": 0.8994,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1239,18 +1367,18 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T19:41:45Z",
-      "latest_at": "2026-11-30T19:41:45Z",
+      "earliest_at": "2026-11-30T16:17:39Z",
+      "latest_at": "2026-11-30T16:17:39Z",
       "primary_item": {
-        "id": "26a967519707cddc7cc66a032d8b17a7d54e0f56",
-        "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
-        "title_zh": "GitHub 代码质量启用和禁用修复",
-        "title_en": "GitHub Code Quality enablement and disablement fixes",
-        "title_original": "GitHub Code Quality enablement and disablement fixes",
+        "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
+        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "title_zh": null,
+        "title_en": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "title_original": "Introducing Olmicro: Small, efficient hybrid models built in the open",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-        "source": "GitHub Changelog",
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Hugging Face Blog",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
         "source_tier": "official",
@@ -1261,7 +1389,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+      "primary_source_url": "https://huggingface.co/blog/allenai/olmicro",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -1269,10 +1397,10 @@
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "GitHub Changelog",
+          "source": "Hugging Face Blog",
           "site_id": "official_ai",
-          "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-          "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
+          "url": "https://huggingface.co/blog/allenai/olmicro",
+          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1281,15 +1409,16 @@
       ],
       "key_claims": [
         {
-          "claim": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
+          "claim": "Introducing Olmicro: Small, efficient hybrid models built in the open",
           "claim_type": "confirmed",
-          "basis_source": "GitHub Changelog",
-          "basis_url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+          "basis_source": "Hugging Face Blog",
+          "basis_url": "https://huggingface.co/blog/allenai/olmicro",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
@@ -1351,15 +1480,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7781,
-      "importance": 0.7781,
-      "importance_score": 0.7781,
+      "score": 0.7727,
+      "importance": 0.7727,
+      "importance_score": 0.7727,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9583,
+        "recency": 0.9286,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1480,15 +1609,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7756,
-      "importance": 0.7756,
-      "importance_score": 0.7756,
+      "score": 0.7703,
+      "importance": 0.7703,
+      "importance_score": 0.7703,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9445,
+        "recency": 0.9152,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1556,135 +1685,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_e798751fffa0",
-      "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
-      "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
-      "primary_url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
-      "source": "Google Blog：AI",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "452075dc8b277a1796476646fbb72991391bbd60",
-          "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
-          "title_zh": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
-          "title_en": null,
-          "title_original": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
-          "source": "Google Blog：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-11-30T17:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google Blog：AI"
-      ],
-      "items": [
-        {
-          "id": "452075dc8b277a1796476646fbb72991391bbd60",
-          "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
-          "title_zh": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
-          "title_en": null,
-          "title_original": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
-          "source": "Google Blog：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-11-30T17:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7744,
-      "importance": 0.7744,
-      "importance_score": 0.7744,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.78,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9377,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T17:00:00Z",
-      "latest_at": "2026-11-30T17:00:00Z",
-      "primary_item": {
-        "id": "452075dc8b277a1796476646fbb72991391bbd60",
-        "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
-        "title_zh": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
-        "title_en": null,
-        "title_original": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
-        "source": "Google Blog：AI",
-        "source_name": "AI HOT",
-        "site_id": "aihot",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Google Blog：AI",
-          "site_id": "aihot",
-          "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
-          "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
-          "claim_type": "reported",
-          "basis_source": "Google Blog：AI",
-          "basis_url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_80eda1b84b42",
       "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
       "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
@@ -1739,15 +1739,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.804,
-      "importance": 0.804,
-      "importance_score": 0.804,
+      "score": 0.8,
+      "importance": 0.8,
+      "importance_score": 0.8,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7336,
+        "recency": 0.7108,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1814,6 +1814,135 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_e798751fffa0",
+      "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+      "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
+      "primary_url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
+      "source": "Google Blog：AI",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "452075dc8b277a1796476646fbb72991391bbd60",
+          "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+          "title_zh": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+          "title_en": null,
+          "title_original": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
+          "source": "Google Blog：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-11-30T17:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google Blog：AI"
+      ],
+      "items": [
+        {
+          "id": "452075dc8b277a1796476646fbb72991391bbd60",
+          "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+          "title_zh": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+          "title_en": null,
+          "title_original": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
+          "source": "Google Blog：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-11-30T17:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7692,
+      "importance": 0.7692,
+      "importance_score": 0.7692,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.78,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9086,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T17:00:00Z",
+      "latest_at": "2026-11-30T17:00:00Z",
+      "primary_item": {
+        "id": "452075dc8b277a1796476646fbb72991391bbd60",
+        "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+        "title_zh": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+        "title_en": null,
+        "title_original": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
+        "source": "Google Blog：AI",
+        "source_name": "AI HOT",
+        "site_id": "aihot",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Google Blog：AI",
+          "site_id": "aihot",
+          "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
+          "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "aggregator",
+          "is_aggregator": true
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+          "claim_type": "reported",
+          "basis_source": "Google Blog：AI",
+          "basis_url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_b83eebb0f95d",
       "title": "Philipp Schmid 解析 Agent Swarm 的四个核心组件与 /swarm 实践用法",
       "url": "https://aihot.news/items/ig40do47hlh31oipt4ok5z5ei",
@@ -1868,15 +1997,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7727,
-      "importance": 0.7727,
-      "importance_score": 0.7727,
+      "score": 0.7675,
+      "importance": 0.7675,
+      "importance_score": 0.7675,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9283,
+        "recency": 0.8995,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1997,15 +2126,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7626,
-      "importance": 0.7626,
-      "importance_score": 0.7626,
+      "score": 0.7578,
+      "importance": 0.7578,
+      "importance_score": 0.7578,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8725,
+        "recency": 0.8454,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2095,7 +2224,7 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-11-30T17:27:07.760910Z",
+          "published_at": "2026-11-30T17:38:07.535851Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2120,22 +2249,22 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-11-30T17:27:07.760910Z",
+          "published_at": "2026-11-30T17:38:07.535851Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7575,
-      "importance": 0.7575,
-      "importance_score": 0.7575,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9439,
+        "recency": 0.917,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2143,8 +2272,8 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T17:27:07.760910Z",
-      "latest_at": "2026-11-30T17:27:07.760910Z",
+      "earliest_at": "2026-11-30T17:38:07.535851Z",
+      "latest_at": "2026-11-30T17:38:07.535851Z",
       "primary_item": {
         "id": "76dac2865a743b7aaa7eeba730ae3ea98f38d3c3",
         "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
@@ -2257,21 +2386,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7538,
-      "importance": 0.7538,
-      "importance_score": 0.7538,
+      "score": 0.7492,
+      "importance": 0.7492,
+      "importance_score": 0.7492,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8234,
+        "recency": 0.7979,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-11-30T08:00:00Z",
       "latest_at": "2026-11-30T08:00:00Z",
@@ -2333,29 +2461,29 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_f0f85906bbba",
-      "title": "Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "primary_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "story_id": "story_cfb68dc83f58",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "primary_url": "https://huggingface.co/blog/nvidia/autofa",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "809050b9ec0e7557d0dba9fa81a795e071438a77",
-          "title": "Edge AI in wonderland",
+          "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
+          "title": "AutoFA: Towards Targeted AI Improvement",
           "title_zh": null,
-          "title_en": "Edge AI in wonderland",
-          "title_original": "Edge AI in wonderland",
+          "title_en": "AutoFA: Towards Targeted AI Improvement",
+          "title_original": "AutoFA: Towards Targeted AI Improvement",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+          "url": "https://huggingface.co/blog/nvidia/autofa",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-11-30T11:16:32Z",
+          "published_at": "2026-11-30T13:56:10Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2366,36 +2494,36 @@
       ],
       "items": [
         {
-          "id": "809050b9ec0e7557d0dba9fa81a795e071438a77",
-          "title": "Edge AI in wonderland",
+          "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
+          "title": "AutoFA: Towards Targeted AI Improvement",
           "title_zh": null,
-          "title_en": "Edge AI in wonderland",
-          "title_original": "Edge AI in wonderland",
+          "title_en": "AutoFA: Towards Targeted AI Improvement",
+          "title_original": "AutoFA: Towards Targeted AI Improvement",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+          "url": "https://huggingface.co/blog/nvidia/autofa",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-11-30T11:16:32Z",
+          "published_at": "2026-11-30T13:56:10Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8354,
-      "importance": 0.8354,
-      "importance_score": 0.8354,
+      "score": 0.8365,
+      "importance": 0.8365,
+      "importance_score": 0.8365,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8633,
+        "recency": 0.8693,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2404,17 +2532,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T11:16:32Z",
-      "latest_at": "2026-11-30T11:16:32Z",
+      "earliest_at": "2026-11-30T13:56:10Z",
+      "latest_at": "2026-11-30T13:56:10Z",
       "primary_item": {
-        "id": "809050b9ec0e7557d0dba9fa81a795e071438a77",
-        "title": "Edge AI in wonderland",
+        "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
+        "title": "AutoFA: Towards Targeted AI Improvement",
         "title_zh": null,
-        "title_en": "Edge AI in wonderland",
-        "title_original": "Edge AI in wonderland",
+        "title_en": "AutoFA: Towards Targeted AI Improvement",
+        "title_original": "AutoFA: Towards Targeted AI Improvement",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "url": "https://huggingface.co/blog/nvidia/autofa",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
@@ -2426,7 +2554,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "primary_source_url": "https://huggingface.co/blog/nvidia/autofa",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -2436,8 +2564,8 @@
         {
           "source": "Hugging Face Blog",
           "site_id": "official_ai",
-          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-          "title": "Edge AI in wonderland",
+          "url": "https://huggingface.co/blog/nvidia/autofa",
+          "title": "AutoFA: Towards Targeted AI Improvement",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -2446,139 +2574,10 @@
       ],
       "key_claims": [
         {
-          "claim": "Edge AI in wonderland",
+          "claim": "AutoFA: Towards Targeted AI Improvement",
           "claim_type": "confirmed",
           "basis_source": "Hugging Face Blog",
-          "basis_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_ef1ea2648f01",
-      "title": "npm 批量批准发布暂存包 / npm batch approval releases for staged packages",
-      "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-      "primary_url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "3e004623c6dbbbc17c5f4d3f74d7152935676dca",
-          "title": "npm 批量批准发布暂存包 / npm batch approval releases for staged packages",
-          "title_zh": "npm 批量批准发布暂存包",
-          "title_en": "npm batch approval releases for staged packages",
-          "title_original": "npm batch approval releases for staged packages",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T17:36:51Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "3e004623c6dbbbc17c5f4d3f74d7152935676dca",
-          "title": "npm 批量批准发布暂存包 / npm batch approval releases for staged packages",
-          "title_zh": "npm 批量批准发布暂存包",
-          "title_en": "npm batch approval releases for staged packages",
-          "title_original": "npm batch approval releases for staged packages",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T17:36:51Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8343,
-      "importance": 0.8343,
-      "importance_score": 0.8343,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9461,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T17:36:51Z",
-      "latest_at": "2026-11-30T17:36:51Z",
-      "primary_item": {
-        "id": "3e004623c6dbbbc17c5f4d3f74d7152935676dca",
-        "title": "npm 批量批准发布暂存包 / npm batch approval releases for staged packages",
-        "title_zh": "npm 批量批准发布暂存包",
-        "title_en": "npm batch approval releases for staged packages",
-        "title_original": "npm batch approval releases for staged packages",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "GitHub Changelog",
-          "site_id": "official_ai",
-          "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-          "title": "npm 批量批准发布暂存包 / npm batch approval releases for staged packages",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "npm 批量批准发布暂存包 / npm batch approval releases for staged packages",
-          "claim_type": "confirmed",
-          "basis_source": "GitHub Changelog",
-          "basis_url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+          "basis_url": "https://huggingface.co/blog/nvidia/autofa",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
