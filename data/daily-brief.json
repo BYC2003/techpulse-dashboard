@@ -1,138 +1,8 @@
 {
-  "generated_at": "2026-11-29T19:07:58.960441Z",
+  "generated_at": "2026-11-30T00:09:23.904984Z",
   "window_hours": 48,
-  "total_items": 20,
+  "total_items": 10,
   "items": [
-    {
-      "story_id": "story_4cefc7ededb0",
-      "title": "30B 击败 120B！Sakana AI 发布 Namazu Small：以 3B 激活参数终结企业级 AI 的“算力焦虑”",
-      "url": "https://www.aibase.com/news/32579",
-      "primary_url": "https://www.aibase.com/news/32579",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "fb41951088b7dfdc9db1456429929085d507bbd5",
-          "title": "30B 击败 120B！Sakana AI 发布 Namazu Small：以 3B 激活参数终结企业级 AI 的“算力焦虑”",
-          "title_zh": "30B 击败 120B！Sakana AI 发布 Namazu Small：以 3B 激活参数终结企业级 AI 的“算力焦虑”",
-          "title_en": null,
-          "title_original": "30B 击败 120B！Sakana AI 发布 Namazu Small：以 3B 激活参数终结企业级 AI 的“算力焦虑”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32579",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "fb41951088b7dfdc9db1456429929085d507bbd5",
-          "title": "30B 击败 120B！Sakana AI 发布 Namazu Small：以 3B 激活参数终结企业级 AI 的“算力焦虑”",
-          "title_zh": "30B 击败 120B！Sakana AI 发布 Namazu Small：以 3B 激活参数终结企业级 AI 的“算力焦虑”",
-          "title_en": null,
-          "title_original": "30B 击败 120B！Sakana AI 发布 Namazu Small：以 3B 激活参数终结企业级 AI 的“算力焦虑”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32579",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-29T19:07:58.960441Z",
-      "latest_at": "2026-11-29T19:07:58.960441Z",
-      "primary_item": {
-        "id": "fb41951088b7dfdc9db1456429929085d507bbd5",
-        "title": "30B 击败 120B！Sakana AI 发布 Namazu Small：以 3B 激活参数终结企业级 AI 的“算力焦虑”",
-        "title_zh": "30B 击败 120B！Sakana AI 发布 Namazu Small：以 3B 激活参数终结企业级 AI 的“算力焦虑”",
-        "title_en": null,
-        "title_original": "30B 击败 120B！Sakana AI 发布 Namazu Small：以 3B 激活参数终结企业级 AI 的“算力焦虑”",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32579",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32579",
-          "title": "30B 击败 120B！Sakana AI 发布 Namazu Small：以 3B 激活参数终结企业级 AI 的“算力焦虑”",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "30B 击败 120B！Sakana AI 发布 Namazu Small：以 3B 激活参数终结企业级 AI 的“算力焦虑”",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32579",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
     {
       "story_id": "story_9ccf4ba10543",
       "title": "何夕2077 AI 深度信号周报 2026 W48：概率校准、评测捷径与行为边界",
@@ -188,15 +58,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7461,
-      "importance": 0.7461,
-      "importance_score": 0.7461,
+      "score": 0.735,
+      "importance": 0.735,
+      "importance_score": 0.735,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8804,
+        "recency": 0.8188,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -262,265 +132,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_ebc0327a2e55",
-      "title": "90天从空地到算力巨兽！SpaceX 狂砸240亿美元自建“能源孤岛”",
-      "url": "https://www.aibase.com/news/32574",
-      "primary_url": "https://www.aibase.com/news/32574",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "9454515bcc555fb4b1af37afbe394f65faff8cb2",
-          "title": "90天从空地到算力巨兽！SpaceX 狂砸240亿美元自建“能源孤岛”",
-          "title_zh": "90天从空地到算力巨兽！SpaceX 狂砸240亿美元自建“能源孤岛”",
-          "title_en": null,
-          "title_original": "90天从空地到算力巨兽！SpaceX 狂砸240亿美元自建“能源孤岛”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32574",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "9454515bcc555fb4b1af37afbe394f65faff8cb2",
-          "title": "90天从空地到算力巨兽！SpaceX 狂砸240亿美元自建“能源孤岛”",
-          "title_zh": "90天从空地到算力巨兽！SpaceX 狂砸240亿美元自建“能源孤岛”",
-          "title_en": null,
-          "title_original": "90天从空地到算力巨兽！SpaceX 狂砸240亿美元自建“能源孤岛”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32574",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-29T19:07:58.960441Z",
-      "latest_at": "2026-11-29T19:07:58.960441Z",
-      "primary_item": {
-        "id": "9454515bcc555fb4b1af37afbe394f65faff8cb2",
-        "title": "90天从空地到算力巨兽！SpaceX 狂砸240亿美元自建“能源孤岛”",
-        "title_zh": "90天从空地到算力巨兽！SpaceX 狂砸240亿美元自建“能源孤岛”",
-        "title_en": null,
-        "title_original": "90天从空地到算力巨兽！SpaceX 狂砸240亿美元自建“能源孤岛”",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32574",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32574",
-          "title": "90天从空地到算力巨兽！SpaceX 狂砸240亿美元自建“能源孤岛”",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "90天从空地到算力巨兽！SpaceX 狂砸240亿美元自建“能源孤岛”",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32574",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "价格、币种、优惠期限和适用套餐需以官方页面为准。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_300142d8ecc8",
-      "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-      "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
-      "primary_url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
-      "source": "公众号：MiniMax",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "d13806a6b2b720022f0131290aa5f5a9dd87c369",
-          "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-          "title_zh": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-          "title_en": null,
-          "title_original": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
-          "source": "公众号：MiniMax",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-11-28T12:52:31Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "公众号：MiniMax"
-      ],
-      "items": [
-        {
-          "id": "d13806a6b2b720022f0131290aa5f5a9dd87c369",
-          "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-          "title_zh": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-          "title_en": null,
-          "title_original": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
-          "source": "公众号：MiniMax",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-11-28T12:52:31Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7219,
-      "importance": 0.7219,
-      "importance_score": 0.7219,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.78,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.646,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-11-28T12:52:31Z",
-      "latest_at": "2026-11-28T12:52:31Z",
-      "primary_item": {
-        "id": "d13806a6b2b720022f0131290aa5f5a9dd87c369",
-        "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-        "title_zh": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-        "title_en": null,
-        "title_original": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
-        "source": "公众号：MiniMax",
-        "source_name": "AI HOT",
-        "site_id": "aihot",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "analysis",
-      "claim_status_label": "分析观点",
-      "claim_status_note": "标题包含推测、判断或评论信号，只能作为观点，不应直接写成事实。",
-      "claim_status_reason": "matched_analysis_signal",
-      "is_opinion": true,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "opinion",
-      "verification_score": 37,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "公众号：MiniMax",
-          "site_id": "aihot",
-          "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
-          "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-          "claim_type": "analysis",
-          "basis_source": "公众号：MiniMax",
-          "basis_url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_6447ab226b86",
       "title": "何夕2077 AI 深度信号周报 2026 W47：委派信任、能力回收与上下文工程",
       "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-11-22-ai-deep-signals-weekly-2026-w47",
@@ -575,15 +186,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.746,
-      "importance": 0.746,
-      "importance_score": 0.746,
+      "score": 0.7349,
+      "importance": 0.7349,
+      "importance_score": 0.7349,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8801,
+        "recency": 0.8185,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -650,92 +261,130 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_8039e997c594",
-      "title": "AI 智能体下场搞破坏：瑞士五起攻击入侵电力、供水、通信系统，四起得手",
-      "url": "https://www.aibase.com/news/32560",
-      "primary_url": "https://www.aibase.com/news/32560",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_afee43263537",
+      "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I Found a Dwarf Planet Candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "primary_url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": "Hacker News 首页",
+      "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "2521829312d21179e062abef5fc865feb13ee4c4",
-          "title": "AI 智能体下场搞破坏：瑞士五起攻击入侵电力、供水、通信系统，四起得手",
-          "title_zh": "AI 智能体下场搞破坏：瑞士五起攻击入侵电力、供水、通信系统，四起得手",
-          "title_en": null,
-          "title_original": "AI 智能体下场搞破坏：瑞士五起攻击入侵电力、供水、通信系统，四起得手",
+          "id": "a389d5bc9663e79af937ca8ae0018124a119acc2",
+          "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I Found a Dwarf Planet Candidate",
+          "title_zh": "克劳德和我找到了一颗矮行星候选者",
+          "title_en": "Claude and I Found a Dwarf Planet Candidate",
+          "title_original": "Claude and I Found a Dwarf Planet Candidate",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32560",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "source": "Hacker News 首页",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "source_tier": "community",
+          "source_tier_label": "社区发现",
+          "source_tier_rank": 2,
+          "published_at": "2026-11-29T23:39:37Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "53ed09ab03a27e340264f0d067370a849b7a2b82",
+          "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I Found a Dwarf Planet Candidate",
+          "title_zh": "克劳德和我找到了一颗矮行星候选者",
+          "title_en": "Claude and I Found a Dwarf Planet Candidate",
+          "title_original": "Claude and I Found a Dwarf Planet Candidate",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50693649",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "source_tier_rank": 5,
+          "published_at": "2026-11-29T23:39:37Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "AIbase"
+        "Hacker News 首页",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "2521829312d21179e062abef5fc865feb13ee4c4",
-          "title": "AI 智能体下场搞破坏：瑞士五起攻击入侵电力、供水、通信系统，四起得手",
-          "title_zh": "AI 智能体下场搞破坏：瑞士五起攻击入侵电力、供水、通信系统，四起得手",
-          "title_en": null,
-          "title_original": "AI 智能体下场搞破坏：瑞士五起攻击入侵电力、供水、通信系统，四起得手",
+          "id": "a389d5bc9663e79af937ca8ae0018124a119acc2",
+          "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I Found a Dwarf Planet Candidate",
+          "title_zh": "克劳德和我找到了一颗矮行星候选者",
+          "title_en": "Claude and I Found a Dwarf Planet Candidate",
+          "title_original": "Claude and I Found a Dwarf Planet Candidate",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32560",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "source": "Hacker News 首页",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "source_tier": "community",
+          "source_tier_label": "社区发现",
+          "source_tier_rank": 2,
+          "published_at": "2026-11-29T23:39:37Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "53ed09ab03a27e340264f0d067370a849b7a2b82",
+          "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I Found a Dwarf Planet Candidate",
+          "title_zh": "克劳德和我找到了一颗矮行星候选者",
+          "title_en": "Claude and I Found a Dwarf Planet Candidate",
+          "title_original": "Claude and I Found a Dwarf Planet Candidate",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50693649",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "source_tier_rank": 5,
+          "published_at": "2026-11-29T23:39:37Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6179,
+      "importance": 0.6179,
+      "importance_score": 0.6179,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
+        "editorial": 0.5112,
+        "source_tier": 0.54,
+        "ai_relevance": 0.71,
+        "recency": 0.9929,
+        "story_heat": 0.25
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "multi_source"
       ],
-      "earliest_at": "2026-11-29T19:07:58.960441Z",
-      "latest_at": "2026-11-29T19:07:58.960441Z",
+      "earliest_at": "2026-11-29T23:39:37Z",
+      "latest_at": "2026-11-29T23:39:37Z",
       "primary_item": {
-        "id": "2521829312d21179e062abef5fc865feb13ee4c4",
-        "title": "AI 智能体下场搞破坏：瑞士五起攻击入侵电力、供水、通信系统，四起得手",
-        "title_zh": "AI 智能体下场搞破坏：瑞士五起攻击入侵电力、供水、通信系统，四起得手",
-        "title_en": null,
-        "title_original": "AI 智能体下场搞破坏：瑞士五起攻击入侵电力、供水、通信系统，四起得手",
+        "id": "a389d5bc9663e79af937ca8ae0018124a119acc2",
+        "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I Found a Dwarf Planet Candidate",
+        "title_zh": "克劳德和我找到了一颗矮行星候选者",
+        "title_en": "Claude and I Found a Dwarf Planet Candidate",
+        "title_original": "Claude and I Found a Dwarf Planet Candidate",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32560",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "source": "Hacker News 首页",
+        "source_name": "OPML RSS",
+        "site_id": "opmlrss",
+        "source_tier": "community",
+        "source_tier_label": "社区发现"
       },
       "claim_status": "reported",
       "claim_status_label": "媒体报道",
@@ -750,419 +399,43 @@
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32560",
-          "title": "AI 智能体下场搞破坏：瑞士五起攻击入侵电力、供水、通信系统，四起得手",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
+          "source": "Hacker News 首页",
+          "site_id": "opmlrss",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I Found a Dwarf Planet Candidate",
+          "source_tier": "community",
+          "source_tier_label": "社区发现",
           "role": "primary_report",
           "is_aggregator": false
+        },
+        {
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "url": "https://news.ycombinator.com/item?id=50693649",
+          "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I Found a Dwarf Planet Candidate",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "role": "aggregator",
+          "is_aggregator": true
         }
       ],
       "key_claims": [
         {
-          "claim": "AI 智能体下场搞破坏：瑞士五起攻击入侵电力、供水、通信系统，四起得手",
+          "claim": "克劳德和我找到了一颗矮行星候选者 / Claude and I Found a Dwarf Planet Candidate",
           "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32560",
+          "basis_source": "Hacker News 首页",
+          "basis_url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
+        "社区榜单或产品发现页不等于官方发布，不能直接当成已确认新闻。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_f707740900a2",
-      "title": "Claude 能写代码也能审批合并了：Anthropic 拆开职责防“自审自批”，PR 合并量 3 个月翻倍",
-      "url": "https://www.aibase.com/news/32580",
-      "primary_url": "https://www.aibase.com/news/32580",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "2ef9255d5cfef559a095ffde0aae6da03b1b35fa",
-          "title": "Claude 能写代码也能审批合并了：Anthropic 拆开职责防“自审自批”，PR 合并量 3 个月翻倍",
-          "title_zh": "Claude 能写代码也能审批合并了：Anthropic 拆开职责防“自审自批”，PR 合并量 3 个月翻倍",
-          "title_en": null,
-          "title_original": "Claude 能写代码也能审批合并了：Anthropic 拆开职责防“自审自批”，PR 合并量 3 个月翻倍",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32580",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "2ef9255d5cfef559a095ffde0aae6da03b1b35fa",
-          "title": "Claude 能写代码也能审批合并了：Anthropic 拆开职责防“自审自批”，PR 合并量 3 个月翻倍",
-          "title_zh": "Claude 能写代码也能审批合并了：Anthropic 拆开职责防“自审自批”，PR 合并量 3 个月翻倍",
-          "title_en": null,
-          "title_original": "Claude 能写代码也能审批合并了：Anthropic 拆开职责防“自审自批”，PR 合并量 3 个月翻倍",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32580",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-29T19:07:58.960441Z",
-      "latest_at": "2026-11-29T19:07:58.960441Z",
-      "primary_item": {
-        "id": "2ef9255d5cfef559a095ffde0aae6da03b1b35fa",
-        "title": "Claude 能写代码也能审批合并了：Anthropic 拆开职责防“自审自批”，PR 合并量 3 个月翻倍",
-        "title_zh": "Claude 能写代码也能审批合并了：Anthropic 拆开职责防“自审自批”，PR 合并量 3 个月翻倍",
-        "title_en": null,
-        "title_original": "Claude 能写代码也能审批合并了：Anthropic 拆开职责防“自审自批”，PR 合并量 3 个月翻倍",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32580",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32580",
-          "title": "Claude 能写代码也能审批合并了：Anthropic 拆开职责防“自审自批”，PR 合并量 3 个月翻倍",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Claude 能写代码也能审批合并了：Anthropic 拆开职责防“自审自批”，PR 合并量 3 个月翻倍",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32580",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_7525e2fde9a9",
-      "title": "JetBrains 调查近 3 万开发者：96% 已在用 AI 工具，但 46% 感到对代码的归属感下降",
-      "url": "https://www.aibase.com/news/32577",
-      "primary_url": "https://www.aibase.com/news/32577",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "889ff516fe2ad21ef2813ed9425ae0859d5ca43a",
-          "title": "JetBrains 调查近 3 万开发者：96% 已在用 AI 工具，但 46% 感到对代码的归属感下降",
-          "title_zh": "JetBrains 调查近 3 万开发者：96% 已在用 AI 工具，但 46% 感到对代码的归属感下降",
-          "title_en": null,
-          "title_original": "JetBrains 调查近 3 万开发者：96% 已在用 AI 工具，但 46% 感到对代码的归属感下降",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32577",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "889ff516fe2ad21ef2813ed9425ae0859d5ca43a",
-          "title": "JetBrains 调查近 3 万开发者：96% 已在用 AI 工具，但 46% 感到对代码的归属感下降",
-          "title_zh": "JetBrains 调查近 3 万开发者：96% 已在用 AI 工具，但 46% 感到对代码的归属感下降",
-          "title_en": null,
-          "title_original": "JetBrains 调查近 3 万开发者：96% 已在用 AI 工具，但 46% 感到对代码的归属感下降",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32577",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-29T19:07:58.960441Z",
-      "latest_at": "2026-11-29T19:07:58.960441Z",
-      "primary_item": {
-        "id": "889ff516fe2ad21ef2813ed9425ae0859d5ca43a",
-        "title": "JetBrains 调查近 3 万开发者：96% 已在用 AI 工具，但 46% 感到对代码的归属感下降",
-        "title_zh": "JetBrains 调查近 3 万开发者：96% 已在用 AI 工具，但 46% 感到对代码的归属感下降",
-        "title_en": null,
-        "title_original": "JetBrains 调查近 3 万开发者：96% 已在用 AI 工具，但 46% 感到对代码的归属感下降",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32577",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32577",
-          "title": "JetBrains 调查近 3 万开发者：96% 已在用 AI 工具，但 46% 感到对代码的归属感下降",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "JetBrains 调查近 3 万开发者：96% 已在用 AI 工具，但 46% 感到对代码的归属感下降",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32577",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_d64538dcce5d",
-      "title": "OpenAI 宣称证明矩阵乘法“最快极限”：最优算法指数恰为 9/4",
-      "url": "https://www.aibase.com/news/32564",
-      "primary_url": "https://www.aibase.com/news/32564",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "20143aa9a8f67fa6458f4f6a59c75ec4098164c0",
-          "title": "OpenAI 宣称证明矩阵乘法“最快极限”：最优算法指数恰为 9/4",
-          "title_zh": "OpenAI 宣称证明矩阵乘法“最快极限”：最优算法指数恰为 9/4",
-          "title_en": null,
-          "title_original": "OpenAI 宣称证明矩阵乘法“最快极限”：最优算法指数恰为 9/4",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32564",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "20143aa9a8f67fa6458f4f6a59c75ec4098164c0",
-          "title": "OpenAI 宣称证明矩阵乘法“最快极限”：最优算法指数恰为 9/4",
-          "title_zh": "OpenAI 宣称证明矩阵乘法“最快极限”：最优算法指数恰为 9/4",
-          "title_en": null,
-          "title_original": "OpenAI 宣称证明矩阵乘法“最快极限”：最优算法指数恰为 9/4",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32564",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-29T19:07:58.960441Z",
-      "latest_at": "2026-11-29T19:07:58.960441Z",
-      "primary_item": {
-        "id": "20143aa9a8f67fa6458f4f6a59c75ec4098164c0",
-        "title": "OpenAI 宣称证明矩阵乘法“最快极限”：最优算法指数恰为 9/4",
-        "title_zh": "OpenAI 宣称证明矩阵乘法“最快极限”：最优算法指数恰为 9/4",
-        "title_en": null,
-        "title_original": "OpenAI 宣称证明矩阵乘法“最快极限”：最优算法指数恰为 9/4",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32564",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32564",
-          "title": "OpenAI 宣称证明矩阵乘法“最快极限”：最优算法指数恰为 9/4",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "OpenAI 宣称证明矩阵乘法“最快极限”：最优算法指数恰为 9/4",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32564",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
+      "repost_count": 1,
       "summary_missing": true
     },
     {
@@ -1207,7 +480,7 @@
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-11-29T18:47:47.681000Z",
+          "published_at": "2026-11-29T23:49:49.135000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1252,7 +525,7 @@
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-11-29T18:47:47.681000Z",
+          "published_at": "2026-11-29T23:49:49.135000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1274,8 +547,8 @@
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-29T18:47:47.681000Z",
-      "latest_at": "2026-11-29T19:07:58.960441Z",
+      "earliest_at": "2026-11-29T23:49:49.135000Z",
+      "latest_at": "2026-11-30T00:09:23.904984Z",
       "primary_item": {
         "id": "b8c8a58ef2446673c58e5fd521a0a43ad2f956ff",
         "title": "Cursor/plugins — Cursor插件规范和官方插件 / cursor/plugins — Cursor plugin specification and official plugins",
@@ -1351,505 +624,6 @@
       "summary_missing": false
     },
     {
-      "story_id": "story_7cef53f81f93",
-      "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
-      "url": "https://www.producthunt.com/products/munito-ai",
-      "primary_url": "https://www.producthunt.com/products/munito-ai",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
-          "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
-          "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
-          "title_en": "Munito AI — EU inference API for open models, private by default",
-          "title_original": "Munito AI — EU inference API for open models, private by default",
-          "summary": "EU inference API for open models, private by default",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/munito-ai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "source_tier": "community",
-          "source_tier_label": "新产品",
-          "source_tier_rank": 2,
-          "published_at": "2026-11-27T22:38:15Z",
-          "updated_at": "2026-11-29T19:03:14Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "6fc381d35a86b5633e14fc6f5a8d94407cc957e5",
-          "title": "Munito AI",
-          "title_zh": null,
-          "title_en": "Munito AI",
-          "title_original": "Munito AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/munito-ai",
-          "source": "Product Hunt",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "source_tier": "community",
-          "source_tier_label": "社区发现",
-          "source_tier_rank": 2,
-          "published_at": "2026-11-27T22:38:15Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt"
-      ],
-      "items": [
-        {
-          "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
-          "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
-          "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
-          "title_en": "Munito AI — EU inference API for open models, private by default",
-          "title_original": "Munito AI — EU inference API for open models, private by default",
-          "summary": "EU inference API for open models, private by default",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/munito-ai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "source_tier": "community",
-          "source_tier_label": "新产品",
-          "source_tier_rank": 2,
-          "published_at": "2026-11-27T22:38:15Z",
-          "updated_at": "2026-11-29T19:03:14Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "6fc381d35a86b5633e14fc6f5a8d94407cc957e5",
-          "title": "Munito AI",
-          "title_zh": null,
-          "title_en": "Munito AI",
-          "title_original": "Munito AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/munito-ai",
-          "source": "Product Hunt",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "source_tier": "community",
-          "source_tier_label": "社区发现",
-          "source_tier_rank": 2,
-          "published_at": "2026-11-27T22:38:15Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.594,
-      "importance": 0.594,
-      "importance_score": 0.594,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9989,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-27T22:38:15Z",
-      "latest_at": "2026-11-29T19:03:14Z",
-      "primary_item": {
-        "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
-        "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
-        "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
-        "title_en": "Munito AI — EU inference API for open models, private by default",
-        "title_original": "Munito AI — EU inference API for open models, private by default",
-        "summary": "EU inference API for open models, private by default",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/munito-ai",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
-        "site_id": "producthunt",
-        "source_tier": "community",
-        "source_tier_label": "新产品"
-      },
-      "claim_status": "analysis",
-      "claim_status_label": "分析观点",
-      "claim_status_note": "标题包含推测、判断或评论信号，只能作为观点，不应直接写成事实。",
-      "claim_status_reason": "matched_analysis_signal",
-      "is_opinion": true,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "opinion",
-      "verification_score": 42,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Product Hunt",
-          "site_id": "producthunt",
-          "url": "https://www.producthunt.com/products/munito-ai",
-          "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
-          "source_tier": "community",
-          "source_tier_label": "社区发现",
-          "role": "primary_report",
-          "is_aggregator": false
-        },
-        {
-          "source": "Product Hunt",
-          "site_id": "opmlrss",
-          "url": "https://www.producthunt.com/products/munito-ai",
-          "title": "Munito AI",
-          "source_tier": "community",
-          "source_tier_label": "社区发现",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
-          "claim_type": "analysis",
-          "basis_source": "Product Hunt",
-          "basis_url": "https://www.producthunt.com/products/munito-ai",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        },
-        {
-          "claim": "EU inference API for open models, private by default",
-          "claim_type": "analysis",
-          "basis_source": "Product Hunt",
-          "basis_url": "https://www.producthunt.com/products/munito-ai",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "社区榜单或产品发现页不等于官方发布，不能直接当成已确认新闻。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 1,
-      "summary_missing": false
-    },
-    {
-      "story_id": "story_2d7dd76db7c7",
-      "title": "OpenAI 紧急修复 GPT-6.2 计费漏洞，一纸“重置卡”能否平息用户的算力焦虑？",
-      "url": "https://www.aibase.com/news/32567",
-      "primary_url": "https://www.aibase.com/news/32567",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "1a83c8ff3e0117796eef292304d62ef103a5c222",
-          "title": "OpenAI 紧急修复 GPT-6.2 计费漏洞，一纸“重置卡”能否平息用户的算力焦虑？",
-          "title_zh": "OpenAI 紧急修复 GPT-6.2 计费漏洞，一纸“重置卡”能否平息用户的算力焦虑？",
-          "title_en": null,
-          "title_original": "OpenAI 紧急修复 GPT-6.2 计费漏洞，一纸“重置卡”能否平息用户的算力焦虑？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32567",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "1a83c8ff3e0117796eef292304d62ef103a5c222",
-          "title": "OpenAI 紧急修复 GPT-6.2 计费漏洞，一纸“重置卡”能否平息用户的算力焦虑？",
-          "title_zh": "OpenAI 紧急修复 GPT-6.2 计费漏洞，一纸“重置卡”能否平息用户的算力焦虑？",
-          "title_en": null,
-          "title_original": "OpenAI 紧急修复 GPT-6.2 计费漏洞，一纸“重置卡”能否平息用户的算力焦虑？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32567",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-29T19:07:58.960441Z",
-      "latest_at": "2026-11-29T19:07:58.960441Z",
-      "primary_item": {
-        "id": "1a83c8ff3e0117796eef292304d62ef103a5c222",
-        "title": "OpenAI 紧急修复 GPT-6.2 计费漏洞，一纸“重置卡”能否平息用户的算力焦虑？",
-        "title_zh": "OpenAI 紧急修复 GPT-6.2 计费漏洞，一纸“重置卡”能否平息用户的算力焦虑？",
-        "title_en": null,
-        "title_original": "OpenAI 紧急修复 GPT-6.2 计费漏洞，一纸“重置卡”能否平息用户的算力焦虑？",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32567",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "analysis",
-      "claim_status_label": "分析观点",
-      "claim_status_note": "标题包含推测、判断或评论信号，只能作为观点，不应直接写成事实。",
-      "claim_status_reason": "matched_analysis_signal",
-      "is_opinion": true,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "opinion",
-      "verification_score": 37,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32567",
-          "title": "OpenAI 紧急修复 GPT-6.2 计费漏洞，一纸“重置卡”能否平息用户的算力焦虑？",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "OpenAI 紧急修复 GPT-6.2 计费漏洞，一纸“重置卡”能否平息用户的算力焦虑？",
-          "claim_type": "analysis",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32567",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_a48b81e8f653",
-      "title": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "primary_url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "source": "GitHub Trending",
-      "source_name": "GitHub Trending",
-      "sources": [
-        {
-          "id": "54ac82d1cf8349975baa0444c7cd0790733506bb",
-          "title": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "title_zh": null,
-          "title_en": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "title_original": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "source_tier": "community",
-          "source_tier_label": "开源项目",
-          "source_tier_rank": 2,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e8e58f8acbc03fad3f5d9560145fa1e9c59f1349",
-          "title": "elementalsouls /      Claude-BugHunter",
-          "title_zh": null,
-          "title_en": "elementalsouls /      Claude-BugHunter",
-          "title_original": "elementalsouls /      Claude-BugHunter",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "source_tier_rank": 5,
-          "published_at": "2026-11-29T18:47:47.681000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub Trending",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "54ac82d1cf8349975baa0444c7cd0790733506bb",
-          "title": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "title_zh": null,
-          "title_en": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "title_original": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "source_tier": "community",
-          "source_tier_label": "开源项目",
-          "source_tier_rank": 2,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e8e58f8acbc03fad3f5d9560145fa1e9c59f1349",
-          "title": "elementalsouls /      Claude-BugHunter",
-          "title_zh": null,
-          "title_en": "elementalsouls /      Claude-BugHunter",
-          "title_original": "elementalsouls /      Claude-BugHunter",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "source_tier_rank": 5,
-          "published_at": "2026-11-29T18:47:47.681000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-29T18:47:47.681000Z",
-      "latest_at": "2026-11-29T19:07:58.960441Z",
-      "primary_item": {
-        "id": "54ac82d1cf8349975baa0444c7cd0790733506bb",
-        "title": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "title_zh": null,
-        "title_en": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "title_original": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "recommend_reason_zh": null,
-        "url": "https://github.com/elementalsouls/Claude-BugHunter",
-        "source": "GitHub Trending",
-        "source_name": "GitHub Trending",
-        "site_id": "github_trending",
-        "source_tier": "community",
-        "source_tier_label": "开源项目"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 48,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "GitHub Trending",
-          "site_id": "github_trending",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "title": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "source_tier": "community",
-          "source_tier_label": "社区发现",
-          "role": "primary_report",
-          "is_aggregator": false
-        },
-        {
-          "source": "github",
-          "site_id": "newsnow",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "title": "elementalsouls /      Claude-BugHunter",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "claim_type": "reported",
-          "basis_source": "GitHub Trending",
-          "basis_url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        },
-        {
-          "claim": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "claim_type": "reported",
-          "basis_source": "GitHub Trending",
-          "basis_url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "社区榜单或产品发现页不等于官方发布，不能直接当成已确认新闻。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 1,
-      "summary_missing": false
-    },
-    {
       "story_id": "story_ee6aebb2957f",
       "title": "语音Cursor — 对您的计算机说话。它处理其余的事情 / Voice Cursor — Speak to your computer. It handles the rest",
       "url": "https://www.producthunt.com/products/voice-cursor",
@@ -1873,7 +647,7 @@
           "source_tier_label": "新产品",
           "source_tier_rank": 2,
           "published_at": "2026-11-26T11:18:18Z",
-          "updated_at": "2026-11-29T19:01:24Z",
+          "updated_at": "2026-11-30T00:11:17Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1891,7 +665,7 @@
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-11-29T18:49:04.747000Z",
+          "published_at": "2026-11-29T23:50:08.470000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1918,7 +692,7 @@
           "source_tier_label": "新产品",
           "source_tier_rank": 2,
           "published_at": "2026-11-26T11:18:18Z",
-          "updated_at": "2026-11-29T19:01:24Z",
+          "updated_at": "2026-11-30T00:11:17Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1936,30 +710,30 @@
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-11-29T18:49:04.747000Z",
+          "published_at": "2026-11-29T23:50:08.470000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5939,
-      "importance": 0.5939,
-      "importance_score": 0.5939,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9984,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-29T18:49:04.747000Z",
-      "latest_at": "2026-11-29T19:01:24Z",
+      "earliest_at": "2026-11-29T23:50:08.470000Z",
+      "latest_at": "2026-11-30T00:11:17Z",
       "primary_item": {
         "id": "fde32b066eedc0bb35f1001fe2033871587d6da4",
         "title": "语音Cursor — 对您的计算机说话。它处理其余的事情 / Voice Cursor — Speak to your computer. It handles the rest",
@@ -2043,92 +817,130 @@
       "summary_missing": false
     },
     {
-      "story_id": "story_29d98f0448ca",
-      "title": "SAP 被曝拟裁至少 1 万人押注“AI 优先”：波及全球 9% 员工，重点砍产品与工程和销售",
-      "url": "https://www.aibase.com/news/32571",
-      "primary_url": "https://www.aibase.com/news/32571",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_51a6b0e3a12f",
+      "title": "麻省理工学院密码学研讨会有一个关于“理解Anthropic结果”的小组讨论 / MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "primary_url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "source": "Hacker News 首页",
+      "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "2d30473a53018a54e13620eb43dec520a2f642c7",
-          "title": "SAP 被曝拟裁至少 1 万人押注“AI 优先”：波及全球 9% 员工，重点砍产品与工程和销售",
-          "title_zh": "SAP 被曝拟裁至少 1 万人押注“AI 优先”：波及全球 9% 员工，重点砍产品与工程和销售",
-          "title_en": null,
-          "title_original": "SAP 被曝拟裁至少 1 万人押注“AI 优先”：波及全球 9% 员工，重点砍产品与工程和销售",
+          "id": "cdbe6975a340b78d9a61ffd4a1d3105df96ade52",
+          "title": "麻省理工学院密码学研讨会有一个关于“理解Anthropic结果”的小组讨论 / MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_zh": "麻省理工学院密码学研讨会有一个关于“理解Anthropic结果”的小组讨论",
+          "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32571",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+          "source": "Hacker News 首页",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "source_tier": "community",
+          "source_tier_label": "社区发现",
+          "source_tier_rank": 2,
+          "published_at": "2026-11-29T21:46:02Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f8f030d10199cf6d375395c69d6cd4e52eb79e22",
+          "title": "麻省理工学院密码学研讨会有一个关于“理解Anthropic结果”的小组讨论 / MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_zh": "麻省理工学院密码学研讨会有一个关于“理解Anthropic结果”的小组讨论",
+          "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50692564",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "source_tier_rank": 5,
+          "published_at": "2026-11-29T21:46:02Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "AIbase"
+        "Hacker News 首页",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "2d30473a53018a54e13620eb43dec520a2f642c7",
-          "title": "SAP 被曝拟裁至少 1 万人押注“AI 优先”：波及全球 9% 员工，重点砍产品与工程和销售",
-          "title_zh": "SAP 被曝拟裁至少 1 万人押注“AI 优先”：波及全球 9% 员工，重点砍产品与工程和销售",
-          "title_en": null,
-          "title_original": "SAP 被曝拟裁至少 1 万人押注“AI 优先”：波及全球 9% 员工，重点砍产品与工程和销售",
+          "id": "cdbe6975a340b78d9a61ffd4a1d3105df96ade52",
+          "title": "麻省理工学院密码学研讨会有一个关于“理解Anthropic结果”的小组讨论 / MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_zh": "麻省理工学院密码学研讨会有一个关于“理解Anthropic结果”的小组讨论",
+          "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32571",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+          "source": "Hacker News 首页",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "source_tier": "community",
+          "source_tier_label": "社区发现",
+          "source_tier_rank": 2,
+          "published_at": "2026-11-29T21:46:02Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f8f030d10199cf6d375395c69d6cd4e52eb79e22",
+          "title": "麻省理工学院密码学研讨会有一个关于“理解Anthropic结果”的小组讨论 / MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_zh": "麻省理工学院密码学研讨会有一个关于“理解Anthropic结果”的小组讨论",
+          "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50692564",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "source_tier_rank": 5,
+          "published_at": "2026-11-29T21:46:02Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6131,
+      "importance": 0.6131,
+      "importance_score": 0.6131,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
+        "editorial": 0.5112,
+        "source_tier": 0.54,
+        "ai_relevance": 0.71,
+        "recency": 0.9661,
+        "story_heat": 0.25
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "multi_source"
       ],
-      "earliest_at": "2026-11-29T19:07:58.960441Z",
-      "latest_at": "2026-11-29T19:07:58.960441Z",
+      "earliest_at": "2026-11-29T21:46:02Z",
+      "latest_at": "2026-11-29T21:46:02Z",
       "primary_item": {
-        "id": "2d30473a53018a54e13620eb43dec520a2f642c7",
-        "title": "SAP 被曝拟裁至少 1 万人押注“AI 优先”：波及全球 9% 员工，重点砍产品与工程和销售",
-        "title_zh": "SAP 被曝拟裁至少 1 万人押注“AI 优先”：波及全球 9% 员工，重点砍产品与工程和销售",
-        "title_en": null,
-        "title_original": "SAP 被曝拟裁至少 1 万人押注“AI 优先”：波及全球 9% 员工，重点砍产品与工程和销售",
+        "id": "cdbe6975a340b78d9a61ffd4a1d3105df96ade52",
+        "title": "麻省理工学院密码学研讨会有一个关于“理解Anthropic结果”的小组讨论 / MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "title_zh": "麻省理工学院密码学研讨会有一个关于“理解Anthropic结果”的小组讨论",
+        "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32571",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
+        "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+        "source": "Hacker News 首页",
+        "source_name": "OPML RSS",
+        "site_id": "opmlrss",
+        "source_tier": "community",
+        "source_tier_label": "社区发现"
       },
       "claim_status": "reported",
       "claim_status_label": "媒体报道",
@@ -2143,36 +955,232 @@
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32571",
-          "title": "SAP 被曝拟裁至少 1 万人押注“AI 优先”：波及全球 9% 员工，重点砍产品与工程和销售",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
+          "source": "Hacker News 首页",
+          "site_id": "opmlrss",
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+          "title": "麻省理工学院密码学研讨会有一个关于“理解Anthropic结果”的小组讨论 / MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "source_tier": "community",
+          "source_tier_label": "社区发现",
           "role": "primary_report",
           "is_aggregator": false
+        },
+        {
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "url": "https://news.ycombinator.com/item?id=50692564",
+          "title": "麻省理工学院密码学研讨会有一个关于“理解Anthropic结果”的小组讨论 / MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "role": "aggregator",
+          "is_aggregator": true
         }
       ],
       "key_claims": [
         {
-          "claim": "SAP 被曝拟裁至少 1 万人押注“AI 优先”：波及全球 9% 员工，重点砍产品与工程和销售",
+          "claim": "麻省理工学院密码学研讨会有一个关于“理解Anthropic结果”的小组讨论 / MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
           "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32571",
+          "basis_source": "Hacker News 首页",
+          "basis_url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
+        "社区榜单或产品发现页不等于官方发布，不能直接当成已确认新闻。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
-      "repost_count": 0,
+      "repost_count": 1,
       "summary_missing": true
     },
     {
-      "story_id": "story_4e2d560f3880",
+      "story_id": "story_a48b81e8f653",
+      "title": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "primary_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
+      "sources": [
+        {
+          "id": "54ac82d1cf8349975baa0444c7cd0790733506bb",
+          "title": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "title_zh": null,
+          "title_en": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "title_original": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "source_tier": "community",
+          "source_tier_label": "开源项目",
+          "source_tier_rank": 2,
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e8e58f8acbc03fad3f5d9560145fa1e9c59f1349",
+          "title": "elementalsouls /      Claude-BugHunter",
+          "title_zh": null,
+          "title_en": "elementalsouls /      Claude-BugHunter",
+          "title_original": "elementalsouls /      Claude-BugHunter",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "source_tier_rank": 5,
+          "published_at": "2026-11-29T23:49:49.135000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub Trending",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "54ac82d1cf8349975baa0444c7cd0790733506bb",
+          "title": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "title_zh": null,
+          "title_en": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "title_original": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "source_tier": "community",
+          "source_tier_label": "开源项目",
+          "source_tier_rank": 2,
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e8e58f8acbc03fad3f5d9560145fa1e9c59f1349",
+          "title": "elementalsouls /      Claude-BugHunter",
+          "title_zh": null,
+          "title_en": "elementalsouls /      Claude-BugHunter",
+          "title_original": "elementalsouls /      Claude-BugHunter",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "source_tier_rank": 5,
+          "published_at": "2026-11-29T23:49:49.135000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-29T23:49:49.135000Z",
+      "latest_at": "2026-11-30T00:09:23.904984Z",
+      "primary_item": {
+        "id": "54ac82d1cf8349975baa0444c7cd0790733506bb",
+        "title": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "title_zh": null,
+        "title_en": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "title_original": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "recommend_reason_zh": null,
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending",
+        "site_id": "github_trending",
+        "source_tier": "community",
+        "source_tier_label": "开源项目"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 48,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub Trending",
+          "site_id": "github_trending",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "title": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "source_tier": "community",
+          "source_tier_label": "社区发现",
+          "role": "primary_report",
+          "is_aggregator": false
+        },
+        {
+          "source": "github",
+          "site_id": "newsnow",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "title": "elementalsouls /      Claude-BugHunter",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "role": "aggregator",
+          "is_aggregator": true
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "claim_type": "reported",
+          "basis_source": "GitHub Trending",
+          "basis_url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        },
+        {
+          "claim": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "claim_type": "reported",
+          "basis_source": "GitHub Trending",
+          "basis_url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "社区榜单或产品发现页不等于官方发布，不能直接当成已确认新闻。",
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 1,
+      "summary_missing": false
+    },
+    {
+      "story_id": "story_4ef7655d7941",
       "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
       "url": "https://www.producthunt.com/products/contentin",
       "primary_url": "https://www.producthunt.com/products/contentin",
@@ -2195,7 +1203,7 @@
           "source_tier_label": "新产品",
           "source_tier_rank": 2,
           "published_at": "2026-11-14T10:37:22Z",
-          "updated_at": "2026-11-29T18:41:29Z",
+          "updated_at": "2026-11-30T00:01:38Z",
           "recency_basis": "updated_at"
         },
         {
@@ -2213,7 +1221,7 @@
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-11-29T18:49:04.747000Z",
+          "published_at": "2026-11-29T23:50:08.470000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2240,7 +1248,7 @@
           "source_tier_label": "新产品",
           "source_tier_rank": 2,
           "published_at": "2026-11-14T10:37:22Z",
-          "updated_at": "2026-11-29T18:41:29Z",
+          "updated_at": "2026-11-30T00:01:38Z",
           "recency_basis": "updated_at"
         },
         {
@@ -2258,30 +1266,30 @@
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-11-29T18:49:04.747000Z",
+          "published_at": "2026-11-29T23:50:08.470000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5931,
-      "importance": 0.5931,
-      "importance_score": 0.5931,
+      "score": 0.5939,
+      "importance": 0.5939,
+      "importance_score": 0.5939,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9936,
+        "recency": 0.9981,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-29T18:41:29Z",
-      "latest_at": "2026-11-29T18:49:04.747000Z",
+      "earliest_at": "2026-11-29T23:50:08.470000Z",
+      "latest_at": "2026-11-30T00:01:38Z",
       "primary_item": {
         "id": "776edb25c9f0097dedc96debee20db304e8950b0",
         "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
@@ -2359,92 +1367,130 @@
       "summary_missing": false
     },
     {
-      "story_id": "story_643bb822f95d",
-      "title": "Siri 迟到 18 个月，苹果在韩国撞上监管枪口：iPhone 16 广告误导消费者",
-      "url": "https://www.aibase.com/news/32561",
-      "primary_url": "https://www.aibase.com/news/32561",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_b9979a78167b",
+      "title": "机器人学习的终结和最后的研究议程 / The End of Robot Learning and the Last Research Agenda",
+      "url": "https://vedder.io/misc/end_of_robot_learning.html",
+      "primary_url": "https://vedder.io/misc/end_of_robot_learning.html",
+      "source": "Hacker News 首页",
+      "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "5f5e3b7ca4b11e3442fcc0fe835307540e47c8b4",
-          "title": "Siri 迟到 18 个月，苹果在韩国撞上监管枪口：iPhone 16 广告误导消费者",
-          "title_zh": "Siri 迟到 18 个月，苹果在韩国撞上监管枪口：iPhone 16 广告误导消费者",
-          "title_en": null,
-          "title_original": "Siri 迟到 18 个月，苹果在韩国撞上监管枪口：iPhone 16 广告误导消费者",
+          "id": "e6a6e29fc86e36ac4849a3f4db278ac06705b988",
+          "title": "机器人学习的终结和最后的研究议程 / The End of Robot Learning and the Last Research Agenda",
+          "title_zh": "机器人学习的终结和最后的研究议程",
+          "title_en": "The End of Robot Learning and the Last Research Agenda",
+          "title_original": "The End of Robot Learning and the Last Research Agenda",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32561",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
+          "url": "https://vedder.io/misc/end_of_robot_learning.html",
+          "source": "Hacker News 首页",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "source_tier": "community",
+          "source_tier_label": "社区发现",
+          "source_tier_rank": 2,
+          "published_at": "2026-11-29T21:48:10Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "ea65edcd66d32e38c73f480fe57582e97393501d",
+          "title": "机器人学习的终结和最后的研究议程 / The End of Robot Learning and the Last Research Agenda",
+          "title_zh": "机器人学习的终结和最后的研究议程",
+          "title_en": "The End of Robot Learning and the Last Research Agenda",
+          "title_original": "The End of Robot Learning and the Last Research Agenda",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50692592",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "source_tier_rank": 5,
+          "published_at": "2026-11-29T21:48:10Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "AIbase"
+        "Hacker News 首页",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "5f5e3b7ca4b11e3442fcc0fe835307540e47c8b4",
-          "title": "Siri 迟到 18 个月，苹果在韩国撞上监管枪口：iPhone 16 广告误导消费者",
-          "title_zh": "Siri 迟到 18 个月，苹果在韩国撞上监管枪口：iPhone 16 广告误导消费者",
-          "title_en": null,
-          "title_original": "Siri 迟到 18 个月，苹果在韩国撞上监管枪口：iPhone 16 广告误导消费者",
+          "id": "e6a6e29fc86e36ac4849a3f4db278ac06705b988",
+          "title": "机器人学习的终结和最后的研究议程 / The End of Robot Learning and the Last Research Agenda",
+          "title_zh": "机器人学习的终结和最后的研究议程",
+          "title_en": "The End of Robot Learning and the Last Research Agenda",
+          "title_original": "The End of Robot Learning and the Last Research Agenda",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32561",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
+          "url": "https://vedder.io/misc/end_of_robot_learning.html",
+          "source": "Hacker News 首页",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "source_tier": "community",
+          "source_tier_label": "社区发现",
+          "source_tier_rank": 2,
+          "published_at": "2026-11-29T21:48:10Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "ea65edcd66d32e38c73f480fe57582e97393501d",
+          "title": "机器人学习的终结和最后的研究议程 / The End of Robot Learning and the Last Research Agenda",
+          "title_zh": "机器人学习的终结和最后的研究议程",
+          "title_en": "The End of Robot Learning and the Last Research Agenda",
+          "title_original": "The End of Robot Learning and the Last Research Agenda",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50692592",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "source_tier_rank": 5,
+          "published_at": "2026-11-29T21:48:10Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.609,
+      "importance": 0.609,
+      "importance_score": 0.609,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
+        "editorial": 0.504,
+        "source_tier": 0.54,
+        "ai_relevance": 0.7,
+        "recency": 0.9666,
+        "story_heat": 0.25
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "multi_source"
       ],
-      "earliest_at": "2026-11-29T19:07:58.960441Z",
-      "latest_at": "2026-11-29T19:07:58.960441Z",
+      "earliest_at": "2026-11-29T21:48:10Z",
+      "latest_at": "2026-11-29T21:48:10Z",
       "primary_item": {
-        "id": "5f5e3b7ca4b11e3442fcc0fe835307540e47c8b4",
-        "title": "Siri 迟到 18 个月，苹果在韩国撞上监管枪口：iPhone 16 广告误导消费者",
-        "title_zh": "Siri 迟到 18 个月，苹果在韩国撞上监管枪口：iPhone 16 广告误导消费者",
-        "title_en": null,
-        "title_original": "Siri 迟到 18 个月，苹果在韩国撞上监管枪口：iPhone 16 广告误导消费者",
+        "id": "e6a6e29fc86e36ac4849a3f4db278ac06705b988",
+        "title": "机器人学习的终结和最后的研究议程 / The End of Robot Learning and the Last Research Agenda",
+        "title_zh": "机器人学习的终结和最后的研究议程",
+        "title_en": "The End of Robot Learning and the Last Research Agenda",
+        "title_original": "The End of Robot Learning and the Last Research Agenda",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32561",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
+        "url": "https://vedder.io/misc/end_of_robot_learning.html",
+        "source": "Hacker News 首页",
+        "source_name": "OPML RSS",
+        "site_id": "opmlrss",
+        "source_tier": "community",
+        "source_tier_label": "社区发现"
       },
       "claim_status": "reported",
       "claim_status_label": "媒体报道",
@@ -2459,380 +1505,170 @@
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32561",
-          "title": "Siri 迟到 18 个月，苹果在韩国撞上监管枪口：iPhone 16 广告误导消费者",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
+          "source": "Hacker News 首页",
+          "site_id": "opmlrss",
+          "url": "https://vedder.io/misc/end_of_robot_learning.html",
+          "title": "机器人学习的终结和最后的研究议程 / The End of Robot Learning and the Last Research Agenda",
+          "source_tier": "community",
+          "source_tier_label": "社区发现",
           "role": "primary_report",
           "is_aggregator": false
+        },
+        {
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "url": "https://news.ycombinator.com/item?id=50692592",
+          "title": "机器人学习的终结和最后的研究议程 / The End of Robot Learning and the Last Research Agenda",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "role": "aggregator",
+          "is_aggregator": true
         }
       ],
       "key_claims": [
         {
-          "claim": "Siri 迟到 18 个月，苹果在韩国撞上监管枪口：iPhone 16 广告误导消费者",
+          "claim": "机器人学习的终结和最后的研究议程 / The End of Robot Learning and the Last Research Agenda",
           "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32561",
+          "basis_source": "Hacker News 首页",
+          "basis_url": "https://vedder.io/misc/end_of_robot_learning.html",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
-        "监管、法律或政策口径需核对适用地区、生效日期和原文。",
+        "社区榜单或产品发现页不等于官方发布，不能直接当成已确认新闻。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
-      "repost_count": 0,
+      "repost_count": 1,
       "summary_missing": true
     },
     {
-      "story_id": "story_100780690ce0",
-      "title": "告别“拓扑地狱”与“贴图废片”！腾讯混元发布 Hy3D 3.6，原生 3D 生成直击专业管线痛点",
-      "url": "https://www.aibase.com/news/32569",
-      "primary_url": "https://www.aibase.com/news/32569",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_6d321428e126",
+      "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
+      "url": "https://www.producthunt.com/products/munito-ai",
+      "primary_url": "https://www.producthunt.com/products/munito-ai",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "29644527faea9cc12a2c636de2466664e24e6bf7",
-          "title": "告别“拓扑地狱”与“贴图废片”！腾讯混元发布 Hy3D 3.6，原生 3D 生成直击专业管线痛点",
-          "title_zh": "告别“拓扑地狱”与“贴图废片”！腾讯混元发布 Hy3D 3.6，原生 3D 生成直击专业管线痛点",
-          "title_en": null,
-          "title_original": "告别“拓扑地狱”与“贴图废片”！腾讯混元发布 Hy3D 3.6，原生 3D 生成直击专业管线痛点",
+          "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
+          "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
+          "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
+          "title_en": "Munito AI — EU inference API for open models, private by default",
+          "title_original": "Munito AI — EU inference API for open models, private by default",
+          "summary": "EU inference API for open models, private by default",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/munito-ai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "source_tier": "community",
+          "source_tier_label": "新产品",
+          "source_tier_rank": 2,
+          "published_at": "2026-11-27T22:38:15Z",
+          "updated_at": "2026-11-29T22:23:22Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "a5765737988e2c1717bd5dd5c4d964cbc65f9eb3",
+          "title": "Munito AI",
+          "title_zh": null,
+          "title_en": "Munito AI",
+          "title_original": "Munito AI",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32569",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
+          "url": "https://www.producthunt.com/products/munito-ai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "source_tier_rank": 5,
+          "published_at": "2026-11-29T23:50:08.470000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "AIbase"
+        "Product Hunt",
+        "producthunt"
       ],
       "items": [
         {
-          "id": "29644527faea9cc12a2c636de2466664e24e6bf7",
-          "title": "告别“拓扑地狱”与“贴图废片”！腾讯混元发布 Hy3D 3.6，原生 3D 生成直击专业管线痛点",
-          "title_zh": "告别“拓扑地狱”与“贴图废片”！腾讯混元发布 Hy3D 3.6，原生 3D 生成直击专业管线痛点",
-          "title_en": null,
-          "title_original": "告别“拓扑地狱”与“贴图废片”！腾讯混元发布 Hy3D 3.6，原生 3D 生成直击专业管线痛点",
+          "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
+          "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
+          "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
+          "title_en": "Munito AI — EU inference API for open models, private by default",
+          "title_original": "Munito AI — EU inference API for open models, private by default",
+          "summary": "EU inference API for open models, private by default",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/munito-ai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "source_tier": "community",
+          "source_tier_label": "新产品",
+          "source_tier_rank": 2,
+          "published_at": "2026-11-27T22:38:15Z",
+          "updated_at": "2026-11-29T22:23:22Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "a5765737988e2c1717bd5dd5c4d964cbc65f9eb3",
+          "title": "Munito AI",
+          "title_zh": null,
+          "title_en": "Munito AI",
+          "title_original": "Munito AI",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32569",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
+          "url": "https://www.producthunt.com/products/munito-ai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "source_tier_rank": 5,
+          "published_at": "2026-11-29T23:50:08.470000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5897,
+      "importance": 0.5897,
+      "importance_score": 0.5897,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9748,
+        "story_heat": 0.25
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "multi_source"
       ],
-      "earliest_at": "2026-11-29T19:07:58.960441Z",
-      "latest_at": "2026-11-29T19:07:58.960441Z",
+      "earliest_at": "2026-11-29T22:23:22Z",
+      "latest_at": "2026-11-29T23:50:08.470000Z",
       "primary_item": {
-        "id": "29644527faea9cc12a2c636de2466664e24e6bf7",
-        "title": "告别“拓扑地狱”与“贴图废片”！腾讯混元发布 Hy3D 3.6，原生 3D 生成直击专业管线痛点",
-        "title_zh": "告别“拓扑地狱”与“贴图废片”！腾讯混元发布 Hy3D 3.6，原生 3D 生成直击专业管线痛点",
-        "title_en": null,
-        "title_original": "告别“拓扑地狱”与“贴图废片”！腾讯混元发布 Hy3D 3.6，原生 3D 生成直击专业管线痛点",
-        "summary": null,
+        "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
+        "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
+        "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
+        "title_en": "Munito AI — EU inference API for open models, private by default",
+        "title_original": "Munito AI — EU inference API for open models, private by default",
+        "summary": "EU inference API for open models, private by default",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32569",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32569",
-          "title": "告别“拓扑地狱”与“贴图废片”！腾讯混元发布 Hy3D 3.6，原生 3D 生成直击专业管线痛点",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "告别“拓扑地狱”与“贴图废片”！腾讯混元发布 Hy3D 3.6，原生 3D 生成直击专业管线痛点",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32569",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_fae3a625ebbe",
-      "title": "微软 AI 负责人苏莱曼警告：AI 正跨越危险门槛，“对齐”之前先要能“遏制”",
-      "url": "https://www.aibase.com/news/32565",
-      "primary_url": "https://www.aibase.com/news/32565",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "cb2ab85e947ba9f5d1f6d22ac3b059e3ada2b56a",
-          "title": "微软 AI 负责人苏莱曼警告：AI 正跨越危险门槛，“对齐”之前先要能“遏制”",
-          "title_zh": "微软 AI 负责人苏莱曼警告：AI 正跨越危险门槛，“对齐”之前先要能“遏制”",
-          "title_en": null,
-          "title_original": "微软 AI 负责人苏莱曼警告：AI 正跨越危险门槛，“对齐”之前先要能“遏制”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32565",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "cb2ab85e947ba9f5d1f6d22ac3b059e3ada2b56a",
-          "title": "微软 AI 负责人苏莱曼警告：AI 正跨越危险门槛，“对齐”之前先要能“遏制”",
-          "title_zh": "微软 AI 负责人苏莱曼警告：AI 正跨越危险门槛，“对齐”之前先要能“遏制”",
-          "title_en": null,
-          "title_original": "微软 AI 负责人苏莱曼警告：AI 正跨越危险门槛，“对齐”之前先要能“遏制”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32565",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-29T19:07:58.960441Z",
-      "latest_at": "2026-11-29T19:07:58.960441Z",
-      "primary_item": {
-        "id": "cb2ab85e947ba9f5d1f6d22ac3b059e3ada2b56a",
-        "title": "微软 AI 负责人苏莱曼警告：AI 正跨越危险门槛，“对齐”之前先要能“遏制”",
-        "title_zh": "微软 AI 负责人苏莱曼警告：AI 正跨越危险门槛，“对齐”之前先要能“遏制”",
-        "title_en": null,
-        "title_original": "微软 AI 负责人苏莱曼警告：AI 正跨越危险门槛，“对齐”之前先要能“遏制”",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32565",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32565",
-          "title": "微软 AI 负责人苏莱曼警告：AI 正跨越危险门槛，“对齐”之前先要能“遏制”",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "微软 AI 负责人苏莱曼警告：AI 正跨越危险门槛，“对齐”之前先要能“遏制”",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32565",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_fb9ce3cf48a4",
-      "title": "日本最大电力公司JERA联手五大科技巨头，欲在发电厂旁“就地”共建AI数据中心",
-      "url": "https://www.aibase.com/news/32572",
-      "primary_url": "https://www.aibase.com/news/32572",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "3cdf49c0ed5773c1c1b2788ac089b4227606da62",
-          "title": "日本最大电力公司JERA联手五大科技巨头，欲在发电厂旁“就地”共建AI数据中心",
-          "title_zh": "日本最大电力公司JERA联手五大科技巨头，欲在发电厂旁“就地”共建AI数据中心",
-          "title_en": null,
-          "title_original": "日本最大电力公司JERA联手五大科技巨头，欲在发电厂旁“就地”共建AI数据中心",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32572",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "3cdf49c0ed5773c1c1b2788ac089b4227606da62",
-          "title": "日本最大电力公司JERA联手五大科技巨头，欲在发电厂旁“就地”共建AI数据中心",
-          "title_zh": "日本最大电力公司JERA联手五大科技巨头，欲在发电厂旁“就地”共建AI数据中心",
-          "title_en": null,
-          "title_original": "日本最大电力公司JERA联手五大科技巨头，欲在发电厂旁“就地”共建AI数据中心",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32572",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-29T19:07:58.960441Z",
-      "latest_at": "2026-11-29T19:07:58.960441Z",
-      "primary_item": {
-        "id": "3cdf49c0ed5773c1c1b2788ac089b4227606da62",
-        "title": "日本最大电力公司JERA联手五大科技巨头，欲在发电厂旁“就地”共建AI数据中心",
-        "title_zh": "日本最大电力公司JERA联手五大科技巨头，欲在发电厂旁“就地”共建AI数据中心",
-        "title_en": null,
-        "title_original": "日本最大电力公司JERA联手五大科技巨头，欲在发电厂旁“就地”共建AI数据中心",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32572",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
+        "url": "https://www.producthunt.com/products/munito-ai",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
+        "site_id": "producthunt",
+        "source_tier": "community",
+        "source_tier_label": "新产品"
       },
       "claim_status": "analysis",
       "claim_status_label": "分析观点",
@@ -2842,38 +1678,57 @@
       "primary_source_url": null,
       "official_source_present": false,
       "verification_level": "opinion",
-      "verification_score": 37,
+      "verification_score": 42,
       "review_required": true,
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32572",
-          "title": "日本最大电力公司JERA联手五大科技巨头，欲在发电厂旁“就地”共建AI数据中心",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
+          "source": "Product Hunt",
+          "site_id": "producthunt",
+          "url": "https://www.producthunt.com/products/munito-ai",
+          "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
+          "source_tier": "community",
+          "source_tier_label": "社区发现",
           "role": "primary_report",
           "is_aggregator": false
+        },
+        {
+          "source": "producthunt",
+          "site_id": "newsnow",
+          "url": "https://www.producthunt.com/products/munito-ai",
+          "title": "Munito AI",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "role": "aggregator",
+          "is_aggregator": true
         }
       ],
       "key_claims": [
         {
-          "claim": "日本最大电力公司JERA联手五大科技巨头，欲在发电厂旁“就地”共建AI数据中心",
+          "claim": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
           "claim_type": "analysis",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32572",
+          "basis_source": "Product Hunt",
+          "basis_url": "https://www.producthunt.com/products/munito-ai",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        },
+        {
+          "claim": "EU inference API for open models, private by default",
+          "claim_type": "analysis",
+          "basis_source": "Product Hunt",
+          "basis_url": "https://www.producthunt.com/products/munito-ai",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
+        "社区榜单或产品发现页不等于官方发布，不能直接当成已确认新闻。",
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。"
       ],
       "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
+      "repost_count": 1,
+      "summary_missing": false
     }
   ]
 }
