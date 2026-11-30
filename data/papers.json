@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:16:32.870516+00:00",
+  "generated_at": "2026-11-30T10:31:52.563098+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -390,7 +390,7 @@
         "published_at": "2026-11-25T00:00:00+00:00",
         "upvotes": 143,
         "comments": 4,
-        "discussion_score": 1438.75,
+        "discussion_score": 1438.74,
         "summary": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry between reading and modification directions during erasure, which yields non-normal erase operators whose directional gains…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2611.34051",
@@ -414,7 +414,7 @@
         "published_at": "2026-11-25T00:00:00+00:00",
         "upvotes": 120,
         "comments": 4,
-        "discussion_score": 1208.75,
+        "discussion_score": 1208.74,
         "summary": "A live cross-platform benchmark evaluates computer-using agents on long-horizon workflows across Windows, Ubuntu, macOS, iOS, Android, and Web, showing that current agents remain far from platform-robust computer use and trail humans on iOS and macOS.",
         "keywords": [
           "computer-using agents",
@@ -432,37 +432,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2611.34923",
-        "title": "Mixture-of-Loops Transformer",
-        "authors": [
-          "Lianghui Zhu",
-          "Shijie Wang",
-          "Xinggang Wang",
-          "Jinze Bai",
-          "Bo Wang",
-          "Xiang Bai"
-        ],
-        "published_at": "2026-11-25T00:00:00+00:00",
-        "upvotes": 86,
-        "comments": 2,
-        "discussion_score": 864.75,
-        "summary": "A Mixture-of-Loops Transformer reuses key-value memory across loops and depths, and its U-shaped variant improves pretraining efficiency and inference latency.",
-        "keywords": [
-          "Looped Transformers",
-          "Mixture-of-Loops Transformer (MoLT)",
-          "Mixture-of-Loops Attention (MoLA)",
-          "keys and values (KV) memory",
-          "loop residual",
-          "MoLT-R",
-          "loop KV",
-          "MoLT-KV"
-        ],
-        "url": "https://arxiv.org/abs/2611.34923",
-        "arxiv_url": "https://arxiv.org/abs/2611.34923",
-        "discussion_url": "https://huggingface.co/papers/2611.34923",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2611.35081",
         "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
         "authors": [
@@ -476,9 +445,9 @@
           "Shiyao Li"
         ],
         "published_at": "2026-11-25T00:00:00+00:00",
-        "upvotes": 78,
+        "upvotes": 93,
         "comments": 2,
-        "discussion_score": 784.75,
+        "discussion_score": 934.74,
         "summary": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving evidence is represented and converted into action. Our approach preserves fine-grained visual evidenc…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2611.35081",
@@ -502,7 +471,7 @@
         "published_at": "2026-11-25T00:00:00+00:00",
         "upvotes": 73,
         "comments": 6,
-        "discussion_score": 742.75,
+        "discussion_score": 742.74,
         "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the frames rather than through language or code. Whether this native route is in fact the more reliable path to visual reasoning has not been tested against a symbolic alternative under the same condition…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2611.34813",
@@ -524,9 +493,9 @@
           "Zihao Yang"
         ],
         "published_at": "2026-11-18T00:00:00+00:00",
-        "upvotes": 66,
+        "upvotes": 70,
         "comments": 3,
-        "discussion_score": 666.41,
+        "discussion_score": 706.41,
         "summary": "BaseRSI internalizes harness improvements into a base model's weights through training-free, block-wise activation-guided edits, enabling recursive self-improvement that improves vision-language reasoning.",
         "keywords": [
           "Recursive self-improvement",
@@ -584,9 +553,9 @@
           "Chengting Yu"
         ],
         "published_at": "2026-11-26T00:00:00+00:00",
-        "upvotes": 49,
+        "upvotes": 55,
         "comments": 2,
-        "discussion_score": 494.79,
+        "discussion_score": 554.79,
         "summary": "LongWM-Bench evaluates interactive world models over extended rollouts, revealing that visual consistency does not guarantee reliable control, memory retention, or coherent scene evolution.",
         "keywords": [
           "interactive world models",
@@ -601,6 +570,30 @@
         "url": "https://arxiv.org/abs/2611.36088",
         "arxiv_url": "https://arxiv.org/abs/2611.36088",
         "discussion_url": "https://huggingface.co/papers/2611.36088",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2611.32172",
+        "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+        "authors": [
+          "Ming Ma",
+          "Wenhao Hu",
+          "Qichao Wang",
+          "Yuhao Wang",
+          "Junpeng Zhao",
+          "Qiyi Wang",
+          "Fangrui Zhang",
+          "Zhiqian Lai"
+        ],
+        "published_at": "2026-11-24T00:00:00+00:00",
+        "upvotes": 45,
+        "comments": 2,
+        "discussion_score": 454.69,
+        "summary": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light into code values with a vendor-defined logarithmic curve, and color can be restored correctly only o…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2611.32172",
+        "arxiv_url": "https://arxiv.org/abs/2611.32172",
+        "discussion_url": "https://huggingface.co/papers/2611.32172",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -619,7 +612,7 @@
         "published_at": "2026-11-25T00:00:00+00:00",
         "upvotes": 37,
         "comments": 3,
-        "discussion_score": 376.75,
+        "discussion_score": 376.74,
         "summary": "A benchmark assesses how well video generators follow animated 3D blockouts while preserving structure, filling missing content, correcting proxy artifacts, and binding multimodal conditions to the correct entities and events.",
         "keywords": [
           "video generators",
@@ -637,27 +630,36 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2611.32172",
-        "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+        "id": "2611.37375",
+        "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
         "authors": [
-          "Ming Ma",
-          "Wenhao Hu",
-          "Qichao Wang",
-          "Yuhao Wang",
-          "Junpeng Zhao",
-          "Qiyi Wang",
-          "Fangrui Zhang",
-          "Zhiqian Lai"
+          "1 Team",
+          "Junhao Shen",
+          "Mingqi Gao",
+          "Zishan Xu",
+          "Enjun Du",
+          "Zirong Chen",
+          "Xinye Li",
+          "Jinyang Huang"
         ],
-        "published_at": "2026-11-24T00:00:00+00:00",
-        "upvotes": 37,
-        "comments": 1,
-        "discussion_score": 372.7,
-        "summary": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light into code values with a vendor-defined logarithmic curve, and color can be restored correctly only o…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2611.32172",
-        "arxiv_url": "https://arxiv.org/abs/2611.32172",
-        "discussion_url": "https://huggingface.co/papers/2611.32172",
+        "published_at": "2026-11-27T00:00:00+00:00",
+        "upvotes": 36,
+        "comments": 2,
+        "discussion_score": 364.84,
+        "summary": "A family of open-vocabulary multimodal decision models produces calibrated probability distributions over natural-language action or answer options in a single forward pass, using permutation-equivariant option scoring and reinforcement-learning-based post-training, and achieves strong embodied-agent results.",
+        "keywords": [
+          "open-vocabulary multimodal System-1 decision models",
+          "probability distribution over natural-language options",
+          "single forward pass",
+          "multimodal state",
+          "permutation-equivariant attention head",
+          "supervised fine-tuning",
+          "hard labels",
+          "soft labels"
+        ],
+        "url": "https://arxiv.org/abs/2611.37375",
+        "arxiv_url": "https://arxiv.org/abs/2611.37375",
+        "discussion_url": "https://huggingface.co/papers/2611.37375",
         "source": "Hugging Face Daily Papers"
       }
     ]
