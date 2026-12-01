@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:55:24.485983+00:00",
+  "generated_at": "2026-12-01T12:20:44.029138+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -386,9 +386,9 @@
           "Xinggang Wang"
         ],
         "published_at": "2026-11-27T00:00:00+00:00",
-        "upvotes": 123,
+        "upvotes": 150,
         "comments": 2,
-        "discussion_score": 1234.79,
+        "discussion_score": 1504.79,
         "summary": "A hierarchical recurrent memory mechanism enables vision Transformers to scale memory capacity independently, improving video recognition accuracy with compact persistent state and minimal latency overhead.",
         "keywords": [
           "Memory Transformer (MeT)",
@@ -406,6 +406,26 @@
         "source": "Hugging Face Daily Papers"
       },
       {
+        "id": "2611.28878",
+        "title": "Eidetic Code World Model",
+        "authors": [
+          "Wenqing Tian",
+          "Zijian Zhang",
+          "Qiang Liu",
+          "Liang Wang"
+        ],
+        "published_at": "2026-11-21T00:00:00+00:00",
+        "upvotes": 100,
+        "comments": 2,
+        "discussion_score": 1004.5,
+        "summary": "Executable code can preserve a world's structural layout, yet video renderers frequently alter the appearance of previously visited places once they leave the camera view. We present Paintress, a code-conditioned world model that couples an executable geometric proxy with an independently parameterized 3D Gaussian appearance memory in a shared metric coordinate frame. While the proxy enforces structural and visibility constraints, 3D Gaussians capture the visual realization synthesized by emitted observations. To…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2611.28878",
+        "arxiv_url": "https://arxiv.org/abs/2611.28878",
+        "discussion_url": "https://huggingface.co/papers/2611.28878",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2611.34821",
         "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
         "authors": [
@@ -418,9 +438,9 @@
           "Qianru Sun"
         ],
         "published_at": "2026-11-25T00:00:00+00:00",
-        "upvotes": 82,
+        "upvotes": 85,
         "comments": 1,
-        "discussion_score": 822.69,
+        "discussion_score": 852.69,
         "summary": "Parameter revisit in looped Mixture-of-Experts provides little intrinsic benefit; observed gains stem mainly from network shape, residual scaling/optimizer effects, and added compute, motivating LoopTitan-Base as a stronger standard MoE baseline.",
         "keywords": [
           "Looped Mixture-of-Experts",
@@ -438,26 +458,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2611.28878",
-        "title": "Eidetic Code World Model",
-        "authors": [
-          "Wenqing Tian",
-          "Zijian Zhang",
-          "Qiang Liu",
-          "Liang Wang"
-        ],
-        "published_at": "2026-11-21T00:00:00+00:00",
-        "upvotes": 75,
-        "comments": 2,
-        "discussion_score": 754.5,
-        "summary": "Executable code can preserve a world's structural layout, yet video renderers frequently alter the appearance of previously visited places once they leave the camera view. We present Paintress, a code-conditioned world model that couples an executable geometric proxy with an independently parameterized 3D Gaussian appearance memory in a shared metric coordinate frame. While the proxy enforces structural and visibility constraints, 3D Gaussians capture the visual realization synthesized by emitted observations. To…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2611.28878",
-        "arxiv_url": "https://arxiv.org/abs/2611.28878",
-        "discussion_url": "https://huggingface.co/papers/2611.28878",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2611.36464",
         "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
         "authors": [
@@ -471,9 +471,9 @@
           "Fei Wang"
         ],
         "published_at": "2026-11-26T00:00:00+00:00",
-        "upvotes": 61,
+        "upvotes": 62,
         "comments": 2,
-        "discussion_score": 614.74,
+        "discussion_score": 624.74,
         "summary": "A configurable 3D benchmark evaluates multimodal large language models as embodied planners across 307 exploration and decision tasks, showing that long-term memory and cross-stage coordination drive success.",
         "keywords": [
           "multimodal large language models",
@@ -502,14 +502,38 @@
           "Lihao Liu"
         ],
         "published_at": "2026-11-22T00:00:00+00:00",
-        "upvotes": 56,
-        "comments": 3,
-        "discussion_score": 566.55,
+        "upvotes": 58,
+        "comments": 4,
+        "discussion_score": 588.55,
         "summary": "Multimodal agents increasingly do visual work, yet their vision is evaluated by answering questions about images or by computing results with operators and pretrained models, which credits a stated answer or the tools rather than the agent's own perception. We introduce MarrBench, which poses classic vision tasks to generalist agents under one rule: the image reaches only the model's vision encoder, and the result map must be drawn by a program the agent writes, re-executed without images and scored against hidden…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2611.38006",
         "arxiv_url": "https://arxiv.org/abs/2611.38006",
         "discussion_url": "https://huggingface.co/papers/2611.38006",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2611.40972",
+        "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+        "authors": [
+          "Yi Wang",
+          "Xin Zhao",
+          "Tian Meng",
+          "Rui Dai",
+          "Chi Zhang",
+          "Cui Tang",
+          "Bingzheng Liu",
+          "Fucheng Wang"
+        ],
+        "published_at": "2026-11-30T00:00:00+00:00",
+        "upvotes": 53,
+        "comments": 1,
+        "discussion_score": 532.93,
+        "summary": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes. A complementary capability is still underexplored: whether a model can continuously monitor a causal driving video stream and issue a calibrated alert when a user-specified condition is met. Existing driving benchmarks mainly assess reactive understanding, while recent streaming video benchmarks a…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2611.40972",
+        "arxiv_url": "https://arxiv.org/abs/2611.40972",
+        "discussion_url": "https://huggingface.co/papers/2611.40972",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -526,9 +550,9 @@
           "Qiao Tong"
         ],
         "published_at": "2026-11-27T00:00:00+00:00",
-        "upvotes": 51,
-        "comments": 2,
-        "discussion_score": 514.79,
+        "upvotes": 52,
+        "comments": 3,
+        "discussion_score": 526.79,
         "summary": "Skill-Venus enables LLM agents to autonomously search for and load skills during task execution, using synthesized trajectories and a masked contrastive objective to improve end-to-end task scores while reducing skill search calls.",
         "keywords": [
           "large language model (LLM) agents",
@@ -559,14 +583,38 @@
           "Yifan Xu"
         ],
         "published_at": "2026-11-30T00:00:00+00:00",
-        "upvotes": 46,
+        "upvotes": 48,
         "comments": 1,
-        "discussion_score": 462.93,
+        "discussion_score": 482.93,
         "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis. An autoregressive language model plann…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2611.41909",
         "arxiv_url": "https://arxiv.org/abs/2611.41909",
         "discussion_url": "https://huggingface.co/papers/2611.41909",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2611.38800",
+        "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+        "authors": [
+          "Pengfei Zhou",
+          "Yixing Ma",
+          "Weidong Tang",
+          "Hexin Wang",
+          "Shuo Liang",
+          "Yi Zhang",
+          "Ruizhi Qiu",
+          "Meng Luo"
+        ],
+        "published_at": "2026-11-28T00:00:00+00:00",
+        "upvotes": 42,
+        "comments": 1,
+        "discussion_score": 422.83,
+        "summary": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-ended, subjective nature of player experience. We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge protocol pairs synchron…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2611.38800",
+        "arxiv_url": "https://arxiv.org/abs/2611.38800",
+        "discussion_url": "https://huggingface.co/papers/2611.38800",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -600,54 +648,6 @@
         "url": "https://arxiv.org/abs/2611.37932",
         "arxiv_url": "https://arxiv.org/abs/2611.37932",
         "discussion_url": "https://huggingface.co/papers/2611.37932",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2611.34646",
-        "title": "REE: A Scientific Research Entrance Exam for AI Agents",
-        "authors": [
-          "Zeqi Zhou",
-          "Minghao Liu",
-          "Jiarui Liu",
-          "Qingcheng Zeng",
-          "Rui Yang",
-          "Tianyu Liu",
-          "Zetao Yang",
-          "Wenqiang Zu"
-        ],
-        "published_at": "2026-11-25T00:00:00+00:00",
-        "upvotes": 37,
-        "comments": 5,
-        "discussion_score": 380.69,
-        "summary": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvements over established scientific methods. We introduce REE (Research Entrance Exam), a benchmark that tests AI agents on scientific research. It consists of 100 open-ended research problems spanning five broad scientifi…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2611.34646",
-        "arxiv_url": "https://arxiv.org/abs/2611.34646",
-        "discussion_url": "https://huggingface.co/papers/2611.34646",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2611.38800",
-        "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
-        "authors": [
-          "Pengfei Zhou",
-          "Yixing Ma",
-          "Weidong Tang",
-          "Hexin Wang",
-          "Shuo Liang",
-          "Yi Zhang",
-          "Ruizhi Qiu",
-          "Meng Luo"
-        ],
-        "published_at": "2026-11-28T00:00:00+00:00",
-        "upvotes": 34,
-        "comments": 1,
-        "discussion_score": 342.84,
-        "summary": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-ended, subjective nature of player experience. We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge protocol pairs synchron…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2611.38800",
-        "arxiv_url": "https://arxiv.org/abs/2611.38800",
-        "discussion_url": "https://huggingface.co/papers/2611.38800",
         "source": "Hugging Face Daily Papers"
       }
     ]
