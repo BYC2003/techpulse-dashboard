@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:38:07.535851Z",
+  "generated_at": "2026-12-01T10:53:14.535988Z",
   "window_hours": 48,
   "total_items": 20,
   "items": [
@@ -58,15 +58,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8564,
-      "importance": 0.8564,
-      "importance_score": 0.8564,
+      "score": 0.83,
+      "importance": 0.83,
+      "importance_score": 0.83,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9802,
+        "recency": 0.8332,
         "story_heat": 0.0
       },
       "category": "official",
@@ -133,8 +133,138 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_ab5bcf5239fd",
+      "title": "H3 系列：模型、社区和下一步 - MiniMax Research / The H3 Family: Models, Community, and What's Next - MiniMax Research",
+      "url": "https://www.minimax.io/blog/minimax-h3-family",
+      "primary_url": "https://www.minimax.io/blog/minimax-h3-family",
+      "source": "MiniMax Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "0814a852efec8bf45dae3bfa21d1b53d911aefbe",
+          "title": "H3 系列：模型、社区和下一步 - MiniMax Research / The H3 Family: Models, Community, and What's Next - MiniMax Research",
+          "title_zh": "H3 系列：模型、社区和下一步 - MiniMax Research",
+          "title_en": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
+          "title_original": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.minimax.io/blog/minimax-h3-family",
+          "source": "MiniMax Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-01T03:30:57.672000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "MiniMax Blog"
+      ],
+      "items": [
+        {
+          "id": "0814a852efec8bf45dae3bfa21d1b53d911aefbe",
+          "title": "H3 系列：模型、社区和下一步 - MiniMax Research / The H3 Family: Models, Community, and What's Next - MiniMax Research",
+          "title_zh": "H3 系列：模型、社区和下一步 - MiniMax Research",
+          "title_en": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
+          "title_original": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.minimax.io/blog/minimax-h3-family",
+          "source": "MiniMax Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-01T03:30:57.672000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8258,
+      "importance": 0.8258,
+      "importance_score": 0.8258,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.899,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T03:30:57.672000Z",
+      "latest_at": "2026-12-01T03:30:57.672000Z",
+      "primary_item": {
+        "id": "0814a852efec8bf45dae3bfa21d1b53d911aefbe",
+        "title": "H3 系列：模型、社区和下一步 - MiniMax Research / The H3 Family: Models, Community, and What's Next - MiniMax Research",
+        "title_zh": "H3 系列：模型、社区和下一步 - MiniMax Research",
+        "title_en": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
+        "title_original": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.minimax.io/blog/minimax-h3-family",
+        "source": "MiniMax Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://www.minimax.io/blog/minimax-h3-family",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "MiniMax Blog",
+          "site_id": "official_ai",
+          "url": "https://www.minimax.io/blog/minimax-h3-family",
+          "title": "H3 系列：模型、社区和下一步 - MiniMax Research / The H3 Family: Models, Community, and What's Next - MiniMax Research",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "H3 系列：模型、社区和下一步 - MiniMax Research / The H3 Family: Models, Community, and What's Next - MiniMax Research",
+          "claim_type": "confirmed",
+          "basis_source": "MiniMax Blog",
+          "basis_url": "https://www.minimax.io/blog/minimax-h3-family",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_2e1151571456",
-      "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
       "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
       "primary_url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
       "source": "GitHub Changelog",
@@ -142,8 +272,8 @@
       "sources": [
         {
           "id": "3c116e234256ffc04f3825ed67d634e9df231fa0",
-          "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-          "title_zh": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用",
+          "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+          "title_zh": null,
           "title_en": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
           "title_original": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
           "summary": null,
@@ -167,8 +297,8 @@
       "items": [
         {
           "id": "3c116e234256ffc04f3825ed67d634e9df231fa0",
-          "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-          "title_zh": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用",
+          "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+          "title_zh": null,
           "title_en": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
           "title_original": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
           "summary": null,
@@ -187,15 +317,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8458,
-      "importance": 0.8458,
-      "importance_score": 0.8458,
+      "score": 0.8197,
+      "importance": 0.8197,
+      "importance_score": 0.8197,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9655,
+        "recency": 0.8207,
         "story_heat": 0.0
       },
       "category": "official",
@@ -208,8 +338,8 @@
       "latest_at": "2026-11-30T21:12:27Z",
       "primary_item": {
         "id": "3c116e234256ffc04f3825ed67d634e9df231fa0",
-        "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-        "title_zh": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用",
+        "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+        "title_zh": null,
         "title_en": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
         "title_original": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
         "summary": null,
@@ -237,7 +367,7 @@
           "source": "GitHub Changelog",
           "site_id": "official_ai",
           "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-          "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+          "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -246,7 +376,7 @@
       ],
       "key_claims": [
         {
-          "claim": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+          "claim": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
           "basis_url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
@@ -263,7 +393,7 @@
     },
     {
       "story_id": "story_3f9b121f2322",
-      "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
       "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
       "primary_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
       "source": "GitHub AI & ML",
@@ -271,8 +401,8 @@
       "sources": [
         {
           "id": "a1a2bbc760cf76e10d3ec084f6a303062d27e54d",
-          "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "title_zh": "更多代理，更少盲点：GitHub Copilot 代码审查内部",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "title_zh": null,
           "title_en": "More agents, fewer blind spots: Inside GitHub Copilot code review",
           "title_original": "More agents, fewer blind spots: Inside GitHub Copilot code review",
           "summary": null,
@@ -296,8 +426,8 @@
       "items": [
         {
           "id": "a1a2bbc760cf76e10d3ec084f6a303062d27e54d",
-          "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "title_zh": "更多代理，更少盲点：GitHub Copilot 代码审查内部",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "title_zh": null,
           "title_en": "More agents, fewer blind spots: Inside GitHub Copilot code review",
           "title_original": "More agents, fewer blind spots: Inside GitHub Copilot code review",
           "summary": null,
@@ -316,15 +446,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8367,
-      "importance": 0.8367,
-      "importance_score": 0.8367,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9152,
+        "recency": 0.778,
         "story_heat": 0.0
       },
       "category": "official",
@@ -337,8 +467,8 @@
       "latest_at": "2026-11-30T17:30:00Z",
       "primary_item": {
         "id": "a1a2bbc760cf76e10d3ec084f6a303062d27e54d",
-        "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
-        "title_zh": "更多代理，更少盲点：GitHub Copilot 代码审查内部",
+        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "title_zh": null,
         "title_en": "More agents, fewer blind spots: Inside GitHub Copilot code review",
         "title_original": "More agents, fewer blind spots: Inside GitHub Copilot code review",
         "summary": null,
@@ -366,7 +496,7 @@
           "source": "GitHub AI & ML",
           "site_id": "official_ai",
           "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-          "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -375,7 +505,7 @@
       ],
       "key_claims": [
         {
-          "claim": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "claim": "More agents, fewer blind spots: Inside GitHub Copilot code review",
           "claim_type": "confirmed",
           "basis_source": "GitHub AI & ML",
           "basis_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
@@ -391,8 +521,187 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_0b4a18aeba7f",
+      "title": "人类必须掌控未来 / People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "primary_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "e082744786cf7c0b12a0212a1c65508edb4ff0cf",
+          "title": "人类必须掌控未来 / People must remain in control of the future",
+          "title_zh": "人类必须掌控未来",
+          "title_en": "People must remain in control of the future",
+          "title_original": "People must remain in control of the future",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-11-30T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "233c0945db1c47625d04da206a18bcf51cd1276e",
+          "title": "人类必须掌控未来",
+          "title_zh": "人类必须掌控未来",
+          "title_en": null,
+          "title_original": "人类必须掌控未来",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "source": "openai.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "source_tier_rank": 5,
+          "published_at": "2026-12-01T03:20:07.576000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "OpenAI News",
+        "openai.com"
+      ],
+      "items": [
+        {
+          "id": "e082744786cf7c0b12a0212a1c65508edb4ff0cf",
+          "title": "人类必须掌控未来 / People must remain in control of the future",
+          "title_zh": "人类必须掌控未来",
+          "title_en": "People must remain in control of the future",
+          "title_original": "People must remain in control of the future",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-11-30T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "233c0945db1c47625d04da206a18bcf51cd1276e",
+          "title": "人类必须掌控未来",
+          "title_zh": "人类必须掌控未来",
+          "title_en": null,
+          "title_original": "人类必须掌控未来",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "source": "openai.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "source_tier_rank": 5,
+          "published_at": "2026-12-01T03:20:07.576000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.8058,
+      "importance": 0.8058,
+      "importance_score": 0.8058,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.6042,
+        "story_heat": 0.25
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T00:00:00Z",
+      "latest_at": "2026-12-01T03:20:07.576000Z",
+      "primary_item": {
+        "id": "e082744786cf7c0b12a0212a1c65508edb4ff0cf",
+        "title": "人类必须掌控未来 / People must remain in control of the future",
+        "title_zh": "人类必须掌控未来",
+        "title_en": "People must remain in control of the future",
+        "title_original": "People must remain in control of the future",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "OpenAI News",
+          "site_id": "official_ai",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "title": "人类必须掌控未来 / People must remain in control of the future",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        },
+        {
+          "source": "openai.com",
+          "site_id": "buzzing",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "title": "人类必须掌控未来",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "role": "aggregator",
+          "is_aggregator": true
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "人类必须掌控未来 / People must remain in control of the future",
+          "claim_type": "confirmed",
+          "basis_source": "OpenAI News",
+          "basis_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 1,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_060f03fb825e",
-      "title": "代理如何重塑软件工程 / How agents are reshaping software engineering",
+      "title": "How agents are reshaping software engineering",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
       "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
       "source": "Google AI Blog",
@@ -400,8 +709,8 @@
       "sources": [
         {
           "id": "1f3a44d92812d638355d53c896c2725f932aa03f",
-          "title": "代理如何重塑软件工程 / How agents are reshaping software engineering",
-          "title_zh": "代理如何重塑软件工程",
+          "title": "How agents are reshaping software engineering",
+          "title_zh": null,
           "title_en": "How agents are reshaping software engineering",
           "title_original": "How agents are reshaping software engineering",
           "summary": null,
@@ -425,8 +734,8 @@
       "items": [
         {
           "id": "1f3a44d92812d638355d53c896c2725f932aa03f",
-          "title": "代理如何重塑软件工程 / How agents are reshaping software engineering",
-          "title_zh": "代理如何重塑软件工程",
+          "title": "How agents are reshaping software engineering",
+          "title_zh": null,
           "title_en": "How agents are reshaping software engineering",
           "title_original": "How agents are reshaping software engineering",
           "summary": null,
@@ -445,15 +754,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8276,
-      "importance": 0.8276,
-      "importance_score": 0.8276,
+      "score": 0.803,
+      "importance": 0.803,
+      "importance_score": 0.803,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9086,
+        "recency": 0.7724,
         "story_heat": 0.0
       },
       "category": "official",
@@ -466,8 +775,8 @@
       "latest_at": "2026-11-30T17:00:00Z",
       "primary_item": {
         "id": "1f3a44d92812d638355d53c896c2725f932aa03f",
-        "title": "代理如何重塑软件工程 / How agents are reshaping software engineering",
-        "title_zh": "代理如何重塑软件工程",
+        "title": "How agents are reshaping software engineering",
+        "title_zh": null,
         "title_en": "How agents are reshaping software engineering",
         "title_original": "How agents are reshaping software engineering",
         "summary": null,
@@ -495,7 +804,7 @@
           "source": "Google AI Blog",
           "site_id": "official_ai",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-          "title": "代理如何重塑软件工程 / How agents are reshaping software engineering",
+          "title": "How agents are reshaping software engineering",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -504,139 +813,10 @@
       ],
       "key_claims": [
         {
-          "claim": "代理如何重塑软件工程 / How agents are reshaping software engineering",
+          "claim": "How agents are reshaping software engineering",
           "claim_type": "confirmed",
           "basis_source": "Google AI Blog",
           "basis_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_abf7f7725ff2",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "primary_url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "0c89a53fcf230f6c1df6443a931e3fe53d666659",
-          "title": "Netomi unlocks the agentic web for the enterprise",
-          "title_zh": null,
-          "title_en": "Netomi unlocks the agentic web for the enterprise",
-          "title_original": "Netomi unlocks the agentic web for the enterprise",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/netomi-2026",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T08:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "0c89a53fcf230f6c1df6443a931e3fe53d666659",
-          "title": "Netomi unlocks the agentic web for the enterprise",
-          "title_zh": null,
-          "title_en": "Netomi unlocks the agentic web for the enterprise",
-          "title_original": "Netomi unlocks the agentic web for the enterprise",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/netomi-2026",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T08:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8156,
-      "importance": 0.8156,
-      "importance_score": 0.8156,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7979,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T08:00:00Z",
-      "latest_at": "2026-11-30T08:00:00Z",
-      "primary_item": {
-        "id": "0c89a53fcf230f6c1df6443a931e3fe53d666659",
-        "title": "Netomi unlocks the agentic web for the enterprise",
-        "title_zh": null,
-        "title_en": "Netomi unlocks the agentic web for the enterprise",
-        "title_original": "Netomi unlocks the agentic web for the enterprise",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/business/customer-stories/netomi-2026",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://openai.com/business/customer-stories/netomi-2026",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "OpenAI News",
-          "site_id": "official_ai",
-          "url": "https://openai.com/business/customer-stories/netomi-2026",
-          "title": "Netomi unlocks the agentic web for the enterprise",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Netomi unlocks the agentic web for the enterprise",
-          "claim_type": "confirmed",
-          "basis_source": "OpenAI News",
-          "basis_url": "https://openai.com/business/customer-stories/netomi-2026",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -703,15 +883,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8453,
-      "importance": 0.8453,
-      "importance_score": 0.8453,
+      "score": 0.8214,
+      "importance": 0.8214,
+      "importance_score": 0.8214,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.8849,
+        "recency": 0.7522,
         "story_heat": 0.0
       },
       "category": "official",
@@ -780,7 +960,7 @@
     },
     {
       "story_id": "story_169880b435d9",
-      "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
+      "title": "Automation and more in GitHub Copilot for JetBrains",
       "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
       "primary_url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
       "source": "GitHub Changelog",
@@ -788,8 +968,8 @@
       "sources": [
         {
           "id": "e96b96bd1c1f4fa57385777591d4efb349dac534",
-          "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
-          "title_zh": "GitHub Copilot for JetBrains 中的自动化及更多内容",
+          "title": "Automation and more in GitHub Copilot for JetBrains",
+          "title_zh": null,
           "title_en": "Automation and more in GitHub Copilot for JetBrains",
           "title_original": "Automation and more in GitHub Copilot for JetBrains",
           "summary": null,
@@ -813,8 +993,8 @@
       "items": [
         {
           "id": "e96b96bd1c1f4fa57385777591d4efb349dac534",
-          "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
-          "title_zh": "GitHub Copilot for JetBrains 中的自动化及更多内容",
+          "title": "Automation and more in GitHub Copilot for JetBrains",
+          "title_zh": null,
           "title_en": "Automation and more in GitHub Copilot for JetBrains",
           "title_original": "Automation and more in GitHub Copilot for JetBrains",
           "summary": null,
@@ -833,15 +1013,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8428,
-      "importance": 0.8428,
-      "importance_score": 0.8428,
+      "score": 0.8172,
+      "importance": 0.8172,
+      "importance_score": 0.8172,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9489,
+        "recency": 0.8066,
         "story_heat": 0.0
       },
       "category": "official",
@@ -854,8 +1034,8 @@
       "latest_at": "2026-11-30T19:59:59Z",
       "primary_item": {
         "id": "e96b96bd1c1f4fa57385777591d4efb349dac534",
-        "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
-        "title_zh": "GitHub Copilot for JetBrains 中的自动化及更多内容",
+        "title": "Automation and more in GitHub Copilot for JetBrains",
+        "title_zh": null,
         "title_en": "Automation and more in GitHub Copilot for JetBrains",
         "title_original": "Automation and more in GitHub Copilot for JetBrains",
         "summary": null,
@@ -883,7 +1063,7 @@
           "source": "GitHub Changelog",
           "site_id": "official_ai",
           "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-          "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
+          "title": "Automation and more in GitHub Copilot for JetBrains",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -892,7 +1072,7 @@
       ],
       "key_claims": [
         {
-          "claim": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
+          "claim": "Automation and more in GitHub Copilot for JetBrains",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
           "basis_url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
@@ -962,15 +1142,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8229,
-      "importance": 0.8229,
-      "importance_score": 0.8229,
+      "score": 0.7991,
+      "importance": 0.7991,
+      "importance_score": 0.7991,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8828,
+        "recency": 0.7504,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1038,6 +1218,786 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_640620246409",
+      "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+      "url": "https://www.aibase.com/news/32629",
+      "primary_url": "https://www.aibase.com/news/32629",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "da48f5e083f5117f32fa62744ef36131f7725882",
+          "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "title_zh": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "title_en": null,
+          "title_original": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32629",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-01T10:53:14.535988Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "da48f5e083f5117f32fa62744ef36131f7725882",
+          "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "title_zh": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "title_en": null,
+          "title_original": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32629",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-01T10:53:14.535988Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T10:53:14.535988Z",
+      "latest_at": "2026-12-01T10:53:14.535988Z",
+      "primary_item": {
+        "id": "da48f5e083f5117f32fa62744ef36131f7725882",
+        "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+        "title_zh": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+        "title_en": null,
+        "title_original": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32629",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/32629",
+          "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/32629",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
+        "监管、法律或政策口径需核对适用地区、生效日期和原文。",
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_46d14408cd5e",
+      "title": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
+      "url": "https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot",
+      "primary_url": "https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot",
+      "source": "公众号：数字生命卡兹克",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "4916d304b670e554aae592458dbcffc517858552",
+          "title": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
+          "title_zh": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
+          "title_en": null,
+          "title_original": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot",
+          "source": "公众号：数字生命卡兹克",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-01T03:11:07Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "公众号：数字生命卡兹克"
+      ],
+      "items": [
+        {
+          "id": "4916d304b670e554aae592458dbcffc517858552",
+          "title": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
+          "title_zh": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
+          "title_en": null,
+          "title_original": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot",
+          "source": "公众号：数字生命卡兹克",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-01T03:11:07Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7667,
+      "importance": 0.7667,
+      "importance_score": 0.7667,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.78,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8947,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T03:11:07Z",
+      "latest_at": "2026-12-01T03:11:07Z",
+      "primary_item": {
+        "id": "4916d304b670e554aae592458dbcffc517858552",
+        "title": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
+        "title_zh": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
+        "title_en": null,
+        "title_original": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot",
+        "source": "公众号：数字生命卡兹克",
+        "source_name": "AI HOT",
+        "site_id": "aihot",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "公众号：数字生命卡兹克",
+          "site_id": "aihot",
+          "url": "https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot",
+          "title": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "aggregator",
+          "is_aggregator": true
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
+          "claim_type": "reported",
+          "basis_source": "公众号：数字生命卡兹克",
+          "basis_url": "https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_cf244fb35664",
+      "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+      "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+      "primary_url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+      "source": "阶跃星辰 StepFun",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "5c0edbfa68dcb1030daa0e46262c9ca42adbbc4b",
+          "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+          "title_zh": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+          "title_en": null,
+          "title_original": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+          "source": "阶跃星辰 StepFun",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-01T02:40:44Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "阶跃星辰 StepFun"
+      ],
+      "items": [
+        {
+          "id": "5c0edbfa68dcb1030daa0e46262c9ca42adbbc4b",
+          "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+          "title_zh": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+          "title_en": null,
+          "title_original": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+          "source": "阶跃星辰 StepFun",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-01T02:40:44Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7655,
+      "importance": 0.7655,
+      "importance_score": 0.7655,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.78,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8882,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T02:40:44Z",
+      "latest_at": "2026-12-01T02:40:44Z",
+      "primary_item": {
+        "id": "5c0edbfa68dcb1030daa0e46262c9ca42adbbc4b",
+        "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+        "title_zh": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+        "title_en": null,
+        "title_original": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+        "source": "阶跃星辰 StepFun",
+        "source_name": "AI HOT",
+        "site_id": "aihot",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "阶跃星辰 StepFun",
+          "site_id": "aihot",
+          "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+          "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "aggregator",
+          "is_aggregator": true
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+          "claim_type": "reported",
+          "basis_source": "阶跃星辰 StepFun",
+          "basis_url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_abf7f7725ff2",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "primary_url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "0c89a53fcf230f6c1df6443a931e3fe53d666659",
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "title_zh": null,
+          "title_en": "Netomi unlocks the agentic web for the enterprise",
+          "title_original": "Netomi unlocks the agentic web for the enterprise",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-11-30T08:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "0c89a53fcf230f6c1df6443a931e3fe53d666659",
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "title_zh": null,
+          "title_en": "Netomi unlocks the agentic web for the enterprise",
+          "title_original": "Netomi unlocks the agentic web for the enterprise",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-11-30T08:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7941,
+      "importance": 0.7941,
+      "importance_score": 0.7941,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.6782,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T08:00:00Z",
+      "latest_at": "2026-11-30T08:00:00Z",
+      "primary_item": {
+        "id": "0c89a53fcf230f6c1df6443a931e3fe53d666659",
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "title_zh": null,
+        "title_en": "Netomi unlocks the agentic web for the enterprise",
+        "title_original": "Netomi unlocks the agentic web for the enterprise",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/business/customer-stories/netomi-2026",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://openai.com/business/customer-stories/netomi-2026",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "OpenAI News",
+          "site_id": "official_ai",
+          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Netomi unlocks the agentic web for the enterprise",
+          "claim_type": "confirmed",
+          "basis_source": "OpenAI News",
+          "basis_url": "https://openai.com/business/customer-stories/netomi-2026",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_0d55d2b5a9c8",
+      "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+      "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+      "primary_url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+      "source": "Rohan Paul",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "ec5a873a79b3d25878f2cdefac9d6185b999931b",
+          "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+          "title_zh": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+          "title_en": null,
+          "title_original": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+          "source": "Rohan Paul",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-01T01:25:59Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Rohan Paul"
+      ],
+      "items": [
+        {
+          "id": "ec5a873a79b3d25878f2cdefac9d6185b999931b",
+          "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+          "title_zh": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+          "title_en": null,
+          "title_original": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+          "source": "Rohan Paul",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-01T01:25:59Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7626,
+      "importance": 0.7626,
+      "importance_score": 0.7626,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.78,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8724,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T01:25:59Z",
+      "latest_at": "2026-12-01T01:25:59Z",
+      "primary_item": {
+        "id": "ec5a873a79b3d25878f2cdefac9d6185b999931b",
+        "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+        "title_zh": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+        "title_en": null,
+        "title_original": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+        "source": "Rohan Paul",
+        "source_name": "AI HOT",
+        "site_id": "aihot",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Rohan Paul",
+          "site_id": "aihot",
+          "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+          "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "aggregator",
+          "is_aggregator": true
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+          "claim_type": "reported",
+          "basis_source": "Rohan Paul",
+          "basis_url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_d109af70338d",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "primary_url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
+          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "title_zh": null,
+          "title_en": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "title_original": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/allenai/olmicro",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-11-30T16:17:39Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
+          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "title_zh": null,
+          "title_en": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "title_original": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/allenai/olmicro",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-11-30T16:17:39Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8176,
+      "importance": 0.8176,
+      "importance_score": 0.8176,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.7645,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T16:17:39Z",
+      "latest_at": "2026-11-30T16:17:39Z",
+      "primary_item": {
+        "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
+        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "title_zh": null,
+        "title_en": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "title_original": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://huggingface.co/blog/allenai/olmicro",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Hugging Face Blog",
+          "site_id": "official_ai",
+          "url": "https://huggingface.co/blog/allenai/olmicro",
+          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "claim_type": "confirmed",
+          "basis_source": "Hugging Face Blog",
+          "basis_url": "https://huggingface.co/blog/allenai/olmicro",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_135e3e5a4417",
       "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
       "url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
@@ -1092,15 +2052,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7833,
-      "importance": 0.7833,
-      "importance_score": 0.7833,
+      "score": 0.7567,
+      "importance": 0.7567,
+      "importance_score": 0.7567,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9874,
+        "recency": 0.8393,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1221,15 +2181,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8425,
-      "importance": 0.8425,
-      "importance_score": 0.8425,
+      "score": 0.8158,
+      "importance": 0.8158,
+      "importance_score": 0.8158,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9918,
+        "recency": 0.8431,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1296,265 +2256,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_d109af70338d",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "primary_url": "https://huggingface.co/blog/allenai/olmicro",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
-          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "title_zh": null,
-          "title_en": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "title_original": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/olmicro",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T16:17:39Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
-          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "title_zh": null,
-          "title_en": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "title_original": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/olmicro",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T16:17:39Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8419,
-      "importance": 0.8419,
-      "importance_score": 0.8419,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.8994,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T16:17:39Z",
-      "latest_at": "2026-11-30T16:17:39Z",
-      "primary_item": {
-        "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
-        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-        "title_zh": null,
-        "title_en": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-        "title_original": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/allenai/olmicro",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://huggingface.co/blog/allenai/olmicro",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Hugging Face Blog",
-          "site_id": "official_ai",
-          "url": "https://huggingface.co/blog/allenai/olmicro",
-          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "claim_type": "confirmed",
-          "basis_source": "Hugging Face Blog",
-          "basis_url": "https://huggingface.co/blog/allenai/olmicro",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_31d3b570ea71",
-      "title": "Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志",
-      "url": "https://aihot.news/items/m8c24apq027wraj5ahmyt15v7",
-      "primary_url": "https://aihot.news/items/m8c24apq027wraj5ahmyt15v7",
-      "source": "Cursor",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "880c9c818b71f6237a3638cd3d67418f9782aea4",
-          "title": "Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志",
-          "title_zh": "Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志",
-          "title_en": null,
-          "title_original": "Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/m8c24apq027wraj5ahmyt15v7",
-          "source": "Cursor",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-11-30T18:30:22Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Cursor"
-      ],
-      "items": [
-        {
-          "id": "880c9c818b71f6237a3638cd3d67418f9782aea4",
-          "title": "Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志",
-          "title_zh": "Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志",
-          "title_en": null,
-          "title_original": "Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/m8c24apq027wraj5ahmyt15v7",
-          "source": "Cursor",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-11-30T18:30:22Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7727,
-      "importance": 0.7727,
-      "importance_score": 0.7727,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.78,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9286,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T18:30:22Z",
-      "latest_at": "2026-11-30T18:30:22Z",
-      "primary_item": {
-        "id": "880c9c818b71f6237a3638cd3d67418f9782aea4",
-        "title": "Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志",
-        "title_zh": "Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志",
-        "title_en": null,
-        "title_original": "Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/m8c24apq027wraj5ahmyt15v7",
-        "source": "Cursor",
-        "source_name": "AI HOT",
-        "site_id": "aihot",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Cursor",
-          "site_id": "aihot",
-          "url": "https://aihot.news/items/m8c24apq027wraj5ahmyt15v7",
-          "title": "Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志",
-          "claim_type": "reported",
-          "basis_source": "Cursor",
-          "basis_url": "https://aihot.news/items/m8c24apq027wraj5ahmyt15v7",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_d80be515e8fb",
       "title": "GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档",
       "url": "https://aihot.news/items/a2cu897elot1wbp3w267u0hgz",
@@ -1609,21 +2310,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7703,
-      "importance": 0.7703,
-      "importance_score": 0.7703,
+      "score": 0.7456,
+      "importance": 0.7456,
+      "importance_score": 0.7456,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9152,
+        "recency": 0.778,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-11-30T17:30:00Z",
       "latest_at": "2026-11-30T17:30:00Z",
@@ -1685,135 +2385,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_80eda1b84b42",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "primary_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "8029a6d68ce7f4c7ddca23df1e323c5ad3c51663",
-          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-          "title_zh": null,
-          "title_en": "Smart Biz iT builds a cyber coach for small businesses with dots",
-          "title_original": "Smart Biz iT builds a cyber coach for small businesses with dots",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "8029a6d68ce7f4c7ddca23df1e323c5ad3c51663",
-          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-          "title_zh": null,
-          "title_en": "Smart Biz iT builds a cyber coach for small businesses with dots",
-          "title_original": "Smart Biz iT builds a cyber coach for small businesses with dots",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8,
-      "importance": 0.8,
-      "importance_score": 0.8,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7108,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T00:00:00Z",
-      "latest_at": "2026-11-30T00:00:00Z",
-      "primary_item": {
-        "id": "8029a6d68ce7f4c7ddca23df1e323c5ad3c51663",
-        "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-        "title_zh": null,
-        "title_en": "Smart Biz iT builds a cyber coach for small businesses with dots",
-        "title_original": "Smart Biz iT builds a cyber coach for small businesses with dots",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "OpenAI News",
-          "site_id": "official_ai",
-          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Smart Biz iT builds a cyber coach for small businesses with dots",
-          "claim_type": "confirmed",
-          "basis_source": "OpenAI News",
-          "basis_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_e798751fffa0",
       "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
       "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
@@ -1868,21 +2439,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7692,
-      "importance": 0.7692,
-      "importance_score": 0.7692,
+      "score": 0.7446,
+      "importance": 0.7446,
+      "importance_score": 0.7446,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9086,
+        "recency": 0.7724,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-11-30T17:00:00Z",
       "latest_at": "2026-11-30T17:00:00Z",
@@ -1997,21 +2567,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7675,
-      "importance": 0.7675,
-      "importance_score": 0.7675,
+      "score": 0.7432,
+      "importance": 0.7432,
+      "importance_score": 0.7432,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8995,
+        "recency": 0.7646,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-11-30T16:17:58Z",
       "latest_at": "2026-11-30T16:17:58Z",
@@ -2065,524 +2634,6 @@
       ],
       "limits": [
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_fef001e77257",
-      "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
-      "url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
-      "primary_url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
-      "source": "Mistral AI：News",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "3df153e34c14ef2a88a8cd2d9081fca4c9a15cb1",
-          "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
-          "title_zh": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
-          "title_en": null,
-          "title_original": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
-          "source": "Mistral AI：News",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-11-30T12:00:18Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Mistral AI：News"
-      ],
-      "items": [
-        {
-          "id": "3df153e34c14ef2a88a8cd2d9081fca4c9a15cb1",
-          "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
-          "title_zh": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
-          "title_en": null,
-          "title_original": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
-          "source": "Mistral AI：News",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-11-30T12:00:18Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7578,
-      "importance": 0.7578,
-      "importance_score": 0.7578,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.78,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8454,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T12:00:18Z",
-      "latest_at": "2026-11-30T12:00:18Z",
-      "primary_item": {
-        "id": "3df153e34c14ef2a88a8cd2d9081fca4c9a15cb1",
-        "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
-        "title_zh": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
-        "title_en": null,
-        "title_original": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
-        "source": "Mistral AI：News",
-        "source_name": "AI HOT",
-        "site_id": "aihot",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Mistral AI：News",
-          "site_id": "aihot",
-          "url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
-          "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
-          "claim_type": "reported",
-          "basis_source": "Mistral AI：News",
-          "basis_url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_8a9a1108573d",
-      "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-      "url": "https://www.aibase.com/news/32612",
-      "primary_url": "https://www.aibase.com/news/32612",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "76dac2865a743b7aaa7eeba730ae3ea98f38d3c3",
-          "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "title_zh": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "title_en": null,
-          "title_original": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32612",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-11-30T17:38:07.535851Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "76dac2865a743b7aaa7eeba730ae3ea98f38d3c3",
-          "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "title_zh": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "title_en": null,
-          "title_original": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32612",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-11-30T17:38:07.535851Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.917,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T17:38:07.535851Z",
-      "latest_at": "2026-11-30T17:38:07.535851Z",
-      "primary_item": {
-        "id": "76dac2865a743b7aaa7eeba730ae3ea98f38d3c3",
-        "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-        "title_zh": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-        "title_en": null,
-        "title_original": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32612",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32612",
-          "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32612",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "价格、币种、优惠期限和适用套餐需以官方页面为准。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_7a148686c8d9",
-      "title": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
-      "url": "https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd",
-      "primary_url": "https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd",
-      "source": "Ai2 / Allen Institute for AI",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "ef4890a8429f3b784f06145cd75cf5caa3f0182e",
-          "title": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
-          "title_zh": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
-          "title_en": null,
-          "title_original": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd",
-          "source": "Ai2 / Allen Institute for AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-11-30T08:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Ai2 / Allen Institute for AI"
-      ],
-      "items": [
-        {
-          "id": "ef4890a8429f3b784f06145cd75cf5caa3f0182e",
-          "title": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
-          "title_zh": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
-          "title_en": null,
-          "title_original": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd",
-          "source": "Ai2 / Allen Institute for AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-11-30T08:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7492,
-      "importance": 0.7492,
-      "importance_score": 0.7492,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.78,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7979,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-11-30T08:00:00Z",
-      "latest_at": "2026-11-30T08:00:00Z",
-      "primary_item": {
-        "id": "ef4890a8429f3b784f06145cd75cf5caa3f0182e",
-        "title": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
-        "title_zh": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
-        "title_en": null,
-        "title_original": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd",
-        "source": "Ai2 / Allen Institute for AI",
-        "source_name": "AI HOT",
-        "site_id": "aihot",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Ai2 / Allen Institute for AI",
-          "site_id": "aihot",
-          "url": "https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd",
-          "title": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
-          "claim_type": "reported",
-          "basis_source": "Ai2 / Allen Institute for AI",
-          "basis_url": "https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_cfb68dc83f58",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "primary_url": "https://huggingface.co/blog/nvidia/autofa",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
-          "title": "AutoFA: Towards Targeted AI Improvement",
-          "title_zh": null,
-          "title_en": "AutoFA: Towards Targeted AI Improvement",
-          "title_original": "AutoFA: Towards Targeted AI Improvement",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/autofa",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T13:56:10Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
-          "title": "AutoFA: Towards Targeted AI Improvement",
-          "title_zh": null,
-          "title_en": "AutoFA: Towards Targeted AI Improvement",
-          "title_original": "AutoFA: Towards Targeted AI Improvement",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/autofa",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T13:56:10Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8365,
-      "importance": 0.8365,
-      "importance_score": 0.8365,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.8693,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T13:56:10Z",
-      "latest_at": "2026-11-30T13:56:10Z",
-      "primary_item": {
-        "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
-        "title": "AutoFA: Towards Targeted AI Improvement",
-        "title_zh": null,
-        "title_en": "AutoFA: Towards Targeted AI Improvement",
-        "title_original": "AutoFA: Towards Targeted AI Improvement",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/nvidia/autofa",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://huggingface.co/blog/nvidia/autofa",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Hugging Face Blog",
-          "site_id": "official_ai",
-          "url": "https://huggingface.co/blog/nvidia/autofa",
-          "title": "AutoFA: Towards Targeted AI Improvement",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "AutoFA: Towards Targeted AI Improvement",
-          "claim_type": "confirmed",
-          "basis_source": "Hugging Face Blog",
-          "basis_url": "https://huggingface.co/blog/nvidia/autofa",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
