@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:20:39.788727+00:00",
+  "generated_at": "2026-12-02T09:03:29.441034+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -27,7 +27,7 @@
       "trust": "official",
       "ok": true,
       "items_scanned": 10,
-      "items_kept": 2,
+      "items_kept": 1,
       "error": "",
       "latest_at": "2026-09-10T16:02:25+00:00"
     },
@@ -65,7 +65,7 @@
       "items_scanned": 50,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-11-30T21:00:00+00:00"
+      "latest_at": "2026-12-01T22:00:00+00:00"
     },
     {
       "id": "bair",
@@ -75,9 +75,9 @@
       "trust": "research",
       "ok": true,
       "items_scanned": 10,
-      "items_kept": 1,
+      "items_kept": 2,
       "error": "",
-      "latest_at": "2026-11-09T09:00:00+00:00"
+      "latest_at": "2026-12-02T09:00:00+00:00"
     },
     {
       "id": "deepmind",
@@ -89,7 +89,7 @@
       "items_scanned": 100,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-11-11T15:00:15+00:00"
+      "latest_at": "2026-12-01T17:01:46+00:00"
     },
     {
       "id": "openai",
@@ -98,7 +98,7 @@
       "kind": "lab",
       "trust": "official",
       "ok": true,
-      "items_scanned": 1433,
+      "items_scanned": 1434,
       "items_kept": 3,
       "error": "",
       "latest_at": "2026-11-18T08:00:00+00:00"
@@ -125,10 +125,100 @@
       "items_scanned": 20,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-11-30T18:51:36+00:00"
+      "latest_at": "2026-12-01T20:18:12+00:00"
     }
   ],
   "items": [
+    {
+      "id": "178b897145600ad5",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "summary": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · Code · Runs on Hugging Face · Blog corres…",
+      "published_at": "2026-12-02T09:00:00+00:00",
+      "source_id": "bair",
+      "source_name": "Berkeley AI Research",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
+    {
+      "id": "d622d3b34b0d1fdf",
+      "title": "Children, AI, and chatbots",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
+      "published_at": "2026-12-01T22:00:00+00:00",
+      "source_id": "mit_ai",
+      "source_name": "MIT News · AI",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
+    {
+      "id": "6603cbabd8feedff",
+      "title": "A new form of memory helps robots learn complex skills",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+      "published_at": "2026-12-01T21:35:00+00:00",
+      "source_id": "mit_ai",
+      "source_name": "MIT News · AI",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
+    {
+      "id": "e810bed21d0eab8c",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+      "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+      "published_at": "2026-12-01T20:18:12+00:00",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "source_kind": "interview",
+      "category": "interview",
+      "trust": "interview",
+      "trust_label": "访谈观点",
+      "verification": "访谈观点，需区分事实与受访者判断",
+      "is_opinion": true
+    },
+    {
+      "id": "710ea6cb7b0bdce4",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "summary": "",
+      "published_at": "2026-12-01T17:01:46+00:00",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "source_kind": "lab",
+      "category": "viewpoint",
+      "trust": "official",
+      "trust_label": "官方实验室",
+      "verification": "机构官方发布，以原文为准",
+      "is_opinion": true
+    },
+    {
+      "id": "33bd7fe659122361",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "published_at": "2026-12-01T16:58:29+00:00",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "source_kind": "lab",
+      "category": "viewpoint",
+      "trust": "official",
+      "trust_label": "官方实验室",
+      "verification": "机构官方发布，以原文为准",
+      "is_opinion": true
+    },
     {
       "id": "3f8288bfac8a4052",
       "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
@@ -205,21 +295,6 @@
       "is_opinion": false
     },
     {
-      "id": "7384add2a0c2f99e",
-      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-      "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
-      "summary": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger...",
-      "published_at": "2026-11-27T22:19:18+00:00",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
-    },
-    {
       "id": "0188d07df29e912d",
       "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
       "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
@@ -242,36 +317,6 @@
       "published_at": "2026-11-25T17:10:27+00:00",
       "source_id": "google_research",
       "source_name": "Google Research",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
-      "is_opinion": false
-    },
-    {
-      "id": "46c21c4c670eea56",
-      "title": "Agentic system personalizes physical controls to help users “DJ their art”",
-      "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
-      "summary": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
-      "published_at": "2026-11-24T19:30:00+00:00",
-      "source_id": "mit_ai",
-      "source_name": "MIT News · AI",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
-      "is_opinion": false
-    },
-    {
-      "id": "a77a560e150898a8",
-      "title": "Many languages, one common neural code",
-      "url": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
-      "summary": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
-      "published_at": "2026-11-23T21:15:00+00:00",
-      "source_id": "mit_ai",
-      "source_name": "MIT News · AI",
       "source_kind": "research",
       "category": "viewpoint",
       "trust": "research",
@@ -430,21 +475,6 @@
       "is_opinion": true
     },
     {
-      "id": "e529edff70c7f0ca",
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "published_at": "2026-11-10T12:02:28+00:00",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "source_kind": "lab",
-      "category": "viewpoint",
-      "trust": "official",
-      "trust_label": "官方实验室",
-      "verification": "机构官方发布，以原文为准",
-      "is_opinion": true
-    },
-    {
       "id": "b6fad93fdfee6d03",
       "title": "BAIR at CoRL 2026",
       "url": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
@@ -458,36 +488,6 @@
       "trust_label": "研究机构",
       "verification": "会议官方页面，具体安排以原文为准",
       "is_opinion": false
-    },
-    {
-      "id": "3f784b09aef19462",
-      "title": "NeurIPS Newsletter – October 2026",
-      "url": "https://blog.neurips.cc/2026/11/08/neurips-newsletter-october-2026/",
-      "summary": "Welcome to the October edition of the NeurIPS monthly Newsletter! The NeurIPS Newsletter aims to provide an easy way to keep up to date with NeurIPS events and planning progress, respond to requests for feedback and participation, and find information about new initiatives. This newsletter will focus on NeurIPS 2026,…",
-      "published_at": "2026-11-08T12:14:15+00:00",
-      "source_id": "neurips_blog",
-      "source_name": "NeurIPS Blog",
-      "source_kind": "conference",
-      "category": "conference",
-      "trust": "official",
-      "trust_label": "会议官方",
-      "verification": "会议官方页面，具体安排以原文为准",
-      "is_opinion": false
-    },
-    {
-      "id": "331208b87ed8db56",
-      "title": "The benchmark where AIs have to lie to win",
-      "url": "https://www.dwarkesh.com/p/clocktower",
-      "summary": "AIs are now good enough to run a conspiracy",
-      "published_at": "2026-11-05T21:05:50+00:00",
-      "source_id": "dwarkesh",
-      "source_name": "Dwarkesh Podcast",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
     }
   ]
 }
