@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:03:33.813402+00:00",
+  "generated_at": "2026-12-02T11:04:42.084647+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Guian Fang"
         ],
         "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 89,
-        "comments": 1,
-        "discussion_score": 892.93,
+        "upvotes": 108,
+        "comments": 2,
+        "discussion_score": 1084.93,
         "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models use…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.02428",
@@ -412,9 +412,9 @@
           "Xinhao Li"
         ],
         "published_at": "2026-11-30T00:00:00+00:00",
-        "upvotes": 88,
+        "upvotes": 97,
         "comments": 2,
-        "discussion_score": 884.89,
+        "discussion_score": 974.88,
         "summary": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with ATBench-Pro. We further develop ManipulationArena and introduce goal manipulation attack methods, wh…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2611.41434",
@@ -436,9 +436,9 @@
           "Bohan Zhuang"
         ],
         "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 84,
-        "comments": 1,
-        "discussion_score": 842.93,
+        "upvotes": 90,
+        "comments": 2,
+        "discussion_score": 904.93,
         "summary": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.",
         "keywords": [
           "agent harnesses",
@@ -455,36 +455,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2611.37452",
-        "title": "When Does Temporal Grounding Help Video Reasoning?",
-        "authors": [
-          "Yan Shu",
-          "Thomas De Min",
-          "Moreno D'Incà",
-          "Massimiliano Mancini",
-          "Paolo Rota"
-        ],
-        "published_at": "2026-11-27T00:00:00+00:00",
-        "upvotes": 73,
-        "comments": 4,
-        "discussion_score": 738.74,
-        "summary": "A new benchmark and metric show that temporally grounded reasoning models often underuse their predicted evidence spans, but training with necessary evidence annotations and grounding-focused reinforcement learning improves both reliance and accuracy.",
-        "keywords": [
-          "Temporally Grounded Reasoning",
-          "TGR models",
-          "grounding reliance",
-          "needle-in-a-haystack benchmark",
-          "ReliaNeedle",
-          "ReGAP",
-          "predicted span",
-          "pretrained backbones"
-        ],
-        "url": "https://arxiv.org/abs/2611.37452",
-        "arxiv_url": "https://arxiv.org/abs/2611.37452",
-        "discussion_url": "https://huggingface.co/papers/2611.37452",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2611.41901",
         "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
         "authors": [
@@ -498,9 +468,9 @@
           "Qi Dai"
         ],
         "published_at": "2026-11-30T00:00:00+00:00",
-        "upvotes": 59,
+        "upvotes": 60,
         "comments": 1,
-        "discussion_score": 592.89,
+        "discussion_score": 602.88,
         "summary": "A framework organizes environment evolution around traceable training targets to enable data-centric recursive self-improvement for tool-using agents, improving target model performance on several benchmarks.",
         "keywords": [
           "data-centric recursive self-improvement",
@@ -531,9 +501,9 @@
           "Mouxiao Bian"
         ],
         "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 54,
+        "upvotes": 55,
         "comments": 1,
-        "discussion_score": 542.93,
+        "discussion_score": 552.93,
         "summary": "Sage-Med-Harness assembles and verifies reusable medical AI agents from a standardized component ecosystem and relation graph, enabling strong performance on viral genomics and pathology tasks.",
         "keywords": [
           "medical agents",
@@ -564,9 +534,9 @@
           "Haodi Lei"
         ],
         "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 51,
+        "upvotes": 52,
         "comments": 2,
-        "discussion_score": 514.93,
+        "discussion_score": 524.93,
         "summary": "Sage-Interaction is an interaction omni-model that supports real-time full-duplex conversation while asynchronously delegating longer tasks to a backend, trained with a role-playing multi-agent system and asymmetric audio-video supervision.",
         "keywords": [
           "interaction omni-model",
@@ -584,6 +554,39 @@
         "source": "Hugging Face Daily Papers"
       },
       {
+        "id": "2612.02431",
+        "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+        "authors": [
+          "Muzhao Tian",
+          "Anzhe Cheng",
+          "Zezi Zeng",
+          "Yifan Yang",
+          "Yan Li",
+          "Xin Gao",
+          "Zisu Huang",
+          "Jingwen Xu"
+        ],
+        "published_at": "2026-12-01T00:00:00+00:00",
+        "upvotes": 48,
+        "comments": 2,
+        "discussion_score": 484.93,
+        "summary": "EvalOpt evolves task evaluators from human feedback with fixed base-model weights, using disagreement-based preference mining and depth-first search to better align evaluations with human preferences on open-ended outputs.",
+        "keywords": [
+          "open-ended tasks",
+          "model-based evaluators",
+          "human preferences",
+          "human feedback",
+          "base-model weights",
+          "disagreement-based preference mining",
+          "depth-first evaluator evolution",
+          "validation data"
+        ],
+        "url": "https://arxiv.org/abs/2612.02431",
+        "arxiv_url": "https://arxiv.org/abs/2612.02431",
+        "discussion_url": "https://huggingface.co/papers/2612.02431",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2611.38151",
         "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
         "authors": [
@@ -598,8 +601,8 @@
         ],
         "published_at": "2026-11-27T00:00:00+00:00",
         "upvotes": 41,
-        "comments": 1,
-        "discussion_score": 412.74,
+        "comments": 2,
+        "discussion_score": 414.74,
         "summary": "Verifying generated 3D scene programs through a unified 4D state enables reliable self-improvement of an LLM director for realistic code-to-video generation.",
         "keywords": [
           "code-to-video generation",
@@ -625,9 +628,9 @@
           "Aibek Alanov"
         ],
         "published_at": "2026-11-30T00:00:00+00:00",
-        "upvotes": 35,
+        "upvotes": 36,
         "comments": 1,
-        "discussion_score": 352.89,
+        "discussion_score": 362.88,
         "summary": "A variational autoencoder is tuned end-to-end by matching a trainable diffusion transformer's features to guidance-enhanced features from a frozen pretrained diffusion transformer, improving image generation quality and scalability.",
         "keywords": [
           "pretrained visual encoders",
@@ -645,36 +648,26 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.02431",
-        "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+        "id": "2611.39353",
+        "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
         "authors": [
-          "Muzhao Tian",
-          "Anzhe Cheng",
-          "Zezi Zeng",
-          "Yifan Yang",
-          "Yan Li",
-          "Xin Gao",
-          "Zisu Huang",
-          "Jingwen Xu"
+          "Hangui Lin",
+          "Yan Shu",
+          "Zequn Yang",
+          "Xuanming Shang",
+          "Yuhang Han",
+          "Wenbin Duan",
+          "Teng Long"
         ],
-        "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 33,
+        "published_at": "2026-11-29T00:00:00+00:00",
+        "upvotes": 32,
         "comments": 1,
-        "discussion_score": 332.93,
-        "summary": "EvalOpt evolves task evaluators from human feedback with fixed base-model weights, using disagreement-based preference mining and depth-first search to better align evaluations with human preferences on open-ended outputs.",
-        "keywords": [
-          "open-ended tasks",
-          "model-based evaluators",
-          "human preferences",
-          "human feedback",
-          "base-model weights",
-          "disagreement-based preference mining",
-          "depth-first evaluator evolution",
-          "validation data"
-        ],
-        "url": "https://arxiv.org/abs/2612.02431",
-        "arxiv_url": "https://arxiv.org/abs/2612.02431",
-        "discussion_url": "https://huggingface.co/papers/2612.02431",
+        "discussion_score": 322.84,
+        "summary": "Visual latent reasoning uses continuous hidden states as intermediate representations and has shown promising gains on multimodal tasks. However, existing systems rely on untested assumptions about where latent states should be extracted, whether they need to change across steps, and what information the model can utilize from them. We systematically examine these assumptions across the three stages of a latent state's lifecycle: formation, evolution, and readout. Specifically, we find that (1) during formation, e…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2611.39353",
+        "arxiv_url": "https://arxiv.org/abs/2611.39353",
+        "discussion_url": "https://huggingface.co/papers/2611.39353",
         "source": "Hugging Face Daily Papers"
       }
     ]
