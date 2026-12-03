@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:04:37.376953+00:00",
+  "generated_at": "2026-12-03T11:36:00.833558+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -98,10 +98,10 @@
       "kind": "lab",
       "trust": "official",
       "ok": true,
-      "items_scanned": 1434,
+      "items_scanned": 1441,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-11-18T08:00:00+00:00"
+      "latest_at": "2026-12-02T20:00:00+00:00"
     },
     {
       "id": "dwarkesh",
@@ -113,7 +113,7 @@
       "items_scanned": 20,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-11-27T18:01:14+00:00"
+      "latest_at": "2026-12-02T19:23:03+00:00"
     },
     {
       "id": "latent_space",
@@ -125,10 +125,55 @@
       "items_scanned": 20,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-01T20:18:12+00:00"
+      "latest_at": "2026-12-03T02:15:24+00:00"
     }
   ],
   "items": [
+    {
+      "id": "85dda63f827b9bf4",
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+      "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
+      "published_at": "2026-12-03T02:15:24+00:00",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "source_kind": "interview",
+      "category": "interview",
+      "trust": "interview",
+      "trust_label": "访谈观点",
+      "verification": "访谈观点，需区分事实与受访者判断",
+      "is_opinion": true
+    },
+    {
+      "id": "d400cad0df596fb8",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "source_kind": "lab",
+      "category": "viewpoint",
+      "trust": "official",
+      "trust_label": "官方实验室",
+      "verification": "机构官方发布，以原文为准",
+      "is_opinion": true
+    },
+    {
+      "id": "87f11c926c7c4e52",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "summary": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
+      "published_at": "2026-12-02T19:23:03+00:00",
+      "source_id": "dwarkesh",
+      "source_name": "Dwarkesh Podcast",
+      "source_kind": "interview",
+      "category": "interview",
+      "trust": "interview",
+      "trust_label": "访谈观点",
+      "verification": "访谈观点，需区分事实与受访者判断",
+      "is_opinion": true
+    },
     {
       "id": "178b897145600ad5",
       "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
@@ -263,21 +308,6 @@
       "trust_label": "研究机构",
       "verification": "研究机构原文，以论文或原文为准",
       "is_opinion": false
-    },
-    {
-      "id": "3cfcbf4202e905c9",
-      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
-      "url": "https://latent.space/p/canva/",
-      "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
-      "published_at": "2026-11-30T15:00:00+00:00",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
     },
     {
       "id": "6f7b6c8423fdd82a",
@@ -415,21 +445,6 @@
       "is_opinion": false
     },
     {
-      "id": "7445935c570e03bd",
-      "title": "Broadening access to AI for scientists",
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "summary": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-      "published_at": "2026-11-16T17:00:00+00:00",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "source_kind": "lab",
-      "category": "viewpoint",
-      "trust": "official",
-      "trust_label": "官方实验室",
-      "verification": "机构官方发布，以原文为准",
-      "is_opinion": true
-    },
-    {
       "id": "8935e4337eda21bf",
       "title": "The avalanche that hit math is coming for AI development",
       "url": "https://www.dwarkesh.com/p/rsi",
@@ -473,21 +488,6 @@
       "trust_label": "官方实验室",
       "verification": "机构官方发布，以原文为准",
       "is_opinion": true
-    },
-    {
-      "id": "b6fad93fdfee6d03",
-      "title": "BAIR at CoRL 2026",
-      "url": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
-      "summary": "The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR members, including papers co…",
-      "published_at": "2026-11-09T09:00:00+00:00",
-      "source_id": "bair",
-      "source_name": "Berkeley AI Research",
-      "source_kind": "research",
-      "category": "conference",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "会议官方页面，具体安排以原文为准",
-      "is_opinion": false
     }
   ]
 }

@@ -1,8 +1,576 @@
 {
-  "generated_at": "2026-12-02T11:00:03.857118Z",
+  "generated_at": "2026-12-03T11:31:36.391844Z",
   "window_hours": 48,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_f4feb45302ef",
+      "title": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿 / VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "primary_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "02ab0b181f1c60340b9c1f4f0887f37e410fac0d",
+          "title": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿 / VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "title_zh": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿",
+          "title_en": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "title_original": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-03T05:01:31Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "02ab0b181f1c60340b9c1f4f0887f37e410fac0d",
+          "title": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿 / VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "title_zh": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿",
+          "title_en": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "title_original": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-03T05:01:31Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8499,
+      "importance": 0.8499,
+      "importance_score": 0.8499,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.9104,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T05:01:31Z",
+      "latest_at": "2026-12-03T05:01:31Z",
+      "primary_item": {
+        "id": "02ab0b181f1c60340b9c1f4f0887f37e410fac0d",
+        "title": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿 / VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+        "title_zh": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿",
+        "title_en": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+        "title_original": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Hugging Face Blog",
+          "site_id": "official_ai",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "title": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿 / VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿 / VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "claim_type": "confirmed",
+          "basis_source": "Hugging Face Blog",
+          "basis_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_68ad75a1e767",
+      "title": "关于向后量子密码学过渡的联合声明 / Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "primary_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "386bca41547608ee9a8a3a3221d41c83f84c2de2",
+          "title": "关于向后量子密码学过渡的联合声明 / Joint statement on transition to post-quantum cryptography",
+          "title_zh": "关于向后量子密码学过渡的联合声明",
+          "title_en": "Joint statement on transition to post-quantum cryptography",
+          "title_original": "Joint statement on transition to post-quantum cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-02T08:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "04bf1de16c8bbb985547dac4bb8f6cd77b48c4cc",
+          "title": "关于向后量子密码学过渡的联合声明",
+          "title_zh": "关于向后量子密码学过渡的联合声明",
+          "title_en": null,
+          "title_original": "关于向后量子密码学过渡的联合声明",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "source": "openai.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "source_tier_rank": 5,
+          "published_at": "2026-12-03T05:35:47.076000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "OpenAI News",
+        "openai.com"
+      ],
+      "items": [
+        {
+          "id": "386bca41547608ee9a8a3a3221d41c83f84c2de2",
+          "title": "关于向后量子密码学过渡的联合声明 / Joint statement on transition to post-quantum cryptography",
+          "title_zh": "关于向后量子密码学过渡的联合声明",
+          "title_en": "Joint statement on transition to post-quantum cryptography",
+          "title_original": "Joint statement on transition to post-quantum cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-02T08:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "04bf1de16c8bbb985547dac4bb8f6cd77b48c4cc",
+          "title": "关于向后量子密码学过渡的联合声明",
+          "title_zh": "关于向后量子密码学过渡的联合声明",
+          "title_en": null,
+          "title_original": "关于向后量子密码学过渡的联合声明",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "source": "openai.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "source_tier_rank": 5,
+          "published_at": "2026-12-03T05:35:47.076000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.818,
+      "importance": 0.818,
+      "importance_score": 0.818,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.672,
+        "story_heat": 0.25
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T08:00:00Z",
+      "latest_at": "2026-12-03T05:35:47.076000Z",
+      "primary_item": {
+        "id": "386bca41547608ee9a8a3a3221d41c83f84c2de2",
+        "title": "关于向后量子密码学过渡的联合声明 / Joint statement on transition to post-quantum cryptography",
+        "title_zh": "关于向后量子密码学过渡的联合声明",
+        "title_en": "Joint statement on transition to post-quantum cryptography",
+        "title_original": "Joint statement on transition to post-quantum cryptography",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "OpenAI News",
+          "site_id": "official_ai",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "title": "关于向后量子密码学过渡的联合声明 / Joint statement on transition to post-quantum cryptography",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        },
+        {
+          "source": "openai.com",
+          "site_id": "buzzing",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "title": "关于向后量子密码学过渡的联合声明",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "role": "aggregator",
+          "is_aggregator": true
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "关于向后量子密码学过渡的联合声明 / Joint statement on transition to post-quantum cryptography",
+          "claim_type": "confirmed",
+          "basis_source": "OpenAI News",
+          "basis_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 1,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_010f68f3e0dd",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "primary_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "c38891a01258a02d3ee940fa122a2a57d5cc6e25",
+          "title": "How do you build securely when AI is writing more of the code?",
+          "title_zh": null,
+          "title_en": "How do you build securely when AI is writing more of the code?",
+          "title_original": "How do you build securely when AI is writing more of the code?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-02T18:30:34Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "c38891a01258a02d3ee940fa122a2a57d5cc6e25",
+          "title": "How do you build securely when AI is writing more of the code?",
+          "title_zh": null,
+          "title_en": "How do you build securely when AI is writing more of the code?",
+          "title_original": "How do you build securely when AI is writing more of the code?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-02T18:30:34Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8048,
+      "importance": 0.8048,
+      "importance_score": 0.8048,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.7821,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T18:30:34Z",
+      "latest_at": "2026-12-02T18:30:34Z",
+      "primary_item": {
+        "id": "c38891a01258a02d3ee940fa122a2a57d5cc6e25",
+        "title": "How do you build securely when AI is writing more of the code?",
+        "title_zh": null,
+        "title_en": "How do you build securely when AI is writing more of the code?",
+        "title_original": "How do you build securely when AI is writing more of the code?",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub AI & ML",
+          "site_id": "official_ai",
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+          "title": "How do you build securely when AI is writing more of the code?",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "How do you build securely when AI is writing more of the code?",
+          "claim_type": "confirmed",
+          "basis_source": "GitHub AI & ML",
+          "basis_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_1b355164d681",
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+      "primary_url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "9064130aef211fab88d4796c02be8328a757cf07",
+          "title": "Per-model token breakdown in the AI usage REST API",
+          "title_zh": null,
+          "title_en": "Per-model token breakdown in the AI usage REST API",
+          "title_original": "Per-model token breakdown in the AI usage REST API",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-02T18:22:05Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "9064130aef211fab88d4796c02be8328a757cf07",
+          "title": "Per-model token breakdown in the AI usage REST API",
+          "title_zh": null,
+          "title_en": "Per-model token breakdown in the AI usage REST API",
+          "title_original": "Per-model token breakdown in the AI usage REST API",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-02T18:22:05Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8045,
+      "importance": 0.8045,
+      "importance_score": 0.8045,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.7805,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T18:22:05Z",
+      "latest_at": "2026-12-02T18:22:05Z",
+      "primary_item": {
+        "id": "9064130aef211fab88d4796c02be8328a757cf07",
+        "title": "Per-model token breakdown in the AI usage REST API",
+        "title_zh": null,
+        "title_en": "Per-model token breakdown in the AI usage REST API",
+        "title_original": "Per-model token breakdown in the AI usage REST API",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub Changelog",
+          "site_id": "official_ai",
+          "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+          "title": "Per-model token breakdown in the AI usage REST API",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Per-model token breakdown in the AI usage REST API",
+          "claim_type": "confirmed",
+          "basis_source": "GitHub Changelog",
+          "basis_url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
     {
       "story_id": "story_cf3fa0b5f905",
       "title": "Codex CLI 0.173.0",
@@ -58,15 +626,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8396,
-      "importance": 0.8396,
-      "importance_score": 0.8396,
+      "score": 0.7938,
+      "importance": 0.7938,
+      "importance_score": 0.7938,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.8531,
+        "recency": 0.5987,
         "story_heat": 0.0
       },
       "category": "official",
@@ -133,288 +701,29 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_bdb41cb022cf",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "primary_url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "3d920d126251da4500fd1374abd74ba1b4e3cede",
-          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-          "title_zh": null,
-          "title_en": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-          "title_original": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-01T15:56:55Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "3d920d126251da4500fd1374abd74ba1b4e3cede",
-          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-          "title_zh": null,
-          "title_en": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-          "title_original": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-01T15:56:55Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8167,
-      "importance": 0.8167,
-      "importance_score": 0.8167,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7595,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-01T15:56:55Z",
-      "latest_at": "2026-12-01T15:56:55Z",
-      "primary_item": {
-        "id": "3d920d126251da4500fd1374abd74ba1b4e3cede",
-        "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-        "title_zh": null,
-        "title_en": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-        "title_original": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Hugging Face Blog",
-          "site_id": "official_ai",
-          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-          "claim_type": "confirmed",
-          "basis_source": "Hugging Face Blog",
-          "basis_url": "https://huggingface.co/blog/allenai/dr-tulu2",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_7a3554849546",
-      "title": "目标组织模型规则即将关闭 / Targeted organization model rules are closing down",
-      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "59714c1818156c823bc2214a9506d53973ce6b10",
-          "title": "目标组织模型规则即将关闭 / Targeted organization model rules are closing down",
-          "title_zh": "目标组织模型规则即将关闭",
-          "title_en": "Targeted organization model rules are closing down",
-          "title_original": "Targeted organization model rules are closing down",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-01T22:10:45Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "59714c1818156c823bc2214a9506d53973ce6b10",
-          "title": "目标组织模型规则即将关闭 / Targeted organization model rules are closing down",
-          "title_zh": "目标组织模型规则即将关闭",
-          "title_en": "Targeted organization model rules are closing down",
-          "title_original": "Targeted organization model rules are closing down",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-01T22:10:45Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8136,
-      "importance": 0.8136,
-      "importance_score": 0.8136,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.831,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-01T22:10:45Z",
-      "latest_at": "2026-12-01T22:10:45Z",
-      "primary_item": {
-        "id": "59714c1818156c823bc2214a9506d53973ce6b10",
-        "title": "目标组织模型规则即将关闭 / Targeted organization model rules are closing down",
-        "title_zh": "目标组织模型规则即将关闭",
-        "title_en": "Targeted organization model rules are closing down",
-        "title_original": "Targeted organization model rules are closing down",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "GitHub Changelog",
-          "site_id": "official_ai",
-          "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
-          "title": "目标组织模型规则即将关闭 / Targeted organization model rules are closing down",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "目标组织模型规则即将关闭 / Targeted organization model rules are closing down",
-          "claim_type": "confirmed",
-          "basis_source": "GitHub Changelog",
-          "basis_url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_7f08e89a061c",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "primary_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "story_id": "story_4d50c03f646a",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "primary_url": "https://openai.com/business/customer-stories/leave-a-nest",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "d0e870e53aee902b79291f11f381072b21c86529",
-          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "id": "1c1a9662f1942e04a8fb2bd52caab48b39cf1ebd",
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
           "title_zh": null,
-          "title_en": "OpenAI and AWS expand partnership at re:Invent",
-          "title_original": "OpenAI and AWS expand partnership at re:Invent",
+          "title_en": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "title_original": "How Leave a Nest’s CIO caught an outdated slide with his dot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-01T16:30:00Z",
+          "published_at": "2026-12-02T20:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -425,36 +734,36 @@
       ],
       "items": [
         {
-          "id": "d0e870e53aee902b79291f11f381072b21c86529",
-          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "id": "1c1a9662f1942e04a8fb2bd52caab48b39cf1ebd",
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
           "title_zh": null,
-          "title_en": "OpenAI and AWS expand partnership at re:Invent",
-          "title_original": "OpenAI and AWS expand partnership at re:Invent",
+          "title_en": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "title_original": "How Leave a Nest’s CIO caught an outdated slide with his dot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-01T16:30:00Z",
+          "published_at": "2026-12-02T20:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8098,
-      "importance": 0.8098,
-      "importance_score": 0.8098,
+      "score": 0.8158,
+      "importance": 0.8158,
+      "importance_score": 0.8158,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7655,
+        "recency": 0.7991,
         "story_heat": 0.0
       },
       "category": "official",
@@ -463,17 +772,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T16:30:00Z",
-      "latest_at": "2026-12-01T16:30:00Z",
+      "earliest_at": "2026-12-02T20:00:00Z",
+      "latest_at": "2026-12-02T20:00:00Z",
       "primary_item": {
-        "id": "d0e870e53aee902b79291f11f381072b21c86529",
-        "title": "OpenAI and AWS expand partnership at re:Invent",
+        "id": "1c1a9662f1942e04a8fb2bd52caab48b39cf1ebd",
+        "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
         "title_zh": null,
-        "title_en": "OpenAI and AWS expand partnership at re:Invent",
-        "title_original": "OpenAI and AWS expand partnership at re:Invent",
+        "title_en": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "title_original": "How Leave a Nest’s CIO caught an outdated slide with his dot",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "url": "https://openai.com/business/customer-stories/leave-a-nest",
         "source": "OpenAI News",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
@@ -485,7 +794,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "primary_source_url": "https://openai.com/business/customer-stories/leave-a-nest",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -495,8 +804,8 @@
         {
           "source": "OpenAI News",
           "site_id": "official_ai",
-          "url": "https://openai.com/index/openai-aws-reinvent-2026",
-          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -505,10 +814,10 @@
       ],
       "key_claims": [
         {
-          "claim": "OpenAI and AWS expand partnership at re:Invent",
+          "claim": "How Leave a Nest’s CIO caught an outdated slide with his dot",
           "claim_type": "confirmed",
           "basis_source": "OpenAI News",
-          "basis_url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "basis_url": "https://openai.com/business/customer-stories/leave-a-nest",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -521,158 +830,29 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_f671569b1157",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-      "primary_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-      "source": "Google DeepMind",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "245a7b0abaef0c6c15b0f7364e78746a949a2c69",
-          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-          "title_zh": null,
-          "title_en": "CellGemma: Predicting cell responses to help accelerate cancer research",
-          "title_original": "CellGemma: Predicting cell responses to help accelerate cancer research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-01T17:01:46Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google DeepMind"
-      ],
-      "items": [
-        {
-          "id": "245a7b0abaef0c6c15b0f7364e78746a949a2c69",
-          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-          "title_zh": null,
-          "title_en": "CellGemma: Predicting cell responses to help accelerate cancer research",
-          "title_original": "CellGemma: Predicting cell responses to help accelerate cancer research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-01T17:01:46Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8029,
-      "importance": 0.8029,
-      "importance_score": 0.8029,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7714,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-01T17:01:46Z",
-      "latest_at": "2026-12-01T17:01:46Z",
-      "primary_item": {
-        "id": "245a7b0abaef0c6c15b0f7364e78746a949a2c69",
-        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-        "title_zh": null,
-        "title_en": "CellGemma: Predicting cell responses to help accelerate cancer research",
-        "title_original": "CellGemma: Predicting cell responses to help accelerate cancer research",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-        "source": "Google DeepMind",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Google DeepMind",
-          "site_id": "official_ai",
-          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "CellGemma: Predicting cell responses to help accelerate cancer research",
-          "claim_type": "confirmed",
-          "basis_source": "Google DeepMind",
-          "basis_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_d00d164fe441",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "primary_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "story_id": "story_1bbe7e88d4d8",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "primary_url": "https://huggingface.co/blog/allenai/molmoweb2",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "4ce08523b3ac97603b83c420cb15d20d7062f23c",
-          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "id": "ea088f668acf13a9d69952371212c0cb216e607d",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
           "title_zh": null,
-          "title_en": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-          "title_original": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "title_en": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "title_original": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-01T15:50:26Z",
+          "published_at": "2026-12-02T15:59:23Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -683,36 +863,36 @@
       ],
       "items": [
         {
-          "id": "4ce08523b3ac97603b83c420cb15d20d7062f23c",
-          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "id": "ea088f668acf13a9d69952371212c0cb216e607d",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
           "title_zh": null,
-          "title_en": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-          "title_original": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "title_en": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "title_original": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-01T15:50:26Z",
+          "published_at": "2026-12-02T15:59:23Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8165,
-      "importance": 0.8165,
-      "importance_score": 0.8165,
+      "score": 0.8158,
+      "importance": 0.8158,
+      "importance_score": 0.8158,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7583,
+        "recency": 0.7542,
         "story_heat": 0.0
       },
       "category": "official",
@@ -721,17 +901,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T15:50:26Z",
-      "latest_at": "2026-12-01T15:50:26Z",
+      "earliest_at": "2026-12-02T15:59:23Z",
+      "latest_at": "2026-12-02T15:59:23Z",
       "primary_item": {
-        "id": "4ce08523b3ac97603b83c420cb15d20d7062f23c",
-        "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+        "id": "ea088f668acf13a9d69952371212c0cb216e607d",
+        "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
         "title_zh": null,
-        "title_en": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-        "title_original": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+        "title_en": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+        "title_original": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "url": "https://huggingface.co/blog/allenai/molmoweb2",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
@@ -743,7 +923,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "primary_source_url": "https://huggingface.co/blog/allenai/molmoweb2",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -753,8 +933,8 @@
         {
           "source": "Hugging Face Blog",
           "site_id": "official_ai",
-          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -763,10 +943,10 @@
       ],
       "key_claims": [
         {
-          "claim": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "claim": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
           "claim_type": "confirmed",
           "basis_source": "Hugging Face Blog",
-          "basis_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "basis_url": "https://huggingface.co/blog/allenai/molmoweb2",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -779,129 +959,130 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_8d5cd0270b8c",
-      "title": "ByteDance Seed 2027 Foundation Model Campus Recruitment is Now Open (Internships Included)",
-      "url": "https://seed.bytedance.com/blog/bytedance-seed-2027-foundation-model-campus-recruitment-is-now-open-internships-included",
-      "primary_url": "https://seed.bytedance.com/blog/bytedance-seed-2027-foundation-model-campus-recruitment-is-now-open-internships-included",
-      "source": "ByteDance Seed Blog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_880ceb28ee0a",
+      "title": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+      "url": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0",
+      "primary_url": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0",
+      "source": "Latent Space",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "93ff83fc650bb2bfe2d549356abf40e10dbd315d",
-          "title": "ByteDance Seed 2027 Foundation Model Campus Recruitment is Now Open (Internships Included)",
-          "title_zh": null,
-          "title_en": "ByteDance Seed 2027 Foundation Model Campus Recruitment is Now Open (Internships Included)",
-          "title_original": "ByteDance Seed 2027 Foundation Model Campus Recruitment is Now Open (Internships Included)",
+          "id": "3f85d73a8e75c9f28faf704f708bc55412dae5ad",
+          "title": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+          "title_zh": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+          "title_en": null,
+          "title_original": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://seed.bytedance.com/blog/bytedance-seed-2027-foundation-model-campus-recruitment-is-now-open-internships-included",
-          "source": "ByteDance Seed Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-01T07:14:49Z",
+          "url": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0",
+          "source": "Latent Space",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-03T06:03:43Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "ByteDance Seed Blog"
+        "Latent Space"
       ],
       "items": [
         {
-          "id": "93ff83fc650bb2bfe2d549356abf40e10dbd315d",
-          "title": "ByteDance Seed 2027 Foundation Model Campus Recruitment is Now Open (Internships Included)",
-          "title_zh": null,
-          "title_en": "ByteDance Seed 2027 Foundation Model Campus Recruitment is Now Open (Internships Included)",
-          "title_original": "ByteDance Seed 2027 Foundation Model Campus Recruitment is Now Open (Internships Included)",
+          "id": "3f85d73a8e75c9f28faf704f708bc55412dae5ad",
+          "title": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+          "title_zh": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+          "title_en": null,
+          "title_original": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://seed.bytedance.com/blog/bytedance-seed-2027-foundation-model-campus-recruitment-is-now-open-internships-included",
-          "source": "ByteDance Seed Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-01T07:14:49Z",
+          "url": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0",
+          "source": "Latent Space",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-03T06:03:43Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7846,
-      "importance": 0.7846,
-      "importance_score": 0.7846,
-      "importance_label": "官方更新",
+      "score": 0.7719,
+      "importance": 0.7719,
+      "importance_score": 0.7719,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.6698,
+        "editorial": 0.78,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9241,
         "story_heat": 0.0
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T07:14:49Z",
-      "latest_at": "2026-12-01T07:14:49Z",
+      "earliest_at": "2026-12-03T06:03:43Z",
+      "latest_at": "2026-12-03T06:03:43Z",
       "primary_item": {
-        "id": "93ff83fc650bb2bfe2d549356abf40e10dbd315d",
-        "title": "ByteDance Seed 2027 Foundation Model Campus Recruitment is Now Open (Internships Included)",
-        "title_zh": null,
-        "title_en": "ByteDance Seed 2027 Foundation Model Campus Recruitment is Now Open (Internships Included)",
-        "title_original": "ByteDance Seed 2027 Foundation Model Campus Recruitment is Now Open (Internships Included)",
+        "id": "3f85d73a8e75c9f28faf704f708bc55412dae5ad",
+        "title": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+        "title_zh": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+        "title_en": null,
+        "title_original": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://seed.bytedance.com/blog/bytedance-seed-2027-foundation-model-campus-recruitment-is-now-open-internships-included",
-        "source": "ByteDance Seed Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
+        "url": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0",
+        "source": "Latent Space",
+        "source_name": "AI HOT",
+        "site_id": "aihot",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
       },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
+      "claim_status": "rumor",
+      "claim_status_label": "传闻待核",
+      "claim_status_note": "出现消息人士、据称、爆料等信号，除非一手确认，否则不应进入正式口播。",
+      "claim_status_reason": "matched_rumor_signal",
       "is_opinion": false,
-      "primary_source_url": "https://seed.bytedance.com/blog/bytedance-seed-2027-foundation-model-campus-recruitment-is-now-open-internships-included",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "unverified",
+      "verification_score": 13,
       "review_required": true,
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "ByteDance Seed Blog",
-          "site_id": "official_ai",
-          "url": "https://seed.bytedance.com/blog/bytedance-seed-2027-foundation-model-campus-recruitment-is-now-open-internships-included",
-          "title": "ByteDance Seed 2027 Foundation Model Campus Recruitment is Now Open (Internships Included)",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
+          "source": "Latent Space",
+          "site_id": "aihot",
+          "url": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0",
+          "title": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "aggregator",
+          "is_aggregator": true
         }
       ],
       "key_claims": [
         {
-          "claim": "ByteDance Seed 2027 Foundation Model Campus Recruitment is Now Open (Internships Included)",
-          "claim_type": "confirmed",
-          "basis_source": "ByteDance Seed Blog",
-          "basis_url": "https://seed.bytedance.com/blog/bytedance-seed-2027-foundation-model-campus-recruitment-is-now-open-internships-included",
-          "status": "source_available",
+          "claim": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+          "claim_type": "rumor",
+          "basis_source": "Latent Space",
+          "basis_url": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0",
+          "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
+        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
+        "监管、法律或政策口径需核对适用地区、生效日期和原文。",
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
@@ -909,29 +1090,29 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_70efe13a5c18",
-      "title": "即将推出的 GitHub 平台限制可保护客户体验 / Upcoming GitHub platform limits protect the customer experience",
-      "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
-      "primary_url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+      "story_id": "story_c37760110784",
+      "title": "Billing usage report API limited to the past 24 months",
+      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
+      "primary_url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "589f3a784c7cac0b561a9cb2868f89a9dbeefef8",
-          "title": "即将推出的 GitHub 平台限制可保护客户体验 / Upcoming GitHub platform limits protect the customer experience",
-          "title_zh": "即将推出的 GitHub 平台限制可保护客户体验",
-          "title_en": "Upcoming GitHub platform limits protect the customer experience",
-          "title_original": "Upcoming GitHub platform limits protect the customer experience",
+          "id": "666db1edffdcdfc7bffa6f84bb484ce20881b3f2",
+          "title": "Billing usage report API limited to the past 24 months",
+          "title_zh": null,
+          "title_en": "Billing usage report API limited to the past 24 months",
+          "title_original": "Billing usage report API limited to the past 24 months",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+          "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-01T21:10:28Z",
+          "published_at": "2026-12-02T16:31:54Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -942,36 +1123,36 @@
       ],
       "items": [
         {
-          "id": "589f3a784c7cac0b561a9cb2868f89a9dbeefef8",
-          "title": "即将推出的 GitHub 平台限制可保护客户体验 / Upcoming GitHub platform limits protect the customer experience",
-          "title_zh": "即将推出的 GitHub 平台限制可保护客户体验",
-          "title_en": "Upcoming GitHub platform limits protect the customer experience",
-          "title_original": "Upcoming GitHub platform limits protect the customer experience",
+          "id": "666db1edffdcdfc7bffa6f84bb484ce20881b3f2",
+          "title": "Billing usage report API limited to the past 24 months",
+          "title_zh": null,
+          "title_en": "Billing usage report API limited to the past 24 months",
+          "title_original": "Billing usage report API limited to the past 24 months",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+          "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-01T21:10:28Z",
+          "published_at": "2026-12-02T16:31:54Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8114,
-      "importance": 0.8114,
-      "importance_score": 0.8114,
+      "score": 0.8008,
+      "importance": 0.8008,
+      "importance_score": 0.8008,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.819,
+        "recency": 0.7601,
         "story_heat": 0.0
       },
       "category": "official",
@@ -980,17 +1161,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T21:10:28Z",
-      "latest_at": "2026-12-01T21:10:28Z",
+      "earliest_at": "2026-12-02T16:31:54Z",
+      "latest_at": "2026-12-02T16:31:54Z",
       "primary_item": {
-        "id": "589f3a784c7cac0b561a9cb2868f89a9dbeefef8",
-        "title": "即将推出的 GitHub 平台限制可保护客户体验 / Upcoming GitHub platform limits protect the customer experience",
-        "title_zh": "即将推出的 GitHub 平台限制可保护客户体验",
-        "title_en": "Upcoming GitHub platform limits protect the customer experience",
-        "title_original": "Upcoming GitHub platform limits protect the customer experience",
+        "id": "666db1edffdcdfc7bffa6f84bb484ce20881b3f2",
+        "title": "Billing usage report API limited to the past 24 months",
+        "title_zh": null,
+        "title_en": "Billing usage report API limited to the past 24 months",
+        "title_original": "Billing usage report API limited to the past 24 months",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+        "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
@@ -1002,7 +1183,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+      "primary_source_url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -1012,8 +1193,8 @@
         {
           "source": "GitHub Changelog",
           "site_id": "official_ai",
-          "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
-          "title": "即将推出的 GitHub 平台限制可保护客户体验 / Upcoming GitHub platform limits protect the customer experience",
+          "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
+          "title": "Billing usage report API limited to the past 24 months",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1022,16 +1203,15 @@
       ],
       "key_claims": [
         {
-          "claim": "即将推出的 GitHub 平台限制可保护客户体验 / Upcoming GitHub platform limits protect the customer experience",
+          "claim": "Billing usage report API limited to the past 24 months",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
-          "basis_url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+          "basis_url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
-        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
@@ -1039,69 +1219,69 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_3f2bbae0d4e6",
-      "title": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
-      "url": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
-      "primary_url": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
-      "source": "BAIR：Berkeley AI Research Blog",
-      "source_name": "AI HOT",
+      "story_id": "story_6ad5b939d2fb",
+      "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
+      "url": "https://www.aibase.com/news/32691",
+      "primary_url": "https://www.aibase.com/news/32691",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "c0885195130926d08cc0daf6499b1b43abb2516b",
-          "title": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
-          "title_zh": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+          "id": "acad540475ef19792dab056c5f0173ea1c580dae",
+          "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
+          "title_zh": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
           "title_en": null,
-          "title_original": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+          "title_original": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
-          "source": "BAIR：Berkeley AI Research Blog",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
+          "url": "https://www.aibase.com/news/32691",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-02T09:00:00Z",
+          "published_at": "2026-12-03T11:31:36.391844Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "BAIR：Berkeley AI Research Blog"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "c0885195130926d08cc0daf6499b1b43abb2516b",
-          "title": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
-          "title_zh": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+          "id": "acad540475ef19792dab056c5f0173ea1c580dae",
+          "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
+          "title_zh": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
           "title_en": null,
-          "title_original": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+          "title_original": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
-          "source": "BAIR：Berkeley AI Research Blog",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
+          "url": "https://www.aibase.com/news/32691",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-02T09:00:00Z",
+          "published_at": "2026-12-03T11:31:36.391844Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7805,
-      "importance": 0.7805,
-      "importance_score": 0.7805,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.78,
+        "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9715,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1109,20 +1289,20 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-02T09:00:00Z",
-      "latest_at": "2026-12-02T09:00:00Z",
+      "earliest_at": "2026-12-03T11:31:36.391844Z",
+      "latest_at": "2026-12-03T11:31:36.391844Z",
       "primary_item": {
-        "id": "c0885195130926d08cc0daf6499b1b43abb2516b",
-        "title": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
-        "title_zh": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+        "id": "acad540475ef19792dab056c5f0173ea1c580dae",
+        "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
+        "title_zh": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
         "title_en": null,
-        "title_original": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+        "title_original": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
-        "source": "BAIR：Berkeley AI Research Blog",
-        "source_name": "AI HOT",
-        "site_id": "aihot",
+        "url": "https://www.aibase.com/news/32691",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
         "source_tier": "ai_vertical",
         "source_tier_label": "AI垂直源"
       },
@@ -1139,288 +1319,28 @@
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "BAIR：Berkeley AI Research Blog",
-          "site_id": "aihot",
-          "url": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
-          "title": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/32691",
+          "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI 垂直源",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
-          "claim_type": "reported",
-          "basis_source": "BAIR：Berkeley AI Research Blog",
-          "basis_url": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_ab5bcf5239fd",
-      "title": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
-      "url": "https://www.minimax.io/blog/minimax-h3-family",
-      "primary_url": "https://www.minimax.io/blog/minimax-h3-family",
-      "source": "MiniMax Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "0814a852efec8bf45dae3bfa21d1b53d911aefbe",
-          "title": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
-          "title_zh": null,
-          "title_en": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
-          "title_original": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.minimax.io/blog/minimax-h3-family",
-          "source": "MiniMax Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-01T03:30:57.672000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "MiniMax Blog"
-      ],
-      "items": [
-        {
-          "id": "0814a852efec8bf45dae3bfa21d1b53d911aefbe",
-          "title": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
-          "title_zh": null,
-          "title_en": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
-          "title_original": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.minimax.io/blog/minimax-h3-family",
-          "source": "MiniMax Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-01T03:30:57.672000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7782,
-      "importance": 0.7782,
-      "importance_score": 0.7782,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.6347,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-01T03:30:57.672000Z",
-      "latest_at": "2026-12-01T03:30:57.672000Z",
-      "primary_item": {
-        "id": "0814a852efec8bf45dae3bfa21d1b53d911aefbe",
-        "title": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
-        "title_zh": null,
-        "title_en": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
-        "title_original": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.minimax.io/blog/minimax-h3-family",
-        "source": "MiniMax Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://www.minimax.io/blog/minimax-h3-family",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "MiniMax Blog",
-          "site_id": "official_ai",
-          "url": "https://www.minimax.io/blog/minimax-h3-family",
-          "title": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
+          "role": "primary_report",
           "is_aggregator": false
         }
       ],
       "key_claims": [
         {
-          "claim": "The H3 Family: Models, Community, and What's Next - MiniMax Research",
-          "claim_type": "confirmed",
-          "basis_source": "MiniMax Blog",
-          "basis_url": "https://www.minimax.io/blog/minimax-h3-family",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_e554a997781f",
-      "title": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
-      "url": "https://aihot.news/items/bj8dya5hdcv3wsj0hpwysh9xe",
-      "primary_url": "https://aihot.news/items/bj8dya5hdcv3wsj0hpwysh9xe",
-      "source": "Addy Osmani",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "c12e4d50295ef3a050d8343aebdbb6cdceb0da52",
-          "title": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
-          "title_zh": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
-          "title_en": null,
-          "title_original": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/bj8dya5hdcv3wsj0hpwysh9xe",
-          "source": "Addy Osmani",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-02T07:19:48Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Addy Osmani"
-      ],
-      "items": [
-        {
-          "id": "c12e4d50295ef3a050d8343aebdbb6cdceb0da52",
-          "title": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
-          "title_zh": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
-          "title_en": null,
-          "title_original": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/bj8dya5hdcv3wsj0hpwysh9xe",
-          "source": "Addy Osmani",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-02T07:19:48Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7763,
-      "importance": 0.7763,
-      "importance_score": 0.7763,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.78,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9484,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-02T07:19:48Z",
-      "latest_at": "2026-12-02T07:19:48Z",
-      "primary_item": {
-        "id": "c12e4d50295ef3a050d8343aebdbb6cdceb0da52",
-        "title": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
-        "title_zh": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
-        "title_en": null,
-        "title_original": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/bj8dya5hdcv3wsj0hpwysh9xe",
-        "source": "Addy Osmani",
-        "source_name": "AI HOT",
-        "site_id": "aihot",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Addy Osmani",
-          "site_id": "aihot",
-          "url": "https://aihot.news/items/bj8dya5hdcv3wsj0hpwysh9xe",
-          "title": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
+          "claim": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
           "claim_type": "reported",
-          "basis_source": "Addy Osmani",
-          "basis_url": "https://aihot.news/items/bj8dya5hdcv3wsj0hpwysh9xe",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/32691",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
@@ -1483,15 +1403,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8027,
-      "importance": 0.8027,
-      "importance_score": 0.8027,
+      "score": 0.7614,
+      "importance": 0.7614,
+      "importance_score": 0.7614,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7708,
+        "recency": 0.5409,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1558,69 +1478,69 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_86df7a702d6e",
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-      "source": "GitHub AI & ML",
+      "story_id": "story_d45fc061eee4",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "primary_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "cc74166631728d8119c0410731e65e989c95d527",
-          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
+          "title": "The demand for frontier intelligence",
           "title_zh": null,
-          "title_en": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "title_original": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "title_en": "The demand for frontier intelligence",
+          "title_original": "The demand for frontier intelligence",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-          "source": "GitHub AI & ML",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-11-30T17:30:00Z",
+          "published_at": "2026-12-02T20:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "GitHub AI & ML"
+        "OpenAI News"
       ],
       "items": [
         {
-          "id": "cc74166631728d8119c0410731e65e989c95d527",
-          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
+          "title": "The demand for frontier intelligence",
           "title_zh": null,
-          "title_en": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "title_original": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "title_en": "The demand for frontier intelligence",
+          "title_original": "The demand for frontier intelligence",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-          "source": "GitHub AI & ML",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-11-30T17:30:00Z",
+          "published_at": "2026-12-02T20:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7709,
-      "importance": 0.7709,
-      "importance_score": 0.7709,
+      "score": 0.8158,
+      "importance": 0.8158,
+      "importance_score": 0.8158,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.5492,
+        "recency": 0.7991,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1629,18 +1549,18 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T17:30:00Z",
-      "latest_at": "2026-11-30T17:30:00Z",
+      "earliest_at": "2026-12-02T20:00:00Z",
+      "latest_at": "2026-12-02T20:00:00Z",
       "primary_item": {
-        "id": "cc74166631728d8119c0410731e65e989c95d527",
-        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
+        "title": "The demand for frontier intelligence",
         "title_zh": null,
-        "title_en": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-        "title_original": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "title_en": "The demand for frontier intelligence",
+        "title_original": "The demand for frontier intelligence",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-        "source": "GitHub AI & ML",
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "source": "OpenAI News",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
         "source_tier": "official",
@@ -1651,7 +1571,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "primary_source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -1659,10 +1579,10 @@
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "GitHub AI & ML",
+          "source": "OpenAI News",
           "site_id": "official_ai",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "title": "The demand for frontier intelligence",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1671,10 +1591,140 @@
       ],
       "key_claims": [
         {
-          "claim": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "claim": "The demand for frontier intelligence",
           "claim_type": "confirmed",
-          "basis_source": "GitHub AI & ML",
-          "basis_url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+          "basis_source": "OpenAI News",
+          "basis_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_1f1a9e7fe5f0",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "primary_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "44ec1342e080687a22907a0eb42bcbc50fe17304",
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "title_zh": null,
+          "title_en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "title_original": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-02T15:06:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "44ec1342e080687a22907a0eb42bcbc50fe17304",
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "title_zh": null,
+          "title_en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "title_original": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-02T15:06:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.814,
+      "importance": 0.814,
+      "importance_score": 0.814,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.7447,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T15:06:47Z",
+      "latest_at": "2026-12-02T15:06:47Z",
+      "primary_item": {
+        "id": "44ec1342e080687a22907a0eb42bcbc50fe17304",
+        "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+        "title_zh": null,
+        "title_en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+        "title_original": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Hugging Face Blog",
+          "site_id": "official_ai",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "claim_type": "confirmed",
+          "basis_source": "Hugging Face Blog",
+          "basis_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -1687,69 +1737,69 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_2734858a5d05",
-      "title": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
-      "url": "https://www.aibase.com/news/32661",
-      "primary_url": "https://www.aibase.com/news/32661",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_c49c8587e02f",
+      "title": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
+      "url": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
+      "primary_url": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
+      "source": "Josh Woodward",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "f5358f5b554ec86c79c7bfe491457dde63843e26",
-          "title": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
-          "title_zh": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+          "id": "13972cfbf592f0f20f3b44dce4881222995c2dcd",
+          "title": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
+          "title_zh": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
           "title_en": null,
-          "title_original": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+          "title_original": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32661",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
+          "url": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
+          "source": "Josh Woodward",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-02T11:00:03.857118Z",
+          "published_at": "2026-12-02T20:49:03Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "Josh Woodward"
       ],
       "items": [
         {
-          "id": "f5358f5b554ec86c79c7bfe491457dde63843e26",
-          "title": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
-          "title_zh": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+          "id": "13972cfbf592f0f20f3b44dce4881222995c2dcd",
+          "title": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
+          "title_zh": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
           "title_en": null,
-          "title_original": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+          "title_original": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32661",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
+          "url": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
+          "source": "Josh Woodward",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-02T11:00:03.857118Z",
+          "published_at": "2026-12-02T20:49:03Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7512,
+      "importance": 0.7512,
+      "importance_score": 0.7512,
       "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.72,
+        "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.8086,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1757,20 +1807,20 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-02T11:00:03.857118Z",
-      "latest_at": "2026-12-02T11:00:03.857118Z",
+      "earliest_at": "2026-12-02T20:49:03Z",
+      "latest_at": "2026-12-02T20:49:03Z",
       "primary_item": {
-        "id": "f5358f5b554ec86c79c7bfe491457dde63843e26",
-        "title": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
-        "title_zh": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+        "id": "13972cfbf592f0f20f3b44dce4881222995c2dcd",
+        "title": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
+        "title_zh": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
         "title_en": null,
-        "title_original": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+        "title_original": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32661",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
+        "url": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
+        "source": "Josh Woodward",
+        "source_name": "AI HOT",
+        "site_id": "aihot",
         "source_tier": "ai_vertical",
         "source_tier_label": "AI垂直源"
       },
@@ -1787,22 +1837,280 @@
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32661",
-          "title": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+          "source": "Josh Woodward",
+          "site_id": "aihot",
+          "url": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
+          "title": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
+          "role": "aggregator",
+          "is_aggregator": true
         }
       ],
       "key_claims": [
         {
-          "claim": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+          "claim": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
           "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32661",
+          "basis_source": "Josh Woodward",
+          "basis_url": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "价格、币种、优惠期限和适用套餐需以官方页面为准。",
+        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_ba9e96883fb7",
+      "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+      "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+      "primary_url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+      "source": "Perplexity",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "3e8b55b1f059d1b9c38e02de6e2c108dc8c454a5",
+          "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+          "title_zh": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+          "title_en": null,
+          "title_original": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+          "source": "Perplexity",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-02T19:18:39Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Perplexity"
+      ],
+      "items": [
+        {
+          "id": "3e8b55b1f059d1b9c38e02de6e2c108dc8c454a5",
+          "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+          "title_zh": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+          "title_en": null,
+          "title_original": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+          "source": "Perplexity",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-02T19:18:39Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.748,
+      "importance": 0.748,
+      "importance_score": 0.748,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.78,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7912,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-02T19:18:39Z",
+      "latest_at": "2026-12-02T19:18:39Z",
+      "primary_item": {
+        "id": "3e8b55b1f059d1b9c38e02de6e2c108dc8c454a5",
+        "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+        "title_zh": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+        "title_en": null,
+        "title_original": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+        "source": "Perplexity",
+        "source_name": "AI HOT",
+        "site_id": "aihot",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Perplexity",
+          "site_id": "aihot",
+          "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+          "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "aggregator",
+          "is_aggregator": true
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+          "claim_type": "reported",
+          "basis_source": "Perplexity",
+          "basis_url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_2bbea8cbc07e",
+      "title": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+      "url": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
+      "primary_url": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
+      "source": "CMU：Machine Learning Blog",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "d0642f9c674ea343ab9d7516099aa8d7cda50ba7",
+          "title": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+          "title_zh": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+          "title_en": null,
+          "title_original": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
+          "source": "CMU：Machine Learning Blog",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-02T19:12:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "CMU：Machine Learning Blog"
+      ],
+      "items": [
+        {
+          "id": "d0642f9c674ea343ab9d7516099aa8d7cda50ba7",
+          "title": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+          "title_zh": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+          "title_en": null,
+          "title_original": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
+          "source": "CMU：Machine Learning Blog",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-02T19:12:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7478,
+      "importance": 0.7478,
+      "importance_score": 0.7478,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.78,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7901,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-02T19:12:47Z",
+      "latest_at": "2026-12-02T19:12:47Z",
+      "primary_item": {
+        "id": "d0642f9c674ea343ab9d7516099aa8d7cda50ba7",
+        "title": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+        "title_zh": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+        "title_en": null,
+        "title_original": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
+        "source": "CMU：Machine Learning Blog",
+        "source_name": "AI HOT",
+        "site_id": "aihot",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "CMU：Machine Learning Blog",
+          "site_id": "aihot",
+          "url": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
+          "title": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "aggregator",
+          "is_aggregator": true
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+          "claim_type": "reported",
+          "basis_source": "CMU：Machine Learning Blog",
+          "basis_url": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -1817,217 +2125,87 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_060f03fb825e",
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "1f3a44d92812d638355d53c896c2725f932aa03f",
-          "title": "How agents are reshaping software engineering",
-          "title_zh": null,
-          "title_en": "How agents are reshaping software engineering",
-          "title_original": "How agents are reshaping software engineering",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T17:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "1f3a44d92812d638355d53c896c2725f932aa03f",
-          "title": "How agents are reshaping software engineering",
-          "title_zh": null,
-          "title_en": "How agents are reshaping software engineering",
-          "title_original": "How agents are reshaping software engineering",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-11-30T17:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7621,
-      "importance": 0.7621,
-      "importance_score": 0.7621,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.5452,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T17:00:00Z",
-      "latest_at": "2026-11-30T17:00:00Z",
-      "primary_item": {
-        "id": "1f3a44d92812d638355d53c896c2725f932aa03f",
-        "title": "How agents are reshaping software engineering",
-        "title_zh": null,
-        "title_en": "How agents are reshaping software engineering",
-        "title_original": "How agents are reshaping software engineering",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Google AI Blog",
-          "site_id": "official_ai",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-          "title": "How agents are reshaping software engineering",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "How agents are reshaping software engineering",
-          "claim_type": "confirmed",
-          "basis_source": "Google AI Blog",
-          "basis_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_e7ace08d6a75",
-      "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
-      "url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
-      "primary_url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
-      "source": "Latent Space",
+      "story_id": "story_5fef002d4273",
+      "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+      "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+      "primary_url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+      "source": "Rohan Paul",
       "source_name": "AI HOT",
       "sources": [
         {
-          "id": "2ca04f76189cec0b44a5ce5e171e3cf57ee92d4f",
-          "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
-          "title_zh": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+          "id": "975c1c3051509e7e1d4e2639e75a93cddbb2aa7c",
+          "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+          "title_zh": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
           "title_en": null,
-          "title_original": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+          "title_original": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
-          "source": "Latent Space",
+          "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+          "source": "Rohan Paul",
           "source_name": "AI HOT",
           "site_id": "aihot",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-02T00:02:51Z",
+          "published_at": "2026-12-02T17:57:06Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Latent Space"
+        "Rohan Paul"
       ],
       "items": [
         {
-          "id": "2ca04f76189cec0b44a5ce5e171e3cf57ee92d4f",
-          "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
-          "title_zh": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+          "id": "975c1c3051509e7e1d4e2639e75a93cddbb2aa7c",
+          "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+          "title_zh": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
           "title_en": null,
-          "title_original": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+          "title_original": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
-          "source": "Latent Space",
+          "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+          "source": "Rohan Paul",
           "source_name": "AI HOT",
           "site_id": "aihot",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-02T00:02:51Z",
+          "published_at": "2026-12-02T17:57:06Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7593,
-      "importance": 0.7593,
-      "importance_score": 0.7593,
+      "score": 0.7453,
+      "importance": 0.7453,
+      "importance_score": 0.7453,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8537,
+        "recency": 0.7759,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-02T00:02:51Z",
-      "latest_at": "2026-12-02T00:02:51Z",
+      "earliest_at": "2026-12-02T17:57:06Z",
+      "latest_at": "2026-12-02T17:57:06Z",
       "primary_item": {
-        "id": "2ca04f76189cec0b44a5ce5e171e3cf57ee92d4f",
-        "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
-        "title_zh": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+        "id": "975c1c3051509e7e1d4e2639e75a93cddbb2aa7c",
+        "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+        "title_zh": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
         "title_en": null,
-        "title_original": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+        "title_original": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
-        "source": "Latent Space",
+        "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+        "source": "Rohan Paul",
         "source_name": "AI HOT",
         "site_id": "aihot",
         "source_tier": "ai_vertical",
@@ -2046,10 +2224,10 @@
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "Latent Space",
+          "source": "Rohan Paul",
           "site_id": "aihot",
-          "url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
-          "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+          "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+          "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI 垂直源",
           "role": "aggregator",
@@ -2058,407 +2236,16 @@
       ],
       "key_claims": [
         {
-          "claim": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+          "claim": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
           "claim_type": "reported",
-          "basis_source": "Latent Space",
-          "basis_url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+          "basis_source": "Rohan Paul",
+          "basis_url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
           "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_8413bee8270d",
-      "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
-      "url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
-      "primary_url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
-      "source": "OpenRouter：Announcements",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "e6a6f1cc6559053984eb6107305c3a6db18c08a0",
-          "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
-          "title_zh": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
-          "title_en": null,
-          "title_original": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
-          "source": "OpenRouter：Announcements",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-02T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenRouter：Announcements"
-      ],
-      "items": [
-        {
-          "id": "e6a6f1cc6559053984eb6107305c3a6db18c08a0",
-          "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
-          "title_zh": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
-          "title_en": null,
-          "title_original": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
-          "source": "OpenRouter：Announcements",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-02T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7592,
-      "importance": 0.7592,
-      "importance_score": 0.7592,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.78,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8531,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-02T00:00:00Z",
-      "latest_at": "2026-12-02T00:00:00Z",
-      "primary_item": {
-        "id": "e6a6f1cc6559053984eb6107305c3a6db18c08a0",
-        "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
-        "title_zh": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
-        "title_en": null,
-        "title_original": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
-        "source": "OpenRouter：Announcements",
-        "source_name": "AI HOT",
-        "site_id": "aihot",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "OpenRouter：Announcements",
-          "site_id": "aihot",
-          "url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
-          "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
-          "claim_type": "reported",
-          "basis_source": "OpenRouter：Announcements",
-          "basis_url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "价格、币种、优惠期限和适用套餐需以官方页面为准。",
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_b78c20c11706",
-      "title": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
-      "url": "https://seed.bytedance.com/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
-      "primary_url": "https://seed.bytedance.com/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
-      "source": "ByteDance Seed Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "9379ae4ba49f9e8523ae57f17f56b6614c5ad74f",
-          "title": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
-          "title_zh": null,
-          "title_en": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
-          "title_original": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://seed.bytedance.com/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
-          "source": "ByteDance Seed Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-01T07:15:44Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "ByteDance Seed Blog"
-      ],
-      "items": [
-        {
-          "id": "9379ae4ba49f9e8523ae57f17f56b6614c5ad74f",
-          "title": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
-          "title_zh": null,
-          "title_en": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
-          "title_original": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://seed.bytedance.com/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
-          "source": "ByteDance Seed Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-01T07:15:44Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7846,
-      "importance": 0.7846,
-      "importance_score": 0.7846,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.6699,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-01T07:15:44Z",
-      "latest_at": "2026-12-01T07:15:44Z",
-      "primary_item": {
-        "id": "9379ae4ba49f9e8523ae57f17f56b6614c5ad74f",
-        "title": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
-        "title_zh": null,
-        "title_en": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
-        "title_original": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://seed.bytedance.com/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
-        "source": "ByteDance Seed Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://seed.bytedance.com/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "ByteDance Seed Blog",
-          "site_id": "official_ai",
-          "url": "https://seed.bytedance.com/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
-          "title": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
-          "claim_type": "confirmed",
-          "basis_source": "ByteDance Seed Blog",
-          "basis_url": "https://seed.bytedance.com/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
-          "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
         "监管、法律或政策口径需核对适用地区、生效日期和原文。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_c2329fe1d6f9",
-      "title": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
-      "url": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp",
-      "primary_url": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp",
-      "source": "Artificial Analysis",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "71d654203a9f6fe2429a7c7265345a5a4cb26483",
-          "title": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
-          "title_zh": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
-          "title_en": null,
-          "title_original": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp",
-          "source": "Artificial Analysis",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-01T21:40:42Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Artificial Analysis"
-      ],
-      "items": [
-        {
-          "id": "71d654203a9f6fe2429a7c7265345a5a4cb26483",
-          "title": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
-          "title_zh": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
-          "title_en": null,
-          "title_original": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp",
-          "source": "Artificial Analysis",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-01T21:40:42Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7541,
-      "importance": 0.7541,
-      "importance_score": 0.7541,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.78,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.825,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-01T21:40:42Z",
-      "latest_at": "2026-12-01T21:40:42Z",
-      "primary_item": {
-        "id": "71d654203a9f6fe2429a7c7265345a5a4cb26483",
-        "title": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
-        "title_zh": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
-        "title_en": null,
-        "title_original": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp",
-        "source": "Artificial Analysis",
-        "source_name": "AI HOT",
-        "site_id": "aihot",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "analysis",
-      "claim_status_label": "分析观点",
-      "claim_status_note": "标题包含推测、判断或评论信号，只能作为观点，不应直接写成事实。",
-      "claim_status_reason": "matched_analysis_signal",
-      "is_opinion": true,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "opinion",
-      "verification_score": 37,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Artificial Analysis",
-          "site_id": "aihot",
-          "url": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp",
-          "title": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
-          "claim_type": "analysis",
-          "basis_source": "Artificial Analysis",
-          "basis_url": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
@@ -2467,88 +2254,87 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_b15348686bf0",
-      "title": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
-      "url": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6",
-      "primary_url": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6",
-      "source": "TechCrunch：AI",
+      "story_id": "story_268df5346864",
+      "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+      "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+      "primary_url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+      "source": "Google AI",
       "source_name": "AI HOT",
       "sources": [
         {
-          "id": "9c30456d037b8e74a633c98ec0d88b6025ab173c",
-          "title": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
-          "title_zh": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+          "id": "fd12b3ccfadc97b1c2abf58679f923bccf9ab5e4",
+          "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+          "title_zh": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
           "title_en": null,
-          "title_original": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+          "title_original": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6",
-          "source": "TechCrunch：AI",
+          "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+          "source": "Google AI",
           "source_name": "AI HOT",
           "site_id": "aihot",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-01T21:21:29Z",
+          "published_at": "2026-12-02T17:16:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "TechCrunch：AI"
+        "Google AI"
       ],
       "items": [
         {
-          "id": "9c30456d037b8e74a633c98ec0d88b6025ab173c",
-          "title": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
-          "title_zh": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+          "id": "fd12b3ccfadc97b1c2abf58679f923bccf9ab5e4",
+          "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+          "title_zh": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
           "title_en": null,
-          "title_original": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+          "title_original": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6",
-          "source": "TechCrunch：AI",
+          "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+          "source": "Google AI",
           "source_name": "AI HOT",
           "site_id": "aihot",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-01T21:21:29Z",
+          "published_at": "2026-12-02T17:16:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7534,
-      "importance": 0.7534,
-      "importance_score": 0.7534,
+      "score": 0.7439,
+      "importance": 0.7439,
+      "importance_score": 0.7439,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8212,
+        "recency": 0.7682,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-01T21:21:29Z",
-      "latest_at": "2026-12-01T21:21:29Z",
+      "earliest_at": "2026-12-02T17:16:00Z",
+      "latest_at": "2026-12-02T17:16:00Z",
       "primary_item": {
-        "id": "9c30456d037b8e74a633c98ec0d88b6025ab173c",
-        "title": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
-        "title_zh": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+        "id": "fd12b3ccfadc97b1c2abf58679f923bccf9ab5e4",
+        "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+        "title_zh": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
         "title_en": null,
-        "title_original": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+        "title_original": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6",
-        "source": "TechCrunch：AI",
+        "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+        "source": "Google AI",
         "source_name": "AI HOT",
         "site_id": "aihot",
         "source_tier": "ai_vertical",
@@ -2567,10 +2353,10 @@
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "TechCrunch：AI",
+          "source": "Google AI",
           "site_id": "aihot",
-          "url": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6",
-          "title": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+          "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+          "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI 垂直源",
           "role": "aggregator",
@@ -2579,17 +2365,273 @@
       ],
       "key_claims": [
         {
-          "claim": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+          "claim": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
           "claim_type": "reported",
-          "basis_source": "TechCrunch：AI",
-          "basis_url": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6",
+          "basis_source": "Google AI",
+          "basis_url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
-        "价格、币种、优惠期限和适用套餐需以官方页面为准。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_b28083fd6366",
+      "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+      "url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
+      "primary_url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
+      "source": "Ado Kukic",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "14897f97c3e8fc6731b3ec1f885a6ce1ae113c84",
+          "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+          "title_zh": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+          "title_en": null,
+          "title_original": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
+          "source": "Ado Kukic",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-02T16:17:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Ado Kukic"
+      ],
+      "items": [
+        {
+          "id": "14897f97c3e8fc6731b3ec1f885a6ce1ae113c84",
+          "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+          "title_zh": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+          "title_en": null,
+          "title_original": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
+          "source": "Ado Kukic",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-02T16:17:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7419,
+      "importance": 0.7419,
+      "importance_score": 0.7419,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.78,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7575,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-02T16:17:36Z",
+      "latest_at": "2026-12-02T16:17:36Z",
+      "primary_item": {
+        "id": "14897f97c3e8fc6731b3ec1f885a6ce1ae113c84",
+        "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+        "title_zh": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+        "title_en": null,
+        "title_original": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
+        "source": "Ado Kukic",
+        "source_name": "AI HOT",
+        "site_id": "aihot",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Ado Kukic",
+          "site_id": "aihot",
+          "url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
+          "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "aggregator",
+          "is_aggregator": true
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+          "claim_type": "reported",
+          "basis_source": "Ado Kukic",
+          "basis_url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_5a20a6b78124",
+      "title": "Usage reports now include a user ID column",
+      "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+      "primary_url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "c6f81f7e140c07fdaec6658db5931a244c37ed7e",
+          "title": "Usage reports now include a user ID column",
+          "title_zh": null,
+          "title_en": "Usage reports now include a user ID column",
+          "title_original": "Usage reports now include a user ID column",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-02T16:07:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "c6f81f7e140c07fdaec6658db5931a244c37ed7e",
+          "title": "Usage reports now include a user ID column",
+          "title_zh": null,
+          "title_en": "Usage reports now include a user ID column",
+          "title_original": "Usage reports now include a user ID column",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-02T16:07:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8,
+      "importance": 0.8,
+      "importance_score": 0.8,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.7556,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T16:07:21Z",
+      "latest_at": "2026-12-02T16:07:21Z",
+      "primary_item": {
+        "id": "c6f81f7e140c07fdaec6658db5931a244c37ed7e",
+        "title": "Usage reports now include a user ID column",
+        "title_zh": null,
+        "title_en": "Usage reports now include a user ID column",
+        "title_original": "Usage reports now include a user ID column",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub Changelog",
+          "site_id": "official_ai",
+          "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+          "title": "Usage reports now include a user ID column",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Usage reports now include a user ID column",
+          "claim_type": "confirmed",
+          "basis_source": "GitHub Changelog",
+          "basis_url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
