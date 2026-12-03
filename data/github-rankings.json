@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:35:57.361958+00:00",
+  "generated_at": "2026-12-03T13:20:23.726469+00:00",
   "source": "GitHub Trending",
   "methodology": "抓取 GitHub 官方 Trending 页面，读取页面展示的周期新增 Star 与仓库信息。",
   "periods": {
@@ -15,7 +15,7 @@
           "url": "https://github.com/backnotprop/plannotator",
           "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
           "language": "TypeScript",
-          "total_stars": 16280,
+          "total_stars": 16290,
           "period_stars": 1177,
           "period_label": "本周新增 Star",
           "period_text": "1,177 stars this week"
@@ -28,7 +28,7 @@
           "url": "https://github.com/google-labs-code/stitch-skills",
           "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
           "language": "TypeScript",
-          "total_stars": 15938,
+          "total_stars": 15965,
           "period_stars": 2668,
           "period_label": "本周新增 Star",
           "period_text": "2,668 stars this week"
@@ -41,7 +41,7 @@
           "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
           "description": "Keep your coding agent up to date with the latest web best practices",
           "language": "TypeScript",
-          "total_stars": 12469,
+          "total_stars": 12473,
           "period_stars": 1420,
           "period_label": "本周新增 Star",
           "period_text": "1,420 stars this week"
@@ -54,7 +54,7 @@
           "url": "https://github.com/n8n-io/nod",
           "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
           "language": "TypeScript",
-          "total_stars": 6388,
+          "total_stars": 6412,
           "period_stars": 2709,
           "period_label": "本周新增 Star",
           "period_text": "2,709 stars this week"
@@ -67,7 +67,7 @@
           "url": "https://github.com/alibaba/open-code-review",
           "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
           "language": "Go",
-          "total_stars": 57979,
+          "total_stars": 57989,
           "period_stars": 1678,
           "period_label": "本周新增 Star",
           "period_text": "1,678 stars this week"
@@ -80,7 +80,7 @@
           "url": "https://github.com/mvanhorn/last30days-skill",
           "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
           "language": "Python",
-          "total_stars": 79929,
+          "total_stars": 79973,
           "period_stars": 4684,
           "period_label": "本周新增 Star",
           "period_text": "4,684 stars this week"
@@ -93,7 +93,7 @@
           "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
           "description": "Chrome DevTools for coding agents",
           "language": "TypeScript",
-          "total_stars": 60289,
+          "total_stars": 60308,
           "period_stars": 922,
           "period_label": "本周新增 Star",
           "period_text": "922 stars this week"
@@ -106,7 +106,7 @@
           "url": "https://github.com/tradermonty/claude-trading-skills",
           "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
           "language": "Python",
-          "total_stars": 9582,
+          "total_stars": 9592,
           "period_stars": 1076,
           "period_label": "本周新增 Star",
           "period_text": "1,076 stars this week"
@@ -119,7 +119,7 @@
           "url": "https://github.com/ag-ui-protocol/ag-ui",
           "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
           "language": "TypeScript",
-          "total_stars": 22534,
+          "total_stars": 22538,
           "period_stars": 808,
           "period_label": "本周新增 Star",
           "period_text": "808 stars this week"
@@ -132,7 +132,7 @@
           "url": "https://github.com/meta/astryx",
           "description": "An open source design system that's fully customizable and agent ready",
           "language": "TypeScript",
-          "total_stars": 34590,
+          "total_stars": 34610,
           "period_stars": 1429,
           "period_label": "本周新增 Star",
           "period_text": "1,429 stars this week"
@@ -151,7 +151,7 @@
           "url": "https://github.com/Nutlope/hallmark",
           "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
           "language": "CSS",
-          "total_stars": 65796,
+          "total_stars": 65874,
           "period_stars": 19575,
           "period_label": "本月新增 Star",
           "period_text": "19,575 stars this month"
@@ -164,7 +164,7 @@
           "url": "https://github.com/cloudflare/security-audit-skill",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
           "language": "JavaScript",
-          "total_stars": 81821,
+          "total_stars": 81851,
           "period_stars": 24957,
           "period_label": "本月新增 Star",
           "period_text": "24,957 stars this month"
@@ -177,7 +177,7 @@
           "url": "https://github.com/milind-soni/OpenMausBot",
           "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
           "language": "TypeScript",
-          "total_stars": 30199,
+          "total_stars": 30227,
           "period_stars": 19211,
           "period_label": "本月新增 Star",
           "period_text": "19,211 stars this month"
@@ -190,7 +190,7 @@
           "url": "https://github.com/pingdotgg/t3code",
           "description": "The best way to control Claude Code, Codex and more from any computer or phone",
           "language": "TypeScript",
-          "total_stars": 87970,
+          "total_stars": 88057,
           "period_stars": 47623,
           "period_label": "本月新增 Star",
           "period_text": "47,623 stars this month"
@@ -203,7 +203,7 @@
           "url": "https://github.com/anthropics/skills",
           "description": "Public repository for Agent Skills",
           "language": "Python",
-          "total_stars": 203866,
+          "total_stars": 203899,
           "period_stars": 17562,
           "period_label": "本月新增 Star",
           "period_text": "17,562 stars this month"
@@ -216,7 +216,7 @@
           "url": "https://github.com/thedotmack/claude-mem",
           "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
           "language": "TypeScript",
-          "total_stars": 121488,
+          "total_stars": 121512,
           "period_stars": 11718,
           "period_label": "本月新增 Star",
           "period_text": "11,718 stars this month"
@@ -229,7 +229,7 @@
           "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
           "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
           "language": "Python",
-          "total_stars": 11476,
+          "total_stars": 11511,
           "period_stars": 6818,
           "period_label": "本月新增 Star",
           "period_text": "6,818 stars this month"
@@ -242,7 +242,7 @@
           "url": "https://github.com/backnotprop/plannotator",
           "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
           "language": "TypeScript",
-          "total_stars": 16280,
+          "total_stars": 16290,
           "period_stars": 6417,
           "period_label": "本月新增 Star",
           "period_text": "6,417 stars this month"
@@ -255,7 +255,7 @@
           "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
           "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
           "language": "JavaScript",
-          "total_stars": 93365,
+          "total_stars": 93419,
           "period_stars": 38831,
           "period_label": "本月新增 Star",
           "period_text": "38,831 stars this month"
@@ -268,7 +268,7 @@
           "url": "https://github.com/HKUDS/DeepTutor",
           "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/ .",
           "language": "Python",
-          "total_stars": 65326,
+          "total_stars": 65346,
           "period_stars": 11282,
           "period_label": "本月新增 Star",
           "period_text": "11,282 stars this month"

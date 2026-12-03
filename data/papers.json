@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:36:04.995876+00:00",
+  "generated_at": "2026-12-03T13:20:32.067987+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Bohan Zhuang"
         ],
         "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 156,
+        "upvotes": 157,
         "comments": 4,
-        "discussion_score": 1568.88,
+        "discussion_score": 1578.88,
         "summary": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.",
         "keywords": [
           "agent harnesses",
@@ -420,14 +420,47 @@
           "Yiming Shi"
         ],
         "published_at": "2026-12-02T00:00:00+00:00",
-        "upvotes": 87,
+        "upvotes": 108,
         "comments": 1,
-        "discussion_score": 872.93,
+        "discussion_score": 1082.93,
         "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disr…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.04362",
         "arxiv_url": "https://arxiv.org/abs/2612.04362",
         "discussion_url": "https://huggingface.co/papers/2612.04362",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.03216",
+        "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+        "authors": [
+          "Yiqian Zhang",
+          "Xiangzhao Hao",
+          "Yi Song",
+          "Yichen Zhang",
+          "Zhenyu Zhang",
+          "Shijie Wang",
+          "Jiaxu Miao",
+          "Shuohuan Wang"
+        ],
+        "published_at": "2026-12-02T00:00:00+00:00",
+        "upvotes": 82,
+        "comments": 2,
+        "discussion_score": 824.93,
+        "summary": "Beers is an end-to-end unified multimodal model that preserves a pretrained vision-language model's visual encoder and language backbone to share computation across understanding, generation, and editing, using a dimension bottleneck and progressive training to achieve strong generation while retaining understanding.",
+        "keywords": [
+          "Vision-Language Models (VLMs)",
+          "Unified Multimodal Models (UMMs)",
+          "diffusion backbones",
+          "VAE representations",
+          "end-to-end UMM",
+          "visual encoder",
+          "language backbone",
+          "multimodal computation"
+        ],
+        "url": "https://arxiv.org/abs/2612.03216",
+        "arxiv_url": "https://arxiv.org/abs/2612.03216",
+        "discussion_url": "https://huggingface.co/papers/2612.03216",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -461,39 +494,6 @@
         "url": "https://arxiv.org/abs/2612.02431",
         "arxiv_url": "https://arxiv.org/abs/2612.02431",
         "discussion_url": "https://huggingface.co/papers/2612.02431",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.03216",
-        "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
-        "authors": [
-          "Yiqian Zhang",
-          "Xiangzhao Hao",
-          "Yi Song",
-          "Yichen Zhang",
-          "Zhenyu Zhang",
-          "Shijie Wang",
-          "Jiaxu Miao",
-          "Shuohuan Wang"
-        ],
-        "published_at": "2026-12-02T00:00:00+00:00",
-        "upvotes": 67,
-        "comments": 2,
-        "discussion_score": 674.93,
-        "summary": "Beers is an end-to-end unified multimodal model that preserves a pretrained vision-language model's visual encoder and language backbone to share computation across understanding, generation, and editing, using a dimension bottleneck and progressive training to achieve strong generation while retaining understanding.",
-        "keywords": [
-          "Vision-Language Models (VLMs)",
-          "Unified Multimodal Models (UMMs)",
-          "diffusion backbones",
-          "VAE representations",
-          "end-to-end UMM",
-          "visual encoder",
-          "language backbone",
-          "multimodal computation"
-        ],
-        "url": "https://arxiv.org/abs/2612.03216",
-        "arxiv_url": "https://arxiv.org/abs/2612.03216",
-        "discussion_url": "https://huggingface.co/papers/2612.03216",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -542,9 +542,9 @@
           "Seungryong Kim"
         ],
         "published_at": "2026-12-02T00:00:00+00:00",
-        "upvotes": 52,
+        "upvotes": 55,
         "comments": 1,
-        "discussion_score": 522.93,
+        "discussion_score": 552.93,
         "summary": "Quartet4D improves 4D question answering in multimodal large language models by constructing and using question-aligned relative trajectories instead of world coordinate trajectories.",
         "keywords": [
           "multimodal large language models",
@@ -575,9 +575,9 @@
           "Zhou Liu"
         ],
         "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 52,
+        "upvotes": 53,
         "comments": 1,
-        "discussion_score": 522.88,
+        "discussion_score": 532.88,
         "summary": "A new full-cycle game-production benchmark evaluates large language models and multimodal generative systems across construction, asset generation, and playtesting, showing that current models cannot reliably produce complete complex games.",
         "keywords": [
           "large language models",
@@ -635,9 +635,9 @@
           "Minghua Zeng"
         ],
         "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 40,
+        "upvotes": 41,
         "comments": 2,
-        "discussion_score": 404.88,
+        "discussion_score": 414.88,
         "summary": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.02557",
@@ -646,36 +646,25 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.01681",
-        "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+        "id": "2612.04359",
+        "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
         "authors": [
-          "Ziheng Wang",
-          "Chengyi Yang",
-          "Renxu Bao",
-          "Zhishang Xiang",
-          "Chengsong Huang",
-          "Wenhao Li",
-          "Junnan Zhu",
-          "Delai Qiu"
+          "Siyoon Jin",
+          "Dahyun Chung",
+          "Deokhwa Kim",
+          "Kwonyoung Kim",
+          "Seungryong Kim",
+          "Somi Jeong"
         ],
-        "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 38,
-        "comments": 3,
-        "discussion_score": 386.88,
-        "summary": "Self-Context is a graph-based framework that enables an LLM to manage its own context through editable working graphs and fold/unfold history summaries, improving long-horizon agent performance and interaction efficiency.",
-        "keywords": [
-          "long-horizon agents",
-          "context management",
-          "context windows",
-          "context pollution",
-          "context compaction",
-          "Self-Context",
-          "graph-based plug-and-play framework",
-          "LLM"
-        ],
-        "url": "https://arxiv.org/abs/2612.01681",
-        "arxiv_url": "https://arxiv.org/abs/2612.01681",
-        "discussion_url": "https://huggingface.co/papers/2612.01681",
+        "published_at": "2026-12-02T00:00:00+00:00",
+        "upvotes": 39,
+        "comments": 1,
+        "discussion_score": 392.93,
+        "summary": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray tokens and shared spatiotemporal positional encoding. To capture 3D scene structure, we further introduce an auxiliary dept…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.04359",
+        "arxiv_url": "https://arxiv.org/abs/2612.04359",
+        "discussion_url": "https://huggingface.co/papers/2612.04359",
         "source": "Hugging Face Daily Papers"
       }
     ]
