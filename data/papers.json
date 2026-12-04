@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:20:32.067987+00:00",
+  "generated_at": "2026-12-04T07:57:58.601638+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -375,38 +375,6 @@
     "source_url": "https://huggingface.co/papers",
     "items": [
       {
-        "id": "2612.02442",
-        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-        "authors": [
-          "Zezi Zeng",
-          "Yuke Zhao",
-          "Muzhao Tian",
-          "Yifan Yang",
-          "Qi Dai",
-          "Bei Liu",
-          "Kai Qiu",
-          "Bohan Zhuang"
-        ],
-        "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 157,
-        "comments": 4,
-        "discussion_score": 1578.88,
-        "summary": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.",
-        "keywords": [
-          "agent harnesses",
-          "frontier models",
-          "threshold compaction",
-          "first-party harness",
-          "model families",
-          "lower-tier models",
-          "bash-only harness"
-        ],
-        "url": "https://arxiv.org/abs/2612.02442",
-        "arxiv_url": "https://arxiv.org/abs/2612.02442",
-        "discussion_url": "https://huggingface.co/papers/2612.02442",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.04362",
         "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
         "authors": [
@@ -420,9 +388,9 @@
           "Yiming Shi"
         ],
         "published_at": "2026-12-02T00:00:00+00:00",
-        "upvotes": 108,
-        "comments": 1,
-        "discussion_score": 1082.93,
+        "upvotes": 230,
+        "comments": 2,
+        "discussion_score": 2304.89,
         "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disr…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.04362",
@@ -444,9 +412,9 @@
           "Shuohuan Wang"
         ],
         "published_at": "2026-12-02T00:00:00+00:00",
-        "upvotes": 82,
-        "comments": 2,
-        "discussion_score": 824.93,
+        "upvotes": 107,
+        "comments": 3,
+        "discussion_score": 1076.89,
         "summary": "Beers is an end-to-end unified multimodal model that preserves a pretrained vision-language model's visual encoder and language backbone to share computation across understanding, generation, and editing, using a dimension bottleneck and progressive training to achieve strong generation while retaining understanding.",
         "keywords": [
           "Vision-Language Models (VLMs)",
@@ -464,69 +432,36 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.02431",
-        "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+        "id": "2612.01618",
+        "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
         "authors": [
-          "Muzhao Tian",
-          "Anzhe Cheng",
-          "Zezi Zeng",
-          "Yifan Yang",
-          "Yan Li",
-          "Xin Gao",
-          "Zisu Huang",
-          "Jingwen Xu"
+          "Shaobin Zhuang",
+          "Zhipeng Huang",
+          "Canmiao Fu",
+          "Xiaoqiang Zhou",
+          "Hao Lu",
+          "Ying Zhang",
+          "Chen Li",
+          "Jing Lyu"
         ],
         "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 68,
+        "upvotes": 84,
         "comments": 3,
-        "discussion_score": 686.88,
-        "summary": "EvalOpt evolves task evaluators from human feedback with fixed base-model weights, using disagreement-based preference mining and depth-first search to better align evaluations with human preferences on open-ended outputs.",
+        "discussion_score": 846.84,
+        "summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context.",
         "keywords": [
-          "open-ended tasks",
-          "model-based evaluators",
-          "human preferences",
-          "human feedback",
-          "base-model weights",
-          "disagreement-based preference mining",
-          "depth-first evaluator evolution",
-          "validation data"
+          "unified foundation model",
+          "multimodal creation",
+          "Asymmetrical Mixture-of-Transformer",
+          "A-MoT",
+          "native pixel-space architecture",
+          "attention residuals transformer",
+          "MoT",
+          "asymmetrical attention"
         ],
-        "url": "https://arxiv.org/abs/2612.02431",
-        "arxiv_url": "https://arxiv.org/abs/2612.02431",
-        "discussion_url": "https://huggingface.co/papers/2612.02431",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.02356",
-        "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
-        "authors": [
-          "Jiashi Lin",
-          "Jianghan Shen",
-          "Chenyu Wang",
-          "Jie Huang",
-          "Yiling Zhou",
-          "Junzhi Ning",
-          "Lu Lu",
-          "Mouxiao Bian"
-        ],
-        "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 60,
-        "comments": 2,
-        "discussion_score": 604.88,
-        "summary": "Sage-Med-Harness assembles and verifies reusable medical AI agents from a standardized component ecosystem and relation graph, enabling strong performance on viral genomics and pathology tasks.",
-        "keywords": [
-          "medical agents",
-          "component ecosystem",
-          "harness composer",
-          "relation graph",
-          "independent evaluator",
-          "nucleotide foundation models",
-          "ViroBench",
-          "Macro-F1"
-        ],
-        "url": "https://arxiv.org/abs/2612.02356",
-        "arxiv_url": "https://arxiv.org/abs/2612.02356",
-        "discussion_url": "https://huggingface.co/papers/2612.02356",
+        "url": "https://arxiv.org/abs/2612.01618",
+        "arxiv_url": "https://arxiv.org/abs/2612.01618",
+        "discussion_url": "https://huggingface.co/papers/2612.01618",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -542,9 +477,9 @@
           "Seungryong Kim"
         ],
         "published_at": "2026-12-02T00:00:00+00:00",
-        "upvotes": 55,
-        "comments": 1,
-        "discussion_score": 552.93,
+        "upvotes": 68,
+        "comments": 2,
+        "discussion_score": 684.89,
         "summary": "Quartet4D improves 4D question answering in multimodal large language models by constructing and using question-aligned relative trajectories instead of world coordinate trajectories.",
         "keywords": [
           "multimodal large language models",
@@ -562,31 +497,27 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.01413",
-        "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+        "id": "2612.05086",
+        "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
         "authors": [
-          "Yifan Yang",
-          "Bohan Zeng",
-          "Kaixin Zhu",
-          "Tianqi Xiao",
-          "Yuanyi Yan",
-          "Jinhang Liu",
-          "Dongge Yu",
-          "Zhou Liu"
+          "Geon Yeong Park",
+          "Gayoung Lee",
+          "Jungho Lee",
+          "Minhyeok Heo",
+          "Minkyung Kwon",
+          "Hyunwook Choi",
+          "Junho Kim",
+          "Jong Chul Ye"
         ],
-        "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 53,
+        "published_at": "2026-12-03T00:00:00+00:00",
+        "upvotes": 64,
         "comments": 1,
-        "discussion_score": 532.88,
-        "summary": "A new full-cycle game-production benchmark evaluates large language models and multimodal generative systems across construction, asset generation, and playtesting, showing that current models cannot reliably produce complete complex games.",
-        "keywords": [
-          "large language models",
-          "multimodal generative models",
-          "LLM-based agents"
-        ],
-        "url": "https://arxiv.org/abs/2612.01413",
-        "arxiv_url": "https://arxiv.org/abs/2612.01413",
-        "discussion_url": "https://huggingface.co/papers/2612.01413",
+        "discussion_score": 642.94,
+        "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it o…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.05086",
+        "arxiv_url": "https://arxiv.org/abs/2612.05086",
+        "discussion_url": "https://huggingface.co/papers/2612.05086",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -602,9 +533,9 @@
           "Tao Lin"
         ],
         "published_at": "2026-12-02T00:00:00+00:00",
-        "upvotes": 48,
-        "comments": 2,
-        "discussion_score": 484.93,
+        "upvotes": 63,
+        "comments": 3,
+        "discussion_score": 636.89,
         "summary": "DiffusionPOND is an online reinforcement learning framework that trains few-step generative models by matching rollout distributions using black-box rewards, removing reliance on pretrained teachers, reward gradients, or explicit likelihoods.",
         "keywords": [
           "reinforcement learning",
@@ -622,27 +553,59 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.02557",
-        "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+        "id": "2611.41659",
+        "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
         "authors": [
-          "Kehan Li",
-          "Kun Xiang",
-          "Zesen Cheng",
-          "Pengchong Qiao",
-          "Minghao Zhu",
-          "Bohan Hou",
-          "Xin Li",
-          "Minghua Zeng"
+          "Chenhao Dang",
+          "Jiahe Song",
+          "Tonghan Wang",
+          "Xiaoce Wang",
+          "Li Meng",
+          "Chuang Wang",
+          "Hengrui Kang",
+          "Zhutao Lv"
         ],
-        "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 41,
-        "comments": 2,
-        "discussion_score": 414.88,
-        "summary": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration…",
+        "published_at": "2026-11-30T00:00:00+00:00",
+        "upvotes": 63,
+        "comments": 1,
+        "discussion_score": 632.79,
+        "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 3…",
         "keywords": [],
-        "url": "https://arxiv.org/abs/2612.02557",
-        "arxiv_url": "https://arxiv.org/abs/2612.02557",
-        "discussion_url": "https://huggingface.co/papers/2612.02557",
+        "url": "https://arxiv.org/abs/2611.41659",
+        "arxiv_url": "https://arxiv.org/abs/2611.41659",
+        "discussion_url": "https://huggingface.co/papers/2611.41659",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.04169",
+        "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+        "authors": [
+          "Min-Seop Kwak",
+          "Hyelin Nam",
+          "Yunhao Luo",
+          "Praveen Abbaraju",
+          "Subrata Kumar Kundu",
+          "Seungryong Kim",
+          "Jeong Joon Park"
+        ],
+        "published_at": "2026-12-02T00:00:00+00:00",
+        "upvotes": 45,
+        "comments": 4,
+        "discussion_score": 458.89,
+        "summary": "DriveBlox is a driving video diffusion model conditioned on a code-defined blocks world that enables precise instance and ego-motion control and long-rollout consistency through instance-level KV caching.",
+        "keywords": [
+          "video generative models",
+          "driving video diffusion model",
+          "diffusion model",
+          "conditioning",
+          "code-defined blocks world",
+          "closed-loop coding agent",
+          "instance-level KV caching",
+          "KV caching"
+        ],
+        "url": "https://arxiv.org/abs/2612.04169",
+        "arxiv_url": "https://arxiv.org/abs/2612.04169",
+        "discussion_url": "https://huggingface.co/papers/2612.04169",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -657,14 +620,38 @@
           "Somi Jeong"
         ],
         "published_at": "2026-12-02T00:00:00+00:00",
-        "upvotes": 39,
+        "upvotes": 44,
         "comments": 1,
-        "discussion_score": 392.93,
+        "discussion_score": 442.89,
         "summary": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray tokens and shared spatiotemporal positional encoding. To capture 3D scene structure, we further introduce an auxiliary dept…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.04359",
         "arxiv_url": "https://arxiv.org/abs/2612.04359",
         "discussion_url": "https://huggingface.co/papers/2612.04359",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.03907",
+        "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+        "authors": [
+          "Wenjun Feng",
+          "Yifei Shen",
+          "Hao Liu",
+          "Jinbo Sun",
+          "Haoxiang Guan",
+          "Guang Liang",
+          "Xiaoqian Cheng",
+          "Zhouchen Lin"
+        ],
+        "published_at": "2026-12-02T00:00:00+00:00",
+        "upvotes": 43,
+        "comments": 1,
+        "discussion_score": 432.89,
+        "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying b…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.03907",
+        "arxiv_url": "https://arxiv.org/abs/2612.03907",
+        "discussion_url": "https://huggingface.co/papers/2612.03907",
         "source": "Hugging Face Daily Papers"
       }
     ]

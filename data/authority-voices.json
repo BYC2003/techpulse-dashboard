@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:20:27.422430+00:00",
+  "generated_at": "2026-12-04T07:57:54.602903+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -41,7 +41,7 @@
       "items_scanned": 100,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-11-25T17:10:27+00:00"
+      "latest_at": "2026-12-03T17:11:00+00:00"
     },
     {
       "id": "microsoft_research",
@@ -65,7 +65,7 @@
       "items_scanned": 50,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-12-01T22:00:00+00:00"
+      "latest_at": "2026-12-03T22:00:00+00:00"
     },
     {
       "id": "bair",
@@ -98,10 +98,10 @@
       "kind": "lab",
       "trust": "official",
       "ok": true,
-      "items_scanned": 1441,
+      "items_scanned": 1444,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-02T20:00:00+00:00"
+      "latest_at": "2026-12-03T12:00:00+00:00"
     },
     {
       "id": "dwarkesh",
@@ -129,6 +129,66 @@
     }
   ],
   "items": [
+    {
+      "id": "2bba71ce30225bcd",
+      "title": "Could AI be used to predict pregnancy complications?",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
+      "published_at": "2026-12-03T22:00:00+00:00",
+      "source_id": "mit_ai",
+      "source_name": "MIT News · AI",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
+    {
+      "id": "7446041e58b6e5ac",
+      "title": "Seeing the future with enterprise AI",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
+      "published_at": "2026-12-03T21:35:00+00:00",
+      "source_id": "mit_ai",
+      "source_name": "MIT News · AI",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
+    {
+      "id": "d577fb67b9e83cd0",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "summary": "Generative AI",
+      "published_at": "2026-12-03T17:11:00+00:00",
+      "source_id": "google_research",
+      "source_name": "Google Research",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
+    {
+      "id": "2e82b611bbaae0a5",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "source_kind": "lab",
+      "category": "viewpoint",
+      "trust": "official",
+      "trust_label": "官方实验室",
+      "verification": "机构官方发布，以原文为准",
+      "is_opinion": true
+    },
     {
       "id": "85dda63f827b9bf4",
       "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
@@ -265,21 +325,6 @@
       "is_opinion": true
     },
     {
-      "id": "3f8288bfac8a4052",
-      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
-      "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
-      "published_at": "2026-11-30T21:00:00+00:00",
-      "source_id": "mit_ai",
-      "source_name": "MIT News · AI",
-      "source_kind": "research",
-      "category": "conference",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "会议官方页面，具体安排以原文为准",
-      "is_opinion": false
-    },
-    {
       "id": "167af87991b8ca26",
       "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
       "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
@@ -302,21 +347,6 @@
       "published_at": "2026-11-30T17:00:54+00:00",
       "source_id": "microsoft_research",
       "source_name": "Microsoft Research",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
-      "is_opinion": false
-    },
-    {
-      "id": "6f7b6c8423fdd82a",
-      "title": "A new model helps AI and humans team up effectively",
-      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-      "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
-      "published_at": "2026-11-30T05:00:00+00:00",
-      "source_id": "mit_ai",
-      "source_name": "MIT News · AI",
       "source_kind": "research",
       "category": "viewpoint",
       "trust": "research",
@@ -370,41 +400,11 @@
       "is_opinion": false
     },
     {
-      "id": "3c4954789e24a3a4",
-      "title": "How Google Duplex evolved to also call businesses for you in Gemini",
-      "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
-      "summary": "Generative AI",
-      "published_at": "2026-11-20T23:30:30+00:00",
-      "source_id": "google_research",
-      "source_name": "Google Research",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
-      "is_opinion": false
-    },
-    {
       "id": "b476f208e2203bf2",
       "title": "Research acceleration: The jagged frontier",
       "url": "https://openai.com/index/research-acceleration-jagged-frontier",
       "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
       "published_at": "2026-11-18T08:00:00+00:00",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "source_kind": "lab",
-      "category": "viewpoint",
-      "trust": "official",
-      "trust_label": "官方实验室",
-      "verification": "机构官方发布，以原文为准",
-      "is_opinion": true
-    },
-    {
-      "id": "1bf38dbe46f03fbd",
-      "title": "Managing frontier AI risk: From training to deployment",
-      "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-      "published_at": "2026-11-18T06:00:00+00:00",
       "source_id": "openai",
       "source_name": "OpenAI News",
       "source_kind": "lab",
