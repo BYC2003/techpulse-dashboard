@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:57:54.602903+00:00",
+  "generated_at": "2026-12-04T17:03:25.982670+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -17,7 +17,7 @@
       "items_scanned": 10,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-11-08T12:14:15+00:00"
+      "latest_at": "2026-12-04T12:58:10+00:00"
     },
     {
       "id": "iclr_blog",
@@ -41,7 +41,7 @@
       "items_scanned": 100,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-03T17:11:00+00:00"
+      "latest_at": "2026-12-04T16:05:12+00:00"
     },
     {
       "id": "microsoft_research",
@@ -98,7 +98,7 @@
       "kind": "lab",
       "trust": "official",
       "ok": true,
-      "items_scanned": 1444,
+      "items_scanned": 1445,
       "items_kept": 3,
       "error": "",
       "latest_at": "2026-12-03T12:00:00+00:00"
@@ -129,6 +129,66 @@
     }
   ],
   "items": [
+    {
+      "id": "b03e5b2f0eea0f04",
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "summary": "General Science",
+      "published_at": "2026-12-04T16:05:12+00:00",
+      "source_id": "google_research",
+      "source_name": "Google Research",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
+    {
+      "id": "44725de4af7ef443",
+      "title": "Reflections on the NeurIPS 2026 Evaluations & Datasets Track",
+      "url": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-evaluations-datasets-track/",
+      "summary": "NeurIPS 2026 ED Track Chairs&#160;Konstantina Palla, Joaquin Vanschoren, Jessica Schrouff, Alexandre Drouin, Lijun Wu NeurIPS 2026 ED Assistant ChairsPrabhant Singh, Shubham Gupta This Year at a Glance The NeurIPS 2026 Evaluations &#38; Datasets Track received 3,757 valid submissions, over 80% more than the 2,064 vali…",
+      "published_at": "2026-12-04T12:58:10+00:00",
+      "source_id": "neurips_blog",
+      "source_name": "NeurIPS Blog",
+      "source_kind": "conference",
+      "category": "conference",
+      "trust": "official",
+      "trust_label": "会议官方",
+      "verification": "会议官方页面，具体安排以原文为准",
+      "is_opinion": false
+    },
+    {
+      "id": "64e779e1bbe2e12b",
+      "title": "Reflections on the NeurIPS 2026 Position Paper Track",
+      "url": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-position-paper-track/",
+      "summary": "NeurIPS 2026 Position Paper Track ChairsAlex Lu, David Rügamer, Seth Lazar NeurIPS 2026 Assistant Position Paper ChairsStan Hua, Kate Metcalf, Theo Murray This year at a glance This year, the NeurIPS Position Paper Track received 1070 submissions. After 365 desk rejections and 119 withdrawals, the track assessed 586 a…",
+      "published_at": "2026-12-04T12:56:49+00:00",
+      "source_id": "neurips_blog",
+      "source_name": "NeurIPS Blog",
+      "source_kind": "conference",
+      "category": "conference",
+      "trust": "official",
+      "trust_label": "会议官方",
+      "verification": "会议官方页面，具体安排以原文为准",
+      "is_opinion": false
+    },
+    {
+      "id": "b5b90f44c11c85eb",
+      "title": "Reflections on the NeurIPS 2026 Main Track Review Process",
+      "url": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/",
+      "summary": "NeurIPS 2026 Program ChairsMarc Deisenroth, Finale Doshi-Velez, Nika Haghtalab, David Rolnick, Jenna Wiens NeurIPS 2026 Assistant Program ChairsMichael Ito, Shengpu Tang, Caroline Weis This year at a glance This year, the NeurIPS Main Track received 30,709 valid paper submissions, up from 21,575 in 2025. Through the e…",
+      "published_at": "2026-12-04T12:56:17+00:00",
+      "source_id": "neurips_blog",
+      "source_name": "NeurIPS Blog",
+      "source_kind": "conference",
+      "category": "conference",
+      "trust": "official",
+      "trust_label": "会议官方",
+      "verification": "会议官方页面，具体安排以原文为准",
+      "is_opinion": false
+    },
     {
       "id": "2bba71ce30225bcd",
       "title": "Could AI be used to predict pregnancy complications?",
@@ -385,21 +445,6 @@
       "is_opinion": false
     },
     {
-      "id": "cf67767275bdcadf",
-      "title": "Supercharging transformer residual connections",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "summary": "Algorithms & Theory",
-      "published_at": "2026-11-23T17:21:12+00:00",
-      "source_id": "google_research",
-      "source_name": "Google Research",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
-      "is_opinion": false
-    },
-    {
       "id": "b476f208e2203bf2",
       "title": "Research acceleration: The jagged frontier",
       "url": "https://openai.com/index/research-acceleration-jagged-frontier",
@@ -443,51 +488,6 @@
       "trust_label": "研究机构",
       "verification": "研究机构原文，以论文或原文为准",
       "is_opinion": false
-    },
-    {
-      "id": "8935e4337eda21bf",
-      "title": "The avalanche that hit math is coming for AI development",
-      "url": "https://www.dwarkesh.com/p/rsi",
-      "summary": "Why I now expect superintelligence by 2030",
-      "published_at": "2026-11-13T18:37:51+00:00",
-      "source_id": "dwarkesh",
-      "source_name": "Dwarkesh Podcast",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
-    },
-    {
-      "id": "d7df43c6b0af893e",
-      "title": "Microsoft Research Focus – Edition #98",
-      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
-      "summary": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient.",
-      "published_at": "2026-11-12T21:31:57+00:00",
-      "source_id": "microsoft_research",
-      "source_name": "Microsoft Research",
-      "source_kind": "research",
-      "category": "interview",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
-    },
-    {
-      "id": "d2315804aef8ce21",
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-      "published_at": "2026-11-11T15:00:15+00:00",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "source_kind": "lab",
-      "category": "viewpoint",
-      "trust": "official",
-      "trust_label": "官方实验室",
-      "verification": "机构官方发布，以原文为准",
-      "is_opinion": true
     }
   ]
 }

@@ -5,8 +5,32 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 04 Dec 2026 07:53:32 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 16:58:42 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
+<item>
+<title>Ash：专为边缘构建的领先物理 AI 模型 / Ash: a leading Physical AI model built for the edge</title>
+<link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
+<guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
+</item>
+<item>
+<title>扩大加州公务员的人工智能使用范围 / Expanding AI access for California’s public servants</title>
+<link>https://openai.com/index/expanding-ai-access-california-government</link>
+<guid isPermaLink="true">https://openai.com/index/expanding-ai-access-california-government</guid>
+<description>OpenAI News</description>
+<category>官方更新</category>
+<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Forge V2.0：MiniMax M4 背后的集群规模代理 RL 系统和算法 - MiniMax Research / Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 - MiniMax Research</title>
+<link>https://www.minimax.io/blog/forge-v2</link>
+<guid isPermaLink="true">https://www.minimax.io/blog/forge-v2</guid>
+<description>MiniMax Blog</description>
+<category>官方更新</category>
+<pubDate>Fri, 04 Dec 2026 12:38:25 +0000</pubDate>
+</item>
 <item>
 <title>Codex CLI 0.174.0</title>
 <link>https://developers.openai.com/codex/changelog</link>
@@ -16,52 +40,12 @@
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>欢迎Qwen 4：尖端智能设备 / Welcome Qwen 4: Cutting-edge intelligence on-device</title>
-<link>https://huggingface.co/blog/qwen4</link>
-<guid isPermaLink="true">https://huggingface.co/blog/qwen4</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available</title>
-<link>https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available</guid>
+<title>CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK</title>
+<link>https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Fri, 04 Dec 2026 01:29:34 +0000</pubDate>
-</item>
-<item>
-<title>Introducing mid-conversation instructions in the Gemini API</title>
-<link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates</guid>
-<description>Google AI Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
-<link>https://openai.com/business/customer-stories/intuit</link>
-<guid isPermaLink="true">https://openai.com/business/customer-stories/intuit</guid>
-<description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans</title>
-<link>https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Thu, 03 Dec 2026 23:47:58 +0000</pubDate>
-</item>
-<item>
-<title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
-<link>https://huggingface.co/blog/allenai/molmo3</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 03 Dec 2026 15:55:32 +0000</pubDate>
+<pubDate>Fri, 04 Dec 2026 09:57:29 +0000</pubDate>
 </item>
 <item>
 <title>3 Gemini holiday trends — and prompts to try</title>
@@ -72,12 +56,84 @@
 <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
-<title>How we measure alignment</title>
-<link>https://openai.com/index/how-we-measure-alignment</link>
-<guid isPermaLink="true">https://openai.com/index/how-we-measure-alignment</guid>
+<title>MiniMax M4：计算约束下的智能前沿 - MiniMax Research / MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research</title>
+<link>https://www.minimax.io/blog/m4</link>
+<guid isPermaLink="true">https://www.minimax.io/blog/m4</guid>
+<description>MiniMax Blog</description>
+<category>官方更新</category>
+<pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
+<link>https://huggingface.co/blog/qwen4</link>
+<guid isPermaLink="true">https://huggingface.co/blog/qwen4</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>GitHub Copilot server-to-server authentication is now generally available</title>
+<link>https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Fri, 04 Dec 2026 01:29:34 +0000</pubDate>
+</item>
+<item>
+<title>OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise</title>
+<link>https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg</link>
+<guid isPermaLink="true">https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg</guid>
+<description>OpenAI 官网动态</description>
+<category>行业动态</category>
+<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+</item>
+<item>
+<title>MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文</title>
+<link>https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i</link>
+<guid isPermaLink="true">https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i</guid>
+<description>MiniMax：Blog</description>
+<category>行业动态</category>
+<pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+</item>
+<item>
+<title>据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%</title>
+<link>https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm</link>
+<guid isPermaLink="true">https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm</guid>
+<description>The Decoder：AI News</description>
+<category>行业动态</category>
+<pubDate>Fri, 04 Dec 2026 11:23:35 +0000</pubDate>
+</item>
+<item>
+<title>Introducing mid-conversation instructions in the Gemini API</title>
+<link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates</guid>
+<description>Google AI Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
+<title>微软新一代语音识别模型MAI-Transcribe-2.5正式上线</title>
+<link>https://www.aibase.com/news/32719</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32719</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Fri, 04 Dec 2026 16:28:42 +0000</pubDate>
+</item>
+<item>
+<title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
+<link>https://openai.com/business/customer-stories/intuit</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/intuit</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
-<pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
+</item>
+<item>
+<title>How do you build securely when AI is writing more of the code?</title>
+<link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code</link>
+<guid isPermaLink="true">https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code</guid>
+<description>GitHub AI &amp; ML</description>
+<category>官方更新</category>
+<pubDate>Wed, 02 Dec 2026 18:30:34 +0000</pubDate>
 </item>
 <item>
 <title>腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver</title>
@@ -96,76 +152,20 @@
 <pubDate>Fri, 04 Dec 2026 03:13:04 +0000</pubDate>
 </item>
 <item>
-<title>Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行</title>
-<link>https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu</link>
-<guid isPermaLink="true">https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu</guid>
-<description>Unsloth</description>
-<category>行业动态</category>
-<pubDate>Fri, 04 Dec 2026 02:09:11 +0000</pubDate>
-</item>
-<item>
-<title>How do you build securely when AI is writing more of the code?</title>
-<link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code</link>
-<guid isPermaLink="true">https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code</guid>
-<description>GitHub AI &amp; ML</description>
-<category>官方更新</category>
-<pubDate>Wed, 02 Dec 2026 18:30:34 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic将于12月21日纳入纳斯达克100指数</title>
-<link>https://www.aibase.com/news/32707</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32707</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Fri, 04 Dec 2026 07:53:32 +0000</pubDate>
-</item>
-<item>
-<title>Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫</title>
-<link>https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh</link>
-<guid isPermaLink="true">https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh</guid>
-<description>TechCrunch：AI</description>
-<category>行业动态</category>
-<pubDate>Fri, 04 Dec 2026 00:35:52 +0000</pubDate>
-</item>
-<item>
-<title>OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史</title>
-<link>https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8</link>
-<guid isPermaLink="true">https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8</guid>
-<description>OpenRouter：Announcements</description>
-<category>行业动态</category>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持</title>
-<link>https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap</link>
-<guid isPermaLink="true">https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap</guid>
-<description>vLLM 官方博客</description>
-<category>行业动态</category>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文</title>
-<link>https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa</link>
-<guid isPermaLink="true">https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa</guid>
-<description>Hugging Face 官方团队博客</description>
-<category>行业动态</category>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现</title>
-<link>https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1</link>
-<guid isPermaLink="true">https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1</guid>
-<description>公众号：数字生命卡兹克</description>
-<category>行业动态</category>
-<pubDate>Thu, 03 Dec 2026 23:54:13 +0000</pubDate>
-</item>
-<item>
-<title>拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews</title>
-<link>https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview</guid>
+<title>Copilot code review: Dependency vulnerability and license compliance scans</title>
+<link>https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Fri, 04 Dec 2026 00:30:02 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 23:47:58 +0000</pubDate>
+</item>
+<item>
+<title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
+<link>https://huggingface.co/blog/allenai/molmo3</link>
+<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 03 Dec 2026 15:55:32 +0000</pubDate>
 </item>
 </channel>
 </rss>
