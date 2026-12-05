@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:04:42.420498+00:00",
+  "generated_at": "2026-12-05T07:30:35.593945+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Zhutao Lv"
         ],
         "published_at": "2026-11-30T00:00:00+00:00",
-        "upvotes": 254,
-        "comments": 5,
-        "discussion_score": 2550.76,
+        "upvotes": 277,
+        "comments": 9,
+        "discussion_score": 2788.75,
         "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 3…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2611.41659",
@@ -407,9 +407,9 @@
           "Haojian Huang"
         ],
         "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 231,
-        "comments": 2,
-        "discussion_score": 2314.81,
+        "upvotes": 233,
+        "comments": 3,
+        "discussion_score": 2336.79,
         "summary": "PuzzleMixEscape is an interactive 3D escape-room benchmark that reveals frontier multimodal large language models struggle with long-horizon exploration and multi-stage reasoning, and CoordMem, an evidence-grounded memory architecture, improves performance by selectively surfacing task-relevant context.",
         "keywords": [
           "multimodal large language models (MLLMs)",
@@ -440,14 +440,38 @@
           "Zhouchen Lin"
         ],
         "published_at": "2026-12-02T00:00:00+00:00",
-        "upvotes": 115,
+        "upvotes": 117,
         "comments": 1,
-        "discussion_score": 1152.86,
+        "discussion_score": 1172.84,
         "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying b…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.03907",
         "arxiv_url": "https://arxiv.org/abs/2612.03907",
         "discussion_url": "https://huggingface.co/papers/2612.03907",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.05086",
+        "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+        "authors": [
+          "Geon Yeong Park",
+          "Gayoung Lee",
+          "Jungho Lee",
+          "Minhyeok Heo",
+          "Minkyung Kwon",
+          "Hyunwook Choi",
+          "Junho Kim",
+          "Jong Chul Ye"
+        ],
+        "published_at": "2026-12-03T00:00:00+00:00",
+        "upvotes": 88,
+        "comments": 2,
+        "discussion_score": 884.89,
+        "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it o…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.05086",
+        "arxiv_url": "https://arxiv.org/abs/2612.05086",
+        "discussion_url": "https://huggingface.co/papers/2612.05086",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -466,7 +490,7 @@
         "published_at": "2026-12-01T00:00:00+00:00",
         "upvotes": 87,
         "comments": 3,
-        "discussion_score": 876.81,
+        "discussion_score": 876.79,
         "summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context.",
         "keywords": [
           "unified foundation model",
@@ -484,30 +508,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.05086",
-        "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
-        "authors": [
-          "Geon Yeong Park",
-          "Gayoung Lee",
-          "Jungho Lee",
-          "Minhyeok Heo",
-          "Minkyung Kwon",
-          "Hyunwook Choi",
-          "Junho Kim",
-          "Jong Chul Ye"
-        ],
-        "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 85,
-        "comments": 1,
-        "discussion_score": 852.9,
-        "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it o…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.05086",
-        "arxiv_url": "https://arxiv.org/abs/2612.05086",
-        "discussion_url": "https://huggingface.co/papers/2612.05086",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.06322",
         "title": "Agentic Geometric Perception",
         "authors": [
@@ -521,9 +521,9 @@
           "Siyi Chen"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 68,
+        "upvotes": 72,
         "comments": 2,
-        "discussion_score": 684.9,
+        "discussion_score": 724.89,
         "summary": "An AI agent that writes and executes sample-specific programs at test time improves geometric perception tasks such as pose estimation, point tracking, and view synthesis without task-specific training.",
         "keywords": [
           "AI agents",
@@ -538,6 +538,39 @@
         "url": "https://arxiv.org/abs/2612.06322",
         "arxiv_url": "https://arxiv.org/abs/2612.06322",
         "discussion_url": "https://huggingface.co/papers/2612.06322",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.05524",
+        "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+        "authors": [
+          "Yuchao Gu",
+          "Guian Fang",
+          "Yiren Song",
+          "Junyi Wu",
+          "Lan Chen",
+          "Jingyu Xin",
+          "Yuxin Jiang",
+          "Guanqi Zhan"
+        ],
+        "published_at": "2026-12-03T00:00:00+00:00",
+        "upvotes": 44,
+        "comments": 2,
+        "discussion_score": 444.89,
+        "summary": "AnyFlow 2.0 uses distributional trajectory regression to jointly apply trajectory and distribution supervision on the same on-policy student states, improving diversity and stability in few-step diffusion distillation and achieving state-of-the-art data-free distillation across image, video, and omnimodal models.",
+        "keywords": [
+          "joint trajectory and distribution distillation",
+          "few-step diffusion models",
+          "distributional drift",
+          "diversity loss",
+          "trajectory and distribution supervision",
+          "single-stage diffusion distillation",
+          "distributional trajectory regression (DTR)",
+          "on-policy student states"
+        ],
+        "url": "https://arxiv.org/abs/2612.05524",
+        "arxiv_url": "https://arxiv.org/abs/2612.05524",
+        "discussion_url": "https://huggingface.co/papers/2612.05524",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -556,7 +589,7 @@
         "published_at": "2026-12-01T00:00:00+00:00",
         "upvotes": 43,
         "comments": 3,
-        "discussion_score": 436.81,
+        "discussion_score": 436.79,
         "summary": "A benchmark with three proxy levels evaluates how code agents and omni-reference video models interact in agentic 3D previsualization for controllable video generation.",
         "keywords": [
           "agentic 3D previsualization",
@@ -574,36 +607,26 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.05524",
-        "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+        "id": "2612.03411",
+        "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
         "authors": [
-          "Yuchao Gu",
-          "Guian Fang",
-          "Yiren Song",
-          "Junyi Wu",
-          "Lan Chen",
-          "Jingyu Xin",
-          "Yuxin Jiang",
-          "Guanqi Zhan"
+          "Chuanrui Zhang",
+          "Duomin Wang",
+          "Zaijia Yang",
+          "Lu Shi",
+          "Daquan Zhou",
+          "Ruihua Zhang",
+          "Ziwei Wang"
         ],
-        "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 38,
-        "comments": 1,
-        "discussion_score": 382.9,
-        "summary": "AnyFlow 2.0 uses distributional trajectory regression to jointly apply trajectory and distribution supervision on the same on-policy student states, improving diversity and stability in few-step diffusion distillation and achieving state-of-the-art data-free distillation across image, video, and omnimodal models.",
-        "keywords": [
-          "joint trajectory and distribution distillation",
-          "few-step diffusion models",
-          "distributional drift",
-          "diversity loss",
-          "trajectory and distribution supervision",
-          "single-stage diffusion distillation",
-          "distributional trajectory regression (DTR)",
-          "on-policy student states"
-        ],
-        "url": "https://arxiv.org/abs/2612.05524",
-        "arxiv_url": "https://arxiv.org/abs/2612.05524",
-        "discussion_url": "https://huggingface.co/papers/2612.05524",
+        "published_at": "2026-12-02T00:00:00+00:00",
+        "upvotes": 40,
+        "comments": 2,
+        "discussion_score": 404.84,
+        "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does not help the next. To address these limitations, we introduce USDCraft v2, which formulates everyday-o…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.03411",
+        "arxiv_url": "https://arxiv.org/abs/2612.03411",
+        "discussion_url": "https://huggingface.co/papers/2612.03411",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -621,36 +644,13 @@
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
         "upvotes": 38,
-        "comments": 1,
-        "discussion_score": 382.9,
+        "comments": 2,
+        "discussion_score": 384.89,
         "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.05163",
         "arxiv_url": "https://arxiv.org/abs/2612.05163",
         "discussion_url": "https://huggingface.co/papers/2612.05163",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.03411",
-        "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
-        "authors": [
-          "Chuanrui Zhang",
-          "Duomin Wang",
-          "Zaijia Yang",
-          "Lu Shi",
-          "Daquan Zhou",
-          "Ruihua Zhang",
-          "Ziwei Wang"
-        ],
-        "published_at": "2026-12-02T00:00:00+00:00",
-        "upvotes": 37,
-        "comments": 1,
-        "discussion_score": 372.86,
-        "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does not help the next. To address these limitations, we introduce USDCraft v2, which formulates everyday-o…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.03411",
-        "arxiv_url": "https://arxiv.org/abs/2612.03411",
-        "discussion_url": "https://huggingface.co/papers/2612.03411",
         "source": "Hugging Face Daily Papers"
       }
     ]
