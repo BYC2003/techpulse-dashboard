@@ -1,8 +1,137 @@
 {
-  "generated_at": "2026-12-05T17:11:58.433854Z",
+  "generated_at": "2026-12-05T22:47:29.353789Z",
   "window_hours": 48,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_744a5f079271",
+      "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "primary_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ebd2250b446b9009111c84f10d4ad9dfb0b99005",
+          "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "title_zh": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
+          "title_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "title_original": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-05T09:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "ebd2250b446b9009111c84f10d4ad9dfb0b99005",
+          "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "title_zh": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
+          "title_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "title_original": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-05T09:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8275,
+      "importance": 0.8275,
+      "importance_score": 0.8275,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8194,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-05T09:00:00Z",
+      "latest_at": "2026-12-05T09:00:00Z",
+      "primary_item": {
+        "id": "ebd2250b446b9009111c84f10d4ad9dfb0b99005",
+        "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "title_zh": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
+        "title_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "title_original": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "OpenAI News",
+          "site_id": "official_ai",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "claim_type": "confirmed",
+          "basis_source": "OpenAI News",
+          "basis_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
     {
       "story_id": "story_6a586ad2a0b0",
       "title": "MiniMax 研究：财务期末考试 — Frontier AI 能否经受住 MD 的最终签字？ - 极小极大研究 / MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off? - MiniMax Research",
@@ -58,15 +187,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.831,
-      "importance": 0.831,
-      "importance_score": 0.831,
+      "score": 0.818,
+      "importance": 0.818,
+      "importance_score": 0.818,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9277,
+        "recency": 0.8557,
         "story_heat": 0.0
       },
       "category": "official",
@@ -135,7 +264,7 @@
     },
     {
       "story_id": "story_d693488d2fd6",
-      "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
+      "title": "Copilot usage metrics API adds user pull request activity",
       "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
       "primary_url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
       "source": "GitHub Changelog",
@@ -143,8 +272,8 @@
       "sources": [
         {
           "id": "c1ce61fb7e270a0dfa8706b5955e7be8ca02898a",
-          "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
-          "title_zh": "Copilot 使用指标 API 添加了用户拉取请求活动",
+          "title": "Copilot usage metrics API adds user pull request activity",
+          "title_zh": null,
           "title_en": "Copilot usage metrics API adds user pull request activity",
           "title_original": "Copilot usage metrics API adds user pull request activity",
           "summary": null,
@@ -168,8 +297,8 @@
       "items": [
         {
           "id": "c1ce61fb7e270a0dfa8706b5955e7be8ca02898a",
-          "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
-          "title_zh": "Copilot 使用指标 API 添加了用户拉取请求活动",
+          "title": "Copilot usage metrics API adds user pull request activity",
+          "title_zh": null,
           "title_en": "Copilot usage metrics API adds user pull request activity",
           "title_original": "Copilot usage metrics API adds user pull request activity",
           "summary": null,
@@ -188,15 +317,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8097,
-      "importance": 0.8097,
-      "importance_score": 0.8097,
+      "score": 0.799,
+      "importance": 0.799,
+      "importance_score": 0.799,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.765,
+        "recency": 0.7056,
         "story_heat": 0.0
       },
       "category": "official",
@@ -209,8 +338,8 @@
       "latest_at": "2026-12-04T22:38:42Z",
       "primary_item": {
         "id": "c1ce61fb7e270a0dfa8706b5955e7be8ca02898a",
-        "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
-        "title_zh": "Copilot 使用指标 API 添加了用户拉取请求活动",
+        "title": "Copilot usage metrics API adds user pull request activity",
+        "title_zh": null,
         "title_en": "Copilot usage metrics API adds user pull request activity",
         "title_original": "Copilot usage metrics API adds user pull request activity",
         "summary": null,
@@ -238,7 +367,7 @@
           "source": "GitHub Changelog",
           "site_id": "official_ai",
           "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-          "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
+          "title": "Copilot usage metrics API adds user pull request activity",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -247,7 +376,7 @@
       ],
       "key_claims": [
         {
-          "claim": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
+          "claim": "Copilot usage metrics API adds user pull request activity",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
           "basis_url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
@@ -317,15 +446,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8042,
-      "importance": 0.8042,
-      "importance_score": 0.8042,
+      "score": 0.7946,
+      "importance": 0.7946,
+      "importance_score": 0.7946,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.69,
+        "recency": 0.6365,
         "story_heat": 0.0
       },
       "category": "official",
@@ -393,135 +522,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_8a6a6f3c1aee",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "primary_url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "e0e51884db1bdab19e383f65687c19ba5f584ae3",
-          "title": "Expanding AI access for California’s public servants",
-          "title_zh": null,
-          "title_en": "Expanding AI access for California’s public servants",
-          "title_original": "Expanding AI access for California’s public servants",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/expanding-ai-access-california-government",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-04T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "e0e51884db1bdab19e383f65687c19ba5f584ae3",
-          "title": "Expanding AI access for California’s public servants",
-          "title_zh": null,
-          "title_en": "Expanding AI access for California’s public servants",
-          "title_original": "Expanding AI access for California’s public servants",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/expanding-ai-access-california-government",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-04T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7971,
-      "importance": 0.7971,
-      "importance_score": 0.7971,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.695,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T16:00:00Z",
-      "latest_at": "2026-12-04T16:00:00Z",
-      "primary_item": {
-        "id": "e0e51884db1bdab19e383f65687c19ba5f584ae3",
-        "title": "Expanding AI access for California’s public servants",
-        "title_zh": null,
-        "title_en": "Expanding AI access for California’s public servants",
-        "title_original": "Expanding AI access for California’s public servants",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/expanding-ai-access-california-government",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://openai.com/index/expanding-ai-access-california-government",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "OpenAI News",
-          "site_id": "official_ai",
-          "url": "https://openai.com/index/expanding-ai-access-california-government",
-          "title": "Expanding AI access for California’s public servants",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Expanding AI access for California’s public servants",
-          "claim_type": "confirmed",
-          "basis_source": "OpenAI News",
-          "basis_url": "https://openai.com/index/expanding-ai-access-california-government",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_08b13831b2dc",
       "title": "Codex CLI 0.174.0",
       "url": "https://developers.openai.com/codex/changelog",
@@ -576,15 +576,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7853,
-      "importance": 0.7853,
-      "importance_score": 0.7853,
+      "score": 0.7776,
+      "importance": 0.7776,
+      "importance_score": 0.7776,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.5516,
+        "recency": 0.5088,
         "story_heat": 0.0
       },
       "category": "official",
@@ -652,7 +652,7 @@
     },
     {
       "story_id": "story_6823ca6b5e4f",
-      "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
       "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
       "primary_url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
       "source": "GitHub Changelog",
@@ -660,8 +660,8 @@
       "sources": [
         {
           "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
-          "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-          "title_zh": "VS Code 中的 GitHub Copilot，2026 年 11 月发布",
+          "title": "GitHub Copilot in VS Code, November 2026 releases",
+          "title_zh": null,
           "title_en": "GitHub Copilot in VS Code, November 2026 releases",
           "title_original": "GitHub Copilot in VS Code, November 2026 releases",
           "summary": null,
@@ -685,8 +685,8 @@
       "items": [
         {
           "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
-          "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-          "title_zh": "VS Code 中的 GitHub Copilot，2026 年 11 月发布",
+          "title": "GitHub Copilot in VS Code, November 2026 releases",
+          "title_zh": null,
           "title_en": "GitHub Copilot in VS Code, November 2026 releases",
           "title_original": "GitHub Copilot in VS Code, November 2026 releases",
           "summary": null,
@@ -705,15 +705,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8063,
-      "importance": 0.8063,
-      "importance_score": 0.8063,
+      "score": 0.7958,
+      "importance": 0.7958,
+      "importance_score": 0.7958,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7459,
+        "recency": 0.688,
         "story_heat": 0.0
       },
       "category": "official",
@@ -726,8 +726,8 @@
       "latest_at": "2026-12-04T20:53:47Z",
       "primary_item": {
         "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
-        "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-        "title_zh": "VS Code 中的 GitHub Copilot，2026 年 11 月发布",
+        "title": "GitHub Copilot in VS Code, November 2026 releases",
+        "title_zh": null,
         "title_en": "GitHub Copilot in VS Code, November 2026 releases",
         "title_original": "GitHub Copilot in VS Code, November 2026 releases",
         "summary": null,
@@ -755,7 +755,7 @@
           "source": "GitHub Changelog",
           "site_id": "official_ai",
           "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-          "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
+          "title": "GitHub Copilot in VS Code, November 2026 releases",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -764,7 +764,7 @@
       ],
       "key_claims": [
         {
-          "claim": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
+          "claim": "GitHub Copilot in VS Code, November 2026 releases",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
           "basis_url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
@@ -780,69 +780,69 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_3dd6adce1a07",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "source": "Google AI Blog",
+      "story_id": "story_8a6a6f3c1aee",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "primary_url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "7f8717a9ba17d253c61181e4d37daddd54afc862",
-          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "id": "e0e51884db1bdab19e383f65687c19ba5f584ae3",
+          "title": "Expanding AI access for California’s public servants",
           "title_zh": null,
-          "title_en": "Introducing mid-conversation instructions in the Gemini API",
-          "title_original": "Introducing mid-conversation instructions in the Gemini API",
+          "title_en": "Expanding AI access for California’s public servants",
+          "title_original": "Expanding AI access for California’s public servants",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-          "source": "Google AI Blog",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-03T18:00:00Z",
+          "published_at": "2026-12-04T16:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Google AI Blog"
+        "OpenAI News"
       ],
       "items": [
         {
-          "id": "7f8717a9ba17d253c61181e4d37daddd54afc862",
-          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "id": "e0e51884db1bdab19e383f65687c19ba5f584ae3",
+          "title": "Expanding AI access for California’s public servants",
           "title_zh": null,
-          "title_en": "Introducing mid-conversation instructions in the Gemini API",
-          "title_original": "Introducing mid-conversation instructions in the Gemini API",
+          "title_en": "Expanding AI access for California’s public servants",
+          "title_original": "Expanding AI access for California’s public servants",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-          "source": "Google AI Blog",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-03T18:00:00Z",
+          "published_at": "2026-12-04T16:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.763,
-      "importance": 0.763,
-      "importance_score": 0.763,
+      "score": 0.7874,
+      "importance": 0.7874,
+      "importance_score": 0.7874,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.5058,
+        "recency": 0.6411,
         "story_heat": 0.0
       },
       "category": "official",
@@ -851,18 +851,18 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-03T18:00:00Z",
-      "latest_at": "2026-12-03T18:00:00Z",
+      "earliest_at": "2026-12-04T16:00:00Z",
+      "latest_at": "2026-12-04T16:00:00Z",
       "primary_item": {
-        "id": "7f8717a9ba17d253c61181e4d37daddd54afc862",
-        "title": "Introducing mid-conversation instructions in the Gemini API",
+        "id": "e0e51884db1bdab19e383f65687c19ba5f584ae3",
+        "title": "Expanding AI access for California’s public servants",
         "title_zh": null,
-        "title_en": "Introducing mid-conversation instructions in the Gemini API",
-        "title_original": "Introducing mid-conversation instructions in the Gemini API",
+        "title_en": "Expanding AI access for California’s public servants",
+        "title_original": "Expanding AI access for California’s public servants",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-        "source": "Google AI Blog",
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "source": "OpenAI News",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
         "source_tier": "official",
@@ -873,7 +873,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "primary_source_url": "https://openai.com/index/expanding-ai-access-california-government",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -881,10 +881,10 @@
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "Google AI Blog",
+          "source": "OpenAI News",
           "site_id": "official_ai",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "title": "Expanding AI access for California’s public servants",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -893,10 +893,10 @@
       ],
       "key_claims": [
         {
-          "claim": "Introducing mid-conversation instructions in the Gemini API",
+          "claim": "Expanding AI access for California’s public servants",
           "claim_type": "confirmed",
-          "basis_source": "Google AI Blog",
-          "basis_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "basis_source": "OpenAI News",
+          "basis_url": "https://openai.com/index/expanding-ai-access-california-government",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -963,15 +963,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7832,
-      "importance": 0.7832,
-      "importance_score": 0.7832,
+      "score": 0.7739,
+      "importance": 0.7739,
+      "importance_score": 0.7739,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6621,
+        "recency": 0.6107,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1038,135 +1038,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_aec446950507",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "primary_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "222f8864ad610f678823909aa94b66cea7a9c1d7",
-          "title": "Sierra completes 3 months of work in 2 days with Codex",
-          "title_zh": null,
-          "title_en": "Sierra completes 3 months of work in 2 days with Codex",
-          "title_original": "Sierra completes 3 months of work in 2 days with Codex",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-04T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "222f8864ad610f678823909aa94b66cea7a9c1d7",
-          "title": "Sierra completes 3 months of work in 2 days with Codex",
-          "title_zh": null,
-          "title_en": "Sierra completes 3 months of work in 2 days with Codex",
-          "title_original": "Sierra completes 3 months of work in 2 days with Codex",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-04T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7793,
-      "importance": 0.7793,
-      "importance_score": 0.7793,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.5516,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T00:00:00Z",
-      "latest_at": "2026-12-04T00:00:00Z",
-      "primary_item": {
-        "id": "222f8864ad610f678823909aa94b66cea7a9c1d7",
-        "title": "Sierra completes 3 months of work in 2 days with Codex",
-        "title_zh": null,
-        "title_en": "Sierra completes 3 months of work in 2 days with Codex",
-        "title_original": "Sierra completes 3 months of work in 2 days with Codex",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "OpenAI News",
-          "site_id": "official_ai",
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-          "title": "Sierra completes 3 months of work in 2 days with Codex",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Sierra completes 3 months of work in 2 days with Codex",
-          "claim_type": "confirmed",
-          "basis_source": "OpenAI News",
-          "basis_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_a714eb25c18c",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "url": "https://huggingface.co/blog/qwen4",
@@ -1221,15 +1092,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7793,
-      "importance": 0.7793,
-      "importance_score": 0.7793,
+      "score": 0.7716,
+      "importance": 0.7716,
+      "importance_score": 0.7716,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.5516,
+        "recency": 0.5088,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1350,15 +1221,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7491,
-      "importance": 0.7491,
-      "importance_score": 0.7491,
+      "score": 0.7379,
+      "importance": 0.7379,
+      "importance_score": 0.7379,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.797,
+        "recency": 0.7352,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1479,15 +1350,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.746,
-      "importance": 0.746,
-      "importance_score": 0.746,
+      "score": 0.7351,
+      "importance": 0.7351,
+      "importance_score": 0.7351,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7801,
+        "recency": 0.7196,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1607,15 +1478,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7444,
-      "importance": 0.7444,
-      "importance_score": 0.7444,
+      "score": 0.7336,
+      "importance": 0.7336,
+      "importance_score": 0.7336,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7709,
+        "recency": 0.7111,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1736,15 +1607,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7437,
-      "importance": 0.7437,
-      "importance_score": 0.7437,
+      "score": 0.733,
+      "importance": 0.733,
+      "importance_score": 0.733,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7671,
+        "recency": 0.7076,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1811,7 +1682,7 @@
     },
     {
       "story_id": "story_39ce4873150b",
-      "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
+      "title": "Billing contact email verification is now available",
       "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
       "primary_url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
       "source": "GitHub Changelog",
@@ -1819,8 +1690,8 @@
       "sources": [
         {
           "id": "f7b5369b7f6709717044855a1dcec069c9be3401",
-          "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
-          "title_zh": "账单联系人电子邮件验证现已可用",
+          "title": "Billing contact email verification is now available",
+          "title_zh": null,
           "title_en": "Billing contact email verification is now available",
           "title_original": "Billing contact email verification is now available",
           "summary": null,
@@ -1844,8 +1715,8 @@
       "items": [
         {
           "id": "f7b5369b7f6709717044855a1dcec069c9be3401",
-          "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
-          "title_zh": "账单联系人电子邮件验证现已可用",
+          "title": "Billing contact email verification is now available",
+          "title_zh": null,
           "title_en": "Billing contact email verification is now available",
           "title_original": "Billing contact email verification is now available",
           "summary": null,
@@ -1864,15 +1735,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8029,
-      "importance": 0.8029,
-      "importance_score": 0.8029,
+      "score": 0.7921,
+      "importance": 0.7921,
+      "importance_score": 0.7921,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7715,
+        "recency": 0.7116,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1885,8 +1756,8 @@
       "latest_at": "2026-12-04T23:13:59Z",
       "primary_item": {
         "id": "f7b5369b7f6709717044855a1dcec069c9be3401",
-        "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
-        "title_zh": "账单联系人电子邮件验证现已可用",
+        "title": "Billing contact email verification is now available",
+        "title_zh": null,
         "title_en": "Billing contact email verification is now available",
         "title_original": "Billing contact email verification is now available",
         "summary": null,
@@ -1914,7 +1785,7 @@
           "source": "GitHub Changelog",
           "site_id": "official_ai",
           "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-          "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
+          "title": "Billing contact email verification is now available",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1923,7 +1794,7 @@
       ],
       "key_claims": [
         {
-          "claim": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
+          "claim": "Billing contact email verification is now available",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
           "basis_url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
@@ -1994,15 +1865,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7427,
-      "importance": 0.7427,
-      "importance_score": 0.7427,
+      "score": 0.732,
+      "importance": 0.732,
+      "importance_score": 0.732,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7614,
+        "recency": 0.7024,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2123,15 +1994,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7415,
-      "importance": 0.7415,
-      "importance_score": 0.7415,
+      "score": 0.7309,
+      "importance": 0.7309,
+      "importance_score": 0.7309,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7548,
+        "recency": 0.6962,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2251,15 +2122,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.739,
-      "importance": 0.739,
-      "importance_score": 0.739,
+      "score": 0.7287,
+      "importance": 0.7287,
+      "importance_score": 0.7287,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7412,
+        "recency": 0.6837,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2379,15 +2250,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7345,
-      "importance": 0.7345,
-      "importance_score": 0.7345,
+      "score": 0.7245,
+      "importance": 0.7245,
+      "importance_score": 0.7245,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7161,
+        "recency": 0.6605,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2507,15 +2378,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7318,
-      "importance": 0.7318,
-      "importance_score": 0.7318,
+      "score": 0.722,
+      "importance": 0.722,
+      "importance_score": 0.722,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7009,
+        "recency": 0.6465,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2573,6 +2444,135 @@
         }
       ],
       "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_1d24f2b2e2af",
+      "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+      "url": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
+      "primary_url": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
+      "source": "Anthropic：Newsroom",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "727e18390e2ca0316e1d1de9b6463812a626123d",
+          "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+          "title_zh": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+          "title_en": null,
+          "title_original": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
+          "source": "Anthropic：Newsroom",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-04T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Anthropic：Newsroom"
+      ],
+      "items": [
+        {
+          "id": "727e18390e2ca0316e1d1de9b6463812a626123d",
+          "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+          "title_zh": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+          "title_en": null,
+          "title_original": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
+          "source": "Anthropic：Newsroom",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-04T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.721,
+      "importance": 0.721,
+      "importance_score": 0.721,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.78,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.6411,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-04T16:00:00Z",
+      "latest_at": "2026-12-04T16:00:00Z",
+      "primary_item": {
+        "id": "727e18390e2ca0316e1d1de9b6463812a626123d",
+        "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+        "title_zh": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+        "title_en": null,
+        "title_original": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
+        "source": "Anthropic：Newsroom",
+        "source_name": "AI HOT",
+        "site_id": "aihot",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Anthropic：Newsroom",
+          "site_id": "aihot",
+          "url": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
+          "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "aggregator",
+          "is_aggregator": true
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+          "claim_type": "reported",
+          "basis_source": "Anthropic：Newsroom",
+          "basis_url": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],

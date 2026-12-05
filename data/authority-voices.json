@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:16:24.109841+00:00",
+  "generated_at": "2026-12-05T22:51:44.953897+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -98,10 +98,10 @@
       "kind": "lab",
       "trust": "official",
       "ok": true,
-      "items_scanned": 1446,
+      "items_scanned": 1447,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-03T12:00:00+00:00"
+      "latest_at": "2026-12-05T09:00:00+00:00"
     },
     {
       "id": "dwarkesh",
@@ -143,6 +143,21 @@
       "trust_label": "研究机构",
       "verification": "会议官方页面，具体安排以原文为准",
       "is_opinion": false
+    },
+    {
+      "id": "14d9bd4ae56026f2",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "source_kind": "lab",
+      "category": "viewpoint",
+      "trust": "official",
+      "trust_label": "官方实验室",
+      "verification": "机构官方发布，以原文为准",
+      "is_opinion": true
     },
     {
       "id": "d451adf031f5158b",
@@ -473,21 +488,6 @@
       "trust_label": "访谈观点",
       "verification": "访谈观点，需区分事实与受访者判断",
       "is_opinion": true
-    },
-    {
-      "id": "f891b6c51994c58c",
-      "title": "Verifiable Social Reasoning for LLM Assistants",
-      "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-      "summary": "Generative AI",
-      "published_at": "2026-11-25T17:10:27+00:00",
-      "source_id": "google_research",
-      "source_name": "Google Research",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
-      "is_opinion": false
     }
   ]
 }

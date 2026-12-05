@@ -5,8 +5,16 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 05 Dec 2026 17:11:58 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 22:47:29 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
+<item>
+<title>OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
+<link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
+<guid isPermaLink="true">https://openai.com/index/joint-statement-recent-advances-cryptography</guid>
+<description>OpenAI News</description>
+<category>官方更新</category>
+<pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+</item>
 <item>
 <title>MiniMax 研究：财务期末考试 — Frontier AI 能否经受住 MD 的最终签字？ - 极小极大研究 / MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off? - MiniMax Research</title>
 <link>https://www.minimax.io/blog/finance-last-exam</link>
@@ -16,7 +24,7 @@
 <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity</title>
+<title>Copilot usage metrics API adds user pull request activity</title>
 <link>https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports</guid>
 <description>GitHub Changelog</description>
@@ -32,14 +40,6 @@
 <pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
 </item>
 <item>
-<title>Expanding AI access for California’s public servants</title>
-<link>https://openai.com/index/expanding-ai-access-california-government</link>
-<guid isPermaLink="true">https://openai.com/index/expanding-ai-access-california-government</guid>
-<description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-</item>
-<item>
 <title>Codex CLI 0.174.0</title>
 <link>https://developers.openai.com/codex/changelog</link>
 <guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
@@ -48,7 +48,7 @@
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases</title>
+<title>GitHub Copilot in VS Code, November 2026 releases</title>
 <link>https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases</guid>
 <description>GitHub Changelog</description>
@@ -56,12 +56,12 @@
 <pubDate>Fri, 04 Dec 2026 20:53:47 +0000</pubDate>
 </item>
 <item>
-<title>Introducing mid-conversation instructions in the Gemini API</title>
-<link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates</guid>
-<description>Google AI Blog</description>
+<title>Expanding AI access for California’s public servants</title>
+<link>https://openai.com/index/expanding-ai-access-california-government</link>
+<guid isPermaLink="true">https://openai.com/index/expanding-ai-access-california-government</guid>
+<description>OpenAI News</description>
 <category>官方更新</category>
-<pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
+<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 - MiniMax Research</title>
@@ -70,14 +70,6 @@
 <description>MiniMax Blog</description>
 <category>官方更新</category>
 <pubDate>Fri, 04 Dec 2026 12:38:25 +0000</pubDate>
-</item>
-<item>
-<title>Sierra completes 3 months of work in 2 days with Codex</title>
-<link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
-<guid isPermaLink="true">https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
-<description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
@@ -120,7 +112,7 @@
 <pubDate>Fri, 04 Dec 2026 22:50:08 +0000</pubDate>
 </item>
 <item>
-<title>账单联系人电子邮件验证现已可用 / Billing contact email verification is now available</title>
+<title>Billing contact email verification is now available</title>
 <link>https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification</guid>
 <description>GitHub Changelog</description>
@@ -166,6 +158,14 @@
 <description>Comfy Blog</description>
 <category>行业动态</category>
 <pubDate>Fri, 04 Dec 2026 16:35:14 +0000</pubDate>
+</item>
+<item>
+<title>Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点</title>
+<link>https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb</link>
+<guid isPermaLink="true">https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb</guid>
+<description>Anthropic：Newsroom</description>
+<category>行业动态</category>
+<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
