@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:36:43.879147+00:00",
+  "generated_at": "2026-12-06T04:03:29.815653+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -440,9 +440,9 @@
           "Zhouchen Lin"
         ],
         "published_at": "2026-12-02T00:00:00+00:00",
-        "upvotes": 126,
+        "upvotes": 127,
         "comments": 2,
-        "discussion_score": 1264.8,
+        "discussion_score": 1274.8,
         "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying b…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.03907",
