@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:03:23.682226+00:00",
+  "generated_at": "2026-12-06T12:33:30.833856+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -125,10 +125,25 @@
       "items_scanned": 20,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-04T19:48:56+00:00"
+      "latest_at": "2026-12-06T05:37:01+00:00"
     }
   ],
   "items": [
+    {
+      "id": "7803beb34154295c",
+      "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+      "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+      "summary": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...",
+      "published_at": "2026-12-06T05:37:01+00:00",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "source_kind": "interview",
+      "category": "interview",
+      "trust": "interview",
+      "trust_label": "访谈观点",
+      "verification": "访谈观点，需区分事实与受访者判断",
+      "is_opinion": true
+    },
     {
       "id": "6bed0dc13403bf97",
       "title": "Fantastic ML Discoveries and Where to Find Them",
@@ -338,21 +353,6 @@
       "trust_label": "研究机构",
       "verification": "研究机构原文，以论文或原文为准",
       "is_opinion": false
-    },
-    {
-      "id": "85dda63f827b9bf4",
-      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-      "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
-      "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
-      "published_at": "2026-12-03T02:15:24+00:00",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
     },
     {
       "id": "d400cad0df596fb8",

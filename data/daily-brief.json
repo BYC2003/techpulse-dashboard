@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:57:43.196718Z",
+  "generated_at": "2026-12-06T12:29:11.176684Z",
   "window_hours": 48,
   "total_items": 20,
   "items": [
@@ -58,15 +58,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8169,
-      "importance": 0.8169,
-      "importance_score": 0.8169,
+      "score": 0.801,
+      "importance": 0.801,
+      "importance_score": 0.801,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7605,
+        "recency": 0.6724,
         "story_heat": 0.0
       },
       "category": "official",
@@ -187,15 +187,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8069,
-      "importance": 0.8069,
-      "importance_score": 0.8069,
+      "score": 0.7904,
+      "importance": 0.7904,
+      "importance_score": 0.7904,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7941,
+        "recency": 0.7022,
         "story_heat": 0.0
       },
       "category": "official",
@@ -317,15 +317,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7899,
-      "importance": 0.7899,
-      "importance_score": 0.7899,
+      "score": 0.7762,
+      "importance": 0.7762,
+      "importance_score": 0.7762,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.6548,
+        "recency": 0.579,
         "story_heat": 0.0
       },
       "category": "official",
@@ -446,15 +446,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7863,
-      "importance": 0.7863,
-      "importance_score": 0.7863,
+      "score": 0.774,
+      "importance": 0.774,
+      "importance_score": 0.774,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.5907,
+        "recency": 0.5223,
         "story_heat": 0.0
       },
       "category": "official",
@@ -522,6 +522,135 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_9a5c764cea6f",
+      "title": "Anthropic将于12月21日纳入纳斯达克100指数",
+      "url": "https://www.aibase.com/news/32707",
+      "primary_url": "https://www.aibase.com/news/32707",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "a3d1f2c23f745d59190f57c8c92404bf7ccf5949",
+          "title": "Anthropic将于12月21日纳入纳斯达克100指数",
+          "title_zh": "Anthropic将于12月21日纳入纳斯达克100指数",
+          "title_en": null,
+          "title_original": "Anthropic将于12月21日纳入纳斯达克100指数",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32707",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "a3d1f2c23f745d59190f57c8c92404bf7ccf5949",
+          "title": "Anthropic将于12月21日纳入纳斯达克100指数",
+          "title_zh": "Anthropic将于12月21日纳入纳斯达克100指数",
+          "title_en": null,
+          "title_original": "Anthropic将于12月21日纳入纳斯达克100指数",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32707",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-06T12:29:11.176684Z",
+      "latest_at": "2026-12-06T12:29:11.176684Z",
+      "primary_item": {
+        "id": "a3d1f2c23f745d59190f57c8c92404bf7ccf5949",
+        "title": "Anthropic将于12月21日纳入纳斯达克100指数",
+        "title_zh": "Anthropic将于12月21日纳入纳斯达克100指数",
+        "title_en": null,
+        "title_original": "Anthropic将于12月21日纳入纳斯达克100指数",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32707",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/32707",
+          "title": "Anthropic将于12月21日纳入纳斯达克100指数",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Anthropic将于12月21日纳入纳斯达克100指数",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/32707",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_b2473c60a9c0",
       "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
       "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
@@ -576,15 +705,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7756,
-      "importance": 0.7756,
-      "importance_score": 0.7756,
+      "score": 0.7559,
+      "importance": 0.7559,
+      "importance_score": 0.7559,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9444,
+        "recency": 0.8351,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -705,21 +834,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7631,
-      "importance": 0.7631,
-      "importance_score": 0.7631,
+      "score": 0.7449,
+      "importance": 0.7449,
+      "importance_score": 0.7449,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8751,
+        "recency": 0.7738,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-05T18:43:28Z",
       "latest_at": "2026-12-05T18:43:28Z",
@@ -835,15 +963,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7869,
-      "importance": 0.7869,
-      "importance_score": 0.7869,
+      "score": 0.7736,
+      "importance": 0.7736,
+      "importance_score": 0.7736,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.6385,
+        "recency": 0.5646,
         "story_heat": 0.0
       },
       "category": "official",
@@ -910,6 +1038,135 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_599593548f82",
+      "title": "ChatGPT 改外链跳转致 Statcounter 统计骤降，实为来源丢失引发乌龙",
+      "url": "https://www.aibase.com/news/32708",
+      "primary_url": "https://www.aibase.com/news/32708",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "21bd84034b8ab23fee050b2061af65d71e9771d8",
+          "title": "ChatGPT 改外链跳转致 Statcounter 统计骤降，实为来源丢失引发乌龙",
+          "title_zh": "ChatGPT 改外链跳转致 Statcounter 统计骤降，实为来源丢失引发乌龙",
+          "title_en": null,
+          "title_original": "ChatGPT 改外链跳转致 Statcounter 统计骤降，实为来源丢失引发乌龙",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32708",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "21bd84034b8ab23fee050b2061af65d71e9771d8",
+          "title": "ChatGPT 改外链跳转致 Statcounter 统计骤降，实为来源丢失引发乌龙",
+          "title_zh": "ChatGPT 改外链跳转致 Statcounter 统计骤降，实为来源丢失引发乌龙",
+          "title_en": null,
+          "title_original": "ChatGPT 改外链跳转致 Statcounter 统计骤降，实为来源丢失引发乌龙",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32708",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-06T12:29:11.176684Z",
+      "latest_at": "2026-12-06T12:29:11.176684Z",
+      "primary_item": {
+        "id": "21bd84034b8ab23fee050b2061af65d71e9771d8",
+        "title": "ChatGPT 改外链跳转致 Statcounter 统计骤降，实为来源丢失引发乌龙",
+        "title_zh": "ChatGPT 改外链跳转致 Statcounter 统计骤降，实为来源丢失引发乌龙",
+        "title_en": null,
+        "title_original": "ChatGPT 改外链跳转致 Statcounter 统计骤降，实为来源丢失引发乌龙",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32708",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/32708",
+          "title": "ChatGPT 改外链跳转致 Statcounter 统计骤降，实为来源丢失引发乌龙",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "ChatGPT 改外链跳转致 Statcounter 统计骤降，实为来源丢失引发乌龙",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/32708",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_8a6a6f3c1aee",
       "title": "Expanding AI access for California’s public servants",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
@@ -964,15 +1221,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7791,
-      "importance": 0.7791,
-      "importance_score": 0.7791,
+      "score": 0.7667,
+      "importance": 0.7667,
+      "importance_score": 0.7667,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.5949,
+        "recency": 0.526,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1093,15 +1350,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.766,
-      "importance": 0.766,
-      "importance_score": 0.766,
+      "score": 0.7542,
+      "importance": 0.7542,
+      "importance_score": 0.7542,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.5668,
+        "recency": 0.5011,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1168,392 +1425,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_2ece47d85879",
-      "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-      "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-      "primary_url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-      "source": "TechCrunch：AI",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "2ba68fb7fdba7aadc5eb55ed109f0be9cdb21a06",
-          "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-          "title_zh": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-          "title_en": null,
-          "title_original": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-          "source": "TechCrunch：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-05T01:29:08Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "TechCrunch：AI"
-      ],
-      "items": [
-        {
-          "id": "2ba68fb7fdba7aadc5eb55ed109f0be9cdb21a06",
-          "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-          "title_zh": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-          "title_en": null,
-          "title_original": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-          "source": "TechCrunch：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-05T01:29:08Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7284,
-      "importance": 0.7284,
-      "importance_score": 0.7284,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.78,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6823,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-05T01:29:08Z",
-      "latest_at": "2026-12-05T01:29:08Z",
-      "primary_item": {
-        "id": "2ba68fb7fdba7aadc5eb55ed109f0be9cdb21a06",
-        "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-        "title_zh": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-        "title_en": null,
-        "title_original": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-        "source": "TechCrunch：AI",
-        "source_name": "AI HOT",
-        "site_id": "aihot",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "TechCrunch：AI",
-          "site_id": "aihot",
-          "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-          "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-          "claim_type": "reported",
-          "basis_source": "TechCrunch：AI",
-          "basis_url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "监管、法律或政策口径需核对适用地区、生效日期和原文。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_753d78fd8044",
-      "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-      "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
-      "primary_url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
-      "source": "Replit：Blog",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "4d3412508fdae31d2ac0c812dc09b8b3a0fc8d70",
-          "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-          "title_zh": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-          "title_en": null,
-          "title_original": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
-          "source": "Replit：Blog",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-05T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Replit：Blog"
-      ],
-      "items": [
-        {
-          "id": "4d3412508fdae31d2ac0c812dc09b8b3a0fc8d70",
-          "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-          "title_zh": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-          "title_en": null,
-          "title_original": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
-          "source": "Replit：Blog",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-05T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7258,
-      "importance": 0.7258,
-      "importance_score": 0.7258,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.78,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6678,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-05T00:00:00Z",
-      "latest_at": "2026-12-05T00:00:00Z",
-      "primary_item": {
-        "id": "4d3412508fdae31d2ac0c812dc09b8b3a0fc8d70",
-        "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-        "title_zh": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-        "title_en": null,
-        "title_original": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
-        "source": "Replit：Blog",
-        "source_name": "AI HOT",
-        "site_id": "aihot",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Replit：Blog",
-          "site_id": "aihot",
-          "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
-          "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-          "claim_type": "reported",
-          "basis_source": "Replit：Blog",
-          "basis_url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_fa40257c0d9f",
-      "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-      "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-      "primary_url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-      "source": "IT之家·人工智能",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "25c0e37beab1a0cc27d3166ac3dba6828fe10ba2",
-          "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-          "title_zh": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-          "title_en": null,
-          "title_original": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-04T23:11:04Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "IT之家·人工智能"
-      ],
-      "items": [
-        {
-          "id": "25c0e37beab1a0cc27d3166ac3dba6828fe10ba2",
-          "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-          "title_zh": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-          "title_en": null,
-          "title_original": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-04T23:11:04Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7244,
-      "importance": 0.7244,
-      "importance_score": 0.7244,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.78,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.66,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T23:11:04Z",
-      "latest_at": "2026-12-04T23:11:04Z",
-      "primary_item": {
-        "id": "25c0e37beab1a0cc27d3166ac3dba6828fe10ba2",
-        "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-        "title_zh": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-        "title_en": null,
-        "title_original": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-        "source": "IT之家·人工智能",
-        "source_name": "AI HOT",
-        "site_id": "aihot",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "IT之家·人工智能",
-          "site_id": "aihot",
-          "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-          "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-          "claim_type": "reported",
-          "basis_source": "IT之家·人工智能",
-          "basis_url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "融资、估值和上市信息必须再核对公司公告、SEC/交易所文件或权威原始报道。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_39ce4873150b",
       "title": "Billing contact email verification is now available",
       "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
@@ -1608,15 +1479,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7829,
-      "importance": 0.7829,
-      "importance_score": 0.7829,
+      "score": 0.7691,
+      "importance": 0.7691,
+      "importance_score": 0.7691,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6604,
+        "recency": 0.5839,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1684,476 +1555,90 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_1333ad2f6bf9",
-      "title": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
-      "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-      "primary_url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-      "source": "SemiAnalysis",
-      "source_name": "AI HOT",
+      "story_id": "story_a0b18e778396",
+      "title": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
+      "url": "https://www.aibase.com/news/32701",
+      "primary_url": "https://www.aibase.com/news/32701",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "588debec245e35541e35ba2294d1d9bfb310395d",
-          "title": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
-          "title_zh": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
+          "id": "3855160f1a872f7556d65e7ad4f24280acbcb159",
+          "title": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
+          "title_zh": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
           "title_en": null,
-          "title_original": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
+          "title_original": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-          "source": "SemiAnalysis",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
+          "url": "https://www.aibase.com/news/32701",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-04T22:19:30Z",
+          "published_at": null,
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "SemiAnalysis"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "588debec245e35541e35ba2294d1d9bfb310395d",
-          "title": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
-          "title_zh": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
+          "id": "3855160f1a872f7556d65e7ad4f24280acbcb159",
+          "title": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
+          "title_zh": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
           "title_en": null,
-          "title_original": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
+          "title_original": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-          "source": "SemiAnalysis",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
+          "url": "https://www.aibase.com/news/32701",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-04T22:19:30Z",
+          "published_at": null,
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7229,
-      "importance": 0.7229,
-      "importance_score": 0.7229,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.78,
+        "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.6518,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T22:19:30Z",
-      "latest_at": "2026-12-04T22:19:30Z",
-      "primary_item": {
-        "id": "588debec245e35541e35ba2294d1d9bfb310395d",
-        "title": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
-        "title_zh": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
-        "title_en": null,
-        "title_original": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-        "source": "SemiAnalysis",
-        "source_name": "AI HOT",
-        "site_id": "aihot",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "analysis",
-      "claim_status_label": "分析观点",
-      "claim_status_note": "标题包含推测、判断或评论信号，只能作为观点，不应直接写成事实。",
-      "claim_status_reason": "matched_analysis_signal",
-      "is_opinion": true,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "opinion",
-      "verification_score": 37,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "SemiAnalysis",
-          "site_id": "aihot",
-          "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-          "title": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
-          "claim_type": "analysis",
-          "basis_source": "SemiAnalysis",
-          "basis_url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "监管、法律或政策口径需核对适用地区、生效日期和原文。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_f7f52af5b297",
-      "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-      "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-      "primary_url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-      "source": "Amazon Science",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "2d43373113975c512d8e76601723bec0833b3cad",
-          "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-          "title_zh": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-          "title_en": null,
-          "title_original": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-          "source": "Amazon Science",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-04T21:43:06Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Amazon Science"
-      ],
-      "items": [
-        {
-          "id": "2d43373113975c512d8e76601723bec0833b3cad",
-          "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-          "title_zh": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-          "title_en": null,
-          "title_original": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-          "source": "Amazon Science",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-04T21:43:06Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7219,
-      "importance": 0.7219,
-      "importance_score": 0.7219,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.78,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6461,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T21:43:06Z",
-      "latest_at": "2026-12-04T21:43:06Z",
-      "primary_item": {
-        "id": "2d43373113975c512d8e76601723bec0833b3cad",
-        "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-        "title_zh": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-        "title_en": null,
-        "title_original": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-        "source": "Amazon Science",
-        "source_name": "AI HOT",
-        "site_id": "aihot",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "analysis",
-      "claim_status_label": "分析观点",
-      "claim_status_note": "标题包含推测、判断或评论信号，只能作为观点，不应直接写成事实。",
-      "claim_status_reason": "matched_analysis_signal",
-      "is_opinion": true,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "opinion",
-      "verification_score": 37,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Amazon Science",
-          "site_id": "aihot",
-          "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-          "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-          "claim_type": "analysis",
-          "basis_source": "Amazon Science",
-          "basis_url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_81b38378e702",
-      "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
-      "url": "https://www.minimax.io/blog/m4",
-      "primary_url": "https://www.minimax.io/blog/m4",
-      "source": "MiniMax Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "4e082a69c4b605dabd78502e119bf2c9ad4fc98e",
-          "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
-          "title_zh": null,
-          "title_en": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
-          "title_original": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.minimax.io/blog/m4",
-          "source": "MiniMax Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-04T12:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "MiniMax Blog"
-      ],
-      "items": [
-        {
-          "id": "4e082a69c4b605dabd78502e119bf2c9ad4fc98e",
-          "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
-          "title_zh": null,
-          "title_en": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
-          "title_original": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.minimax.io/blog/m4",
-          "source": "MiniMax Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-04T12:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7651,
-      "importance": 0.7651,
-      "importance_score": 0.7651,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.5615,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-04T12:00:00Z",
-      "latest_at": "2026-12-04T12:00:00Z",
+      "earliest_at": "2026-12-06T12:29:11.176684Z",
+      "latest_at": "2026-12-06T12:29:11.176684Z",
       "primary_item": {
-        "id": "4e082a69c4b605dabd78502e119bf2c9ad4fc98e",
-        "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
-        "title_zh": null,
-        "title_en": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
-        "title_original": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.minimax.io/blog/m4",
-        "source": "MiniMax Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://www.minimax.io/blog/m4",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "MiniMax Blog",
-          "site_id": "official_ai",
-          "url": "https://www.minimax.io/blog/m4",
-          "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
-          "claim_type": "confirmed",
-          "basis_source": "MiniMax Blog",
-          "basis_url": "https://www.minimax.io/blog/m4",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_3988e9fd4dad",
-      "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-      "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-      "primary_url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-      "source": "Ado Kukic",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "0323ada6173324892e3e3e594c58f7a6436b0adb",
-          "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-          "title_zh": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-          "title_en": null,
-          "title_original": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-04T22:50:08Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Ado Kukic"
-      ],
-      "items": [
-        {
-          "id": "0323ada6173324892e3e3e594c58f7a6436b0adb",
-          "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-          "title_zh": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-          "title_en": null,
-          "title_original": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-04T22:50:08Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7238,
-      "importance": 0.7238,
-      "importance_score": 0.7238,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.78,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6567,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T22:50:08Z",
-      "latest_at": "2026-12-04T22:50:08Z",
-      "primary_item": {
-        "id": "0323ada6173324892e3e3e594c58f7a6436b0adb",
-        "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-        "title_zh": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+        "id": "3855160f1a872f7556d65e7ad4f24280acbcb159",
+        "title": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
+        "title_zh": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
         "title_en": null,
-        "title_original": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+        "title_original": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-        "source": "Ado Kukic",
-        "source_name": "AI HOT",
-        "site_id": "aihot",
+        "url": "https://www.aibase.com/news/32701",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
         "source_tier": "ai_vertical",
         "source_tier_label": "AI垂直源"
       },
@@ -2170,22 +1655,22 @@
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "Ado Kukic",
-          "site_id": "aihot",
-          "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-          "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/32701",
+          "title": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI 垂直源",
-          "role": "aggregator",
-          "is_aggregator": true
+          "role": "primary_report",
+          "is_aggregator": false
         }
       ],
       "key_claims": [
         {
-          "claim": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+          "claim": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
           "claim_type": "reported",
-          "basis_source": "Ado Kukic",
-          "basis_url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/32701",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -2253,15 +1738,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7825,
-      "importance": 0.7825,
-      "importance_score": 0.7825,
+      "score": 0.7688,
+      "importance": 0.7688,
+      "importance_score": 0.7688,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6582,
+        "recency": 0.582,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2328,6 +1813,266 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_aad754675cd3",
+      "title": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
+      "url": "https://www.aibase.com/news/32711",
+      "primary_url": "https://www.aibase.com/news/32711",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "d83592cf2c3f585d7843f825560a84807fb0649f",
+          "title": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
+          "title_zh": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
+          "title_en": null,
+          "title_original": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32711",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "d83592cf2c3f585d7843f825560a84807fb0649f",
+          "title": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
+          "title_zh": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
+          "title_en": null,
+          "title_original": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32711",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-06T12:29:11.176684Z",
+      "latest_at": "2026-12-06T12:29:11.176684Z",
+      "primary_item": {
+        "id": "d83592cf2c3f585d7843f825560a84807fb0649f",
+        "title": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
+        "title_zh": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
+        "title_en": null,
+        "title_original": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32711",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/32711",
+          "title": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/32711",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "价格、币种、优惠期限和适用套餐需以官方页面为准。",
+        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_c8f6b69b6402",
+      "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+      "url": "https://www.aibase.com/news/32706",
+      "primary_url": "https://www.aibase.com/news/32706",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "e719613354ddac87bca6cd98b7284460a4d0e5f3",
+          "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+          "title_zh": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+          "title_en": null,
+          "title_original": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32706",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "e719613354ddac87bca6cd98b7284460a4d0e5f3",
+          "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+          "title_zh": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+          "title_en": null,
+          "title_original": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32706",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-06T12:29:11.176684Z",
+      "latest_at": "2026-12-06T12:29:11.176684Z",
+      "primary_item": {
+        "id": "e719613354ddac87bca6cd98b7284460a4d0e5f3",
+        "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+        "title_zh": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+        "title_en": null,
+        "title_original": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32706",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/32706",
+          "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/32706",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_4c0993555f67",
       "title": "Repository code coverage view is now in public preview",
       "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
@@ -2382,15 +2127,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7744,
-      "importance": 0.7744,
-      "importance_score": 0.7744,
+      "score": 0.7616,
+      "importance": 0.7616,
+      "importance_score": 0.7616,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6134,
+        "recency": 0.5423,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2457,67 +2202,196 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_0bf301bbe00a",
-      "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "primary_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "story_id": "story_556d07fedc01",
+      "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+      "url": "https://www.aibase.com/news/32705",
+      "primary_url": "https://www.aibase.com/news/32705",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "494eccc0c966a89e9b357bc89fe3430485db3671",
+          "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+          "title_zh": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+          "title_en": null,
+          "title_original": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32705",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "494eccc0c966a89e9b357bc89fe3430485db3671",
+          "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+          "title_zh": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+          "title_en": null,
+          "title_original": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32705",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-06T12:29:11.176684Z",
+      "latest_at": "2026-12-06T12:29:11.176684Z",
+      "primary_item": {
+        "id": "494eccc0c966a89e9b357bc89fe3430485db3671",
+        "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+        "title_zh": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+        "title_en": null,
+        "title_original": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32705",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/32705",
+          "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/32705",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_b525febc9671",
+      "title": "我给 Claude 一架价值 100 美元的无人机和一些指令 / I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "primary_url": "https://oleksgorpynich.com/blog/claude-drone",
       "source": "Hacker News 首页",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "5f874aa325b2c5f9132a16fea7f3995e27b9b379",
-          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "title_zh": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-          "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "title_original": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "id": "45d7002a5b7d366272d7f5ebbb2244a3b46022de",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令 / I gave Claude a $100 drone and some instructions",
+          "title_zh": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "title_en": "I gave Claude a $100 drone and some instructions",
+          "title_original": "I gave Claude a $100 drone and some instructions",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
           "source": "Hacker News 首页",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
           "source_tier": "community",
           "source_tier_label": "社区发现",
           "source_tier_rank": 2,
-          "published_at": "2026-12-05T17:22:31Z",
+          "published_at": "2026-12-05T23:13:03Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "73537afbb7a0e07ce12be50b0f19df14a29f231a",
-          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-          "title_zh": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+          "id": "7aaab2e0d17286f04f966c2c0add78c11aca90c6",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "title_zh": "我给 Claude 一架价值 100 美元的无人机和一些指令",
           "title_en": null,
-          "title_original": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+          "title_original": "我给 Claude 一架价值 100 美元的无人机和一些指令",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "www.anthropic.com",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "oleksgorpynich.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-12-05T18:21:43.224000Z",
+          "published_at": "2026-12-06T05:01:57.049000Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "8a3ff05874fed94538d132fb6afd8aeb4ebb6159",
-          "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "title_zh": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
-          "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "title_original": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "id": "218b9013c9a359f34aa5544c91c9bbb9a49548b9",
+          "title": "我给了克劳德一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
+          "title_zh": "我给了克劳德一架 100 美元的无人机和一些说明",
+          "title_en": "I gave Claude a $100 drone and some instructions",
+          "title_original": "I gave Claude a $100 drone and some instructions",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50775641",
+          "url": "https://news.ycombinator.com/item?id=50778976",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-12-05T17:22:31Z",
+          "published_at": "2026-12-05T23:13:03Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2526,95 +2400,95 @@
       "source_names": [
         "Hacker News 首页",
         "hackernews",
-        "www.anthropic.com"
+        "oleksgorpynich.com"
       ],
       "items": [
         {
-          "id": "5f874aa325b2c5f9132a16fea7f3995e27b9b379",
-          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "title_zh": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-          "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "title_original": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "id": "45d7002a5b7d366272d7f5ebbb2244a3b46022de",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令 / I gave Claude a $100 drone and some instructions",
+          "title_zh": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "title_en": "I gave Claude a $100 drone and some instructions",
+          "title_original": "I gave Claude a $100 drone and some instructions",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
           "source": "Hacker News 首页",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
           "source_tier": "community",
           "source_tier_label": "社区发现",
           "source_tier_rank": 2,
-          "published_at": "2026-12-05T17:22:31Z",
+          "published_at": "2026-12-05T23:13:03Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "73537afbb7a0e07ce12be50b0f19df14a29f231a",
-          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-          "title_zh": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+          "id": "7aaab2e0d17286f04f966c2c0add78c11aca90c6",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "title_zh": "我给 Claude 一架价值 100 美元的无人机和一些指令",
           "title_en": null,
-          "title_original": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+          "title_original": "我给 Claude 一架价值 100 美元的无人机和一些指令",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "www.anthropic.com",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "oleksgorpynich.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-12-05T18:21:43.224000Z",
+          "published_at": "2026-12-06T05:01:57.049000Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "8a3ff05874fed94538d132fb6afd8aeb4ebb6159",
-          "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "title_zh": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
-          "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "title_original": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "id": "218b9013c9a359f34aa5544c91c9bbb9a49548b9",
+          "title": "我给了克劳德一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
+          "title_zh": "我给了克劳德一架 100 美元的无人机和一些说明",
+          "title_en": "I gave Claude a $100 drone and some instructions",
+          "title_original": "I gave Claude a $100 drone and some instructions",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50775641",
+          "url": "https://news.ycombinator.com/item?id=50778976",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-12-05T17:22:31Z",
+          "published_at": "2026-12-05T23:13:03Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6353,
-      "importance": 0.6353,
-      "importance_score": 0.6353,
+      "score": 0.6128,
+      "importance": 0.6128,
+      "importance_score": 0.6128,
       "importance_label": "多源热议",
       "importance_breakdown": {
-        "editorial": 0.54,
+        "editorial": 0.5112,
         "source_tier": 0.54,
-        "ai_relevance": 0.75,
-        "recency": 0.8582,
+        "ai_relevance": 0.71,
+        "recency": 0.8256,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-05T17:22:31Z",
-      "latest_at": "2026-12-05T18:21:43.224000Z",
+      "earliest_at": "2026-12-05T23:13:03Z",
+      "latest_at": "2026-12-06T05:01:57.049000Z",
       "primary_item": {
-        "id": "5f874aa325b2c5f9132a16fea7f3995e27b9b379",
-        "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-        "title_zh": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-        "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-        "title_original": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "id": "45d7002a5b7d366272d7f5ebbb2244a3b46022de",
+        "title": "我给 Claude 一架价值 100 美元的无人机和一些指令 / I gave Claude a $100 drone and some instructions",
+        "title_zh": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+        "title_en": "I gave Claude a $100 drone and some instructions",
+        "title_original": "I gave Claude a $100 drone and some instructions",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "url": "https://oleksgorpynich.com/blog/claude-drone",
         "source": "Hacker News 首页",
         "source_name": "OPML RSS",
         "site_id": "opmlrss",
@@ -2636,18 +2510,18 @@
         {
           "source": "Hacker News 首页",
           "site_id": "opmlrss",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令 / I gave Claude a $100 drone and some instructions",
           "source_tier": "community",
           "source_tier_label": "社区发现",
           "role": "primary_report",
           "is_aggregator": false
         },
         {
-          "source": "www.anthropic.com",
+          "source": "oleksgorpynich.com",
           "site_id": "buzzing",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "role": "aggregator",
@@ -2656,8 +2530,8 @@
         {
           "source": "hackernews",
           "site_id": "newsnow",
-          "url": "https://news.ycombinator.com/item?id=50775641",
-          "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://news.ycombinator.com/item?id=50778976",
+          "title": "我给了克劳德一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "role": "aggregator",
@@ -2666,15 +2540,16 @@
       ],
       "key_claims": [
         {
-          "claim": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "claim": "我给 Claude 一架价值 100 美元的无人机和一些指令 / I gave Claude a $100 drone and some instructions",
           "claim_type": "reported",
           "basis_source": "Hacker News 首页",
-          "basis_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "basis_url": "https://oleksgorpynich.com/blog/claude-drone",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
+        "价格、币种、优惠期限和适用套餐需以官方页面为准。",
         "社区榜单或产品发现页不等于官方发布，不能直接当成已确认新闻。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
@@ -2682,6 +2557,191 @@
       "independent_source_count": 1,
       "repost_count": 2,
       "summary_missing": true
+    },
+    {
+      "story_id": "story_3d96b04a0c3a",
+      "title": "ChromeDevTools/chrome-devtools-mcp — 用于编码代理的 Chrome DevTools / ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "primary_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
+      "sources": [
+        {
+          "id": "e47ef8f1b8e1efa246a46e16a4da6d865fd7e4d6",
+          "title": "ChromeDevTools/chrome-devtools-mcp — 用于编码代理的 Chrome DevTools / ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents",
+          "title_zh": "ChromeDevTools/chrome-devtools-mcp — 用于编码代理的 Chrome DevTools",
+          "title_en": "ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents",
+          "title_original": "ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents",
+          "summary": "Chrome DevTools for coding agents",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "source_tier": "community",
+          "source_tier_label": "开源项目",
+          "source_tier_rank": 2,
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "a0cc37c6786d3c04c1cc629fcf894119d0d80913",
+          "title": "ChromeDevTools /      chrome-devtools-mcp",
+          "title_zh": null,
+          "title_en": "ChromeDevTools /      chrome-devtools-mcp",
+          "title_original": "ChromeDevTools /      chrome-devtools-mcp",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "source_tier_rank": 5,
+          "published_at": "2026-12-06T12:32:54.508000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub Trending",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "e47ef8f1b8e1efa246a46e16a4da6d865fd7e4d6",
+          "title": "ChromeDevTools/chrome-devtools-mcp — 用于编码代理的 Chrome DevTools / ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents",
+          "title_zh": "ChromeDevTools/chrome-devtools-mcp — 用于编码代理的 Chrome DevTools",
+          "title_en": "ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents",
+          "title_original": "ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents",
+          "summary": "Chrome DevTools for coding agents",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "source_tier": "community",
+          "source_tier_label": "开源项目",
+          "source_tier_rank": 2,
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "a0cc37c6786d3c04c1cc629fcf894119d0d80913",
+          "title": "ChromeDevTools /      chrome-devtools-mcp",
+          "title_zh": null,
+          "title_en": "ChromeDevTools /      chrome-devtools-mcp",
+          "title_original": "ChromeDevTools /      chrome-devtools-mcp",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "source_tier_rank": 5,
+          "published_at": "2026-12-06T12:32:54.508000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T12:29:11.176684Z",
+      "latest_at": "2026-12-06T12:32:54.508000Z",
+      "primary_item": {
+        "id": "e47ef8f1b8e1efa246a46e16a4da6d865fd7e4d6",
+        "title": "ChromeDevTools/chrome-devtools-mcp — 用于编码代理的 Chrome DevTools / ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents",
+        "title_zh": "ChromeDevTools/chrome-devtools-mcp — 用于编码代理的 Chrome DevTools",
+        "title_en": "ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents",
+        "title_original": "ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents",
+        "summary": "Chrome DevTools for coding agents",
+        "recommend_reason_zh": null,
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending",
+        "site_id": "github_trending",
+        "source_tier": "community",
+        "source_tier_label": "开源项目"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 48,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub Trending",
+          "site_id": "github_trending",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "title": "ChromeDevTools/chrome-devtools-mcp — 用于编码代理的 Chrome DevTools / ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents",
+          "source_tier": "community",
+          "source_tier_label": "社区发现",
+          "role": "primary_report",
+          "is_aggregator": false
+        },
+        {
+          "source": "github",
+          "site_id": "newsnow",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "title": "ChromeDevTools /      chrome-devtools-mcp",
+          "source_tier": "discussion",
+          "source_tier_label": "热议参考",
+          "role": "aggregator",
+          "is_aggregator": true
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "ChromeDevTools/chrome-devtools-mcp — 用于编码代理的 Chrome DevTools / ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents",
+          "claim_type": "reported",
+          "basis_source": "GitHub Trending",
+          "basis_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        },
+        {
+          "claim": "Chrome DevTools for coding agents",
+          "claim_type": "reported",
+          "basis_source": "GitHub Trending",
+          "basis_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "社区榜单或产品发现页不等于官方发布，不能直接当成已确认新闻。",
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 1,
+      "summary_missing": false
     }
   ]
 }
