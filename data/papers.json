@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:18:51.382055+00:00",
+  "generated_at": "2026-12-06T03:36:43.879147+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Zhutao Lv"
         ],
         "published_at": "2026-11-30T00:00:00+00:00",
-        "upvotes": 281,
+        "upvotes": 282,
         "comments": 9,
-        "discussion_score": 2828.72,
+        "discussion_score": 2838.71,
         "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 3…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2611.41659",
@@ -409,7 +409,7 @@
         "published_at": "2026-12-01T00:00:00+00:00",
         "upvotes": 234,
         "comments": 3,
-        "discussion_score": 2346.76,
+        "discussion_score": 2346.75,
         "summary": "PuzzleMixEscape is an interactive 3D escape-room benchmark that reveals frontier multimodal large language models struggle with long-horizon exploration and multi-stage reasoning, and CoordMem, an evidence-grounded memory architecture, improves performance by selectively surfacing task-relevant context.",
         "keywords": [
           "multimodal large language models (MLLMs)",
@@ -441,8 +441,8 @@
         ],
         "published_at": "2026-12-02T00:00:00+00:00",
         "upvotes": 126,
-        "comments": 1,
-        "discussion_score": 1262.81,
+        "comments": 2,
+        "discussion_score": 1264.8,
         "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying b…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.03907",
@@ -464,9 +464,9 @@
           "Jong Chul Ye"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 96,
+        "upvotes": 97,
         "comments": 3,
-        "discussion_score": 966.86,
+        "discussion_score": 976.85,
         "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it o…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.05086",
@@ -490,7 +490,7 @@
         "published_at": "2026-12-01T00:00:00+00:00",
         "upvotes": 87,
         "comments": 3,
-        "discussion_score": 876.76,
+        "discussion_score": 876.75,
         "summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context.",
         "keywords": [
           "unified foundation model",
@@ -522,8 +522,8 @@
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
         "upvotes": 77,
-        "comments": 2,
-        "discussion_score": 774.86,
+        "comments": 3,
+        "discussion_score": 776.85,
         "summary": "An AI agent that writes and executes sample-specific programs at test time improves geometric perception tasks such as pose estimation, point tracking, and view synthesis without task-specific training.",
         "keywords": [
           "AI agents",
@@ -556,7 +556,7 @@
         "published_at": "2026-12-03T00:00:00+00:00",
         "upvotes": 49,
         "comments": 2,
-        "discussion_score": 494.86,
+        "discussion_score": 494.85,
         "summary": "AnyFlow 2.0 uses distributional trajectory regression to jointly apply trajectory and distribution supervision on the same on-policy student states, improving diversity and stability in few-step diffusion distillation and achieving state-of-the-art data-free distillation across image, video, and omnimodal models.",
         "keywords": [
           "joint trajectory and distribution distillation",
@@ -588,7 +588,7 @@
         "published_at": "2026-12-02T00:00:00+00:00",
         "upvotes": 45,
         "comments": 2,
-        "discussion_score": 454.81,
+        "discussion_score": 454.8,
         "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does not help the next. To address these limitations, we introduce USDCraft v2, which formulates everyday-o…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.03411",
@@ -612,7 +612,7 @@
         "published_at": "2026-12-01T00:00:00+00:00",
         "upvotes": 43,
         "comments": 3,
-        "discussion_score": 436.76,
+        "discussion_score": 436.75,
         "summary": "A benchmark with three proxy levels evaluates how code agents and omni-reference video models interact in agentic 3D previsualization for controllable video generation.",
         "keywords": [
           "agentic 3D previsualization",
@@ -641,7 +641,7 @@
         "published_at": "2026-12-02T00:00:00+00:00",
         "upvotes": 39,
         "comments": 3,
-        "discussion_score": 396.81,
+        "discussion_score": 396.8,
         "summary": "Grounded Policy Learning uses reinforcement learning with counterfactual screen pairs to make computer-use agents ground their actions in the current screen, improving task success and screen sensitivity.",
         "keywords": [
           "multi-modal large language models",

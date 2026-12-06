@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 05 Dec 2026 23:14:32 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 03:32:15 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
@@ -40,12 +40,20 @@
 <pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
 </item>
 <item>
-<title>Codex CLI 0.174.0</title>
-<link>https://developers.openai.com/codex/changelog</link>
-<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
-<description>OpenAI Codex Changelog</description>
-<category>官方更新</category>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<title>Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude</title>
+<link>https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi</link>
+<guid isPermaLink="true">https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi</guid>
+<description>Ado Kukic</description>
+<category>行业动态</category>
+<pubDate>Sun, 06 Dec 2026 00:00:14 +0000</pubDate>
+</item>
+<item>
+<title>François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全</title>
+<link>https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0</link>
+<guid isPermaLink="true">https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0</guid>
+<description>Francois Chollet</description>
+<category>行业动态</category>
+<pubDate>Sat, 05 Dec 2026 18:43:28 +0000</pubDate>
 </item>
 <item>
 <title>GitHub Copilot in VS Code, November 2026 releases</title>
@@ -72,14 +80,6 @@
 <pubDate>Fri, 04 Dec 2026 12:38:25 +0000</pubDate>
 </item>
 <item>
-<title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
-<link>https://huggingface.co/blog/qwen4</link>
-<guid isPermaLink="true">https://huggingface.co/blog/qwen4</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查</title>
 <link>https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej</link>
 <guid isPermaLink="true">https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej</guid>
@@ -104,12 +104,12 @@
 <pubDate>Fri, 04 Dec 2026 23:11:04 +0000</pubDate>
 </item>
 <item>
-<title>Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上</title>
-<link>https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu</link>
-<guid isPermaLink="true">https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu</guid>
-<description>Ado Kukic</description>
+<title>SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据</title>
+<link>https://aihot.news/items/rdickp8zooc1r408faowh23p6</link>
+<guid isPermaLink="true">https://aihot.news/items/rdickp8zooc1r408faowh23p6</guid>
+<description>SemiAnalysis</description>
 <category>行业动态</category>
-<pubDate>Fri, 04 Dec 2026 22:50:08 +0000</pubDate>
+<pubDate>Fri, 04 Dec 2026 22:19:30 +0000</pubDate>
 </item>
 <item>
 <title>Billing contact email verification is now available</title>
@@ -118,14 +118,6 @@
 <description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Fri, 04 Dec 2026 23:13:59 +0000</pubDate>
-</item>
-<item>
-<title>SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据</title>
-<link>https://aihot.news/items/rdickp8zooc1r408faowh23p6</link>
-<guid isPermaLink="true">https://aihot.news/items/rdickp8zooc1r408faowh23p6</guid>
-<description>SemiAnalysis</description>
-<category>行业动态</category>
-<pubDate>Fri, 04 Dec 2026 22:19:30 +0000</pubDate>
 </item>
 <item>
 <title>Amazon 发布 Chronos-3：用自然语言引导时间序列预测</title>
@@ -144,28 +136,36 @@
 <pubDate>Fri, 04 Dec 2026 20:27:32 +0000</pubDate>
 </item>
 <item>
-<title>纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数</title>
-<link>https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c</link>
-<guid isPermaLink="true">https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c</guid>
-<description>Satya Nadella</description>
-<category>行业动态</category>
-<pubDate>Fri, 04 Dec 2026 18:04:24 +0000</pubDate>
+<title>MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research</title>
+<link>https://www.minimax.io/blog/m4</link>
+<guid isPermaLink="true">https://www.minimax.io/blog/m4</guid>
+<description>MiniMax Blog</description>
+<category>官方更新</category>
+<pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Comfy Agent 正式登陆 ComfyUI Desktop 本地版</title>
-<link>https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah</link>
-<guid isPermaLink="true">https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah</guid>
-<description>Comfy Blog</description>
+<title>Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上</title>
+<link>https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu</link>
+<guid isPermaLink="true">https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu</guid>
+<description>Ado Kukic</description>
 <category>行业动态</category>
-<pubDate>Fri, 04 Dec 2026 16:35:14 +0000</pubDate>
+<pubDate>Fri, 04 Dec 2026 22:50:08 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点</title>
-<link>https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb</link>
-<guid isPermaLink="true">https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb</guid>
-<description>Anthropic：Newsroom</description>
-<category>行业动态</category>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+<title>New GitHub Apps and OAuth apps require expiring user tokens</title>
+<link>https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Fri, 04 Dec 2026 22:59:55 +0000</pubDate>
+</item>
+<item>
+<title>Repository code coverage view is now in public preview</title>
+<link>https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Fri, 04 Dec 2026 18:06:45 +0000</pubDate>
 </item>
 </channel>
 </rss>
