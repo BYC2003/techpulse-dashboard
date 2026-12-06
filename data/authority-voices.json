@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:55:37.244166+00:00",
+  "generated_at": "2026-12-06T21:56:26.560165+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -125,10 +125,25 @@
       "items_scanned": 20,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-06T05:37:01+00:00"
+      "latest_at": "2026-12-06T21:52:58+00:00"
     }
   ],
   "items": [
+    {
+      "id": "66eec3253a6aaf87",
+      "title": "The Case for AI Systems Engineering",
+      "url": "https://latent.space/p/aisys/",
+      "summary": "A systems thinking approach to AI Engineering",
+      "published_at": "2026-12-06T21:52:58+00:00",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "source_kind": "interview",
+      "category": "interview",
+      "trust": "interview",
+      "trust_label": "访谈观点",
+      "verification": "访谈观点，需区分事实与受访者判断",
+      "is_opinion": true
+    },
     {
       "id": "1723ab3fdc23b83f",
       "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
@@ -180,21 +195,6 @@
       "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
       "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
       "published_at": "2026-12-04T19:48:56+00:00",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
-    },
-    {
-      "id": "f3555ec01d3af7be",
-      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
-      "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
-      "published_at": "2026-12-04T18:24:42+00:00",
       "source_id": "latent_space",
       "source_name": "Latent Space",
       "source_kind": "interview",
