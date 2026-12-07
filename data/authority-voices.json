@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:46:44.387444+00:00",
+  "generated_at": "2026-12-07T15:19:36.074658+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -65,7 +65,7 @@
       "items_scanned": 50,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-12-03T22:00:00+00:00"
+      "latest_at": "2026-12-07T14:00:00+00:00"
     },
     {
       "id": "bair",
@@ -129,6 +129,21 @@
     }
   ],
   "items": [
+    {
+      "id": "ddea73d4cc04e313",
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "summary": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
+      "published_at": "2026-12-07T14:00:00+00:00",
+      "source_id": "mit_ai",
+      "source_name": "MIT News · AI",
+      "source_kind": "research",
+      "category": "interview",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "访谈观点，需区分事实与受访者判断",
+      "is_opinion": true
+    },
     {
       "id": "43ece576cffea78b",
       "title": "Announcing the 2026 Sejnowski-Hinton Prize",
@@ -420,21 +435,6 @@
       "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
       "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
       "published_at": "2026-12-01T22:00:00+00:00",
-      "source_id": "mit_ai",
-      "source_name": "MIT News · AI",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
-      "is_opinion": false
-    },
-    {
-      "id": "6603cbabd8feedff",
-      "title": "A new form of memory helps robots learn complex skills",
-      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-      "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
-      "published_at": "2026-12-01T21:35:00+00:00",
       "source_id": "mit_ai",
       "source_name": "MIT News · AI",
       "source_kind": "research",
