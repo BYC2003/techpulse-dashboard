@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:12:02.881583+00:00",
+  "generated_at": "2026-12-07T03:33:05.361027+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Zhutao Lv"
         ],
         "published_at": "2026-11-30T00:00:00+00:00",
-        "upvotes": 285,
+        "upvotes": 286,
         "comments": 10,
-        "discussion_score": 2870.66,
+        "discussion_score": 2880.66,
         "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 3…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2611.41659",
@@ -440,9 +440,9 @@
           "Zhouchen Lin"
         ],
         "published_at": "2026-12-02T00:00:00+00:00",
-        "upvotes": 132,
+        "upvotes": 133,
         "comments": 2,
-        "discussion_score": 1324.76,
+        "discussion_score": 1334.75,
         "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying b…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.03907",
@@ -464,9 +464,9 @@
           "Jong Chul Ye"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 103,
+        "upvotes": 104,
         "comments": 3,
-        "discussion_score": 1036.81,
+        "discussion_score": 1046.8,
         "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it o…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.05086",
@@ -488,9 +488,9 @@
           "Jing Lyu"
         ],
         "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 89,
+        "upvotes": 91,
         "comments": 3,
-        "discussion_score": 896.71,
+        "discussion_score": 916.71,
         "summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context.",
         "keywords": [
           "unified foundation model",
@@ -521,9 +521,9 @@
           "Siyi Chen"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 81,
+        "upvotes": 83,
         "comments": 3,
-        "discussion_score": 816.81,
+        "discussion_score": 836.8,
         "summary": "An AI agent that writes and executes sample-specific programs at test time improves geometric perception tasks such as pose estimation, point tracking, and view synthesis without task-specific training.",
         "keywords": [
           "AI agents",
@@ -554,9 +554,9 @@
           "Guanqi Zhan"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 50,
+        "upvotes": 51,
         "comments": 2,
-        "discussion_score": 504.81,
+        "discussion_score": 514.8,
         "summary": "AnyFlow 2.0 uses distributional trajectory regression to jointly apply trajectory and distribution supervision on the same on-policy student states, improving diversity and stability in few-step diffusion distillation and achieving state-of-the-art data-free distillation across image, video, and omnimodal models.",
         "keywords": [
           "joint trajectory and distribution distillation",
@@ -588,7 +588,7 @@
         "published_at": "2026-12-02T00:00:00+00:00",
         "upvotes": 47,
         "comments": 3,
-        "discussion_score": 476.76,
+        "discussion_score": 476.75,
         "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does not help the next. To address these limitations, we introduce USDCraft v2, which formulates everyday-o…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.03411",
@@ -597,36 +597,32 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.02018",
-        "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+        "id": "2612.04357",
+        "title": "Grounded Policy Learning for Computer Use Agents",
         "authors": [
-          "Chenxing Jiang",
-          "Zihao Yang",
-          "Zhaohai Li",
-          "Xinyu Fang",
-          "Shifeng Liu",
-          "Songtao Jiang",
-          "Shuming Liu",
-          "Xin Zhou"
+          "Hyunseo Yang",
+          "Byungwoo Jeon",
+          "Jinheon Baek",
+          "Jinwoo Shin"
         ],
-        "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 45,
+        "published_at": "2026-12-02T00:00:00+00:00",
+        "upvotes": 44,
         "comments": 3,
-        "discussion_score": 456.71,
-        "summary": "A benchmark with three proxy levels evaluates how code agents and omni-reference video models interact in agentic 3D previsualization for controllable video generation.",
+        "discussion_score": 446.75,
+        "summary": "Grounded Policy Learning uses reinforcement learning with counterfactual screen pairs to make computer-use agents ground their actions in the current screen, improving task success and screen sensitivity.",
         "keywords": [
-          "agentic 3D previsualization",
-          "code agents",
-          "omni-reference video models",
-          "agentic video pipelines",
-          "execution harness",
-          "proxy granularity",
-          "prompt engineering",
-          "generative backend"
+          "multi-modal large language models",
+          "computer use agents (CUAs)",
+          "imitation learning",
+          "reinforcement learning",
+          "Grounded Policy Learning (GPL)",
+          "counterfactual state pairs",
+          "CUASense benchmark",
+          "screen sensitivity index"
         ],
-        "url": "https://arxiv.org/abs/2612.02018",
-        "arxiv_url": "https://arxiv.org/abs/2612.02018",
-        "discussion_url": "https://huggingface.co/papers/2612.02018",
+        "url": "https://arxiv.org/abs/2612.04357",
+        "arxiv_url": "https://arxiv.org/abs/2612.04357",
+        "discussion_url": "https://huggingface.co/papers/2612.04357",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -645,7 +641,7 @@
         "published_at": "2026-12-03T00:00:00+00:00",
         "upvotes": 42,
         "comments": 3,
-        "discussion_score": 426.81,
+        "discussion_score": 426.8,
         "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.05163",
