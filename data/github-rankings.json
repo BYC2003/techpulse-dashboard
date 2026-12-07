@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:56:25.748036+00:00",
+  "generated_at": "2026-12-07T02:11:54.829961+00:00",
   "source": "GitHub Trending",
   "methodology": "抓取 GitHub 官方 Trending 页面，读取页面展示的周期新增 Star 与仓库信息。",
   "periods": {
@@ -15,10 +15,10 @@
           "url": "https://github.com/anthropics/formal-math",
           "description": "",
           "language": "Lean",
-          "total_stars": 2113,
-          "period_stars": 864,
+          "total_stars": 2137,
+          "period_stars": 949,
           "period_label": "本周新增 Star",
-          "period_text": "864 stars this week"
+          "period_text": "949 stars this week"
         },
         {
           "rank": 2,
@@ -28,10 +28,10 @@
           "url": "https://github.com/VoltAgent/awesome-design-md",
           "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
           "language": "",
-          "total_stars": 135711,
-          "period_stars": 4625,
+          "total_stars": 135864,
+          "period_stars": 5939,
           "period_label": "本周新增 Star",
-          "period_text": "4,625 stars this week"
+          "period_text": "5,939 stars this week"
         },
         {
           "rank": 3,
@@ -41,10 +41,10 @@
           "url": "https://github.com/p-e-w/heretic",
           "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
           "language": "Python",
-          "total_stars": 45987,
-          "period_stars": 2158,
+          "total_stars": 46054,
+          "period_stars": 2057,
           "period_label": "本周新增 Star",
-          "period_text": "2,158 stars this week"
+          "period_text": "2,057 stars this week"
         },
         {
           "rank": 4,
@@ -54,10 +54,10 @@
           "url": "https://github.com/mvanhorn/last30days-skill",
           "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
           "language": "Python",
-          "total_stars": 81419,
-          "period_stars": 4425,
+          "total_stars": 81474,
+          "period_stars": 4233,
           "period_label": "本周新增 Star",
-          "period_text": "4,425 stars this week"
+          "period_text": "4,233 stars this week"
         },
         {
           "rank": 5,
@@ -67,10 +67,10 @@
           "url": "https://github.com/zhouxiaoka/autoclip",
           "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
           "language": "Python",
-          "total_stars": 22622,
-          "period_stars": 4478,
+          "total_stars": 22682,
+          "period_stars": 4162,
           "period_label": "本周新增 Star",
-          "period_text": "4,478 stars this week"
+          "period_text": "4,162 stars this week"
         },
         {
           "rank": 6,
@@ -80,10 +80,10 @@
           "url": "https://github.com/stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
           "language": "TypeScript",
-          "total_stars": 160038,
-          "period_stars": 14537,
+          "total_stars": 160472,
+          "period_stars": 15240,
           "period_label": "本周新增 Star",
-          "period_text": "14,537 stars this week"
+          "period_text": "15,240 stars this week"
         },
         {
           "rank": 7,
@@ -93,10 +93,10 @@
           "url": "https://github.com/thesysdev/openui",
           "description": "The Open Standard for Generative UI",
           "language": "TypeScript",
-          "total_stars": 19171,
-          "period_stars": 2111,
+          "total_stars": 19388,
+          "period_stars": 3232,
           "period_label": "本周新增 Star",
-          "period_text": "2,111 stars this week"
+          "period_text": "3,232 stars this week"
         },
         {
           "rank": 8,
@@ -106,10 +106,10 @@
           "url": "https://github.com/elementalsouls/Claude-BugHunter",
           "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
           "language": "Python",
-          "total_stars": 35858,
-          "period_stars": 8163,
+          "total_stars": 35934,
+          "period_stars": 7983,
           "period_label": "本周新增 Star",
-          "period_text": "8,163 stars this week"
+          "period_text": "7,983 stars this week"
         },
         {
           "rank": 9,
@@ -119,10 +119,10 @@
           "url": "https://github.com/kunkundi/crossdesk",
           "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
           "language": "C++",
-          "total_stars": 12050,
-          "period_stars": 2930,
+          "total_stars": 12088,
+          "period_stars": 2822,
           "period_label": "本周新增 Star",
-          "period_text": "2,930 stars this week"
+          "period_text": "2,822 stars this week"
         },
         {
           "rank": 10,
@@ -132,10 +132,10 @@
           "url": "https://github.com/cathrynlavery/diagram-design",
           "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
           "language": "HTML",
-          "total_stars": 79875,
-          "period_stars": 4816,
+          "total_stars": 79942,
+          "period_stars": 4658,
           "period_label": "本周新增 Star",
-          "period_text": "4,816 stars this week"
+          "period_text": "4,658 stars this week"
         }
       ]
     },
@@ -151,10 +151,10 @@
           "url": "https://github.com/elementalsouls/Claude-BugHunter",
           "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
           "language": "Python",
-          "total_stars": 35858,
-          "period_stars": 30565,
+          "total_stars": 35934,
+          "period_stars": 30664,
           "period_label": "本月新增 Star",
-          "period_text": "30,565 stars this month"
+          "period_text": "30,664 stars this month"
         },
         {
           "rank": 2,
@@ -164,10 +164,10 @@
           "url": "https://github.com/backnotprop/plannotator",
           "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
           "language": "TypeScript",
-          "total_stars": 16719,
-          "period_stars": 6788,
+          "total_stars": 16733,
+          "period_stars": 6904,
           "period_label": "本月新增 Star",
-          "period_text": "6,788 stars this month"
+          "period_text": "6,904 stars this month"
         },
         {
           "rank": 3,
@@ -177,10 +177,10 @@
           "url": "https://github.com/google-labs-code/stitch-skills",
           "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
           "language": "TypeScript",
-          "total_stars": 16953,
-          "period_stars": 8026,
+          "total_stars": 16986,
+          "period_stars": 8309,
           "period_label": "本月新增 Star",
-          "period_text": "8,026 stars this month"
+          "period_text": "8,309 stars this month"
         },
         {
           "rank": 4,
@@ -190,10 +190,10 @@
           "url": "https://github.com/anthropics/skills",
           "description": "Public repository for Agent Skills",
           "language": "Python",
-          "total_stars": 205111,
-          "period_stars": 17641,
+          "total_stars": 205172,
+          "period_stars": 17647,
           "period_label": "本月新增 Star",
-          "period_text": "17,641 stars this month"
+          "period_text": "17,647 stars this month"
         },
         {
           "rank": 5,
@@ -203,10 +203,10 @@
           "url": "https://github.com/mvanhorn/last30days-skill",
           "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
           "language": "Python",
-          "total_stars": 81419,
-          "period_stars": 14560,
+          "total_stars": 81474,
+          "period_stars": 14858,
           "period_label": "本月新增 Star",
-          "period_text": "14,560 stars this month"
+          "period_text": "14,858 stars this month"
         },
         {
           "rank": 6,
@@ -216,10 +216,10 @@
           "url": "https://github.com/HKUDS/CLI-Anything",
           "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
           "language": "Python",
-          "total_stars": 71465,
-          "period_stars": 13168,
+          "total_stars": 71510,
+          "period_stars": 13363,
           "period_label": "本月新增 Star",
-          "period_text": "13,168 stars this month"
+          "period_text": "13,363 stars this month"
         },
         {
           "rank": 7,
@@ -229,10 +229,10 @@
           "url": "https://github.com/p-e-w/heretic",
           "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
           "language": "Python",
-          "total_stars": 45987,
-          "period_stars": 6332,
+          "total_stars": 46054,
+          "period_stars": 6385,
           "period_label": "本月新增 Star",
-          "period_text": "6,332 stars this month"
+          "period_text": "6,385 stars this month"
         },
         {
           "rank": 8,
@@ -242,10 +242,10 @@
           "url": "https://github.com/pingdotgg/t3code",
           "description": "The best way to control Claude Code, Codex and more from any computer or phone",
           "language": "TypeScript",
-          "total_stars": 91079,
-          "period_stars": 43200,
+          "total_stars": 91242,
+          "period_stars": 42374,
           "period_label": "本月新增 Star",
-          "period_text": "43,200 stars this month"
+          "period_text": "42,374 stars this month"
         },
         {
           "rank": 9,
@@ -255,10 +255,10 @@
           "url": "https://github.com/kajisho5/ffmpeg-skill",
           "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
           "language": "Python",
-          "total_stars": 14720,
-          "period_stars": 9887,
+          "total_stars": 14769,
+          "period_stars": 10064,
           "period_label": "本月新增 Star",
-          "period_text": "9,887 stars this month"
+          "period_text": "10,064 stars this month"
         },
         {
           "rank": 10,
@@ -268,10 +268,10 @@
           "url": "https://github.com/tradermonty/claude-trading-skills",
           "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
           "language": "Python",
-          "total_stars": 10055,
-          "period_stars": 6238,
+          "total_stars": 10081,
+          "period_stars": 6372,
           "period_label": "本月新增 Star",
-          "period_text": "6,238 stars this month"
+          "period_text": "6,372 stars this month"
         }
       ]
     }
