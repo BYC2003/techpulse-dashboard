@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:33:00.105498+00:00",
+  "generated_at": "2026-12-07T11:46:44.387444+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -17,7 +17,7 @@
       "items_scanned": 10,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-12-04T12:58:10+00:00"
+      "latest_at": "2026-12-07T09:40:30+00:00"
     },
     {
       "id": "iclr_blog",
@@ -129,6 +129,21 @@
     }
   ],
   "items": [
+    {
+      "id": "43ece576cffea78b",
+      "title": "Announcing the 2026 Sejnowski-Hinton Prize",
+      "url": "https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize/",
+      "summary": "The NeurIPS organizing committee is pleased to announce the winner of the 2026 Sejnowski-Hinton Prize: Kirkpatrick J, Pascanu R, Rabinowitz N, Veness J, Desjardins G, Rusu AA, Milan K, Quan J, Ramalho T, Grabska-Barwinska A, Hassabis D, Clopath C, Kumaran D, Hadsell R for their 2017 paper “Overcoming catastrophic forg…",
+      "published_at": "2026-12-07T09:40:30+00:00",
+      "source_id": "neurips_blog",
+      "source_name": "NeurIPS Blog",
+      "source_kind": "conference",
+      "category": "conference",
+      "trust": "official",
+      "trust_label": "会议官方",
+      "verification": "会议官方页面，具体安排以原文为准",
+      "is_opinion": false
+    },
     {
       "id": "66eec3253a6aaf87",
       "title": "The Case for AI Systems Engineering",
@@ -473,21 +488,6 @@
       "trust_label": "研究机构",
       "verification": "研究机构原文，以论文或原文为准",
       "is_opinion": false
-    },
-    {
-      "id": "0188d07df29e912d",
-      "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
-      "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
-      "summary": "\"If we pause now, people still won't understand what's at stake.\"",
-      "published_at": "2026-11-27T18:01:14+00:00",
-      "source_id": "dwarkesh",
-      "source_name": "Dwarkesh Podcast",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
     }
   ]
 }

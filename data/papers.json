@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:33:05.361027+00:00",
+  "generated_at": "2026-12-07T11:46:48.902604+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -375,82 +375,6 @@
     "source_url": "https://huggingface.co/papers",
     "items": [
       {
-        "id": "2611.41659",
-        "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
-        "authors": [
-          "Chenhao Dang",
-          "Jiahe Song",
-          "Tonghan Wang",
-          "Xiaoce Wang",
-          "Li Meng",
-          "Chuang Wang",
-          "Hengrui Kang",
-          "Zhutao Lv"
-        ],
-        "published_at": "2026-11-30T00:00:00+00:00",
-        "upvotes": 286,
-        "comments": 10,
-        "discussion_score": 2880.66,
-        "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 3…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2611.41659",
-        "arxiv_url": "https://arxiv.org/abs/2611.41659",
-        "discussion_url": "https://huggingface.co/papers/2611.41659",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.00725",
-        "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
-        "authors": [
-          "Ran Chen",
-          "Haodong Wang",
-          "Haojian Huang"
-        ],
-        "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 238,
-        "comments": 3,
-        "discussion_score": 2386.71,
-        "summary": "PuzzleMixEscape is an interactive 3D escape-room benchmark that reveals frontier multimodal large language models struggle with long-horizon exploration and multi-stage reasoning, and CoordMem, an evidence-grounded memory architecture, improves performance by selectively surfacing task-relevant context.",
-        "keywords": [
-          "multimodal large language models (MLLMs)",
-          "embodied agents",
-          "frontier MLLMs",
-          "interactive 3D escape-room benchmark",
-          "trajectory diagnostics",
-          "evidence-grounded memory architecture",
-          "CoordMem",
-          "memory curation"
-        ],
-        "url": "https://arxiv.org/abs/2612.00725",
-        "arxiv_url": "https://arxiv.org/abs/2612.00725",
-        "discussion_url": "https://huggingface.co/papers/2612.00725",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.03907",
-        "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
-        "authors": [
-          "Wenjun Feng",
-          "Yifei Shen",
-          "Hao Liu",
-          "Jinbo Sun",
-          "Haoxiang Guan",
-          "Guang Liang",
-          "Xiaoqian Cheng",
-          "Zhouchen Lin"
-        ],
-        "published_at": "2026-12-02T00:00:00+00:00",
-        "upvotes": 133,
-        "comments": 2,
-        "discussion_score": 1334.75,
-        "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying b…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.03907",
-        "arxiv_url": "https://arxiv.org/abs/2612.03907",
-        "discussion_url": "https://huggingface.co/papers/2612.03907",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.05086",
         "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
         "authors": [
@@ -464,47 +388,14 @@
           "Jong Chul Ye"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 104,
+        "upvotes": 109,
         "comments": 3,
-        "discussion_score": 1046.8,
+        "discussion_score": 1096.79,
         "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it o…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.05086",
         "arxiv_url": "https://arxiv.org/abs/2612.05086",
         "discussion_url": "https://huggingface.co/papers/2612.05086",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.01618",
-        "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-        "authors": [
-          "Shaobin Zhuang",
-          "Zhipeng Huang",
-          "Canmiao Fu",
-          "Xiaoqiang Zhou",
-          "Hao Lu",
-          "Ying Zhang",
-          "Chen Li",
-          "Jing Lyu"
-        ],
-        "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 91,
-        "comments": 3,
-        "discussion_score": 916.71,
-        "summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context.",
-        "keywords": [
-          "unified foundation model",
-          "multimodal creation",
-          "Asymmetrical Mixture-of-Transformer",
-          "A-MoT",
-          "native pixel-space architecture",
-          "attention residuals transformer",
-          "MoT",
-          "asymmetrical attention"
-        ],
-        "url": "https://arxiv.org/abs/2612.01618",
-        "arxiv_url": "https://arxiv.org/abs/2612.01618",
-        "discussion_url": "https://huggingface.co/papers/2612.01618",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -521,9 +412,9 @@
           "Siyi Chen"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 83,
+        "upvotes": 85,
         "comments": 3,
-        "discussion_score": 836.8,
+        "discussion_score": 856.79,
         "summary": "An AI agent that writes and executes sample-specific programs at test time improves geometric perception tasks such as pose estimation, point tracking, and view synthesis without task-specific training.",
         "keywords": [
           "AI agents",
@@ -541,6 +432,30 @@
         "source": "Hugging Face Daily Papers"
       },
       {
+        "id": "2612.04464",
+        "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+        "authors": [
+          "Yingpeng Ma",
+          "Yifei Leng",
+          "Yixin Huang",
+          "Yurun Chen",
+          "Chiyu Song",
+          "Shudong Liu",
+          "Jianing Zhao",
+          "Pu Shi"
+        ],
+        "published_at": "2026-12-02T00:00:00+00:00",
+        "upvotes": 67,
+        "comments": 3,
+        "discussion_score": 676.74,
+        "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine busin…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.04464",
+        "arxiv_url": "https://arxiv.org/abs/2612.04464",
+        "discussion_url": "https://huggingface.co/papers/2612.04464",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2612.05524",
         "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
         "authors": [
@@ -554,9 +469,9 @@
           "Guanqi Zhan"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 51,
+        "upvotes": 52,
         "comments": 2,
-        "discussion_score": 514.8,
+        "discussion_score": 524.79,
         "summary": "AnyFlow 2.0 uses distributional trajectory regression to jointly apply trajectory and distribution supervision on the same on-policy student states, improving diversity and stability in few-step diffusion distillation and achieving state-of-the-art data-free distillation across image, video, and omnimodal models.",
         "keywords": [
           "joint trajectory and distribution distillation",
@@ -574,29 +489,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.03411",
-        "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
-        "authors": [
-          "Chuanrui Zhang",
-          "Duomin Wang",
-          "Zaijia Yang",
-          "Lu Shi",
-          "Daquan Zhou",
-          "Ruihua Zhang",
-          "Ziwei Wang"
-        ],
-        "published_at": "2026-12-02T00:00:00+00:00",
-        "upvotes": 47,
-        "comments": 3,
-        "discussion_score": 476.75,
-        "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does not help the next. To address these limitations, we introduce USDCraft v2, which formulates everyday-o…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.03411",
-        "arxiv_url": "https://arxiv.org/abs/2612.03411",
-        "discussion_url": "https://huggingface.co/papers/2612.03411",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.04357",
         "title": "Grounded Policy Learning for Computer Use Agents",
         "authors": [
@@ -608,7 +500,7 @@
         "published_at": "2026-12-02T00:00:00+00:00",
         "upvotes": 44,
         "comments": 3,
-        "discussion_score": 446.75,
+        "discussion_score": 446.74,
         "summary": "Grounded Policy Learning uses reinforcement learning with counterfactual screen pairs to make computer-use agents ground their actions in the current screen, improving task success and screen sensitivity.",
         "keywords": [
           "multi-modal large language models",
@@ -641,12 +533,113 @@
         "published_at": "2026-12-03T00:00:00+00:00",
         "upvotes": 42,
         "comments": 3,
-        "discussion_score": 426.8,
+        "discussion_score": 426.79,
         "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.05163",
         "arxiv_url": "https://arxiv.org/abs/2612.05163",
         "discussion_url": "https://huggingface.co/papers/2612.05163",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.06137",
+        "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+        "authors": [
+          "Tiancheng Zhu",
+          "Mingjie Chen",
+          "Mingxue Zhang",
+          "Tian Gao",
+          "Rui Yang",
+          "Yuxuan Xi",
+          "Chaohui Xu",
+          "Shifeng Peng"
+        ],
+        "published_at": "2026-12-03T00:00:00+00:00",
+        "upvotes": 41,
+        "comments": 3,
+        "discussion_score": 416.79,
+        "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A State Tracker incrementally summarizes confirmed history into two isolated, verdict-free fields: Task…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.06137",
+        "arxiv_url": "https://arxiv.org/abs/2612.06137",
+        "discussion_url": "https://huggingface.co/papers/2612.06137",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.07395",
+        "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+        "authors": [
+          "Xunhao Lai",
+          "Vito Zhang",
+          "Yufeng Yang",
+          "Weiqi Xu",
+          "Xiaoyu He",
+          "Xiaolong Li",
+          "Yanxi Wu",
+          "Haichao Zhu"
+        ],
+        "published_at": "2026-12-04T00:00:00+00:00",
+        "upvotes": 40,
+        "comments": 2,
+        "discussion_score": 404.83,
+        "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query he…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.07395",
+        "arxiv_url": "https://arxiv.org/abs/2612.07395",
+        "discussion_url": "https://huggingface.co/papers/2612.07395",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.06310",
+        "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+        "authors": [
+          "Hao Phung",
+          "Matan Levy",
+          "Kfir Aberman",
+          "Hadar Averbuch-Elor"
+        ],
+        "published_at": "2026-12-03T00:00:00+00:00",
+        "upvotes": 35,
+        "comments": 5,
+        "discussion_score": 360.79,
+        "summary": "A training-free role-aware acceleration framework reduces computation for video editing by separately optimizing source and target token processing, improving quality-compute trade-offs up to 10x FLOPs reduction.",
+        "keywords": [
+          "video editing models",
+          "pretrained video generation models",
+          "source tokens",
+          "target tokens",
+          "denoising steps",
+          "neighboring frames",
+          "feature caching",
+          "temporal token reduction"
+        ],
+        "url": "https://arxiv.org/abs/2612.06310",
+        "arxiv_url": "https://arxiv.org/abs/2612.06310",
+        "discussion_url": "https://huggingface.co/papers/2612.06310",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.07890",
+        "title": "CodeV: Taming Video Generation via Agentic Coding",
+        "authors": [
+          "Longbin Ji",
+          "Wenxue Li",
+          "Kaifei Wang",
+          "Yujia Zhang",
+          "Jiaqi Xu",
+          "Songlian Li",
+          "Xiaodi Li",
+          "Le Wang"
+        ],
+        "published_at": "2026-12-04T00:00:00+00:00",
+        "upvotes": 32,
+        "comments": 2,
+        "discussion_score": 324.83,
+        "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-b…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.07890",
+        "arxiv_url": "https://arxiv.org/abs/2612.07890",
+        "discussion_url": "https://huggingface.co/papers/2612.07890",
         "source": "Hugging Face Daily Papers"
       }
     ]
