@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:19:36.074658+00:00",
+  "generated_at": "2026-12-08T00:53:58.279805+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -125,10 +125,25 @@
       "items_scanned": 20,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-06T21:52:58+00:00"
+      "latest_at": "2026-12-07T22:44:03+00:00"
     }
   ],
   "items": [
+    {
+      "id": "44aafd650e35c7dd",
+      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "url": "https://latent.space/p/multiply/",
+      "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+      "published_at": "2026-12-07T22:44:03+00:00",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "source_kind": "interview",
+      "category": "interview",
+      "trust": "interview",
+      "trust_label": "访谈观点",
+      "verification": "访谈观点，需区分事实与受访者判断",
+      "is_opinion": true
+    },
     {
       "id": "ddea73d4cc04e313",
       "title": "What does it mean to be a scientist in a world with AI?",
@@ -178,7 +193,7 @@
       "id": "1723ab3fdc23b83f",
       "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
       "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
       "published_at": "2026-12-06T05:37:01+00:00",
       "source_id": "latent_space",
       "source_name": "Latent Space",
@@ -217,21 +232,6 @@
       "trust": "official",
       "trust_label": "官方实验室",
       "verification": "机构官方发布，以原文为准",
-      "is_opinion": true
-    },
-    {
-      "id": "d451adf031f5158b",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-      "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
-      "published_at": "2026-12-04T19:48:56+00:00",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
-      "verification": "访谈观点，需区分事实与受访者判断",
       "is_opinion": true
     },
     {

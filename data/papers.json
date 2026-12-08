@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:19:41.089295+00:00",
+  "generated_at": "2026-12-08T00:54:03.237646+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Siyi Chen"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 85,
+        "upvotes": 86,
         "comments": 3,
-        "discussion_score": 856.78,
+        "discussion_score": 866.76,
         "summary": "An AI agent that writes and executes sample-specific programs at test time improves geometric perception tasks such as pose estimation, point tracking, and view synthesis without task-specific training.",
         "keywords": [
           "AI agents",
@@ -421,9 +421,9 @@
           "Pu Shi"
         ],
         "published_at": "2026-12-02T00:00:00+00:00",
-        "upvotes": 75,
+        "upvotes": 82,
         "comments": 4,
-        "discussion_score": 758.73,
+        "discussion_score": 828.71,
         "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine busin…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.04464",
@@ -445,9 +445,9 @@
           "Guanqi Zhan"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 52,
+        "upvotes": 51,
         "comments": 2,
-        "discussion_score": 524.78,
+        "discussion_score": 514.76,
         "summary": "AnyFlow 2.0 uses distributional trajectory regression to jointly apply trajectory and distribution supervision on the same on-policy student states, improving diversity and stability in few-step diffusion distillation and achieving state-of-the-art data-free distillation across image, video, and omnimodal models.",
         "keywords": [
           "joint trajectory and distribution distillation",
@@ -478,38 +478,14 @@
           "Haichao Zhu"
         ],
         "published_at": "2026-12-04T00:00:00+00:00",
-        "upvotes": 43,
+        "upvotes": 47,
         "comments": 2,
-        "discussion_score": 434.83,
+        "discussion_score": 474.81,
         "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query he…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.07395",
         "arxiv_url": "https://arxiv.org/abs/2612.07395",
         "discussion_url": "https://huggingface.co/papers/2612.07395",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.05163",
-        "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-        "authors": [
-          "Zhe Hu",
-          "Rui Jiang",
-          "Ying Chen",
-          "Zhifeng Gu",
-          "Chunyu Sun",
-          "Weizhen Li",
-          "Lei Yi",
-          "Wenwei Zhang"
-        ],
-        "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 42,
-        "comments": 3,
-        "discussion_score": 426.78,
-        "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.05163",
-        "arxiv_url": "https://arxiv.org/abs/2612.05163",
-        "discussion_url": "https://huggingface.co/papers/2612.05163",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -526,14 +502,38 @@
           "Shifeng Peng"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 41,
+        "upvotes": 40,
         "comments": 3,
-        "discussion_score": 416.78,
+        "discussion_score": 406.76,
         "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A State Tracker incrementally summarizes confirmed history into two isolated, verdict-free fields: Task…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.06137",
         "arxiv_url": "https://arxiv.org/abs/2612.06137",
         "discussion_url": "https://huggingface.co/papers/2612.06137",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.07890",
+        "title": "CodeV: Taming Video Generation via Agentic Coding",
+        "authors": [
+          "Longbin Ji",
+          "Wenxue Li",
+          "Kaifei Wang",
+          "Yujia Zhang",
+          "Jiaqi Xu",
+          "Songlian Li",
+          "Xiaodi Li",
+          "Le Wang"
+        ],
+        "published_at": "2026-12-04T00:00:00+00:00",
+        "upvotes": 37,
+        "comments": 2,
+        "discussion_score": 374.81,
+        "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-b…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.07890",
+        "arxiv_url": "https://arxiv.org/abs/2612.07890",
+        "discussion_url": "https://huggingface.co/papers/2612.07890",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -546,9 +546,9 @@
           "Hadar Averbuch-Elor"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 35,
+        "upvotes": 36,
         "comments": 5,
-        "discussion_score": 360.78,
+        "discussion_score": 370.76,
         "summary": "A training-free role-aware acceleration framework reduces computation for video editing by separately optimizing source and target token processing, improving quality-compute trade-offs up to 10x FLOPs reduction.",
         "keywords": [
           "video editing models",
@@ -566,30 +566,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.07890",
-        "title": "CodeV: Taming Video Generation via Agentic Coding",
-        "authors": [
-          "Longbin Ji",
-          "Wenxue Li",
-          "Kaifei Wang",
-          "Yujia Zhang",
-          "Jiaqi Xu",
-          "Songlian Li",
-          "Xiaodi Li",
-          "Le Wang"
-        ],
-        "published_at": "2026-12-04T00:00:00+00:00",
-        "upvotes": 35,
-        "comments": 2,
-        "discussion_score": 354.83,
-        "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-b…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.07890",
-        "arxiv_url": "https://arxiv.org/abs/2612.07890",
-        "discussion_url": "https://huggingface.co/papers/2612.07890",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2611.35062",
         "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
         "authors": [
@@ -603,9 +579,9 @@
           "Hohin Kwan"
         ],
         "published_at": "2026-11-25T00:00:00+00:00",
-        "upvotes": 29,
+        "upvotes": 31,
         "comments": 1,
-        "discussion_score": 292.4,
+        "discussion_score": 312.38,
         "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2611.35062",
@@ -614,35 +590,45 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.05439",
-        "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
+        "id": "2612.07628",
+        "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
         "authors": [
-          "Lan Luo",
-          "Haojia Wei",
-          "Jue Chen",
-          "Ziqi Ye",
-          "Xue Jiang",
-          "Zhihang Zhong",
-          "Yue Zhou"
+          "Minhyuk Hwang",
+          "Joonghyuk Shin",
+          "Jaesik Park"
+        ],
+        "published_at": "2026-12-04T00:00:00+00:00",
+        "upvotes": 29,
+        "comments": 1,
+        "discussion_score": 292.81,
+        "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annotated with program state, testing input effects, persistence and history-dependent events, including whether the model r…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.07628",
+        "arxiv_url": "https://arxiv.org/abs/2612.07628",
+        "discussion_url": "https://huggingface.co/papers/2612.07628",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.04936",
+        "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+        "authors": [
+          "Xiaohe Bo",
+          "Ruifeng Hu",
+          "Jianxun Lian",
+          "Haotian Li",
+          "Ji Zhu",
+          "Hao Liao",
+          "Xu Chen"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 27,
+        "upvotes": 26,
         "comments": 2,
-        "discussion_score": 274.78,
-        "summary": "A multi-view drone dataset and reinforcement learning framework enable active viewpoint selection to improve fine-grained vehicle recognition under limited observation budgets.",
-        "keywords": [
-          "fine-grained vehicle recognition",
-          "multi-view dataset",
-          "reinforcement learning",
-          "active recognition",
-          "shared recognizer",
-          "policy",
-          "viewpoint selection",
-          "brand-specific adaptation"
-        ],
-        "url": "https://arxiv.org/abs/2612.05439",
-        "arxiv_url": "https://arxiv.org/abs/2612.05439",
-        "discussion_url": "https://huggingface.co/papers/2612.05439",
+        "discussion_score": 264.76,
+        "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Impr…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.04936",
+        "arxiv_url": "https://arxiv.org/abs/2612.04936",
+        "discussion_url": "https://huggingface.co/papers/2612.04936",
         "source": "Hugging Face Daily Papers"
       }
     ]
