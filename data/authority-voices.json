@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:45:04.915185+00:00",
+  "generated_at": "2026-12-08T22:33:47.380341+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -65,7 +65,7 @@
       "items_scanned": 50,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-12-07T14:00:00+00:00"
+      "latest_at": "2026-12-09T19:20:00+00:00"
     },
     {
       "id": "bair",
@@ -98,7 +98,7 @@
       "kind": "lab",
       "trust": "official",
       "ok": true,
-      "items_scanned": 1448,
+      "items_scanned": 1450,
       "items_kept": 3,
       "error": "",
       "latest_at": "2026-12-05T09:00:00+00:00"
@@ -129,6 +129,36 @@
     }
   ],
   "items": [
+    {
+      "id": "66911dfb0fec90da",
+      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
+      "published_at": "2026-12-09T19:20:00+00:00",
+      "source_id": "mit_ai",
+      "source_name": "MIT News · AI",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
+    {
+      "id": "c92872e018c5f90a",
+      "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+      "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+      "summary": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.",
+      "published_at": "2026-12-08T21:50:00+00:00",
+      "source_id": "mit_ai",
+      "source_name": "MIT News · AI",
+      "source_kind": "research",
+      "category": "conference",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "会议官方页面，具体安排以原文为准",
+      "is_opinion": false
+    },
     {
       "id": "49c0422fa1cd01f1",
       "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
@@ -325,21 +355,6 @@
       "is_opinion": false
     },
     {
-      "id": "7446041e58b6e5ac",
-      "title": "Seeing the future with enterprise AI",
-      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
-      "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
-      "published_at": "2026-12-03T21:35:00+00:00",
-      "source_id": "mit_ai",
-      "source_name": "MIT News · AI",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
-      "is_opinion": false
-    },
-    {
       "id": "d577fb67b9e83cd0",
       "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
       "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
@@ -422,21 +437,6 @@
       "published_at": "2026-12-02T09:00:00+00:00",
       "source_id": "bair",
       "source_name": "Berkeley AI Research",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
-      "is_opinion": false
-    },
-    {
-      "id": "d622d3b34b0d1fdf",
-      "title": "Children, AI, and chatbots",
-      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-      "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
-      "published_at": "2026-12-01T22:00:00+00:00",
-      "source_id": "mit_ai",
-      "source_name": "MIT News · AI",
       "source_kind": "research",
       "category": "viewpoint",
       "trust": "research",
