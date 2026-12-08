@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:26:12.148676+00:00",
+  "generated_at": "2026-12-08T16:45:04.915185+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -17,7 +17,7 @@
       "items_scanned": 10,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-12-07T09:40:30+00:00"
+      "latest_at": "2026-12-08T15:13:59+00:00"
     },
     {
       "id": "iclr_blog",
@@ -98,7 +98,7 @@
       "kind": "lab",
       "trust": "official",
       "ok": true,
-      "items_scanned": 1447,
+      "items_scanned": 1448,
       "items_kept": 3,
       "error": "",
       "latest_at": "2026-12-05T09:00:00+00:00"
@@ -125,10 +125,55 @@
       "items_scanned": 20,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-07T22:44:03+00:00"
+      "latest_at": "2026-12-08T16:00:00+00:00"
     }
   ],
   "items": [
+    {
+      "id": "49c0422fa1cd01f1",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://latent.space/p/apify/",
+      "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+      "published_at": "2026-12-08T16:00:00+00:00",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "source_kind": "interview",
+      "category": "interview",
+      "trust": "interview",
+      "trust_label": "访谈观点",
+      "verification": "访谈观点，需区分事实与受访者判断",
+      "is_opinion": true
+    },
+    {
+      "id": "0cf1e07bf8dbfad3",
+      "title": "NeurIPS 2026 Best Paper Awards",
+      "url": "https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/",
+      "summary": "Congratulate the recipients of this year’s five Best Paper Awards and four Best Paper Runner-Up awards, which are announced at the opening of NeurIPS 2026. Six papers are recognized in the Main Track and three in the Evaluations and Datasets Track. The authors will present their work in Sydney, Paris, and Atlanta. All…",
+      "published_at": "2026-12-08T15:13:59+00:00",
+      "source_id": "neurips_blog",
+      "source_name": "NeurIPS Blog",
+      "source_kind": "conference",
+      "category": "conference",
+      "trust": "official",
+      "trust_label": "会议官方",
+      "verification": "会议官方页面，具体安排以原文为准",
+      "is_opinion": false
+    },
+    {
+      "id": "40a1299152d1c344",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "url": "https://latent.space/p/time-travel/",
+      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "source_kind": "interview",
+      "category": "interview",
+      "trust": "interview",
+      "trust_label": "访谈观点",
+      "verification": "访谈观点，需区分事实与受访者判断",
+      "is_opinion": true
+    },
     {
       "id": "44aafd650e35c7dd",
       "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
@@ -173,36 +218,6 @@
       "trust_label": "会议官方",
       "verification": "会议官方页面，具体安排以原文为准",
       "is_opinion": false
-    },
-    {
-      "id": "66eec3253a6aaf87",
-      "title": "The Case for AI Systems Engineering",
-      "url": "https://latent.space/p/aisys/",
-      "summary": "A systems thinking approach to AI Engineering",
-      "published_at": "2026-12-06T21:52:58+00:00",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
-    },
-    {
-      "id": "1723ab3fdc23b83f",
-      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
-      "published_at": "2026-12-06T05:37:01+00:00",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
     },
     {
       "id": "6bed0dc13403bf97",
@@ -270,21 +285,6 @@
       "url": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-position-paper-track/",
       "summary": "NeurIPS 2026 Position Paper Track ChairsAlex Lu, David Rügamer, Seth Lazar NeurIPS 2026 Assistant Position Paper ChairsStan Hua, Kate Metcalf, Theo Murray This year at a glance This year, the NeurIPS Position Paper Track received 1070 submissions. After 365 desk rejections and 119 withdrawals, the track assessed 586 a…",
       "published_at": "2026-12-04T12:56:49+00:00",
-      "source_id": "neurips_blog",
-      "source_name": "NeurIPS Blog",
-      "source_kind": "conference",
-      "category": "conference",
-      "trust": "official",
-      "trust_label": "会议官方",
-      "verification": "会议官方页面，具体安排以原文为准",
-      "is_opinion": false
-    },
-    {
-      "id": "b5b90f44c11c85eb",
-      "title": "Reflections on the NeurIPS 2026 Main Track Review Process",
-      "url": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/",
-      "summary": "NeurIPS 2026 Program ChairsMarc Deisenroth, Finale Doshi-Velez, Nika Haghtalab, David Rolnick, Jenna Wiens NeurIPS 2026 Assistant Program ChairsMichael Ito, Shengpu Tang, Caroline Weis This year at a glance This year, the NeurIPS Main Track received 30,709 valid paper submissions, up from 21,575 in 2025. Through the e…",
-      "published_at": "2026-12-04T12:56:17+00:00",
       "source_id": "neurips_blog",
       "source_name": "NeurIPS Blog",
       "source_kind": "conference",

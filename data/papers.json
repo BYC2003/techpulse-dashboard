@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:26:17.394780+00:00",
+  "generated_at": "2026-12-08T16:45:09.877955+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Zinan Guo"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 144,
+        "upvotes": 153,
         "comments": 2,
-        "discussion_score": 1444.74,
+        "discussion_score": 1534.73,
         "summary": "Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of-experts backbones and supporting synchronized stereo views for spatial interaction.",
         "keywords": [
           "mixture-of-experts backbone",
@@ -408,63 +408,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.11222",
-        "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
-        "authors": [
-          "Hyunwook Choi",
-          "Jungho Lee",
-          "Hyunsung Kim",
-          "Dahyun Chung",
-          "Geon Yeong Park",
-          "Seungryong Kim",
-          "Jin-Hwa Kim",
-          "Dongyoon Han"
-        ],
-        "published_at": "2026-12-07T00:00:00+00:00",
-        "upvotes": 91,
-        "comments": 3,
-        "discussion_score": 916.93,
-        "summary": "A programmable driving world model couples city-scale traffic simulation with video generation to ground both streets and traffic, enabling what-if questions about real cities.",
-        "keywords": [
-          "world models",
-          "video generation",
-          "street-view images",
-          "city-scale traffic simulation",
-          "lane-level road maps",
-          "signal data",
-          "traffic measurements",
-          "LLM server agent"
-        ],
-        "url": "https://arxiv.org/abs/2612.11222",
-        "arxiv_url": "https://arxiv.org/abs/2612.11222",
-        "discussion_url": "https://huggingface.co/papers/2612.11222",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.04464",
-        "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-        "authors": [
-          "Yingpeng Ma",
-          "Yifei Leng",
-          "Yixin Huang",
-          "Yurun Chen",
-          "Chiyu Song",
-          "Shudong Liu",
-          "Jianing Zhao",
-          "Pu Shi"
-        ],
-        "published_at": "2026-12-02T00:00:00+00:00",
-        "upvotes": 87,
-        "comments": 5,
-        "discussion_score": 880.69,
-        "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine busin…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.04464",
-        "arxiv_url": "https://arxiv.org/abs/2612.04464",
-        "discussion_url": "https://huggingface.co/papers/2612.04464",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.05701",
         "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
         "authors": [
@@ -478,9 +421,9 @@
           "Peiyan Li"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 85,
+        "upvotes": 114,
         "comments": 3,
-        "discussion_score": 856.74,
+        "discussion_score": 1146.73,
         "summary": "A six-level framework for embodied intelligence evaluates how deployed systems retain and improve capabilities, and an audit of 24 systems finds no public evidence meeting full criteria for sustained autonomous improvement due to short physical runs and missing matched controls.",
         "keywords": [
           "Levels of Embodied Intelligence",
@@ -498,51 +441,64 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.07395",
-        "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+        "id": "2612.11222",
+        "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
         "authors": [
-          "Xunhao Lai",
-          "Vito Zhang",
-          "Yufeng Yang",
-          "Weiqi Xu",
-          "Xiaoyu He",
-          "Xiaolong Li",
-          "Yanxi Wu",
-          "Haichao Zhu"
+          "Hyunwook Choi",
+          "Jungho Lee",
+          "Hyunsung Kim",
+          "Dahyun Chung",
+          "Geon Yeong Park",
+          "Seungryong Kim",
+          "Jin-Hwa Kim",
+          "Dongyoon Han"
         ],
-        "published_at": "2026-12-04T00:00:00+00:00",
-        "upvotes": 53,
+        "published_at": "2026-12-07T00:00:00+00:00",
+        "upvotes": 100,
         "comments": 3,
-        "discussion_score": 536.79,
-        "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query he…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.07395",
-        "arxiv_url": "https://arxiv.org/abs/2612.07395",
-        "discussion_url": "https://huggingface.co/papers/2612.07395",
+        "discussion_score": 1006.92,
+        "summary": "A programmable driving world model couples city-scale traffic simulation with video generation to ground both streets and traffic, enabling what-if questions about real cities.",
+        "keywords": [
+          "world models",
+          "video generation",
+          "street-view images",
+          "city-scale traffic simulation",
+          "lane-level road maps",
+          "signal data",
+          "traffic measurements",
+          "LLM server agent"
+        ],
+        "url": "https://arxiv.org/abs/2612.11222",
+        "arxiv_url": "https://arxiv.org/abs/2612.11222",
+        "discussion_url": "https://huggingface.co/papers/2612.11222",
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.07890",
-        "title": "CodeV: Taming Video Generation via Agentic Coding",
+        "id": "2612.11533",
+        "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
         "authors": [
-          "Longbin Ji",
-          "Wenxue Li",
-          "Kaifei Wang",
-          "Yujia Zhang",
-          "Jiaqi Xu",
-          "Songlian Li",
-          "Xiaodi Li",
-          "Le Wang"
+          "Haiquan Lu",
+          "Zigeng Chen",
+          "Xinchao Wang"
         ],
-        "published_at": "2026-12-04T00:00:00+00:00",
-        "upvotes": 41,
-        "comments": 3,
-        "discussion_score": 416.79,
-        "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-b…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.07890",
-        "arxiv_url": "https://arxiv.org/abs/2612.07890",
-        "discussion_url": "https://huggingface.co/papers/2612.07890",
+        "published_at": "2026-12-07T00:00:00+00:00",
+        "upvotes": 57,
+        "comments": 4,
+        "discussion_score": 578.92,
+        "summary": "LoopMax is a speculative decoding framework for looped Transformers that reuses pretrained weights and final-loop prefix KV cache to draft tokens in parallel at shallow depth and verifies across recurrent depths, yielding large decoding speedups and longer acceptance lengths.",
+        "keywords": [
+          "Looped Transformers",
+          "shared Transformer blocks",
+          "recurrent depths",
+          "decoding latency",
+          "speculative decoding",
+          "draft model",
+          "target LLM",
+          "accepted prefix"
+        ],
+        "url": "https://arxiv.org/abs/2612.11533",
+        "arxiv_url": "https://arxiv.org/abs/2612.11533",
+        "discussion_url": "https://huggingface.co/papers/2612.11533",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -559,9 +515,9 @@
           "Yeji Choi"
         ],
         "published_at": "2026-12-04T00:00:00+00:00",
-        "upvotes": 37,
+        "upvotes": 44,
         "comments": 3,
-        "discussion_score": 376.79,
+        "discussion_score": 446.78,
         "summary": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these issues in isolation. We introduce ManyUp (Multi-view Any Feature Upsampling), a feature-agnostic framework that jointly upsamples and aggregates multi-view features from any frozen VFM in a single feed-forward pass. Learnin…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.10935",
@@ -570,46 +526,26 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.07628",
-        "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+        "id": "2612.07585",
+        "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
         "authors": [
-          "Minhyuk Hwang",
-          "Joonghyuk Shin",
-          "Jaesik Park"
+          "Yuchen Xie",
+          "Weijie Wang",
+          "Zihui Gao",
+          "Qihang Cao",
+          "Jinghao Guo",
+          "Donny Y. Chen",
+          "Jiawang Bian"
         ],
         "published_at": "2026-12-04T00:00:00+00:00",
         "upvotes": 34,
-        "comments": 3,
-        "discussion_score": 346.79,
-        "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annotated with program state, testing input effects, persistence and history-dependent events, including whether the model r…",
+        "comments": 1,
+        "discussion_score": 342.78,
+        "summary": "Recent 3D generative models mostly refine whole scenes through diffusion. Autoregressive models offer a complementary paradigm that builds Gaussian scenes step by step from what already exists. Yet the resulting scenes are neither recognizable nor complete, as they carry no semantics and rendering-driven fitting leaves occluded surfaces hollow. We introduce UniGaussianGPT, a unified autoregressive framework that recognizes content as it builds composable 3D Gaussian scenes. Because each cell holds an object fragme…",
         "keywords": [],
-        "url": "https://arxiv.org/abs/2612.07628",
-        "arxiv_url": "https://arxiv.org/abs/2612.07628",
-        "discussion_url": "https://huggingface.co/papers/2612.07628",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2611.35062",
-        "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-        "authors": [
-          "Zoooo Team",
-          "Zeyu Zhang",
-          "Xianghao Kong",
-          "Songlin Yang",
-          "Longji Huang",
-          "Mingchen Li",
-          "Xuyi Yang",
-          "Hohin Kwan"
-        ],
-        "published_at": "2026-11-25T00:00:00+00:00",
-        "upvotes": 31,
-        "comments": 3,
-        "discussion_score": 316.36,
-        "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2611.35062",
-        "arxiv_url": "https://arxiv.org/abs/2611.35062",
-        "discussion_url": "https://huggingface.co/papers/2611.35062",
+        "url": "https://arxiv.org/abs/2612.07585",
+        "arxiv_url": "https://arxiv.org/abs/2612.07585",
+        "discussion_url": "https://huggingface.co/papers/2612.07585",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -626,14 +562,95 @@
           "Zhengzhe Chen"
         ],
         "published_at": "2026-12-07T00:00:00+00:00",
-        "upvotes": 30,
+        "upvotes": 32,
         "comments": 1,
-        "discussion_score": 302.93,
+        "discussion_score": 322.92,
         "summary": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and its usability across embodiments. We present ReEmbody, a framework for zero-shot cross-embodiment data transfer that converts source demonstrations into real-ready training data without collecting task-specific target dem…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.11007",
         "arxiv_url": "https://arxiv.org/abs/2612.11007",
         "discussion_url": "https://huggingface.co/papers/2612.11007",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.06732",
+        "title": "Unified Continuous Diffusion for Multimodal Modeling",
+        "authors": [
+          "Jiho Park",
+          "Sanghyun Lee",
+          "Junwan Kim",
+          "Seonghu Jeon",
+          "Seungyeon Back",
+          "Jungbin Cho",
+          "Deva Ramanan",
+          "Seungryong Kim"
+        ],
+        "published_at": "2026-12-04T00:00:00+00:00",
+        "upvotes": 31,
+        "comments": 1,
+        "discussion_score": 312.78,
+        "summary": "Unified Continuous Diffusion, a unified multimodal model that generates text and images via continuous diffusion, eases joint optimization and improves visual generation while excelling at vision-centric VQA but trailing autoregressive models on language generation and OCR.",
+        "keywords": [
+          "unified multimodal models",
+          "autoregressive next-token prediction",
+          "continuous diffusion",
+          "discrete diffusion language modeling",
+          "continuous text latents",
+          "denoising",
+          "joint optimization",
+          "language and vision gradients"
+        ],
+        "url": "https://arxiv.org/abs/2612.06732",
+        "arxiv_url": "https://arxiv.org/abs/2612.06732",
+        "discussion_url": "https://huggingface.co/papers/2612.06732",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.02290",
+        "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+        "authors": [
+          "Egor Cherepanov",
+          "Nikita Kachaev",
+          "Aleksandr Ermakov",
+          "Aleksei Staroverov",
+          "Anatoly Onishchenko",
+          "Damir Shodiev",
+          "Artem Pshenitsyn",
+          "Andrei Spiridonov"
+        ],
+        "published_at": "2026-12-07T00:00:00+00:00",
+        "upvotes": 30,
+        "comments": 1,
+        "discussion_score": 302.92,
+        "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers. The framework combines coding agents, rollout-driven program refinement, and quality-diversity search to evolve executable closed-loop controllers operating on RGB or RGB-D observations and proprioception…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.02290",
+        "arxiv_url": "https://arxiv.org/abs/2612.02290",
+        "discussion_url": "https://huggingface.co/papers/2612.02290",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.08340",
+        "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+        "authors": [
+          "Haolin Chen",
+          "Frank Wang",
+          "Leon Qi",
+          "Steve Brown",
+          "Deon Metelski",
+          "Tao Xia",
+          "Joonyul Lee",
+          "Bill Achenbach"
+        ],
+        "published_at": "2026-12-04T00:00:00+00:00",
+        "upvotes": 27,
+        "comments": 1,
+        "discussion_score": 272.78,
+        "summary": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires exploiting a vulnerability, remains insufficiently evaluated. To address this gap, we introduce VerticalExploit (**VertEx**), a realistic and diverse benchmark that measures whether an agent exploits a sof…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.08340",
+        "arxiv_url": "https://arxiv.org/abs/2612.08340",
+        "discussion_url": "https://huggingface.co/papers/2612.08340",
         "source": "Hugging Face Daily Papers"
       }
     ]
