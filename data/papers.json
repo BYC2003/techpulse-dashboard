@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:33:51.471518+00:00",
+  "generated_at": "2026-12-09T02:40:29.058607+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Zinan Guo"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 157,
-        "comments": 2,
-        "discussion_score": 1574.72,
+        "upvotes": 160,
+        "comments": 3,
+        "discussion_score": 1606.71,
         "summary": "Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of-experts backbones and supporting synchronized stereo views for spatial interaction.",
         "keywords": [
           "mixture-of-experts backbone",
@@ -421,9 +421,9 @@
           "Peiyan Li"
         ],
         "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 133,
-        "comments": 3,
-        "discussion_score": 1336.72,
+        "upvotes": 151,
+        "comments": 4,
+        "discussion_score": 1518.71,
         "summary": "A six-level framework for embodied intelligence evaluates how deployed systems retain and improve capabilities, and an audit of 24 systems finds no public evidence meeting full criteria for sustained autonomous improvement due to short physical runs and missing matched controls.",
         "keywords": [
           "Levels of Embodied Intelligence",
@@ -454,9 +454,9 @@
           "Dongyoon Han"
         ],
         "published_at": "2026-12-07T00:00:00+00:00",
-        "upvotes": 104,
-        "comments": 3,
-        "discussion_score": 1046.91,
+        "upvotes": 105,
+        "comments": 4,
+        "discussion_score": 1058.9,
         "summary": "A programmable driving world model couples city-scale traffic simulation with video generation to ground both streets and traffic, enabling what-if questions about real cities.",
         "keywords": [
           "world models",
@@ -484,7 +484,7 @@
         "published_at": "2026-12-07T00:00:00+00:00",
         "upvotes": 63,
         "comments": 4,
-        "discussion_score": 638.91,
+        "discussion_score": 638.9,
         "summary": "LoopMax is a speculative decoding framework for looped Transformers that reuses pretrained weights and final-loop prefix KV cache to draft tokens in parallel at shallow depth and verifies across recurrent depths, yielding large decoding speedups and longer acceptance lengths.",
         "keywords": [
           "Looped Transformers",
@@ -515,9 +515,9 @@
           "Yeji Choi"
         ],
         "published_at": "2026-12-04T00:00:00+00:00",
-        "upvotes": 45,
-        "comments": 3,
-        "discussion_score": 456.76,
+        "upvotes": 47,
+        "comments": 4,
+        "discussion_score": 478.76,
         "summary": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these issues in isolation. We introduce ManyUp (Multi-view Any Feature Upsampling), a feature-agnostic framework that jointly upsamples and aggregates multi-view features from any frozen VFM in a single feed-forward pass. Learnin…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.10935",
@@ -539,9 +539,9 @@
           "Bill Achenbach"
         ],
         "published_at": "2026-12-04T00:00:00+00:00",
-        "upvotes": 39,
-        "comments": 1,
-        "discussion_score": 392.76,
+        "upvotes": 40,
+        "comments": 3,
+        "discussion_score": 406.76,
         "summary": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires exploiting a vulnerability, remains insufficiently evaluated. To address this gap, we introduce VerticalExploit (**VertEx**), a realistic and diverse benchmark that measures whether an agent exploits a sof…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.08340",
@@ -563,37 +563,13 @@
         ],
         "published_at": "2026-12-04T00:00:00+00:00",
         "upvotes": 36,
-        "comments": 1,
-        "discussion_score": 362.76,
+        "comments": 2,
+        "discussion_score": 364.76,
         "summary": "Recent 3D generative models mostly refine whole scenes through diffusion. Autoregressive models offer a complementary paradigm that builds Gaussian scenes step by step from what already exists. Yet the resulting scenes are neither recognizable nor complete, as they carry no semantics and rendering-driven fitting leaves occluded surfaces hollow. We introduce UniGaussianGPT, a unified autoregressive framework that recognizes content as it builds composable 3D Gaussian scenes. Because each cell holds an object fragme…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.07585",
         "arxiv_url": "https://arxiv.org/abs/2612.07585",
         "discussion_url": "https://huggingface.co/papers/2612.07585",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.11007",
-        "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
-        "authors": [
-          "Yichen Liu",
-          "Guodong Lv",
-          "Yintianrun Zhang",
-          "Quanwei Zhang",
-          "Shilong Li",
-          "Hongyu Zhang",
-          "Kewei Zhang",
-          "Zhengzhe Chen"
-        ],
-        "published_at": "2026-12-07T00:00:00+00:00",
-        "upvotes": 32,
-        "comments": 1,
-        "discussion_score": 322.91,
-        "summary": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and its usability across embodiments. We present ReEmbody, a framework for zero-shot cross-embodiment data transfer that converts source demonstrations into real-ready training data without collecting task-specific target dem…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.11007",
-        "arxiv_url": "https://arxiv.org/abs/2612.11007",
-        "discussion_url": "https://huggingface.co/papers/2612.11007",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -610,9 +586,9 @@
           "Seungryong Kim"
         ],
         "published_at": "2026-12-04T00:00:00+00:00",
-        "upvotes": 32,
-        "comments": 1,
-        "discussion_score": 322.76,
+        "upvotes": 33,
+        "comments": 3,
+        "discussion_score": 336.76,
         "summary": "Unified Continuous Diffusion, a unified multimodal model that generates text and images via continuous diffusion, eases joint optimization and improves visual generation while excelling at vision-centric VQA but trailing autoregressive models on language generation and OCR.",
         "keywords": [
           "unified multimodal models",
@@ -630,6 +606,30 @@
         "source": "Hugging Face Daily Papers"
       },
       {
+        "id": "2612.11007",
+        "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+        "authors": [
+          "Yichen Liu",
+          "Guodong Lv",
+          "Yintianrun Zhang",
+          "Quanwei Zhang",
+          "Shilong Li",
+          "Hongyu Zhang",
+          "Kewei Zhang",
+          "Zhengzhe Chen"
+        ],
+        "published_at": "2026-12-07T00:00:00+00:00",
+        "upvotes": 32,
+        "comments": 2,
+        "discussion_score": 324.9,
+        "summary": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and its usability across embodiments. We present ReEmbody, a framework for zero-shot cross-embodiment data transfer that converts source demonstrations into real-ready training data without collecting task-specific target dem…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.11007",
+        "arxiv_url": "https://arxiv.org/abs/2612.11007",
+        "discussion_url": "https://huggingface.co/papers/2612.11007",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2612.02290",
         "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
         "authors": [
@@ -644,8 +644,8 @@
         ],
         "published_at": "2026-12-07T00:00:00+00:00",
         "upvotes": 30,
-        "comments": 1,
-        "discussion_score": 302.91,
+        "comments": 2,
+        "discussion_score": 304.9,
         "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers. The framework combines coding agents, rollout-driven program refinement, and quality-diversity search to evolve executable closed-loop controllers operating on RGB or RGB-D observations and proprioception…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.02290",

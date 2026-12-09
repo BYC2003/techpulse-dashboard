@@ -5,8 +5,16 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 08 Dec 2026 22:29:16 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 02:35:58 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
+<item>
+<title>Codex CLI 0.175.0</title>
+<link>https://developers.openai.com/codex/changelog</link>
+<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
+<description>OpenAI Codex Changelog</description>
+<category>官方更新</category>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 <item>
 <title>SPECTER3：用于科学检索和专利检索的嵌入 / SPECTER3: Embeddings for scientific search and patent retrieval</title>
 <link>https://huggingface.co/blog/allenai/specter3</link>
@@ -16,15 +24,15 @@
 <pubDate>Tue, 08 Dec 2026 20:06:21 +0000</pubDate>
 </item>
 <item>
-<title>Dependabot 警报现在在不活动的代码仓库上暂停 / Dependabot alerts now pause on inactive repositories</title>
-<link>https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga</guid>
+<title>Dependabot 自托管运行器将需要 Docker 23+ / Dependabot self-hosted runners will require Docker 23+</title>
+<link>https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Tue, 08 Dec 2026 21:56:45 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 22:21:55 +0000</pubDate>
 </item>
 <item>
-<title>扩大对关键漏洞的协调响应 / Scaling a coordinated response to critical vulnerabilities</title>
+<title>Scaling a coordinated response to critical vulnerabilities</title>
 <link>https://openai.com/index/vulnerability-response-with-ai</link>
 <guid isPermaLink="true">https://openai.com/index/vulnerability-response-with-ai</guid>
 <description>OpenAI News</description>
@@ -56,12 +64,12 @@
 <pubDate>Tue, 08 Dec 2026 14:20:38 +0000</pubDate>
 </item>
 <item>
-<title>通过 REST API 管理自定义模式试运行 / Manage custom pattern dry runs via REST API</title>
-<link>https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api</guid>
+<title>Dependabot 警报现在在不活动的代码仓库上暂停 / Dependabot alerts now pause on inactive repositories</title>
+<link>https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Tue, 08 Dec 2026 21:56:25 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 21:56:45 +0000</pubDate>
 </item>
 <item>
 <title>MiniMax Open-Sources MFlashKV: Chinese-Made SSDs Cut KV Cache Costs by About 99% - MiniMax Research</title>
@@ -88,20 +96,12 @@
 <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Copilot Fusion：编码代理中排名第一，成本仅为其三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost</title>
+<title>Copilot Fusion: #1 among coding agents, at one-third the cost</title>
 <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost</link>
 <guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost</guid>
 <description>GitHub AI &amp; ML</description>
 <category>官方更新</category>
 <pubDate>Tue, 08 Dec 2026 17:50:55 +0000</pubDate>
-</item>
-<item>
-<title>GitHub Actions 工作流程日志的秘密扫描已普遍可用 / Secret scanning for GitHub Actions workflow logs is generally available</title>
-<link>https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Tue, 08 Dec 2026 21:48:06 +0000</pubDate>
 </item>
 <item>
 <title>Post-quantum SSH on the Hub</title>
@@ -112,12 +112,20 @@
 <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元</title>
-<link>https://www.aibase.com/news/32777</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32777</guid>
+<title>通过 REST API 管理自定义模式试运行 / Manage custom pattern dry runs via REST API</title>
+<link>https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Tue, 08 Dec 2026 21:56:25 +0000</pubDate>
+</item>
+<item>
+<title>AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能</title>
+<link>https://www.aibase.com/news/32782</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32782</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Tue, 08 Dec 2026 18:29:16 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 02:35:58 +0000</pubDate>
 </item>
 <item>
 <title>Millennium expands access to OpenAI models and expertise</title>
@@ -128,12 +136,12 @@
 <pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
-<title>新的光场探测器，更少的谷歌误报 / New Lightfield detector, fewer Google false positives</title>
-<link>https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga</guid>
+<title>GitHub Actions 工作流程日志的秘密扫描已普遍可用 / Secret scanning for GitHub Actions workflow logs is generally available</title>
+<link>https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Tue, 08 Dec 2026 19:32:08 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 21:48:06 +0000</pubDate>
 </item>
 <item>
 <title>Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 - MiniMax Research</title>
@@ -144,28 +152,20 @@
 <pubDate>Mon, 07 Dec 2026 12:40:50 +0000</pubDate>
 </item>
 <item>
+<title>Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术</title>
+<link>https://www.aibase.com/news/32780</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32780</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Wed, 09 Dec 2026 02:35:58 +0000</pubDate>
+</item>
+<item>
 <title>Join Google and Kaggle’s new AI Evaluation Intensive</title>
 <link>https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027</guid>
 <description>Google AI Blog</description>
 <category>官方更新</category>
 <pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
-</item>
-<item>
-<title>微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力</title>
-<link>https://www.aibase.com/news/32776</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32776</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Tue, 08 Dec 2026 17:29:16 +0000</pubDate>
-</item>
-<item>
-<title>Harness Adapters for All, Now!</title>
-<link>https://huggingface.co/blog/harness-adapters-for-all</link>
-<guid isPermaLink="true">https://huggingface.co/blog/harness-adapters-for-all</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
