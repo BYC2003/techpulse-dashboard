@@ -1,32 +1,162 @@
 {
-  "generated_at": "2026-12-09T16:36:59.936918Z",
+  "generated_at": "2026-12-09T22:18:11.861086Z",
   "window_hours": 48,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_ad172e4f17dc",
-      "title": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计 / How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "primary_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "story_id": "story_59b8c8d3ebb1",
+      "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "primary_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
+          "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
+          "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-09T19:14:53Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
+          "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
+          "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-09T19:14:53Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8522,
+      "importance": 0.8522,
+      "importance_score": 0.8522,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.9568,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T19:14:53Z",
+      "latest_at": "2026-12-09T19:14:53Z",
+      "primary_item": {
+        "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
+        "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
+        "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Hugging Face Blog",
+          "site_id": "official_ai",
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "claim_type": "confirmed",
+          "basis_source": "Hugging Face Blog",
+          "basis_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_546526d906a3",
+      "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "primary_url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "d909dc99c1305744d93065247bc48d1f75ee69e0",
-          "title": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计 / How Mazda and OpenAI are rethinking automotive design with Astra",
-          "title_zh": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计",
-          "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "title_original": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "id": "c0f868442f93f600afe651a0b5d5f0186b6023b5",
+          "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "title_zh": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害",
+          "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-09T16:00:00Z",
+          "published_at": "2026-12-09T18:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -37,36 +167,36 @@
       ],
       "items": [
         {
-          "id": "d909dc99c1305744d93065247bc48d1f75ee69e0",
-          "title": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计 / How Mazda and OpenAI are rethinking automotive design with Astra",
-          "title_zh": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计",
-          "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "title_original": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "id": "c0f868442f93f600afe651a0b5d5f0186b6023b5",
+          "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "title_zh": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害",
+          "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-09T16:00:00Z",
+          "published_at": "2026-12-09T18:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8504,
-      "importance": 0.8504,
-      "importance_score": 0.8504,
+      "score": 0.8412,
+      "importance": 0.8412,
+      "importance_score": 0.8412,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9911,
+        "recency": 0.9397,
         "story_heat": 0.0
       },
       "category": "official",
@@ -75,17 +205,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T16:00:00Z",
-      "latest_at": "2026-12-09T16:00:00Z",
+      "earliest_at": "2026-12-09T18:00:00Z",
+      "latest_at": "2026-12-09T18:00:00Z",
       "primary_item": {
-        "id": "d909dc99c1305744d93065247bc48d1f75ee69e0",
-        "title": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计 / How Mazda and OpenAI are rethinking automotive design with Astra",
-        "title_zh": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计",
-        "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
-        "title_original": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "id": "c0f868442f93f600afe651a0b5d5f0186b6023b5",
+        "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "title_zh": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害",
+        "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
         "source": "OpenAI News",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
@@ -97,7 +227,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "primary_source_url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -107,8 +237,8 @@
         {
           "source": "OpenAI News",
           "site_id": "official_ai",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-          "title": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计 / How Mazda and OpenAI are rethinking automotive design with Astra",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -117,10 +247,140 @@
       ],
       "key_claims": [
         {
-          "claim": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计 / How Mazda and OpenAI are rethinking automotive design with Astra",
+          "claim": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
           "claim_type": "confirmed",
           "basis_source": "OpenAI News",
-          "basis_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "basis_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_e40d6fe2b2b0",
+      "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+      "primary_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
+          "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
+          "title_zh": "从算法到量子计算的创意编码",
+          "title_en": "Creative coding from algoraves to quantum computing",
+          "title_original": "Creative coding from algoraves to quantum computing",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-09T18:29:37Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
+          "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
+          "title_zh": "从算法到量子计算的创意编码",
+          "title_en": "Creative coding from algoraves to quantum computing",
+          "title_original": "Creative coding from algoraves to quantum computing",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-09T18:29:37Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8344,
+      "importance": 0.8344,
+      "importance_score": 0.8344,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9465,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T18:29:37Z",
+      "latest_at": "2026-12-09T18:29:37Z",
+      "primary_item": {
+        "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
+        "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
+        "title_zh": "从算法到量子计算的创意编码",
+        "title_en": "Creative coding from algoraves to quantum computing",
+        "title_original": "Creative coding from algoraves to quantum computing",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub AI & ML",
+          "site_id": "official_ai",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+          "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
+          "claim_type": "confirmed",
+          "basis_source": "GitHub AI & ML",
+          "basis_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -134,7 +394,7 @@
     },
     {
       "story_id": "story_554860ae2956",
-      "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
       "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
       "source": "Google AI Blog",
@@ -142,8 +402,8 @@
       "sources": [
         {
           "id": "5689c244a4470dc4d3326dd5be5faf31d6d385d5",
-          "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
-          "title_zh": "我们正在为政策制定者共同设计人工智能研究助理。",
+          "title": "We’re co-designing an AI research assistant for policymakers.",
+          "title_zh": null,
           "title_en": "We’re co-designing an AI research assistant for policymakers.",
           "title_original": "We’re co-designing an AI research assistant for policymakers.",
           "summary": null,
@@ -167,8 +427,8 @@
       "items": [
         {
           "id": "5689c244a4470dc4d3326dd5be5faf31d6d385d5",
-          "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
-          "title_zh": "我们正在为政策制定者共同设计人工智能研究助理。",
+          "title": "We’re co-designing an AI research assistant for policymakers.",
+          "title_zh": null,
           "title_en": "We’re co-designing an AI research assistant for policymakers.",
           "title_original": "We’re co-designing an AI research assistant for policymakers.",
           "summary": null,
@@ -187,15 +447,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.844,
-      "importance": 0.844,
-      "importance_score": 0.844,
+      "score": 0.8307,
+      "importance": 0.8307,
+      "importance_score": 0.8307,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 1.0,
+        "recency": 0.9263,
         "story_heat": 0.0
       },
       "category": "official",
@@ -204,12 +464,12 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T16:36:59.936918Z",
-      "latest_at": "2026-12-09T16:36:59.936918Z",
+      "earliest_at": "2026-12-09T17:00:00Z",
+      "latest_at": "2026-12-09T17:00:00Z",
       "primary_item": {
         "id": "5689c244a4470dc4d3326dd5be5faf31d6d385d5",
-        "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
-        "title_zh": "我们正在为政策制定者共同设计人工智能研究助理。",
+        "title": "We’re co-designing an AI research assistant for policymakers.",
+        "title_zh": null,
         "title_en": "We’re co-designing an AI research assistant for policymakers.",
         "title_original": "We’re co-designing an AI research assistant for policymakers.",
         "summary": null,
@@ -237,7 +497,7 @@
           "source": "Google AI Blog",
           "site_id": "official_ai",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-          "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
+          "title": "We’re co-designing an AI research assistant for policymakers.",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -246,7 +506,7 @@
       ],
       "key_claims": [
         {
-          "claim": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
+          "claim": "We’re co-designing an AI research assistant for policymakers.",
           "claim_type": "confirmed",
           "basis_source": "Google AI Blog",
           "basis_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
@@ -256,6 +516,135 @@
       ],
       "limits": [
         "监管、法律或政策口径需核对适用地区、生效日期和原文。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_97f61073bbcb",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "primary_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
+          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "title_zh": null,
+          "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-09T17:04:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
+          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "title_zh": null,
+          "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-09T17:04:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8469,
+      "importance": 0.8469,
+      "importance_score": 0.8469,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.9274,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T17:04:49Z",
+      "latest_at": "2026-12-09T17:04:49Z",
+      "primary_item": {
+        "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
+        "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "title_zh": null,
+        "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Hugging Face Blog",
+          "site_id": "official_ai",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "claim_type": "confirmed",
+          "basis_source": "Hugging Face Blog",
+          "basis_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
@@ -317,15 +706,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8276,
-      "importance": 0.8276,
-      "importance_score": 0.8276,
+      "score": 0.8164,
+      "importance": 0.8164,
+      "importance_score": 0.8164,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.7867,
+        "recency": 0.7246,
         "story_heat": 0.0
       },
       "category": "official",
@@ -392,69 +781,69 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_8247eec895e7",
-      "title": "你的特工的记忆能找到答案吗？召回评估简介 / Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "primary_url": "https://huggingface.co/blog/recall-eval",
-      "source": "Hugging Face Blog",
+      "story_id": "story_ad172e4f17dc",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "primary_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "432d03d91655f49c503c35c725ab9fc5c85f0c0d",
-          "title": "你的特工的记忆能找到答案吗？召回评估简介 / Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-          "title_zh": "你的特工的记忆能找到答案吗？召回评估简介",
-          "title_en": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-          "title_original": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "id": "d909dc99c1305744d93065247bc48d1f75ee69e0",
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "title_zh": null,
+          "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "title_original": "How Mazda and OpenAI are rethinking automotive design with Astra",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/recall-eval",
-          "source": "Hugging Face Blog",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-09T00:00:00Z",
+          "published_at": "2026-12-09T16:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Hugging Face Blog"
+        "OpenAI News"
       ],
       "items": [
         {
-          "id": "432d03d91655f49c503c35c725ab9fc5c85f0c0d",
-          "title": "你的特工的记忆能找到答案吗？召回评估简介 / Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-          "title_zh": "你的特工的记忆能找到答案吗？召回评估简介",
-          "title_en": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-          "title_original": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "id": "d909dc99c1305744d93065247bc48d1f75ee69e0",
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "title_zh": null,
+          "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "title_original": "How Mazda and OpenAI are rethinking automotive design with Astra",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/recall-eval",
-          "source": "Hugging Face Blog",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-09T00:00:00Z",
+          "published_at": "2026-12-09T16:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8276,
-      "importance": 0.8276,
-      "importance_score": 0.8276,
+      "score": 0.8363,
+      "importance": 0.8363,
+      "importance_score": 0.8363,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.7867,
+        "ai_relevance": 0.91,
+        "recency": 0.913,
         "story_heat": 0.0
       },
       "category": "official",
@@ -463,40 +852,40 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T00:00:00Z",
-      "latest_at": "2026-12-09T00:00:00Z",
+      "earliest_at": "2026-12-09T16:00:00Z",
+      "latest_at": "2026-12-09T16:00:00Z",
       "primary_item": {
-        "id": "432d03d91655f49c503c35c725ab9fc5c85f0c0d",
-        "title": "你的特工的记忆能找到答案吗？召回评估简介 / Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-        "title_zh": "你的特工的记忆能找到答案吗？召回评估简介",
-        "title_en": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-        "title_original": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+        "id": "d909dc99c1305744d93065247bc48d1f75ee69e0",
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "title_zh": null,
+        "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "title_original": "How Mazda and OpenAI are rethinking automotive design with Astra",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/recall-eval",
-        "source": "Hugging Face Blog",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "source": "OpenAI News",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
         "source_tier": "official",
         "source_tier_label": "官方一手源"
       },
-      "claim_status": "analysis",
-      "claim_status_label": "分析观点",
-      "claim_status_note": "标题包含推测、判断或评论信号，只能作为观点，不应直接写成事实。",
-      "claim_status_reason": "matched_analysis_signal",
-      "is_opinion": true,
-      "primary_source_url": "https://huggingface.co/blog/recall-eval",
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "official_source_present": true,
-      "verification_level": "opinion",
-      "verification_score": 53,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
       "review_required": true,
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "Hugging Face Blog",
+          "source": "OpenAI News",
           "site_id": "official_ai",
-          "url": "https://huggingface.co/blog/recall-eval",
-          "title": "你的特工的记忆能找到答案吗？召回评估简介 / Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -505,10 +894,139 @@
       ],
       "key_claims": [
         {
-          "claim": "你的特工的记忆能找到答案吗？召回评估简介 / Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-          "claim_type": "analysis",
-          "basis_source": "Hugging Face Blog",
-          "basis_url": "https://huggingface.co/blog/recall-eval",
+          "claim": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "claim_type": "confirmed",
+          "basis_source": "OpenAI News",
+          "basis_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_19376923b3ff",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "primary_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "2471d84bc784ffad437852852e91cfab943dd4df",
+          "title": "12 years of the GitHub Security Bug Bounty program",
+          "title_zh": null,
+          "title_en": "12 years of the GitHub Security Bug Bounty program",
+          "title_original": "12 years of the GitHub Security Bug Bounty program",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-09T17:01:50Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "2471d84bc784ffad437852852e91cfab943dd4df",
+          "title": "12 years of the GitHub Security Bug Bounty program",
+          "title_zh": null,
+          "title_en": "12 years of the GitHub Security Bug Bounty program",
+          "title_original": "12 years of the GitHub Security Bug Bounty program",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-09T17:01:50Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8308,
+      "importance": 0.8308,
+      "importance_score": 0.8308,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9267,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T17:01:50Z",
+      "latest_at": "2026-12-09T17:01:50Z",
+      "primary_item": {
+        "id": "2471d84bc784ffad437852852e91cfab943dd4df",
+        "title": "12 years of the GitHub Security Bug Bounty program",
+        "title_zh": null,
+        "title_en": "12 years of the GitHub Security Bug Bounty program",
+        "title_original": "12 years of the GitHub Security Bug Bounty program",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub AI & ML",
+          "site_id": "official_ai",
+          "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+          "title": "12 years of the GitHub Security Bug Bounty program",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "12 years of the GitHub Security Bug Bounty program",
+          "claim_type": "confirmed",
+          "basis_source": "GitHub AI & ML",
+          "basis_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -575,15 +1093,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8023,
-      "importance": 0.8023,
-      "importance_score": 0.8023,
+      "score": 0.7914,
+      "importance": 0.7914,
+      "importance_score": 0.7914,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7683,
+        "recency": 0.7077,
         "story_heat": 0.0
       },
       "category": "official",
@@ -650,264 +1168,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_72ea22f11ad0",
-      "title": "Secure your repository in two minutes with gh secure",
-      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
-      "primary_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "2bd965867e9f6c0307c90eac84386305a19a8e47",
-          "title": "Secure your repository in two minutes with gh secure",
-          "title_zh": null,
-          "title_en": "Secure your repository in two minutes with gh secure",
-          "title_original": "Secure your repository in two minutes with gh secure",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-08T20:06:26Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "2bd965867e9f6c0307c90eac84386305a19a8e47",
-          "title": "Secure your repository in two minutes with gh secure",
-          "title_zh": null,
-          "title_en": "Secure your repository in two minutes with gh secure",
-          "title_original": "Secure your repository in two minutes with gh secure",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-08T20:06:26Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7979,
-      "importance": 0.7979,
-      "importance_score": 0.7979,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7437,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T20:06:26Z",
-      "latest_at": "2026-12-08T20:06:26Z",
-      "primary_item": {
-        "id": "2bd965867e9f6c0307c90eac84386305a19a8e47",
-        "title": "Secure your repository in two minutes with gh secure",
-        "title_zh": null,
-        "title_en": "Secure your repository in two minutes with gh secure",
-        "title_original": "Secure your repository in two minutes with gh secure",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "GitHub AI & ML",
-          "site_id": "official_ai",
-          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
-          "title": "Secure your repository in two minutes with gh secure",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Secure your repository in two minutes with gh secure",
-          "claim_type": "confirmed",
-          "basis_source": "GitHub AI & ML",
-          "basis_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_17bb6862bf94",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "primary_url": "https://huggingface.co/blog/allenai/specter3",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "d260310171f8bdc6ab9676a5d98a642e98d53ff0",
-          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "title_zh": null,
-          "title_en": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "title_original": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/specter3",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-08T20:06:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "d260310171f8bdc6ab9676a5d98a642e98d53ff0",
-          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "title_zh": null,
-          "title_en": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "title_original": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/specter3",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-08T20:06:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8199,
-      "importance": 0.8199,
-      "importance_score": 0.8199,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.7436,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T20:06:21Z",
-      "latest_at": "2026-12-08T20:06:21Z",
-      "primary_item": {
-        "id": "d260310171f8bdc6ab9676a5d98a642e98d53ff0",
-        "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-        "title_zh": null,
-        "title_en": "SPECTER3: Embeddings for scientific search and patent retrieval",
-        "title_original": "SPECTER3: Embeddings for scientific search and patent retrieval",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/allenai/specter3",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://huggingface.co/blog/allenai/specter3",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Hugging Face Blog",
-          "site_id": "official_ai",
-          "url": "https://huggingface.co/blog/allenai/specter3",
-          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "claim_type": "confirmed",
-          "basis_source": "Hugging Face Blog",
-          "basis_url": "https://huggingface.co/blog/allenai/specter3",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_6b8772f3ce77",
       "title": "Nano Banana 3 brings precise creative control to your images",
       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
@@ -962,15 +1222,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7872,
-      "importance": 0.7872,
-      "importance_score": 0.7872,
+      "score": 0.7775,
+      "importance": 0.7775,
+      "importance_score": 0.7775,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6843,
+        "recency": 0.6303,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1091,15 +1351,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7738,
-      "importance": 0.7738,
-      "importance_score": 0.7738,
+      "score": 0.7652,
+      "importance": 0.7652,
+      "importance_score": 0.7652,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6101,
+        "recency": 0.562,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1166,135 +1426,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_30e873c31559",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "primary_url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "dc456fc8ee45a77bdf8f198eb9f10ab692867742",
-          "title": "Scaling a coordinated response to critical vulnerabilities",
-          "title_zh": null,
-          "title_en": "Scaling a coordinated response to critical vulnerabilities",
-          "title_original": "Scaling a coordinated response to critical vulnerabilities",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/vulnerability-response-with-ai",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-08T18:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "dc456fc8ee45a77bdf8f198eb9f10ab692867742",
-          "title": "Scaling a coordinated response to critical vulnerabilities",
-          "title_zh": null,
-          "title_en": "Scaling a coordinated response to critical vulnerabilities",
-          "title_original": "Scaling a coordinated response to critical vulnerabilities",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/vulnerability-response-with-ai",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-08T18:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8018,
-      "importance": 0.8018,
-      "importance_score": 0.8018,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7214,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T18:00:00Z",
-      "latest_at": "2026-12-08T18:00:00Z",
-      "primary_item": {
-        "id": "dc456fc8ee45a77bdf8f198eb9f10ab692867742",
-        "title": "Scaling a coordinated response to critical vulnerabilities",
-        "title_zh": null,
-        "title_en": "Scaling a coordinated response to critical vulnerabilities",
-        "title_original": "Scaling a coordinated response to critical vulnerabilities",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/vulnerability-response-with-ai",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://openai.com/index/vulnerability-response-with-ai",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "OpenAI News",
-          "site_id": "official_ai",
-          "url": "https://openai.com/index/vulnerability-response-with-ai",
-          "title": "Scaling a coordinated response to critical vulnerabilities",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Scaling a coordinated response to critical vulnerabilities",
-          "claim_type": "confirmed",
-          "basis_source": "OpenAI News",
-          "basis_url": "https://openai.com/index/vulnerability-response-with-ai",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_e2b971fc5c43",
       "title": "Dependabot alerts now pause on inactive repositories",
       "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
@@ -1349,15 +1480,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8015,
-      "importance": 0.8015,
-      "importance_score": 0.8015,
+      "score": 0.7906,
+      "importance": 0.7906,
+      "importance_score": 0.7906,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7637,
+        "recency": 0.7035,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1424,6 +1555,264 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_bac928c45773",
+      "title": "AI用了多少水和电？ / How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "primary_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "3ec638543f8f5f41ad988bd71cf2a89467f40321",
+          "title": "AI用了多少水和电？ / How much water and electricity does AI use?",
+          "title_zh": "AI用了多少水和电？",
+          "title_en": "How much water and electricity does AI use?",
+          "title_original": "How much water and electricity does AI use?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-09T09:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "3ec638543f8f5f41ad988bd71cf2a89467f40321",
+          "title": "AI用了多少水和电？ / How much water and electricity does AI use?",
+          "title_zh": "AI用了多少水和电？",
+          "title_en": "How much water and electricity does AI use?",
+          "title_original": "How much water and electricity does AI use?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-09T09:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8205,
+      "importance": 0.8205,
+      "importance_score": 0.8205,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8252,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T09:00:00Z",
+      "latest_at": "2026-12-09T09:00:00Z",
+      "primary_item": {
+        "id": "3ec638543f8f5f41ad988bd71cf2a89467f40321",
+        "title": "AI用了多少水和电？ / How much water and electricity does AI use?",
+        "title_zh": "AI用了多少水和电？",
+        "title_en": "How much water and electricity does AI use?",
+        "title_original": "How much water and electricity does AI use?",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "OpenAI News",
+          "site_id": "official_ai",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "title": "AI用了多少水和电？ / How much water and electricity does AI use?",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "AI用了多少水和电？ / How much water and electricity does AI use?",
+          "claim_type": "confirmed",
+          "basis_source": "OpenAI News",
+          "basis_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_8247eec895e7",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "primary_url": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "432d03d91655f49c503c35c725ab9fc5c85f0c0d",
+          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "title_zh": null,
+          "title_en": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "title_original": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/recall-eval",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-09T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "432d03d91655f49c503c35c725ab9fc5c85f0c0d",
+          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "title_zh": null,
+          "title_en": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "title_original": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/recall-eval",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-09T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8164,
+      "importance": 0.8164,
+      "importance_score": 0.8164,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.7246,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T00:00:00Z",
+      "latest_at": "2026-12-09T00:00:00Z",
+      "primary_item": {
+        "id": "432d03d91655f49c503c35c725ab9fc5c85f0c0d",
+        "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+        "title_zh": null,
+        "title_en": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+        "title_original": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/recall-eval",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://huggingface.co/blog/recall-eval",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Hugging Face Blog",
+          "site_id": "official_ai",
+          "url": "https://huggingface.co/blog/recall-eval",
+          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "claim_type": "confirmed",
+          "basis_source": "Hugging Face Blog",
+          "basis_url": "https://huggingface.co/blog/recall-eval",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_40b5934d93de",
       "title": "开发者转向中国开放模型，编程支出占比从4%飙升至34%",
       "url": "https://www.aibase.com/news/32803",
@@ -1446,7 +1835,7 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-09T16:04:59.936918Z",
+          "published_at": "2026-12-09T16:18:11.861086Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1471,22 +1860,22 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-09T16:04:59.936918Z",
+          "published_at": "2026-12-09T16:18:11.861086Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7662,
-      "importance": 0.7662,
-      "importance_score": 0.7662,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9923,
+        "recency": 0.917,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1494,8 +1883,8 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T16:04:59.936918Z",
-      "latest_at": "2026-12-09T16:04:59.936918Z",
+      "earliest_at": "2026-12-09T16:18:11.861086Z",
+      "latest_at": "2026-12-09T16:18:11.861086Z",
       "primary_item": {
         "id": "7cfc84862055c7f61413685354e2a6b08e4071ad",
         "title": "开发者转向中国开放模型，编程支出占比从4%飙升至34%",
@@ -1608,15 +1997,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.792,
-      "importance": 0.792,
-      "importance_score": 0.792,
+      "score": 0.7819,
+      "importance": 0.7819,
+      "importance_score": 0.7819,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.711,
+        "recency": 0.655,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1684,185 +2073,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_4b04e1b1e3ca",
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "primary_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "3712fe52926430b670a26d2cddceb32290f76bbc",
-          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "title_zh": null,
-          "title_en": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "title_original": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-07T16:54:29Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "eabf842cf17bf9eb9de1a691b9b36446ae0e2079",
-          "title": "Copilot Fusion",
-          "title_zh": null,
-          "title_en": "Copilot Fusion",
-          "title_original": "Copilot Fusion",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-          "source": "blog.github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "source_tier_rank": 5,
-          "published_at": "2026-12-08T21:16:55.796000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub AI & ML",
-        "blog.github.com"
-      ],
-      "items": [
-        {
-          "id": "3712fe52926430b670a26d2cddceb32290f76bbc",
-          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "title_zh": null,
-          "title_en": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "title_original": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-07T16:54:29Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "eabf842cf17bf9eb9de1a691b9b36446ae0e2079",
-          "title": "Copilot Fusion",
-          "title_zh": null,
-          "title_en": "Copilot Fusion",
-          "title_original": "Copilot Fusion",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-          "source": "blog.github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "source_tier_rank": 5,
-          "published_at": "2026-12-08T21:16:55.796000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7874,
-      "importance": 0.7874,
-      "importance_score": 0.7874,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.5021,
-        "story_heat": 0.25
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-07T16:54:29Z",
-      "latest_at": "2026-12-08T21:16:55.796000Z",
-      "primary_item": {
-        "id": "3712fe52926430b670a26d2cddceb32290f76bbc",
-        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-        "title_zh": null,
-        "title_en": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-        "title_original": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "GitHub AI & ML",
-          "site_id": "official_ai",
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        },
-        {
-          "source": "blog.github.com",
-          "site_id": "buzzing",
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-          "title": "Copilot Fusion",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "claim_type": "confirmed",
-          "basis_source": "GitHub AI & ML",
-          "basis_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 1,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_0ecc4417c612",
       "title": "Manage custom pattern dry runs via REST API",
       "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
@@ -1917,15 +2127,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8014,
-      "importance": 0.8014,
-      "importance_score": 0.8014,
+      "score": 0.7906,
+      "importance": 0.7906,
+      "importance_score": 0.7906,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7636,
+        "recency": 0.7034,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1992,29 +2202,158 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_c587d38c4c7e",
-      "title": "谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线",
-      "url": "https://www.aibase.com/news/32802",
-      "primary_url": "https://www.aibase.com/news/32802",
+      "story_id": "story_72ea22f11ad0",
+      "title": "Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "primary_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "2bd965867e9f6c0307c90eac84386305a19a8e47",
+          "title": "Secure your repository in two minutes with gh secure",
+          "title_zh": null,
+          "title_en": "Secure your repository in two minutes with gh secure",
+          "title_original": "Secure your repository in two minutes with gh secure",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-08T20:06:26Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "2bd965867e9f6c0307c90eac84386305a19a8e47",
+          "title": "Secure your repository in two minutes with gh secure",
+          "title_zh": null,
+          "title_en": "Secure your repository in two minutes with gh secure",
+          "title_original": "Secure your repository in two minutes with gh secure",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-08T20:06:26Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7873,
+      "importance": 0.7873,
+      "importance_score": 0.7873,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.685,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T20:06:26Z",
+      "latest_at": "2026-12-08T20:06:26Z",
+      "primary_item": {
+        "id": "2bd965867e9f6c0307c90eac84386305a19a8e47",
+        "title": "Secure your repository in two minutes with gh secure",
+        "title_zh": null,
+        "title_en": "Secure your repository in two minutes with gh secure",
+        "title_original": "Secure your repository in two minutes with gh secure",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub AI & ML",
+          "site_id": "official_ai",
+          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+          "title": "Secure your repository in two minutes with gh secure",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Secure your repository in two minutes with gh secure",
+          "claim_type": "confirmed",
+          "basis_source": "GitHub AI & ML",
+          "basis_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_7df67c22ea74",
+      "title": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
+      "url": "https://www.aibase.com/news/32801",
+      "primary_url": "https://www.aibase.com/news/32801",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "5702879656c82bcb463c242bf77705a0ef44702b",
-          "title": "谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线",
-          "title_zh": "谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线",
+          "id": "74bb1aefd3664278f50bde72c12077a2c6cc0441",
+          "title": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
+          "title_zh": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
           "title_en": null,
-          "title_original": "谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线",
+          "title_original": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32802",
+          "url": "https://www.aibase.com/news/32801",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-09T15:57:59.936918Z",
+          "published_at": "2026-12-09T16:18:11.861086Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2025,36 +2364,36 @@
       ],
       "items": [
         {
-          "id": "5702879656c82bcb463c242bf77705a0ef44702b",
-          "title": "谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线",
-          "title_zh": "谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线",
+          "id": "74bb1aefd3664278f50bde72c12077a2c6cc0441",
+          "title": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
+          "title_zh": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
           "title_en": null,
-          "title_original": "谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线",
+          "title_original": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32802",
+          "url": "https://www.aibase.com/news/32801",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-09T15:57:59.936918Z",
+          "published_at": "2026-12-09T16:18:11.861086Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7659,
-      "importance": 0.7659,
-      "importance_score": 0.7659,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9907,
+        "recency": 0.917,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2062,17 +2401,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T15:57:59.936918Z",
-      "latest_at": "2026-12-09T15:57:59.936918Z",
+      "earliest_at": "2026-12-09T16:18:11.861086Z",
+      "latest_at": "2026-12-09T16:18:11.861086Z",
       "primary_item": {
-        "id": "5702879656c82bcb463c242bf77705a0ef44702b",
-        "title": "谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线",
-        "title_zh": "谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线",
+        "id": "74bb1aefd3664278f50bde72c12077a2c6cc0441",
+        "title": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
+        "title_zh": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
         "title_en": null,
-        "title_original": "谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线",
+        "title_original": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32802",
+        "url": "https://www.aibase.com/news/32801",
         "source": "AIbase",
         "source_name": "AIbase",
         "site_id": "aibase",
@@ -2094,8 +2433,8 @@
         {
           "source": "AIbase",
           "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32802",
-          "title": "谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线",
+          "url": "https://www.aibase.com/news/32801",
+          "title": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI 垂直源",
           "role": "primary_report",
@@ -2104,146 +2443,16 @@
       ],
       "key_claims": [
         {
-          "claim": "谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线",
+          "claim": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
           "claim_type": "reported",
           "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32802",
+          "basis_url": "https://www.aibase.com/news/32801",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
-        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_2ea989d0b28e",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "primary_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "7e9a38f06a2191dfbd7aec1e1c706672ac5f7569",
-          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-          "title_zh": null,
-          "title_en": "Perplexity builds and secures AI search with Codex and Daybreak",
-          "title_original": "Perplexity builds and secures AI search with Codex and Daybreak",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-08T08:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "7e9a38f06a2191dfbd7aec1e1c706672ac5f7569",
-          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-          "title_zh": null,
-          "title_en": "Perplexity builds and secures AI search with Codex and Daybreak",
-          "title_original": "Perplexity builds and secures AI search with Codex and Daybreak",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-08T08:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7924,
-      "importance": 0.7924,
-      "importance_score": 0.7924,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.6244,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T08:00:00Z",
-      "latest_at": "2026-12-08T08:00:00Z",
-      "primary_item": {
-        "id": "7e9a38f06a2191dfbd7aec1e1c706672ac5f7569",
-        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-        "title_zh": null,
-        "title_en": "Perplexity builds and secures AI search with Codex and Daybreak",
-        "title_original": "Perplexity builds and secures AI search with Codex and Daybreak",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "OpenAI News",
-          "site_id": "official_ai",
-          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Perplexity builds and secures AI search with Codex and Daybreak",
-          "claim_type": "confirmed",
-          "basis_source": "OpenAI News",
-          "basis_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
@@ -2305,15 +2514,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.792,
-      "importance": 0.792,
-      "importance_score": 0.792,
+      "score": 0.7819,
+      "importance": 0.7819,
+      "importance_score": 0.7819,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.711,
+        "recency": 0.655,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2373,265 +2582,6 @@
         }
       ],
       "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_b1b2c72f78c9",
-      "title": "Post-quantum SSH on the Hub",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "primary_url": "https://huggingface.co/blog/ssh-post-quantum",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
-          "title": "Post-quantum SSH on the Hub",
-          "title_zh": null,
-          "title_en": "Post-quantum SSH on the Hub",
-          "title_original": "Post-quantum SSH on the Hub",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ssh-post-quantum",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-08T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
-          "title": "Post-quantum SSH on the Hub",
-          "title_zh": null,
-          "title_en": "Post-quantum SSH on the Hub",
-          "title_original": "Post-quantum SSH on the Hub",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ssh-post-quantum",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-08T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7801,
-      "importance": 0.7801,
-      "importance_score": 0.7801,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.5563,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T00:00:00Z",
-      "latest_at": "2026-12-08T00:00:00Z",
-      "primary_item": {
-        "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
-        "title": "Post-quantum SSH on the Hub",
-        "title_zh": null,
-        "title_en": "Post-quantum SSH on the Hub",
-        "title_original": "Post-quantum SSH on the Hub",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/ssh-post-quantum",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://huggingface.co/blog/ssh-post-quantum",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Hugging Face Blog",
-          "site_id": "official_ai",
-          "url": "https://huggingface.co/blog/ssh-post-quantum",
-          "title": "Post-quantum SSH on the Hub",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Post-quantum SSH on the Hub",
-          "claim_type": "confirmed",
-          "basis_source": "Hugging Face Blog",
-          "basis_url": "https://huggingface.co/blog/ssh-post-quantum",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_eceefef25a7a",
-      "title": "Secret scanning for GitHub Actions workflow logs is generally available",
-      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
-      "primary_url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "c4cc95d1f6a0d5d8d1562aabc00a4963b7cfa10b",
-          "title": "Secret scanning for GitHub Actions workflow logs is generally available",
-          "title_zh": null,
-          "title_en": "Secret scanning for GitHub Actions workflow logs is generally available",
-          "title_original": "Secret scanning for GitHub Actions workflow logs is generally available",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-08T21:48:06Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "c4cc95d1f6a0d5d8d1562aabc00a4963b7cfa10b",
-          "title": "Secret scanning for GitHub Actions workflow logs is generally available",
-          "title_zh": null,
-          "title_en": "Secret scanning for GitHub Actions workflow logs is generally available",
-          "title_original": "Secret scanning for GitHub Actions workflow logs is generally available",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-08T21:48:06Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8012,
-      "importance": 0.8012,
-      "importance_score": 0.8012,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7621,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T21:48:06Z",
-      "latest_at": "2026-12-08T21:48:06Z",
-      "primary_item": {
-        "id": "c4cc95d1f6a0d5d8d1562aabc00a4963b7cfa10b",
-        "title": "Secret scanning for GitHub Actions workflow logs is generally available",
-        "title_zh": null,
-        "title_en": "Secret scanning for GitHub Actions workflow logs is generally available",
-        "title_original": "Secret scanning for GitHub Actions workflow logs is generally available",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "GitHub Changelog",
-          "site_id": "official_ai",
-          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
-          "title": "Secret scanning for GitHub Actions workflow logs is generally available",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Secret scanning for GitHub Actions workflow logs is generally available",
-          "claim_type": "confirmed",
-          "basis_source": "GitHub Changelog",
-          "basis_url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,

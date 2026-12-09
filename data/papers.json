@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:41:48.668477+00:00",
+  "generated_at": "2026-12-09T22:22:44.524256+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -375,30 +375,6 @@
     "source_url": "https://huggingface.co/papers",
     "items": [
       {
-        "id": "2612.11702",
-        "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
-        "authors": [
-          "Chaofan Luo",
-          "Zihao Yang",
-          "Wangbo Yu",
-          "Wenbo Hu",
-          "Xiao-Lei Li",
-          "Yiran Wang",
-          "Zhihang Zhong",
-          "Shaofeng Zhang"
-        ],
-        "published_at": "2026-12-07T00:00:00+00:00",
-        "upvotes": 79,
-        "comments": 1,
-        "discussion_score": 792.87,
-        "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with short trajectories…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.11702",
-        "arxiv_url": "https://arxiv.org/abs/2612.11702",
-        "discussion_url": "https://huggingface.co/papers/2612.11702",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.09310",
         "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
         "authors": [
@@ -410,9 +386,9 @@
           "Piotr Koniusz"
         ],
         "published_at": "2026-12-06T00:00:00+00:00",
-        "upvotes": 76,
+        "upvotes": 79,
         "comments": 1,
-        "discussion_score": 762.82,
+        "discussion_score": 792.81,
         "summary": "ECOS stabilizes on-policy self-distillation by calibrating extrapolated targets to control generation entropy, improving task performance and cross-seed stability.",
         "keywords": [
           "on-policy self-distillation",
@@ -444,8 +420,8 @@
         ],
         "published_at": "2026-12-06T00:00:00+00:00",
         "upvotes": 72,
-        "comments": 6,
-        "discussion_score": 732.82,
+        "comments": 7,
+        "discussion_score": 734.81,
         "summary": "A fully open 27B model is post-trained through benchmark-driven task construction and environment-task recursive self-improvement, achieving strong benchmark performance and faster training and inference while revealing trade-offs in reasoning length and tool use.",
         "keywords": [
           "benchmaxxing",
@@ -472,9 +448,9 @@
           "Xin Guo"
         ],
         "published_at": "2026-12-07T00:00:00+00:00",
-        "upvotes": 67,
+        "upvotes": 70,
         "comments": 1,
-        "discussion_score": 672.87,
+        "discussion_score": 702.86,
         "summary": "A system that independently verifies and automatically promotes a language model's self-optimizations of its own execution stack prevents silent numerical faults and safely compounds speed improvements across generations.",
         "keywords": [
           "large language models",
@@ -492,28 +468,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.05657",
-        "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
-        "authors": [
-          "Melissa Z. Pan",
-          "Shuo Yang",
-          "Negar Arabzadeh",
-          "Wei-Lin Chiang",
-          "Ion Stoica",
-          "Matei Zaharia"
-        ],
-        "published_at": "2026-12-03T00:00:00+00:00",
-        "upvotes": 63,
-        "comments": 1,
-        "discussion_score": 632.68,
-        "summary": "Every coding agent runs a model inside a harness, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and success rate, and examine where the harness adds cost and when it changes what a model can solve. We evaluate eight models in three production harnesses (Claude Code, Codex, Pi) on four benchmarks: SWE-bench Lite, Terminal-Bench 2.0 and 4.0,…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.05657",
-        "arxiv_url": "https://arxiv.org/abs/2612.05657",
-        "discussion_url": "https://huggingface.co/papers/2612.05657",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.12838",
         "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
         "authors": [
@@ -527,9 +481,9 @@
           "Jianwen Chen"
         ],
         "published_at": "2026-12-08T00:00:00+00:00",
-        "upvotes": 58,
+        "upvotes": 69,
         "comments": 2,
-        "discussion_score": 584.92,
+        "discussion_score": 694.91,
         "summary": "A benchmark evaluates whether large language model agents can improve working methods so that gains generalize to hidden inputs, revealing that current systems still fall short.",
         "keywords": [
           "large language model agents",
@@ -544,6 +498,28 @@
         "url": "https://arxiv.org/abs/2612.12838",
         "arxiv_url": "https://arxiv.org/abs/2612.12838",
         "discussion_url": "https://huggingface.co/papers/2612.12838",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.05657",
+        "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+        "authors": [
+          "Melissa Z. Pan",
+          "Shuo Yang",
+          "Negar Arabzadeh",
+          "Wei-Lin Chiang",
+          "Ion Stoica",
+          "Matei Zaharia"
+        ],
+        "published_at": "2026-12-03T00:00:00+00:00",
+        "upvotes": 64,
+        "comments": 2,
+        "discussion_score": 644.67,
+        "summary": "Every coding agent runs a model inside a harness, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and success rate, and examine where the harness adds cost and when it changes what a model can solve. We evaluate eight models in three production harnesses (Claude Code, Codex, Pi) on four benchmarks: SWE-bench Lite, Terminal-Bench 2.0 and 4.0,…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.05657",
+        "arxiv_url": "https://arxiv.org/abs/2612.05657",
+        "discussion_url": "https://huggingface.co/papers/2612.05657",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -562,7 +538,7 @@
         "published_at": "2026-12-08T00:00:00+00:00",
         "upvotes": 50,
         "comments": 3,
-        "discussion_score": 506.92,
+        "discussion_score": 506.91,
         "summary": "A full-duplex audio-language model that reasons privately while speaking clause-by-clause improves spoken question answering accuracy and reduces retractions with minimal added latency.",
         "keywords": [
           "full-duplex audio-language model",
@@ -593,9 +569,9 @@
           "Jieneng Chen"
         ],
         "published_at": "2026-12-07T00:00:00+00:00",
-        "upvotes": 47,
+        "upvotes": 50,
         "comments": 1,
-        "discussion_score": 472.87,
+        "discussion_score": 502.86,
         "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we pr…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.11712",
@@ -617,7 +593,7 @@
         "published_at": "2026-12-08T00:00:00+00:00",
         "upvotes": 40,
         "comments": 1,
-        "discussion_score": 402.92,
+        "discussion_score": 402.91,
         "summary": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space without metric scale. We present MetroMesh, which brings this prior to city mesh generation from sparse aerial views. It generates a city in overlapping chunks, first generating voxel occupancy from the input views, then…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.13005",
@@ -639,9 +615,9 @@
           "Seungryong Kim"
         ],
         "published_at": "2026-12-04T00:00:00+00:00",
-        "upvotes": 38,
+        "upvotes": 39,
         "comments": 3,
-        "discussion_score": 386.73,
+        "discussion_score": 396.72,
         "summary": "Unified Continuous Diffusion, a unified multimodal model that generates text and images via continuous diffusion, eases joint optimization and improves visual generation while excelling at vision-centric VQA but trailing autoregressive models on language generation and OCR.",
         "keywords": [
           "unified multimodal models",
@@ -656,6 +632,30 @@
         "url": "https://arxiv.org/abs/2612.06732",
         "arxiv_url": "https://arxiv.org/abs/2612.06732",
         "discussion_url": "https://huggingface.co/papers/2612.06732",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.02290",
+        "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+        "authors": [
+          "Egor Cherepanov",
+          "Nikita Kachaev",
+          "Aleksandr Ermakov",
+          "Aleksei Staroverov",
+          "Anatoly Onishchenko",
+          "Damir Shodiev",
+          "Artem Pshenitsyn",
+          "Andrei Spiridonov"
+        ],
+        "published_at": "2026-12-07T00:00:00+00:00",
+        "upvotes": 31,
+        "comments": 2,
+        "discussion_score": 314.86,
+        "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers. The framework combines coding agents, rollout-driven program refinement, and quality-diversity search to evolve executable closed-loop controllers operating on RGB or RGB-D observations and proprioception…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.02290",
+        "arxiv_url": "https://arxiv.org/abs/2612.02290",
+        "discussion_url": "https://huggingface.co/papers/2612.02290",
         "source": "Hugging Face Daily Papers"
       }
     ]

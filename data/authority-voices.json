@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:41:43.674816+00:00",
+  "generated_at": "2026-12-09T22:22:39.907299+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -64,7 +64,7 @@
       "items_scanned": 50,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-12-09T19:20:00+00:00"
+      "latest_at": "2026-12-09T22:15:00+00:00"
     },
     {
       "id": "bair",
@@ -97,7 +97,7 @@
       "kind": "lab",
       "trust": "official",
       "ok": true,
-      "items_scanned": 1451,
+      "items_scanned": 1453,
       "items_kept": 3,
       "error": "",
       "latest_at": "2026-12-09T16:00:00+00:00"
@@ -128,6 +128,21 @@
     }
   ],
   "items": [
+    {
+      "id": "50da4a886d2cab5e",
+      "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+      "url": "https://news.mit.edu/2026/social-and-engineering-systems-phd-program-marks-10-years-1123",
+      "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
+      "published_at": "2026-12-09T22:15:00+00:00",
+      "source_id": "mit_ai",
+      "source_name": "MIT News · AI",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
     {
       "id": "66911dfb0fec90da",
       "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
@@ -189,19 +204,19 @@
       "is_opinion": false
     },
     {
-      "id": "62d81c750035e981",
-      "title": "A better way to identify unknown molecules",
-      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
-      "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
-      "published_at": "2026-12-09T10:00:00+00:00",
-      "source_id": "mit_ai",
-      "source_name": "MIT News · AI",
-      "source_kind": "research",
+      "id": "4fb7913c3d548689",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "source_kind": "lab",
       "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
-      "is_opinion": false
+      "trust": "official",
+      "trust_label": "官方实验室",
+      "verification": "机构官方发布，以原文为准",
+      "is_opinion": true
     },
     {
       "id": "49c0422fa1cd01f1",
@@ -382,21 +397,6 @@
       "trust_label": "研究机构",
       "verification": "研究机构原文，以论文或原文为准",
       "is_opinion": false
-    },
-    {
-      "id": "2e82b611bbaae0a5",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "source_kind": "lab",
-      "category": "viewpoint",
-      "trust": "official",
-      "trust_label": "官方实验室",
-      "verification": "机构官方发布，以原文为准",
-      "is_opinion": true
     },
     {
       "id": "349fa58ea1a3c6ff",
