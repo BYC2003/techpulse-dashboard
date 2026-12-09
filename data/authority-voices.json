@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:07:29.709595+00:00",
+  "generated_at": "2026-12-09T16:41:43.674816+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -27,9 +27,8 @@
       "trust": "official",
       "ok": true,
       "items_scanned": 10,
-      "items_kept": 1,
-      "error": "",
-      "latest_at": "2026-09-10T16:02:25+00:00"
+      "items_kept": 0,
+      "error": ""
     },
     {
       "id": "google_research",
@@ -41,7 +40,7 @@
       "items_scanned": 100,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-04T16:05:12+00:00"
+      "latest_at": "2026-12-04T16:05:00+00:00"
     },
     {
       "id": "microsoft_research",
@@ -98,10 +97,10 @@
       "kind": "lab",
       "trust": "official",
       "ok": true,
-      "items_scanned": 1450,
+      "items_scanned": 1451,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-05T09:00:00+00:00"
+      "latest_at": "2026-12-09T16:00:00+00:00"
     },
     {
       "id": "dwarkesh",
@@ -145,11 +144,11 @@
       "is_opinion": false
     },
     {
-      "id": "59f9c91936ae5cae",
-      "title": "Designing deep-learning models that require less memory and power when deployed",
-      "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-      "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
-      "published_at": "2026-12-09T05:00:00+00:00",
+      "id": "039d8564057e7664",
+      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
+      "published_at": "2026-12-09T16:25:00+00:00",
       "source_id": "mit_ai",
       "source_name": "MIT News · AI",
       "source_kind": "research",
@@ -160,18 +159,48 @@
       "is_opinion": false
     },
     {
-      "id": "c92872e018c5f90a",
-      "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
-      "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
-      "summary": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.",
-      "published_at": "2026-12-08T21:50:00+00:00",
+      "id": "47b1c0920b1fe720",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "published_at": "2026-12-09T16:00:00+00:00",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "source_kind": "lab",
+      "category": "viewpoint",
+      "trust": "official",
+      "trust_label": "官方实验室",
+      "verification": "机构官方发布，以原文为准",
+      "is_opinion": true
+    },
+    {
+      "id": "c5e556133a58c67c",
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+      "published_at": "2026-12-09T11:30:00+00:00",
       "source_id": "mit_ai",
       "source_name": "MIT News · AI",
       "source_kind": "research",
-      "category": "conference",
+      "category": "viewpoint",
       "trust": "research",
       "trust_label": "研究机构",
-      "verification": "会议官方页面，具体安排以原文为准",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
+    {
+      "id": "62d81c750035e981",
+      "title": "A better way to identify unknown molecules",
+      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
+      "published_at": "2026-12-09T10:00:00+00:00",
+      "source_id": "mit_ai",
+      "source_name": "MIT News · AI",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
       "is_opinion": false
     },
     {
@@ -235,21 +264,6 @@
       "is_opinion": true
     },
     {
-      "id": "ddea73d4cc04e313",
-      "title": "What does it mean to be a scientist in a world with AI?",
-      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
-      "summary": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
-      "published_at": "2026-12-07T14:00:00+00:00",
-      "source_id": "mit_ai",
-      "source_name": "MIT News · AI",
-      "source_kind": "research",
-      "category": "interview",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
-    },
-    {
       "id": "43ece576cffea78b",
       "title": "Announcing the 2026 Sejnowski-Hinton Prize",
       "url": "https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize/",
@@ -299,7 +313,7 @@
       "title": "Commitment tuning: Training reasoning models without annotated rationales",
       "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
       "summary": "General Science",
-      "published_at": "2026-12-04T16:05:12+00:00",
+      "published_at": "2026-12-04T16:05:00+00:00",
       "source_id": "google_research",
       "source_name": "Google Research",
       "source_kind": "research",
@@ -398,21 +412,6 @@
       "trust_label": "研究机构",
       "verification": "研究机构原文，以论文或原文为准",
       "is_opinion": false
-    },
-    {
-      "id": "d400cad0df596fb8",
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "published_at": "2026-12-02T20:00:00+00:00",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "source_kind": "lab",
-      "category": "viewpoint",
-      "trust": "official",
-      "trust_label": "官方实验室",
-      "verification": "机构官方发布，以原文为准",
-      "is_opinion": true
     },
     {
       "id": "87f11c926c7c4e52",
