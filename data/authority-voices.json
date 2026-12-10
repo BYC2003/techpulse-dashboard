@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:22:39.907299+00:00",
+  "generated_at": "2026-12-10T06:56:06.379786+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -64,7 +64,7 @@
       "items_scanned": 50,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-12-09T22:15:00+00:00"
+      "latest_at": "2026-12-10T05:00:00+00:00"
     },
     {
       "id": "bair",
@@ -129,9 +129,24 @@
   ],
   "items": [
     {
-      "id": "50da4a886d2cab5e",
+      "id": "31b078eb55a42d5e",
+      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+      "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+      "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source_id": "mit_ai",
+      "source_name": "MIT News · AI",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
+    {
+      "id": "29376f1188c170ea",
       "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
-      "url": "https://news.mit.edu/2026/social-and-engineering-systems-phd-program-marks-10-years-1123",
+      "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
       "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
       "published_at": "2026-12-09T22:15:00+00:00",
       "source_id": "mit_ai",
@@ -187,21 +202,6 @@
       "trust_label": "官方实验室",
       "verification": "机构官方发布，以原文为准",
       "is_opinion": true
-    },
-    {
-      "id": "c5e556133a58c67c",
-      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
-      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
-      "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
-      "published_at": "2026-12-09T11:30:00+00:00",
-      "source_id": "mit_ai",
-      "source_name": "MIT News · AI",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
-      "is_opinion": false
     },
     {
       "id": "4fb7913c3d548689",
