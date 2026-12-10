@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:56:10.915449+00:00",
+  "generated_at": "2026-12-10T10:34:42.478293+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -375,6 +375,39 @@
     "source_url": "https://huggingface.co/papers",
     "items": [
       {
+        "id": "2612.13820",
+        "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+        "authors": [
+          "Yifei Li",
+          "Juncheng Yan",
+          "Naichuan Zheng",
+          "Jack Tang",
+          "Peiyu Wang",
+          "Mingyu Zhang",
+          "Yiru Zhang",
+          "Wenrui Liang"
+        ],
+        "published_at": "2026-12-08T00:00:00+00:00",
+        "upvotes": 109,
+        "comments": 2,
+        "discussion_score": 1094.88,
+        "summary": "A benchmark of 31 vision-language models on facial and physiological cues shows that physiological state estimation fails while a modified 2B VLM with skin-color averaging and frame comparison improves heart rate, respiration, and exercise recognition.",
+        "keywords": [
+          "vision-language models",
+          "VLMs",
+          "human-centric benchmarks",
+          "facial cues",
+          "physiological signals",
+          "contact sensors",
+          "emotion recognition",
+          "eye state"
+        ],
+        "url": "https://arxiv.org/abs/2612.13820",
+        "arxiv_url": "https://arxiv.org/abs/2612.13820",
+        "discussion_url": "https://huggingface.co/papers/2612.13820",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2612.09310",
         "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
         "authors": [
@@ -386,9 +419,9 @@
           "Piotr Koniusz"
         ],
         "published_at": "2026-12-06T00:00:00+00:00",
-        "upvotes": 86,
+        "upvotes": 87,
         "comments": 2,
-        "discussion_score": 864.8,
+        "discussion_score": 874.79,
         "summary": "ECOS stabilizes on-policy self-distillation by calibrating extrapolated targets to control generation entropy, improving task performance and cross-seed stability.",
         "keywords": [
           "on-policy self-distillation",
@@ -419,9 +452,9 @@
           "Wenjun Feng"
         ],
         "published_at": "2026-12-06T00:00:00+00:00",
-        "upvotes": 74,
-        "comments": 8,
-        "discussion_score": 756.8,
+        "upvotes": 75,
+        "comments": 9,
+        "discussion_score": 768.79,
         "summary": "A fully open 27B model is post-trained through benchmark-driven task construction and environment-task recursive self-improvement, achieving strong benchmark performance and faster training and inference while revealing trade-offs in reasoning length and tool use.",
         "keywords": [
           "benchmaxxing",
@@ -454,7 +487,7 @@
         "published_at": "2026-12-08T00:00:00+00:00",
         "upvotes": 74,
         "comments": 3,
-        "discussion_score": 746.89,
+        "discussion_score": 746.88,
         "summary": "A benchmark evaluates whether large language model agents can improve working methods so that gains generalize to hidden inputs, revealing that current systems still fall short.",
         "keywords": [
           "large language model agents",
@@ -514,9 +547,9 @@
           "Zheng Zhang"
         ],
         "published_at": "2026-12-01T00:00:00+00:00",
-        "upvotes": 69,
+        "upvotes": 73,
         "comments": 1,
-        "discussion_score": 692.56,
+        "discussion_score": 732.55,
         "summary": "Kairos 3.2 is a steerability-focused world-action foundation model pretrained on 200K hours of egocentric data, using hierarchical instructions, latent action representations, and a nested mixture-of-transformers architecture to improve cross-embodiment physical task performance and agentic control.",
         "keywords": [
           "world-action models (WAMs)",
@@ -556,6 +589,54 @@
         "source": "Hugging Face Daily Papers"
       },
       {
+        "id": "2612.11844",
+        "title": "Coding2Anything",
+        "authors": [
+          "Ke Wang",
+          "Jingtong Tan",
+          "Chengyu Shen",
+          "Zhen Hao Wong",
+          "Runming He",
+          "Haoyuan Liang",
+          "Xi Chen",
+          "Dave Christian Thio"
+        ],
+        "published_at": "2026-12-06T00:00:00+00:00",
+        "upvotes": 61,
+        "comments": 1,
+        "discussion_score": 612.79,
+        "summary": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review representative systems, meth…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.11844",
+        "arxiv_url": "https://arxiv.org/abs/2612.11844",
+        "discussion_url": "https://huggingface.co/papers/2612.11844",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.11463",
+        "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+        "authors": [
+          "Muxi Diao",
+          "Lele Yang",
+          "Jiankang Chen",
+          "Bin Wen",
+          "Jiapeng Chen",
+          "Yulong Chen",
+          "Haonan Fan",
+          "Kaiyu Jiang"
+        ],
+        "published_at": "2026-12-07T00:00:00+00:00",
+        "upvotes": 58,
+        "comments": 1,
+        "discussion_score": 582.84,
+        "summary": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighborhoods, backed by…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.11463",
+        "arxiv_url": "https://arxiv.org/abs/2612.11463",
+        "discussion_url": "https://huggingface.co/papers/2612.11463",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2612.12517",
         "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
         "authors": [
@@ -571,7 +652,7 @@
         "published_at": "2026-12-08T00:00:00+00:00",
         "upvotes": 56,
         "comments": 4,
-        "discussion_score": 568.89,
+        "discussion_score": 568.88,
         "summary": "A full-duplex audio-language model that reasons privately while speaking clause-by-clause improves spoken question answering accuracy and reduces retractions with minimal added latency.",
         "keywords": [
           "full-duplex audio-language model",
@@ -586,76 +667,6 @@
         "url": "https://arxiv.org/abs/2612.12517",
         "arxiv_url": "https://arxiv.org/abs/2612.12517",
         "discussion_url": "https://huggingface.co/papers/2612.12517",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.11844",
-        "title": "Coding2Anything",
-        "authors": [
-          "Ke Wang",
-          "Jingtong Tan",
-          "Chengyu Shen",
-          "Zhen Hao Wong",
-          "Runming He",
-          "Haoyuan Liang",
-          "Xi Chen",
-          "Dave Christian Thio"
-        ],
-        "published_at": "2026-12-06T00:00:00+00:00",
-        "upvotes": 56,
-        "comments": 1,
-        "discussion_score": 562.8,
-        "summary": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review representative systems, meth…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.11844",
-        "arxiv_url": "https://arxiv.org/abs/2612.11844",
-        "discussion_url": "https://huggingface.co/papers/2612.11844",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.11712",
-        "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
-        "authors": [
-          "Zehan Zheng",
-          "Wei Cao",
-          "Chenlong Wang",
-          "Xingrui Wang",
-          "Esther Xu Fei",
-          "Jianwen Xie",
-          "Yaoyao Liu",
-          "Jieneng Chen"
-        ],
-        "published_at": "2026-12-07T00:00:00+00:00",
-        "upvotes": 51,
-        "comments": 2,
-        "discussion_score": 514.84,
-        "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we pr…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.11712",
-        "arxiv_url": "https://arxiv.org/abs/2612.11712",
-        "discussion_url": "https://huggingface.co/papers/2612.11712",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.13005",
-        "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
-        "authors": [
-          "Minkyung Kwon",
-          "Youngjin Shin",
-          "Jooho Son",
-          "Sangoh Kim",
-          "Seungryong Kim",
-          "Jin-Hwa Kim"
-        ],
-        "published_at": "2026-12-08T00:00:00+00:00",
-        "upvotes": 43,
-        "comments": 2,
-        "discussion_score": 434.89,
-        "summary": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space without metric scale. We present MetroMesh, which brings this prior to city mesh generation from sparse aerial views. It generates a city in overlapping chunks, first generating voxel occupancy from the input views, then…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.13005",
-        "arxiv_url": "https://arxiv.org/abs/2612.13005",
-        "discussion_url": "https://huggingface.co/papers/2612.13005",
         "source": "Hugging Face Daily Papers"
       }
     ]
