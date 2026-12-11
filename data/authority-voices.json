@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:11:44.628055+00:00",
+  "generated_at": "2026-12-11T03:51:28.903576+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -52,7 +52,7 @@
       "items_scanned": 10,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-11-30T17:00:54+00:00"
+      "latest_at": "2026-12-11T02:00:19+00:00"
     },
     {
       "id": "mit_ai",
@@ -128,6 +128,21 @@
     }
   ],
   "items": [
+    {
+      "id": "8424b622b09fb346",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path t…",
+      "published_at": "2026-12-11T02:00:19+00:00",
+      "source_id": "microsoft_research",
+      "source_name": "Microsoft Research",
+      "source_kind": "research",
+      "category": "conference",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "会议官方页面，具体安排以原文为准",
+      "is_opinion": false
+    },
     {
       "id": "fdf848eb184e44b7",
       "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
@@ -464,21 +479,6 @@
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "summary": "",
       "published_at": "2026-12-01T17:01:46+00:00",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "source_kind": "lab",
-      "category": "viewpoint",
-      "trust": "official",
-      "trust_label": "官方实验室",
-      "verification": "机构官方发布，以原文为准",
-      "is_opinion": true
-    },
-    {
-      "id": "33bd7fe659122361",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "published_at": "2026-12-01T16:58:29+00:00",
       "source_id": "deepmind",
       "source_name": "Google DeepMind",
       "source_kind": "lab",

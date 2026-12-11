@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:11:49.408285+00:00",
+  "generated_at": "2026-12-11T03:51:33.887056+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Dave Christian Thio"
         ],
         "published_at": "2026-12-06T00:00:00+00:00",
-        "upvotes": 158,
-        "comments": 1,
-        "discussion_score": 1582.76,
+        "upvotes": 182,
+        "comments": 2,
+        "discussion_score": 1824.75,
         "summary": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review representative systems, meth…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.11844",
@@ -412,9 +412,9 @@
           "Kaiyu Jiang"
         ],
         "published_at": "2026-12-07T00:00:00+00:00",
-        "upvotes": 153,
-        "comments": 1,
-        "discussion_score": 1532.81,
+        "upvotes": 156,
+        "comments": 2,
+        "discussion_score": 1564.8,
         "summary": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighborhoods, backed by…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.11463",
@@ -437,8 +437,8 @@
         ],
         "published_at": "2026-12-08T00:00:00+00:00",
         "upvotes": 116,
-        "comments": 4,
-        "discussion_score": 1168.86,
+        "comments": 5,
+        "discussion_score": 1170.85,
         "summary": "A benchmark of 31 vision-language models on facial and physiological cues shows that physiological state estimation fails while a modified 2B VLM with skin-color averaging and frame comparison improves heart rate, respiration, and exercise recognition.",
         "keywords": [
           "vision-language models",
@@ -469,7 +469,7 @@
         "published_at": "2026-12-06T00:00:00+00:00",
         "upvotes": 86,
         "comments": 2,
-        "discussion_score": 864.76,
+        "discussion_score": 864.75,
         "summary": "ECOS stabilizes on-policy self-distillation by calibrating extrapolated targets to control generation entropy, improving task performance and cross-seed stability.",
         "keywords": [
           "on-policy self-distillation",
@@ -500,36 +500,14 @@
           "Chen Ling"
         ],
         "published_at": "2026-12-09T00:00:00+00:00",
-        "upvotes": 52,
-        "comments": 1,
-        "discussion_score": 522.9,
+        "upvotes": 54,
+        "comments": 2,
+        "discussion_score": 544.9,
         "summary": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher d…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.15097",
         "arxiv_url": "https://arxiv.org/abs/2612.15097",
         "discussion_url": "https://huggingface.co/papers/2612.15097",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.13005",
-        "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
-        "authors": [
-          "Minkyung Kwon",
-          "Youngjin Shin",
-          "Jooho Son",
-          "Sangoh Kim",
-          "Seungryong Kim",
-          "Jin-Hwa Kim"
-        ],
-        "published_at": "2026-12-08T00:00:00+00:00",
-        "upvotes": 47,
-        "comments": 2,
-        "discussion_score": 474.86,
-        "summary": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space without metric scale. We present MetroMesh, which brings this prior to city mesh generation from sparse aerial views. It generates a city in overlapping chunks, first generating voxel occupancy from the input views, then…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.13005",
-        "arxiv_url": "https://arxiv.org/abs/2612.13005",
-        "discussion_url": "https://huggingface.co/papers/2612.13005",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -546,9 +524,9 @@
           "Zheng Liu"
         ],
         "published_at": "2026-12-09T00:00:00+00:00",
-        "upvotes": 44,
-        "comments": 3,
-        "discussion_score": 446.9,
+        "upvotes": 45,
+        "comments": 4,
+        "discussion_score": 458.9,
         "summary": "An interactive benchmark simulates tabletop optics with realistic imperfections to test whether large language model agents can perform laboratory experiments, revealing that even top models solve only about half of tasks under strict calibration and fail on complex setups.",
         "keywords": [
           "large language models",
@@ -579,9 +557,9 @@
           "Meiguang Jin"
         ],
         "published_at": "2026-12-08T00:00:00+00:00",
-        "upvotes": 35,
-        "comments": 1,
-        "discussion_score": 352.86,
+        "upvotes": 36,
+        "comments": 2,
+        "discussion_score": 364.85,
         "summary": "A benchmark for Think-with-Multiple-Images assesses multimodal large language models on coordinating visual operations across images, revealing large gaps in accuracy and tool-use efficiency.",
         "keywords": [
           "multimodal large language models",
@@ -612,9 +590,9 @@
           "Zhikang Chen"
         ],
         "published_at": "2026-12-09T00:00:00+00:00",
-        "upvotes": 34,
-        "comments": 3,
-        "discussion_score": 346.9,
+        "upvotes": 35,
+        "comments": 4,
+        "discussion_score": 358.9,
         "summary": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and types in the input document, or check the correctness of a submission against a reference solution. W…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.13254",
@@ -637,8 +615,8 @@
         ],
         "published_at": "2026-12-09T00:00:00+00:00",
         "upvotes": 34,
-        "comments": 1,
-        "discussion_score": 342.9,
+        "comments": 2,
+        "discussion_score": 344.9,
         "summary": "SAMTok-v2 enhances multimodal large language models with a flexible-prompt object tokenizer, dense grounded annotations, and multi-teacher distillation to jointly improve region understanding and mask generation across segmentation, captioning, and VQA tasks.",
         "keywords": [
           "multimodal large language model (MLLM)",
@@ -653,6 +631,36 @@
         "url": "https://arxiv.org/abs/2612.14240",
         "arxiv_url": "https://arxiv.org/abs/2612.14240",
         "discussion_url": "https://huggingface.co/papers/2612.14240",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.11116",
+        "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+        "authors": [
+          "Yoonsik Park",
+          "Doohyuk Jang",
+          "Hyun Ryu",
+          "Eunho Yang",
+          "Joonhyung Park"
+        ],
+        "published_at": "2026-12-08T00:00:00+00:00",
+        "upvotes": 32,
+        "comments": 4,
+        "discussion_score": 328.85,
+        "summary": "ClickWise evaluates GUI grounding by actionability, revealing that models often fail to refuse clicks on visible but blocked or disabled targets, while a training-free Ground-then-Judge approach improves click and refusal decisions.",
+        "keywords": [
+          "GUI agents",
+          "grounding",
+          "actionability",
+          "refusal",
+          "instruction-screenshot pairs",
+          "GUI-specialized models",
+          "target localization",
+          "Missing instructions"
+        ],
+        "url": "https://arxiv.org/abs/2612.11116",
+        "arxiv_url": "https://arxiv.org/abs/2612.11116",
+        "discussion_url": "https://huggingface.co/papers/2612.11116",
         "source": "Hugging Face Daily Papers"
       }
     ]
