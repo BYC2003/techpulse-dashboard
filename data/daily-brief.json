@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-11T03:46:59.972819Z",
+  "generated_at": "2026-12-11T15:00:04.367824Z",
   "window_hours": 48,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_84a39fd9b756",
-      "title": "Codex CLI 0.177.0",
+      "story_id": "story_eefa9f54821b",
+      "title": "Codex CLI 0.176.1",
       "url": "https://developers.openai.com/codex/changelog",
       "primary_url": "https://developers.openai.com/codex/changelog",
       "source": "OpenAI Codex Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "80ec6d195012683c23607bc29b529bfb40d5f65b",
-          "title": "Codex CLI 0.177.0",
+          "id": "e9d1c1e17997a0d003c0ba06e5bfb20146ead952",
+          "title": "Codex CLI 0.176.1",
           "title_zh": null,
-          "title_en": "Codex CLI 0.177.0",
-          "title_original": "Codex CLI 0.177.0",
+          "title_en": "Codex CLI 0.176.1",
+          "title_original": "Codex CLI 0.176.1",
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://developers.openai.com/codex/changelog",
@@ -29,13 +29,7 @@
           "published_at": "2026-12-11T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI Codex Changelog"
-      ],
-      "items": [
+        },
         {
           "id": "80ec6d195012683c23607bc29b529bfb40d5f65b",
           "title": "Codex CLI 0.177.0",
@@ -54,35 +48,118 @@
           "published_at": "2026-12-11T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
+        },
+        {
+          "id": "7b4a4c9bc0ad75974863dbfdafa2efe921e09609",
+          "title": "Codex CLI 0.177.1",
+          "title_zh": null,
+          "title_en": "Codex CLI 0.177.1",
+          "title_original": "Codex CLI 0.177.1",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-11T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8564,
-      "importance": 0.8564,
-      "importance_score": 0.8564,
+      "source_count": 3,
+      "source_names": [
+        "OpenAI Codex Changelog"
+      ],
+      "items": [
+        {
+          "id": "e9d1c1e17997a0d003c0ba06e5bfb20146ead952",
+          "title": "Codex CLI 0.176.1",
+          "title_zh": null,
+          "title_en": "Codex CLI 0.176.1",
+          "title_original": "Codex CLI 0.176.1",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-11T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "80ec6d195012683c23607bc29b529bfb40d5f65b",
+          "title": "Codex CLI 0.177.0",
+          "title_zh": null,
+          "title_en": "Codex CLI 0.177.0",
+          "title_original": "Codex CLI 0.177.0",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-11T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7b4a4c9bc0ad75974863dbfdafa2efe921e09609",
+          "title": "Codex CLI 0.177.1",
+          "title_zh": null,
+          "title_en": "Codex CLI 0.177.1",
+          "title_original": "Codex CLI 0.177.1",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-11T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.8809,
+      "importance": 0.8809,
+      "importance_score": 0.8809,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.9468,
-        "story_heat": 0.0
+        "recency": 0.8052,
+        "story_heat": 0.5
       },
       "category": "official",
       "reasons": [
         "official_source",
+        "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
       "earliest_at": "2026-12-11T00:00:00Z",
       "latest_at": "2026-12-11T00:00:00Z",
       "primary_item": {
-        "id": "80ec6d195012683c23607bc29b529bfb40d5f65b",
-        "title": "Codex CLI 0.177.0",
+        "id": "e9d1c1e17997a0d003c0ba06e5bfb20146ead952",
+        "title": "Codex CLI 0.176.1",
         "title_zh": null,
-        "title_en": "Codex CLI 0.177.0",
-        "title_original": "Codex CLI 0.177.0",
+        "title_en": "Codex CLI 0.176.1",
+        "title_original": "Codex CLI 0.176.1",
         "summary": null,
         "recommend_reason_zh": null,
         "url": "https://developers.openai.com/codex/changelog",
@@ -108,7 +185,27 @@
           "source": "OpenAI Codex Changelog",
           "site_id": "official_ai",
           "url": "https://developers.openai.com/codex/changelog",
+          "title": "Codex CLI 0.176.1",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        },
+        {
+          "source": "OpenAI Codex Changelog",
+          "site_id": "official_ai",
+          "url": "https://developers.openai.com/codex/changelog",
           "title": "Codex CLI 0.177.0",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        },
+        {
+          "source": "OpenAI Codex Changelog",
+          "site_id": "official_ai",
+          "url": "https://developers.openai.com/codex/changelog",
+          "title": "Codex CLI 0.177.1",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -117,7 +214,7 @@
       ],
       "key_claims": [
         {
-          "claim": "Codex CLI 0.177.0",
+          "claim": "Codex CLI 0.176.1",
           "claim_type": "confirmed",
           "basis_source": "OpenAI Codex Changelog",
           "basis_url": "https://developers.openai.com/codex/changelog",
@@ -129,33 +226,291 @@
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
+      "repost_count": 2,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_47abc8c770c9",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "primary_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
+          "title": "Easing power grid congestion",
+          "title_zh": null,
+          "title_en": "Easing power grid congestion",
+          "title_original": "Easing power grid congestion",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-11T14:59:34Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google DeepMind"
+      ],
+      "items": [
+        {
+          "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
+          "title": "Easing power grid congestion",
+          "title_zh": null,
+          "title_en": "Easing power grid congestion",
+          "title_original": "Easing power grid congestion",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-11T14:59:34Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.844,
+      "importance": 0.844,
+      "importance_score": 0.844,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9999,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T14:59:34Z",
+      "latest_at": "2026-12-11T14:59:34Z",
+      "primary_item": {
+        "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
+        "title": "Easing power grid congestion",
+        "title_zh": null,
+        "title_en": "Easing power grid congestion",
+        "title_original": "Easing power grid congestion",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Google DeepMind",
+          "site_id": "official_ai",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+          "title": "Easing power grid congestion",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Easing power grid congestion",
+          "claim_type": "confirmed",
+          "basis_source": "Google DeepMind",
+          "basis_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
       "repost_count": 0,
       "summary_missing": true
     },
     {
-      "story_id": "story_b5d0b1b9d5ef",
-      "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "primary_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "story_id": "story_6a60c9c8f2f0",
+      "title": "SeedRealtime视听全双工法学硕士发布\n迈向全模态自然交互 / SeedRealtime Audio-Visual Full-Duplex LLM Released\nToward Omni-Modal Natural Interaction",
+      "url": "https://seed.bytedance.com/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+      "primary_url": "https://seed.bytedance.com/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+      "source": "ByteDance Seed Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "9d59cbae4f27f3880f1d92fcdf78bc59b33e5bd0",
+          "title": "SeedRealtime视听全双工法学硕士发布\n迈向全模态自然交互 / SeedRealtime Audio-Visual Full-Duplex LLM Released\nToward Omni-Modal Natural Interaction",
+          "title_zh": "SeedRealtime视听全双工法学硕士发布\n迈向全模态自然交互",
+          "title_en": "SeedRealtime Audio-Visual Full-Duplex LLM Released\nToward Omni-Modal Natural Interaction",
+          "title_original": "SeedRealtime Audio-Visual Full-Duplex LLM Released\nToward Omni-Modal Natural Interaction",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://seed.bytedance.com/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+          "source": "ByteDance Seed Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-11T10:40:16Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "ByteDance Seed Blog"
+      ],
+      "items": [
+        {
+          "id": "9d59cbae4f27f3880f1d92fcdf78bc59b33e5bd0",
+          "title": "SeedRealtime视听全双工法学硕士发布\n迈向全模态自然交互 / SeedRealtime Audio-Visual Full-Duplex LLM Released\nToward Omni-Modal Natural Interaction",
+          "title_zh": "SeedRealtime视听全双工法学硕士发布\n迈向全模态自然交互",
+          "title_en": "SeedRealtime Audio-Visual Full-Duplex LLM Released\nToward Omni-Modal Natural Interaction",
+          "title_original": "SeedRealtime Audio-Visual Full-Duplex LLM Released\nToward Omni-Modal Natural Interaction",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://seed.bytedance.com/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+          "source": "ByteDance Seed Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-11T10:40:16Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8411,
+      "importance": 0.8411,
+      "importance_score": 0.8411,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9394,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T10:40:16Z",
+      "latest_at": "2026-12-11T10:40:16Z",
+      "primary_item": {
+        "id": "9d59cbae4f27f3880f1d92fcdf78bc59b33e5bd0",
+        "title": "SeedRealtime视听全双工法学硕士发布\n迈向全模态自然交互 / SeedRealtime Audio-Visual Full-Duplex LLM Released\nToward Omni-Modal Natural Interaction",
+        "title_zh": "SeedRealtime视听全双工法学硕士发布\n迈向全模态自然交互",
+        "title_en": "SeedRealtime Audio-Visual Full-Duplex LLM Released\nToward Omni-Modal Natural Interaction",
+        "title_original": "SeedRealtime Audio-Visual Full-Duplex LLM Released\nToward Omni-Modal Natural Interaction",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://seed.bytedance.com/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+        "source": "ByteDance Seed Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://seed.bytedance.com/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "ByteDance Seed Blog",
+          "site_id": "official_ai",
+          "url": "https://seed.bytedance.com/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+          "title": "SeedRealtime视听全双工法学硕士发布\n迈向全模态自然交互 / SeedRealtime Audio-Visual Full-Duplex LLM Released\nToward Omni-Modal Natural Interaction",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "SeedRealtime视听全双工法学硕士发布\n迈向全模态自然交互 / SeedRealtime Audio-Visual Full-Duplex LLM Released\nToward Omni-Modal Natural Interaction",
+          "claim_type": "confirmed",
+          "basis_source": "ByteDance Seed Blog",
+          "basis_url": "https://seed.bytedance.com/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_e17dc7edc6cd",
+      "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "primary_url": "https://huggingface.co/blog/hf-s3ream",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
-          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
-          "title_zh": "Nemotron 模型背后的开放数据",
-          "title_en": "The Open Data Behind Nemotron Models",
-          "title_original": "The Open Data Behind Nemotron Models",
+          "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
+          "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+          "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "title_original": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "url": "https://huggingface.co/blog/hf-s3ream",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-10T19:15:09Z",
+          "published_at": "2026-12-11T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -166,36 +521,36 @@
       ],
       "items": [
         {
-          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
-          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
-          "title_zh": "Nemotron 模型背后的开放数据",
-          "title_en": "The Open Data Behind Nemotron Models",
-          "title_original": "The Open Data Behind Nemotron Models",
+          "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
+          "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+          "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "title_original": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "url": "https://huggingface.co/blog/hf-s3ream",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-10T19:15:09Z",
+          "published_at": "2026-12-11T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8391,
-      "importance": 0.8391,
-      "importance_score": 0.8391,
+      "score": 0.8249,
+      "importance": 0.8249,
+      "importance_score": 0.8249,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8841,
+        "recency": 0.8052,
         "story_heat": 0.0
       },
       "category": "official",
@@ -204,17 +559,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T19:15:09Z",
-      "latest_at": "2026-12-10T19:15:09Z",
+      "earliest_at": "2026-12-11T00:00:00Z",
+      "latest_at": "2026-12-11T00:00:00Z",
       "primary_item": {
-        "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
-        "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
-        "title_zh": "Nemotron 模型背后的开放数据",
-        "title_en": "The Open Data Behind Nemotron Models",
-        "title_original": "The Open Data Behind Nemotron Models",
+        "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
+        "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+        "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "title_original": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "url": "https://huggingface.co/blog/hf-s3ream",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
@@ -226,7 +581,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "primary_source_url": "https://huggingface.co/blog/hf-s3ream",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -236,8 +591,8 @@
         {
           "source": "Hugging Face Blog",
           "site_id": "official_ai",
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -246,16 +601,15 @@
       ],
       "key_claims": [
         {
-          "claim": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+          "claim": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "claim_type": "confirmed",
           "basis_source": "Hugging Face Blog",
-          "basis_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "basis_url": "https://huggingface.co/blog/hf-s3ream",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
@@ -264,7 +618,7 @@
     },
     {
       "story_id": "story_f675f68dacff",
-      "title": "GitHub Copilot 中的编程工具调用 / Programmatic tool calling in GitHub Copilot",
+      "title": "Programmatic tool calling in GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
       "primary_url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
       "source": "GitHub Changelog",
@@ -272,8 +626,8 @@
       "sources": [
         {
           "id": "4b7bd2693dc514d433fcd0010ab7d5aa0f16bd8c",
-          "title": "GitHub Copilot 中的编程工具调用 / Programmatic tool calling in GitHub Copilot",
-          "title_zh": "GitHub Copilot 中的编程工具调用",
+          "title": "Programmatic tool calling in GitHub Copilot",
+          "title_zh": null,
           "title_en": "Programmatic tool calling in GitHub Copilot",
           "title_original": "Programmatic tool calling in GitHub Copilot",
           "summary": null,
@@ -297,8 +651,8 @@
       "items": [
         {
           "id": "4b7bd2693dc514d433fcd0010ab7d5aa0f16bd8c",
-          "title": "GitHub Copilot 中的编程工具调用 / Programmatic tool calling in GitHub Copilot",
-          "title_zh": "GitHub Copilot 中的编程工具调用",
+          "title": "Programmatic tool calling in GitHub Copilot",
+          "title_zh": null,
           "title_en": "Programmatic tool calling in GitHub Copilot",
           "title_original": "Programmatic tool calling in GitHub Copilot",
           "summary": null,
@@ -317,15 +671,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8319,
-      "importance": 0.8319,
-      "importance_score": 0.8319,
+      "score": 0.808,
+      "importance": 0.808,
+      "importance_score": 0.808,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8882,
+        "recency": 0.7554,
         "story_heat": 0.0
       },
       "category": "official",
@@ -338,8 +692,8 @@
       "latest_at": "2026-12-10T19:34:24Z",
       "primary_item": {
         "id": "4b7bd2693dc514d433fcd0010ab7d5aa0f16bd8c",
-        "title": "GitHub Copilot 中的编程工具调用 / Programmatic tool calling in GitHub Copilot",
-        "title_zh": "GitHub Copilot 中的编程工具调用",
+        "title": "Programmatic tool calling in GitHub Copilot",
+        "title_zh": null,
         "title_en": "Programmatic tool calling in GitHub Copilot",
         "title_original": "Programmatic tool calling in GitHub Copilot",
         "summary": null,
@@ -367,7 +721,7 @@
           "source": "GitHub Changelog",
           "site_id": "official_ai",
           "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
-          "title": "GitHub Copilot 中的编程工具调用 / Programmatic tool calling in GitHub Copilot",
+          "title": "Programmatic tool calling in GitHub Copilot",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -376,7 +730,7 @@
       ],
       "key_claims": [
         {
-          "claim": "GitHub Copilot 中的编程工具调用 / Programmatic tool calling in GitHub Copilot",
+          "claim": "Programmatic tool calling in GitHub Copilot",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
           "basis_url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
@@ -446,15 +800,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8296,
-      "importance": 0.8296,
-      "importance_score": 0.8296,
+      "score": 0.8049,
+      "importance": 0.8049,
+      "importance_score": 0.8049,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9203,
+        "recency": 0.7826,
         "story_heat": 0.0
       },
       "category": "official",
@@ -522,6 +876,135 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_e72628b703a3",
+      "title": "一次创作，灵活参考\nSeedance 2.5 简介 / One-take Creation, Flexible Referencing\nIntroducing Seedance 2.5",
+      "url": "https://seed.bytedance.com/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+      "primary_url": "https://seed.bytedance.com/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+      "source": "ByteDance Seed Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "2b70b1f48ca4880fa24aa0494eef46c8735f1436",
+          "title": "一次创作，灵活参考\nSeedance 2.5 简介 / One-take Creation, Flexible Referencing\nIntroducing Seedance 2.5",
+          "title_zh": "一次创作，灵活参考\nSeedance 2.5 简介",
+          "title_en": "One-take Creation, Flexible Referencing\nIntroducing Seedance 2.5",
+          "title_original": "One-take Creation, Flexible Referencing\nIntroducing Seedance 2.5",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://seed.bytedance.com/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+          "source": "ByteDance Seed Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-11T10:43:05Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "ByteDance Seed Blog"
+      ],
+      "items": [
+        {
+          "id": "2b70b1f48ca4880fa24aa0494eef46c8735f1436",
+          "title": "一次创作，灵活参考\nSeedance 2.5 简介 / One-take Creation, Flexible Referencing\nIntroducing Seedance 2.5",
+          "title_zh": "一次创作，灵活参考\nSeedance 2.5 简介",
+          "title_en": "One-take Creation, Flexible Referencing\nIntroducing Seedance 2.5",
+          "title_original": "One-take Creation, Flexible Referencing\nIntroducing Seedance 2.5",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://seed.bytedance.com/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+          "source": "ByteDance Seed Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-11T10:43:05Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8332,
+      "importance": 0.8332,
+      "importance_score": 0.8332,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.94,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T10:43:05Z",
+      "latest_at": "2026-12-11T10:43:05Z",
+      "primary_item": {
+        "id": "2b70b1f48ca4880fa24aa0494eef46c8735f1436",
+        "title": "一次创作，灵活参考\nSeedance 2.5 简介 / One-take Creation, Flexible Referencing\nIntroducing Seedance 2.5",
+        "title_zh": "一次创作，灵活参考\nSeedance 2.5 简介",
+        "title_en": "One-take Creation, Flexible Referencing\nIntroducing Seedance 2.5",
+        "title_original": "One-take Creation, Flexible Referencing\nIntroducing Seedance 2.5",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://seed.bytedance.com/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+        "source": "ByteDance Seed Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://seed.bytedance.com/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "ByteDance Seed Blog",
+          "site_id": "official_ai",
+          "url": "https://seed.bytedance.com/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+          "title": "一次创作，灵活参考\nSeedance 2.5 简介 / One-take Creation, Flexible Referencing\nIntroducing Seedance 2.5",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "一次创作，灵活参考\nSeedance 2.5 简介 / One-take Creation, Flexible Referencing\nIntroducing Seedance 2.5",
+          "claim_type": "confirmed",
+          "basis_source": "ByteDance Seed Blog",
+          "basis_url": "https://seed.bytedance.com/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_f7ef01fbb340",
       "title": "Investing in San Francisco",
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
@@ -576,15 +1059,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8217,
-      "importance": 0.8217,
-      "importance_score": 0.8217,
+      "score": 0.7993,
+      "importance": 0.7993,
+      "importance_score": 0.7993,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8314,
+        "recency": 0.7071,
         "story_heat": 0.0
       },
       "category": "official",
@@ -651,135 +1134,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_7f73efe555b4",
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-      "primary_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-      "source": "Google DeepMind",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
-          "title": "Accurate, robust transcription for real-world audio",
-          "title_zh": null,
-          "title_en": "Accurate, robust transcription for real-world audio",
-          "title_original": "Accurate, robust transcription for real-world audio",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-10T17:06:40Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google DeepMind"
-      ],
-      "items": [
-        {
-          "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
-          "title": "Accurate, robust transcription for real-world audio",
-          "title_zh": null,
-          "title_en": "Accurate, robust transcription for real-world audio",
-          "title_original": "Accurate, robust transcription for real-world audio",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-10T17:06:40Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8183,
-      "importance": 0.8183,
-      "importance_score": 0.8183,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8572,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T17:06:40Z",
-      "latest_at": "2026-12-10T17:06:40Z",
-      "primary_item": {
-        "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
-        "title": "Accurate, robust transcription for real-world audio",
-        "title_zh": null,
-        "title_en": "Accurate, robust transcription for real-world audio",
-        "title_original": "Accurate, robust transcription for real-world audio",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-        "source": "Google DeepMind",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Google DeepMind",
-          "site_id": "official_ai",
-          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-          "title": "Accurate, robust transcription for real-world audio",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Accurate, robust transcription for real-world audio",
-          "claim_type": "confirmed",
-          "basis_source": "Google DeepMind",
-          "basis_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_39e1b97e0bb1",
       "title": "New updates to SynthID Detector",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
@@ -834,15 +1188,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.818,
-      "importance": 0.818,
-      "importance_score": 0.818,
+      "score": 0.795,
+      "importance": 0.795,
+      "importance_score": 0.795,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8558,
+        "recency": 0.7278,
         "story_heat": 0.0
       },
       "category": "official",
@@ -909,29 +1263,29 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_0fdc2cecc1b6",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "primary_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "story_id": "story_2c69dc151c79",
+      "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "primary_url": "https://huggingface.co/blog/training-swarms-part-2",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-          "title": "Training the next Olmo with Google Cloud TPUs",
-          "title_zh": null,
-          "title_en": "Training the next Olmo with Google Cloud TPUs",
-          "title_original": "Training the next Olmo with Google Cloud TPUs",
+          "id": "b90e249ec1723335395375dac52a0d68276e48d3",
+          "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "title_zh": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？",
+          "title_en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "title_original": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-10T15:05:52Z",
+          "published_at": "2026-12-11T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -942,36 +1296,36 @@
       ],
       "items": [
         {
-          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-          "title": "Training the next Olmo with Google Cloud TPUs",
-          "title_zh": null,
-          "title_en": "Training the next Olmo with Google Cloud TPUs",
-          "title_original": "Training the next Olmo with Google Cloud TPUs",
+          "id": "b90e249ec1723335395375dac52a0d68276e48d3",
+          "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "title_zh": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？",
+          "title_en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "title_original": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-10T15:05:52Z",
+          "published_at": "2026-12-11T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8359,
-      "importance": 0.8359,
-      "importance_score": 0.8359,
+      "score": 0.8249,
+      "importance": 0.8249,
+      "importance_score": 0.8249,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.8326,
+        "ai_relevance": 0.95,
+        "recency": 0.8052,
         "story_heat": 0.0
       },
       "category": "official",
@@ -980,17 +1334,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T15:05:52Z",
-      "latest_at": "2026-12-10T15:05:52Z",
+      "earliest_at": "2026-12-11T00:00:00Z",
+      "latest_at": "2026-12-11T00:00:00Z",
       "primary_item": {
-        "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-        "title": "Training the next Olmo with Google Cloud TPUs",
-        "title_zh": null,
-        "title_en": "Training the next Olmo with Google Cloud TPUs",
-        "title_original": "Training the next Olmo with Google Cloud TPUs",
+        "id": "b90e249ec1723335395375dac52a0d68276e48d3",
+        "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "title_zh": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？",
+        "title_en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "title_original": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "url": "https://huggingface.co/blog/training-swarms-part-2",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
@@ -1002,7 +1356,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "primary_source_url": "https://huggingface.co/blog/training-swarms-part-2",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -1012,8 +1366,8 @@
         {
           "source": "Hugging Face Blog",
           "site_id": "official_ai",
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "title": "Training the next Olmo with Google Cloud TPUs",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1022,10 +1376,10 @@
       ],
       "key_claims": [
         {
-          "claim": "Training the next Olmo with Google Cloud TPUs",
+          "claim": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
           "claim_type": "confirmed",
           "basis_source": "Hugging Face Blog",
-          "basis_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "basis_url": "https://huggingface.co/blog/training-swarms-part-2",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -1039,7 +1393,7 @@
     },
     {
       "story_id": "story_400810623fd0",
-      "title": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
       "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
       "primary_url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
       "source": "GitHub Changelog",
@@ -1047,8 +1401,8 @@
       "sources": [
         {
           "id": "7e5f365774d501f41e316a7acf82863ccf1167ed",
-          "title": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-          "title_zh": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交",
+          "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+          "title_zh": null,
           "title_en": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
           "title_original": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
           "summary": null,
@@ -1072,8 +1426,8 @@
       "items": [
         {
           "id": "7e5f365774d501f41e316a7acf82863ccf1167ed",
-          "title": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-          "title_zh": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交",
+          "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+          "title_zh": null,
           "title_en": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
           "title_original": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
           "summary": null,
@@ -1092,15 +1446,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8282,
-      "importance": 0.8282,
-      "importance_score": 0.8282,
+      "score": 0.8048,
+      "importance": 0.8048,
+      "importance_score": 0.8048,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8676,
+        "recency": 0.7378,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1113,8 +1467,8 @@
       "latest_at": "2026-12-10T17:56:49Z",
       "primary_item": {
         "id": "7e5f365774d501f41e316a7acf82863ccf1167ed",
-        "title": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-        "title_zh": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交",
+        "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+        "title_zh": null,
         "title_en": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
         "title_original": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
         "summary": null,
@@ -1142,7 +1496,7 @@
           "source": "GitHub Changelog",
           "site_id": "official_ai",
           "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
-          "title": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+          "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1151,7 +1505,7 @@
       ],
       "key_claims": [
         {
-          "claim": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+          "claim": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
           "basis_url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
@@ -1168,29 +1522,29 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_2277502c16d2",
-      "title": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
-      "url": "https://seed.bytedance.com/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
-      "primary_url": "https://seed.bytedance.com/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+      "story_id": "story_1993f50f5bf7",
+      "title": "Seed Audio 1.5 简介：专业制作的音频创作 / Introducing Seed Audio 1.5: Audio Creation for Professional Production",
+      "url": "https://seed.bytedance.com/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+      "primary_url": "https://seed.bytedance.com/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
       "source": "ByteDance Seed Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "3dfb13c0daf6177392a6b42912c4ea711f7a5e41",
-          "title": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
-          "title_zh": null,
-          "title_en": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
-          "title_original": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
+          "id": "0780481f8d7b9e490cbac7a8c73503b52fdef8c4",
+          "title": "Seed Audio 1.5 简介：专业制作的音频创作 / Introducing Seed Audio 1.5: Audio Creation for Professional Production",
+          "title_zh": "Seed Audio 1.5 简介：专业制作的音频创作",
+          "title_en": "Introducing Seed Audio 1.5: Audio Creation for Professional Production",
+          "title_original": "Introducing Seed Audio 1.5: Audio Creation for Professional Production",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://seed.bytedance.com/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+          "url": "https://seed.bytedance.com/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
           "source": "ByteDance Seed Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-10T07:25:54Z",
+          "published_at": "2026-12-11T10:25:32Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1201,36 +1555,36 @@
       ],
       "items": [
         {
-          "id": "3dfb13c0daf6177392a6b42912c4ea711f7a5e41",
-          "title": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
-          "title_zh": null,
-          "title_en": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
-          "title_original": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
+          "id": "0780481f8d7b9e490cbac7a8c73503b52fdef8c4",
+          "title": "Seed Audio 1.5 简介：专业制作的音频创作 / Introducing Seed Audio 1.5: Audio Creation for Professional Production",
+          "title_zh": "Seed Audio 1.5 简介：专业制作的音频创作",
+          "title_en": "Introducing Seed Audio 1.5: Audio Creation for Professional Production",
+          "title_original": "Introducing Seed Audio 1.5: Audio Creation for Professional Production",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://seed.bytedance.com/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+          "url": "https://seed.bytedance.com/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
           "source": "ByteDance Seed Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-10T07:25:54Z",
+          "published_at": "2026-12-11T10:25:32Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7982,
-      "importance": 0.7982,
-      "importance_score": 0.7982,
+      "score": 0.8325,
+      "importance": 0.8325,
+      "importance_score": 0.8325,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7454,
+        "recency": 0.9361,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1239,17 +1593,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T07:25:54Z",
-      "latest_at": "2026-12-10T07:25:54Z",
+      "earliest_at": "2026-12-11T10:25:32Z",
+      "latest_at": "2026-12-11T10:25:32Z",
       "primary_item": {
-        "id": "3dfb13c0daf6177392a6b42912c4ea711f7a5e41",
-        "title": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
-        "title_zh": null,
-        "title_en": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
-        "title_original": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
+        "id": "0780481f8d7b9e490cbac7a8c73503b52fdef8c4",
+        "title": "Seed Audio 1.5 简介：专业制作的音频创作 / Introducing Seed Audio 1.5: Audio Creation for Professional Production",
+        "title_zh": "Seed Audio 1.5 简介：专业制作的音频创作",
+        "title_en": "Introducing Seed Audio 1.5: Audio Creation for Professional Production",
+        "title_original": "Introducing Seed Audio 1.5: Audio Creation for Professional Production",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://seed.bytedance.com/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+        "url": "https://seed.bytedance.com/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
         "source": "ByteDance Seed Blog",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
@@ -1261,7 +1615,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://seed.bytedance.com/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+      "primary_source_url": "https://seed.bytedance.com/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -1271,8 +1625,8 @@
         {
           "source": "ByteDance Seed Blog",
           "site_id": "official_ai",
-          "url": "https://seed.bytedance.com/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
-          "title": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
+          "url": "https://seed.bytedance.com/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+          "title": "Seed Audio 1.5 简介：专业制作的音频创作 / Introducing Seed Audio 1.5: Audio Creation for Professional Production",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1281,15 +1635,144 @@
       ],
       "key_claims": [
         {
-          "claim": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
+          "claim": "Seed Audio 1.5 简介：专业制作的音频创作 / Introducing Seed Audio 1.5: Audio Creation for Professional Production",
           "claim_type": "confirmed",
           "basis_source": "ByteDance Seed Blog",
-          "basis_url": "https://seed.bytedance.com/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+          "basis_url": "https://seed.bytedance.com/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_af4ab249baee",
+      "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+      "url": "https://www.aibase.com/news/32859",
+      "primary_url": "https://www.aibase.com/news/32859",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
+          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "title_en": null,
+          "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32859",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-11T15:00:04.367824Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
+          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "title_en": null,
+          "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32859",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-11T15:00:04.367824Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T15:00:04.367824Z",
+      "latest_at": "2026-12-11T15:00:04.367824Z",
+      "primary_item": {
+        "id": "33a974319de85e405d851dc4aa2f669c9d163932",
+        "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+        "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+        "title_en": null,
+        "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32859",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/32859",
+          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/32859",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
@@ -1351,15 +1834,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8195,
-      "importance": 0.8195,
-      "importance_score": 0.8195,
+      "score": 0.7975,
+      "importance": 0.7975,
+      "importance_score": 0.7975,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8195,
+        "recency": 0.697,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1426,6 +1909,135 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_7f73efe555b4",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "primary_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
+          "title": "Accurate, robust transcription for real-world audio",
+          "title_zh": null,
+          "title_en": "Accurate, robust transcription for real-world audio",
+          "title_original": "Accurate, robust transcription for real-world audio",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-10T17:06:40Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google DeepMind"
+      ],
+      "items": [
+        {
+          "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
+          "title": "Accurate, robust transcription for real-world audio",
+          "title_zh": null,
+          "title_en": "Accurate, robust transcription for real-world audio",
+          "title_original": "Accurate, robust transcription for real-world audio",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-10T17:06:40Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7952,
+      "importance": 0.7952,
+      "importance_score": 0.7952,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.729,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T17:06:40Z",
+      "latest_at": "2026-12-10T17:06:40Z",
+      "primary_item": {
+        "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
+        "title": "Accurate, robust transcription for real-world audio",
+        "title_zh": null,
+        "title_en": "Accurate, robust transcription for real-world audio",
+        "title_original": "Accurate, robust transcription for real-world audio",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Google DeepMind",
+          "site_id": "official_ai",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+          "title": "Accurate, robust transcription for real-world audio",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Accurate, robust transcription for real-world audio",
+          "claim_type": "confirmed",
+          "basis_source": "Google DeepMind",
+          "basis_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_101398fc3852",
       "title": "Playground is expanding to more countries and languages around the world.",
       "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
@@ -1480,15 +2092,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.818,
-      "importance": 0.818,
-      "importance_score": 0.818,
+      "score": 0.795,
+      "importance": 0.795,
+      "importance_score": 0.795,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8558,
+        "recency": 0.7278,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1555,69 +2167,69 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_bf04376ac929",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-      "primary_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-      "source": "Google DeepMind",
+      "story_id": "story_c7d3fdc0b049",
+      "title": "ChatGPT for iOS 1.2026.336",
+      "url": "https://developers.openai.com/codex/changelog",
+      "primary_url": "https://developers.openai.com/codex/changelog",
+      "source": "OpenAI Codex Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "936af501cac55a25b259cef12be4e9177a299143",
-          "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "id": "dc564cb4ccf38064d41dd3c32a2bfde2eeb8ca2a",
+          "title": "ChatGPT for iOS 1.2026.336",
           "title_zh": null,
-          "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-          "title_original": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "title_en": "ChatGPT for iOS 1.2026.336",
+          "title_original": "ChatGPT for iOS 1.2026.336",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-          "source": "Google DeepMind",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-10T13:59:25Z",
+          "published_at": "2026-12-10T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Google DeepMind"
+        "OpenAI Codex Changelog"
       ],
       "items": [
         {
-          "id": "936af501cac55a25b259cef12be4e9177a299143",
-          "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "id": "dc564cb4ccf38064d41dd3c32a2bfde2eeb8ca2a",
+          "title": "ChatGPT for iOS 1.2026.336",
           "title_zh": null,
-          "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-          "title_original": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "title_en": "ChatGPT for iOS 1.2026.336",
+          "title_original": "ChatGPT for iOS 1.2026.336",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-          "source": "Google DeepMind",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-10T13:59:25Z",
+          "published_at": "2026-12-10T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8115,
-      "importance": 0.8115,
-      "importance_score": 0.8115,
+      "score": 0.7925,
+      "importance": 0.7925,
+      "importance_score": 0.7925,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8194,
+        "ai_relevance": 1.0,
+        "recency": 0.5694,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1626,18 +2238,18 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T13:59:25Z",
-      "latest_at": "2026-12-10T13:59:25Z",
+      "earliest_at": "2026-12-10T00:00:00Z",
+      "latest_at": "2026-12-10T00:00:00Z",
       "primary_item": {
-        "id": "936af501cac55a25b259cef12be4e9177a299143",
-        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "id": "dc564cb4ccf38064d41dd3c32a2bfde2eeb8ca2a",
+        "title": "ChatGPT for iOS 1.2026.336",
         "title_zh": null,
-        "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-        "title_original": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "title_en": "ChatGPT for iOS 1.2026.336",
+        "title_original": "ChatGPT for iOS 1.2026.336",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-        "source": "Google DeepMind",
+        "url": "https://developers.openai.com/codex/changelog",
+        "source": "OpenAI Codex Changelog",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
         "source_tier": "official",
@@ -1648,7 +2260,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "primary_source_url": "https://developers.openai.com/codex/changelog",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -1656,10 +2268,10 @@
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "Google DeepMind",
+          "source": "OpenAI Codex Changelog",
           "site_id": "official_ai",
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-          "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "url": "https://developers.openai.com/codex/changelog",
+          "title": "ChatGPT for iOS 1.2026.336",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1668,10 +2280,10 @@
       ],
       "key_claims": [
         {
-          "claim": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "claim": "ChatGPT for iOS 1.2026.336",
           "claim_type": "confirmed",
-          "basis_source": "Google DeepMind",
-          "basis_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+          "basis_source": "OpenAI Codex Changelog",
+          "basis_url": "https://developers.openai.com/codex/changelog",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -1684,8 +2296,138 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_b5d0b1b9d5ef",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "primary_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
+          "title": "The Open Data Behind Nemotron Models",
+          "title_zh": null,
+          "title_en": "The Open Data Behind Nemotron Models",
+          "title_original": "The Open Data Behind Nemotron Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-10T19:15:09Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
+          "title": "The Open Data Behind Nemotron Models",
+          "title_zh": null,
+          "title_en": "The Open Data Behind Nemotron Models",
+          "title_original": "The Open Data Behind Nemotron Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-10T19:15:09Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8153,
+      "importance": 0.8153,
+      "importance_score": 0.8153,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.7519,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T19:15:09Z",
+      "latest_at": "2026-12-10T19:15:09Z",
+      "primary_item": {
+        "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
+        "title": "The Open Data Behind Nemotron Models",
+        "title_zh": null,
+        "title_en": "The Open Data Behind Nemotron Models",
+        "title_original": "The Open Data Behind Nemotron Models",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Hugging Face Blog",
+          "site_id": "official_ai",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "title": "The Open Data Behind Nemotron Models",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "The Open Data Behind Nemotron Models",
+          "claim_type": "confirmed",
+          "basis_source": "Hugging Face Blog",
+          "basis_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_dc4bd39fabb8",
-      "title": "GitHub Copilot 中的图像生成已普遍可用 / Image generation in GitHub Copilot is generally available",
+      "title": "Image generation in GitHub Copilot is generally available",
       "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
       "primary_url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
       "source": "GitHub Changelog",
@@ -1693,8 +2435,8 @@
       "sources": [
         {
           "id": "449f2461985bc62e77f414c7cc42b6f54cadaf35",
-          "title": "GitHub Copilot 中的图像生成已普遍可用 / Image generation in GitHub Copilot is generally available",
-          "title_zh": "GitHub Copilot 中的图像生成已普遍可用",
+          "title": "Image generation in GitHub Copilot is generally available",
+          "title_zh": null,
           "title_en": "Image generation in GitHub Copilot is generally available",
           "title_original": "Image generation in GitHub Copilot is generally available",
           "summary": null,
@@ -1718,8 +2460,8 @@
       "items": [
         {
           "id": "449f2461985bc62e77f414c7cc42b6f54cadaf35",
-          "title": "GitHub Copilot 中的图像生成已普遍可用 / Image generation in GitHub Copilot is generally available",
-          "title_zh": "GitHub Copilot 中的图像生成已普遍可用",
+          "title": "Image generation in GitHub Copilot is generally available",
+          "title_zh": null,
           "title_en": "Image generation in GitHub Copilot is generally available",
           "title_original": "Image generation in GitHub Copilot is generally available",
           "summary": null,
@@ -1738,15 +2480,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8276,
-      "importance": 0.8276,
-      "importance_score": 0.8276,
+      "score": 0.8043,
+      "importance": 0.8043,
+      "importance_score": 0.8043,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8645,
+        "recency": 0.7352,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1759,8 +2501,8 @@
       "latest_at": "2026-12-10T17:42:01Z",
       "primary_item": {
         "id": "449f2461985bc62e77f414c7cc42b6f54cadaf35",
-        "title": "GitHub Copilot 中的图像生成已普遍可用 / Image generation in GitHub Copilot is generally available",
-        "title_zh": "GitHub Copilot 中的图像生成已普遍可用",
+        "title": "Image generation in GitHub Copilot is generally available",
+        "title_zh": null,
         "title_en": "Image generation in GitHub Copilot is generally available",
         "title_original": "Image generation in GitHub Copilot is generally available",
         "summary": null,
@@ -1788,7 +2530,7 @@
           "source": "GitHub Changelog",
           "site_id": "official_ai",
           "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
-          "title": "GitHub Copilot 中的图像生成已普遍可用 / Image generation in GitHub Copilot is generally available",
+          "title": "Image generation in GitHub Copilot is generally available",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1797,7 +2539,7 @@
       ],
       "key_claims": [
         {
-          "claim": "GitHub Copilot 中的图像生成已普遍可用 / Image generation in GitHub Copilot is generally available",
+          "claim": "Image generation in GitHub Copilot is generally available",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
           "basis_url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
@@ -1807,393 +2549,6 @@
       ],
       "limits": [
         "可用地区、账号资格、版本和灰度范围可能有额外限制。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_c1284fbc1371",
-      "title": "14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险",
-      "url": "https://www.aibase.com/news/32837",
-      "primary_url": "https://www.aibase.com/news/32837",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "bfdd1f3db0a3a71f0f124ad90bc4a9e9806707b5",
-          "title": "14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险",
-          "title_zh": "14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险",
-          "title_en": null,
-          "title_original": "14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32837",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-11T03:46:59.972819Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "bfdd1f3db0a3a71f0f124ad90bc4a9e9806707b5",
-          "title": "14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险",
-          "title_zh": "14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险",
-          "title_en": null,
-          "title_original": "14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32837",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-11T03:46:59.972819Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-11T03:46:59.972819Z",
-      "latest_at": "2026-12-11T03:46:59.972819Z",
-      "primary_item": {
-        "id": "bfdd1f3db0a3a71f0f124ad90bc4a9e9806707b5",
-        "title": "14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险",
-        "title_zh": "14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险",
-        "title_en": null,
-        "title_original": "14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32837",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32837",
-          "title": "14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32837",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_c16cef9f93e2",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "primary_url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
-          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_zh": null,
-          "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-10T09:18:08Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
-          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_zh": null,
-          "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-10T09:18:08Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8238,
-      "importance": 0.8238,
-      "importance_score": 0.8238,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.7658,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T09:18:08Z",
-      "latest_at": "2026-12-10T09:18:08Z",
-      "primary_item": {
-        "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
-        "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        "title_zh": null,
-        "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Hugging Face Blog",
-          "site_id": "official_ai",
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "claim_type": "confirmed",
-          "basis_source": "Hugging Face Blog",
-          "basis_url": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_8d43d71bb42e",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-      "primary_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "117c8496238b5f022e32a5a3d0d6e5daf41d6141",
-          "title": "Search Live adds new visual responses for your voice conversations.",
-          "title_zh": null,
-          "title_en": "Search Live adds new visual responses for your voice conversations.",
-          "title_original": "Search Live adds new visual responses for your voice conversations.",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-10T17:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "117c8496238b5f022e32a5a3d0d6e5daf41d6141",
-          "title": "Search Live adds new visual responses for your voice conversations.",
-          "title_zh": null,
-          "title_en": "Search Live adds new visual responses for your voice conversations.",
-          "title_original": "Search Live adds new visual responses for your voice conversations.",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-10T17:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.818,
-      "importance": 0.818,
-      "importance_score": 0.818,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8558,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T17:00:00Z",
-      "latest_at": "2026-12-10T17:00:00Z",
-      "primary_item": {
-        "id": "117c8496238b5f022e32a5a3d0d6e5daf41d6141",
-        "title": "Search Live adds new visual responses for your voice conversations.",
-        "title_zh": null,
-        "title_en": "Search Live adds new visual responses for your voice conversations.",
-        "title_original": "Search Live adds new visual responses for your voice conversations.",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Google AI Blog",
-          "site_id": "official_ai",
-          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-          "title": "Search Live adds new visual responses for your voice conversations.",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Search Live adds new visual responses for your voice conversations.",
-          "claim_type": "confirmed",
-          "basis_source": "Google AI Blog",
-          "basis_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
@@ -2255,15 +2610,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7873,
-      "importance": 0.7873,
-      "importance_score": 0.7873,
+      "score": 0.7689,
+      "importance": 0.7689,
+      "importance_score": 0.7689,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6853,
+        "recency": 0.5828,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2323,265 +2678,6 @@
         }
       ],
       "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_4ad6407013e1",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "primary_url": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "b94c68d633a79bf7edc6920c76b99b5e9e6658a3",
-          "title": "Additional privacy information for Australian users",
-          "title_zh": null,
-          "title_en": "Additional privacy information for Australian users",
-          "title_original": "Additional privacy information for Australian users",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/policies/au-privacy-information",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-10T12:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "b94c68d633a79bf7edc6920c76b99b5e9e6658a3",
-          "title": "Additional privacy information for Australian users",
-          "title_zh": null,
-          "title_en": "Additional privacy information for Australian users",
-          "title_original": "Additional privacy information for Australian users",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/policies/au-privacy-information",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-10T12:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8153,
-      "importance": 0.8153,
-      "importance_score": 0.8153,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7962,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T12:00:00Z",
-      "latest_at": "2026-12-10T12:00:00Z",
-      "primary_item": {
-        "id": "b94c68d633a79bf7edc6920c76b99b5e9e6658a3",
-        "title": "Additional privacy information for Australian users",
-        "title_zh": null,
-        "title_en": "Additional privacy information for Australian users",
-        "title_original": "Additional privacy information for Australian users",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/policies/au-privacy-information",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://openai.com/policies/au-privacy-information",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "OpenAI News",
-          "site_id": "official_ai",
-          "url": "https://openai.com/policies/au-privacy-information",
-          "title": "Additional privacy information for Australian users",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Additional privacy information for Australian users",
-          "claim_type": "confirmed",
-          "basis_source": "OpenAI News",
-          "basis_url": "https://openai.com/policies/au-privacy-information",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "监管、法律或政策口径需核对适用地区、生效日期和原文。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_428f80ea8fdd",
-      "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-      "url": "https://www.aibase.com/news/32847",
-      "primary_url": "https://www.aibase.com/news/32847",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "d3e2ed44cc6b79f2aa2584738dd69cfe1968183d",
-          "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-          "title_zh": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-          "title_en": null,
-          "title_original": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32847",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-11T03:46:59.972819Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "d3e2ed44cc6b79f2aa2584738dd69cfe1968183d",
-          "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-          "title_zh": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-          "title_en": null,
-          "title_original": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32847",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-11T03:46:59.972819Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-11T03:46:59.972819Z",
-      "latest_at": "2026-12-11T03:46:59.972819Z",
-      "primary_item": {
-        "id": "d3e2ed44cc6b79f2aa2584738dd69cfe1968183d",
-        "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-        "title_zh": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-        "title_en": null,
-        "title_original": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32847",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32847",
-          "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32847",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,

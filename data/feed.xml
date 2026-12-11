@@ -5,10 +5,10 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 11 Dec 2026 03:46:59 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 15:00:04 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
-<title>Codex CLI 0.177.0</title>
+<title>Codex CLI 0.176.1</title>
 <link>https://developers.openai.com/codex/changelog</link>
 <guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
 <description>OpenAI Codex Changelog</description>
@@ -16,15 +16,33 @@
 <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models</title>
-<link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
-<description>Hugging Face Blog</description>
+<title>Easing power grid congestion</title>
+<link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion</link>
+<guid isPermaLink="true">https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion</guid>
+<description>Google DeepMind</description>
 <category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 19:15:09 +0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 14:59:34 +0000</pubDate>
 </item>
 <item>
-<title>GitHub Copilot 中的编程工具调用 / Programmatic tool calling in GitHub Copilot</title>
+<title>SeedRealtime视听全双工法学硕士发布
+迈向全模态自然交互 / SeedRealtime Audio-Visual Full-Duplex LLM Released
+Toward Omni-Modal Natural Interaction</title>
+<link>https://seed.bytedance.com/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction</link>
+<guid isPermaLink="true">https://seed.bytedance.com/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction</guid>
+<description>ByteDance Seed Blog</description>
+<category>官方更新</category>
+<pubDate>Fri, 11 Dec 2026 10:40:16 +0000</pubDate>
+</item>
+<item>
+<title>从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
+<link>https://huggingface.co/blog/hf-s3ream</link>
+<guid isPermaLink="true">https://huggingface.co/blog/hf-s3ream</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Programmatic tool calling in GitHub Copilot</title>
 <link>https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot</guid>
 <description>GitHub Changelog</description>
@@ -40,20 +58,22 @@
 <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
 </item>
 <item>
+<title>一次创作，灵活参考
+Seedance 2.5 简介 / One-take Creation, Flexible Referencing
+Introducing Seedance 2.5</title>
+<link>https://seed.bytedance.com/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5</link>
+<guid isPermaLink="true">https://seed.bytedance.com/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5</guid>
+<description>ByteDance Seed Blog</description>
+<category>官方更新</category>
+<pubDate>Fri, 11 Dec 2026 10:43:05 +0000</pubDate>
+</item>
+<item>
 <title>Investing in San Francisco</title>
 <link>https://openai.com/index/investing-in-san-francisco-housing</link>
 <guid isPermaLink="true">https://openai.com/index/investing-in-san-francisco-housing</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Accurate, robust transcription for real-world audio</title>
-<link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio</link>
-<guid isPermaLink="true">https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio</guid>
-<description>Google DeepMind</description>
-<category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 17:06:40 +0000</pubDate>
 </item>
 <item>
 <title>New updates to SynthID Detector</title>
@@ -64,15 +84,15 @@
 <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Training the next Olmo with Google Cloud TPUs</title>
-<link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
+<title>群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</title>
+<link>https://huggingface.co/blog/training-swarms-part-2</link>
+<guid isPermaLink="true">https://huggingface.co/blog/training-swarms-part-2</guid>
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 15:05:52 +0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits</title>
+<title>GitHub Desktop 4.0: Copilot-assisted and per-account commits</title>
 <link>https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga</guid>
 <description>GitHub Changelog</description>
@@ -80,12 +100,20 @@
 <pubDate>Thu, 10 Dec 2026 17:56:49 +0000</pubDate>
 </item>
 <item>
-<title>More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5</title>
-<link>https://seed.bytedance.com/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5</link>
-<guid isPermaLink="true">https://seed.bytedance.com/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5</guid>
+<title>Seed Audio 1.5 简介：专业制作的音频创作 / Introducing Seed Audio 1.5: Audio Creation for Professional Production</title>
+<link>https://seed.bytedance.com/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production</link>
+<guid isPermaLink="true">https://seed.bytedance.com/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production</guid>
 <description>ByteDance Seed Blog</description>
 <category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 07:25:54 +0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 10:25:32 +0000</pubDate>
+</item>
+<item>
+<title>AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖</title>
+<link>https://www.aibase.com/news/32859</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32859</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Fri, 11 Dec 2026 15:00:04 +0000</pubDate>
 </item>
 <item>
 <title>Honoring human rights defenders</title>
@@ -96,6 +124,14 @@
 <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Accurate, robust transcription for real-world audio</title>
+<link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio</link>
+<guid isPermaLink="true">https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio</guid>
+<description>Google DeepMind</description>
+<category>官方更新</category>
+<pubDate>Thu, 10 Dec 2026 17:06:40 +0000</pubDate>
+</item>
+<item>
 <title>Playground is expanding to more countries and languages around the world.</title>
 <link>https://blog.google/innovation-and-ai/technology/ai/playground-expansion</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/playground-expansion</guid>
@@ -104,44 +140,28 @@
 <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
-<link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</link>
-<guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</guid>
-<description>Google DeepMind</description>
+<title>ChatGPT for iOS 1.2026.336</title>
+<link>https://developers.openai.com/codex/changelog</link>
+<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
+<description>OpenAI Codex Changelog</description>
 <category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>GitHub Copilot 中的图像生成已普遍可用 / Image generation in GitHub Copilot is generally available</title>
+<title>The Open Data Behind Nemotron Models</title>
+<link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 10 Dec 2026 19:15:09 +0000</pubDate>
+</item>
+<item>
+<title>Image generation in GitHub Copilot is generally available</title>
 <link>https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Thu, 10 Dec 2026 17:42:01 +0000</pubDate>
-</item>
-<item>
-<title>14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险</title>
-<link>https://www.aibase.com/news/32837</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32837</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Fri, 11 Dec 2026 03:46:59 +0000</pubDate>
-</item>
-<item>
-<title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
-<link>https://huggingface.co/blog/qvac/transcribepsy2</link>
-<guid isPermaLink="true">https://huggingface.co/blog/qvac/transcribepsy2</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 09:18:08 +0000</pubDate>
-</item>
-<item>
-<title>Search Live adds new visual responses for your voice conversations.</title>
-<link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live</link>
-<guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live</guid>
-<description>Google AI Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
 <title>GitHub availability report: November 2026</title>
@@ -150,22 +170,6 @@
 <description>GitHub AI &amp; ML</description>
 <category>官方更新</category>
 <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
-</item>
-<item>
-<title>Additional privacy information for Australian users</title>
-<link>https://openai.com/policies/au-privacy-information</link>
-<guid isPermaLink="true">https://openai.com/policies/au-privacy-information</guid>
-<description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-</item>
-<item>
-<title>AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式</title>
-<link>https://www.aibase.com/news/32847</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32847</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Fri, 11 Dec 2026 03:46:59 +0000</pubDate>
 </item>
 </channel>
 </rss>
