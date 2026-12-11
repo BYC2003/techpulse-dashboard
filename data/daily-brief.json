@@ -1,8 +1,187 @@
 {
-  "generated_at": "2026-12-11T15:00:04.367824Z",
+  "generated_at": "2026-12-11T20:11:10.919496Z",
   "window_hours": 48,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_41b75e512765",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "primary_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "62f743a9ec6e6b51214a877a4b6fb3b4cdbd1d50",
+          "title": "Introducing GPT‑6.3 Astra",
+          "title_zh": null,
+          "title_en": "Introducing GPT‑6.3 Astra",
+          "title_original": "Introducing GPT‑6.3 Astra",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-11T19:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "cc0dbd19af320e8663c933ff2782fa7ca3f4d6bb",
+          "title": "GPT-6.3 Astra",
+          "title_zh": null,
+          "title_en": "GPT-6.3 Astra",
+          "title_original": "GPT-6.3 Astra",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "Hacker News 首页",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "source_tier": "community",
+          "source_tier_label": "社区发现",
+          "source_tier_rank": 2,
+          "published_at": "2026-12-11T18:57:48Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News 首页",
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "62f743a9ec6e6b51214a877a4b6fb3b4cdbd1d50",
+          "title": "Introducing GPT‑6.3 Astra",
+          "title_zh": null,
+          "title_en": "Introducing GPT‑6.3 Astra",
+          "title_original": "Introducing GPT‑6.3 Astra",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-11T19:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "cc0dbd19af320e8663c933ff2782fa7ca3f4d6bb",
+          "title": "GPT-6.3 Astra",
+          "title_zh": null,
+          "title_en": "GPT-6.3 Astra",
+          "title_original": "GPT-6.3 Astra",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "Hacker News 首页",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "source_tier": "community",
+          "source_tier_label": "社区发现",
+          "source_tier_rank": 2,
+          "published_at": "2026-12-11T18:57:48Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.8819,
+      "importance": 0.8819,
+      "importance_score": 0.8819,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.983,
+        "story_heat": 0.25
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T18:57:48Z",
+      "latest_at": "2026-12-11T19:00:00Z",
+      "primary_item": {
+        "id": "62f743a9ec6e6b51214a877a4b6fb3b4cdbd1d50",
+        "title": "Introducing GPT‑6.3 Astra",
+        "title_zh": null,
+        "title_en": "Introducing GPT‑6.3 Astra",
+        "title_original": "Introducing GPT‑6.3 Astra",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "OpenAI News",
+          "site_id": "official_ai",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "title": "Introducing GPT‑6.3 Astra",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        },
+        {
+          "source": "Hacker News 首页",
+          "site_id": "opmlrss",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "title": "GPT-6.3 Astra",
+          "source_tier": "community",
+          "source_tier_label": "社区发现",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Introducing GPT‑6.3 Astra",
+          "claim_type": "confirmed",
+          "basis_source": "OpenAI News",
+          "basis_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 1,
+      "summary_missing": true
+    },
     {
       "story_id": "story_eefa9f54821b",
       "title": "Codex CLI 0.176.1",
@@ -134,15 +313,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8809,
-      "importance": 0.8809,
-      "importance_score": 0.8809,
+      "score": 0.8705,
+      "importance": 0.8705,
+      "importance_score": 0.8705,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.8052,
+        "recency": 0.7471,
         "story_heat": 0.5
       },
       "category": "official",
@@ -284,15 +463,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.844,
-      "importance": 0.844,
-      "importance_score": 0.844,
+      "score": 0.831,
+      "importance": 0.831,
+      "importance_score": 0.831,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9999,
+        "recency": 0.9277,
         "story_heat": 0.0
       },
       "category": "official",
@@ -413,15 +592,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8411,
-      "importance": 0.8411,
-      "importance_score": 0.8411,
+      "score": 0.8289,
+      "importance": 0.8289,
+      "importance_score": 0.8289,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9394,
+        "recency": 0.8716,
         "story_heat": 0.0
       },
       "category": "official",
@@ -489,7 +668,7 @@
     },
     {
       "story_id": "story_e17dc7edc6cd",
-      "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
       "url": "https://huggingface.co/blog/hf-s3ream",
       "primary_url": "https://huggingface.co/blog/hf-s3ream",
       "source": "Hugging Face Blog",
@@ -497,8 +676,8 @@
       "sources": [
         {
           "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
-          "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-          "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "title_zh": null,
           "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "title_original": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "summary": null,
@@ -522,8 +701,8 @@
       "items": [
         {
           "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
-          "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-          "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "title_zh": null,
           "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "title_original": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "summary": null,
@@ -542,15 +721,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8249,
-      "importance": 0.8249,
-      "importance_score": 0.8249,
+      "score": 0.8145,
+      "importance": 0.8145,
+      "importance_score": 0.8145,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8052,
+        "recency": 0.7471,
         "story_heat": 0.0
       },
       "category": "official",
@@ -563,8 +742,8 @@
       "latest_at": "2026-12-11T00:00:00Z",
       "primary_item": {
         "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
-        "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-        "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "title_zh": null,
         "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
         "title_original": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
         "summary": null,
@@ -592,7 +771,7 @@
           "source": "Hugging Face Blog",
           "site_id": "official_ai",
           "url": "https://huggingface.co/blog/hf-s3ream",
-          "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -601,7 +780,7 @@
       ],
       "key_claims": [
         {
-          "claim": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "claim": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "claim_type": "confirmed",
           "basis_source": "Hugging Face Blog",
           "basis_url": "https://huggingface.co/blog/hf-s3ream",
@@ -671,15 +850,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.808,
-      "importance": 0.808,
-      "importance_score": 0.808,
+      "score": 0.7982,
+      "importance": 0.7982,
+      "importance_score": 0.7982,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7554,
+        "recency": 0.7009,
         "story_heat": 0.0
       },
       "category": "official",
@@ -747,7 +926,7 @@
     },
     {
       "story_id": "story_18247c4ad2f2",
-      "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
+      "title": "Update on the May 2026 GitHub security incident",
       "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
       "primary_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
       "source": "GitHub AI & ML",
@@ -755,8 +934,8 @@
       "sources": [
         {
           "id": "798fdeec07cb8df2b64f5ff0de986eefec975dac",
-          "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
-          "title_zh": "2026年5月GitHub安全事件更新",
+          "title": "Update on the May 2026 GitHub security incident",
+          "title_zh": null,
           "title_en": "Update on the May 2026 GitHub security incident",
           "title_original": "Update on the May 2026 GitHub security incident",
           "summary": null,
@@ -780,8 +959,8 @@
       "items": [
         {
           "id": "798fdeec07cb8df2b64f5ff0de986eefec975dac",
-          "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
-          "title_zh": "2026年5月GitHub安全事件更新",
+          "title": "Update on the May 2026 GitHub security incident",
+          "title_zh": null,
           "title_en": "Update on the May 2026 GitHub security incident",
           "title_original": "Update on the May 2026 GitHub security incident",
           "summary": null,
@@ -800,15 +979,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8049,
-      "importance": 0.8049,
-      "importance_score": 0.8049,
+      "score": 0.7947,
+      "importance": 0.7947,
+      "importance_score": 0.7947,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7826,
+        "recency": 0.7262,
         "story_heat": 0.0
       },
       "category": "official",
@@ -821,8 +1000,8 @@
       "latest_at": "2026-12-10T22:01:44Z",
       "primary_item": {
         "id": "798fdeec07cb8df2b64f5ff0de986eefec975dac",
-        "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
-        "title_zh": "2026年5月GitHub安全事件更新",
+        "title": "Update on the May 2026 GitHub security incident",
+        "title_zh": null,
         "title_en": "Update on the May 2026 GitHub security incident",
         "title_original": "Update on the May 2026 GitHub security incident",
         "summary": null,
@@ -850,7 +1029,7 @@
           "source": "GitHub AI & ML",
           "site_id": "official_ai",
           "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-          "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
+          "title": "Update on the May 2026 GitHub security incident",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -859,7 +1038,7 @@
       ],
       "key_claims": [
         {
-          "claim": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
+          "claim": "Update on the May 2026 GitHub security incident",
           "claim_type": "confirmed",
           "basis_source": "GitHub AI & ML",
           "basis_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
@@ -868,7 +1047,6 @@
         }
       ],
       "limits": [
-        "监管、法律或政策口径需核对适用地区、生效日期和原文。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
@@ -930,15 +1108,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8332,
-      "importance": 0.8332,
-      "importance_score": 0.8332,
+      "score": 0.821,
+      "importance": 0.821,
+      "importance_score": 0.821,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.94,
+        "recency": 0.8722,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1005,135 +1183,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_f7ef01fbb340",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "primary_url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "e4100296cf76b9a09940d1c6c3447c6e8ec18b00",
-          "title": "Investing in San Francisco",
-          "title_zh": null,
-          "title_en": "Investing in San Francisco",
-          "title_original": "Investing in San Francisco",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-10T15:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "e4100296cf76b9a09940d1c6c3447c6e8ec18b00",
-          "title": "Investing in San Francisco",
-          "title_zh": null,
-          "title_en": "Investing in San Francisco",
-          "title_original": "Investing in San Francisco",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-10T15:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7993,
-      "importance": 0.7993,
-      "importance_score": 0.7993,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7071,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T15:00:00Z",
-      "latest_at": "2026-12-10T15:00:00Z",
-      "primary_item": {
-        "id": "e4100296cf76b9a09940d1c6c3447c6e8ec18b00",
-        "title": "Investing in San Francisco",
-        "title_zh": null,
-        "title_en": "Investing in San Francisco",
-        "title_original": "Investing in San Francisco",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/investing-in-san-francisco-housing",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "OpenAI News",
-          "site_id": "official_ai",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "title": "Investing in San Francisco",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Investing in San Francisco",
-          "claim_type": "confirmed",
-          "basis_source": "OpenAI News",
-          "basis_url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_39e1b97e0bb1",
       "title": "New updates to SynthID Detector",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
@@ -1188,15 +1237,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.795,
-      "importance": 0.795,
-      "importance_score": 0.795,
+      "score": 0.7856,
+      "importance": 0.7856,
+      "importance_score": 0.7856,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7278,
+        "recency": 0.6753,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1263,8 +1312,137 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_9e0e31045e44",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "primary_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "2f1cc88997e230b554d188462967d07be70d638a",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "title_zh": null,
+          "title_en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "title_original": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-11T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "2f1cc88997e230b554d188462967d07be70d638a",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "title_zh": null,
+          "title_en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "title_original": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-11T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8145,
+      "importance": 0.8145,
+      "importance_score": 0.8145,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.7471,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T00:00:00Z",
+      "latest_at": "2026-12-11T00:00:00Z",
+      "primary_item": {
+        "id": "2f1cc88997e230b554d188462967d07be70d638a",
+        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "title_zh": null,
+        "title_en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "title_original": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "OpenAI News",
+          "site_id": "official_ai",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "claim_type": "confirmed",
+          "basis_source": "OpenAI News",
+          "basis_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_2c69dc151c79",
-      "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "url": "https://huggingface.co/blog/training-swarms-part-2",
       "primary_url": "https://huggingface.co/blog/training-swarms-part-2",
       "source": "Hugging Face Blog",
@@ -1272,8 +1450,8 @@
       "sources": [
         {
           "id": "b90e249ec1723335395375dac52a0d68276e48d3",
-          "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-          "title_zh": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？",
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "title_zh": null,
           "title_en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
           "title_original": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
           "summary": null,
@@ -1297,8 +1475,8 @@
       "items": [
         {
           "id": "b90e249ec1723335395375dac52a0d68276e48d3",
-          "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-          "title_zh": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？",
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "title_zh": null,
           "title_en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
           "title_original": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
           "summary": null,
@@ -1317,15 +1495,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8249,
-      "importance": 0.8249,
-      "importance_score": 0.8249,
+      "score": 0.8145,
+      "importance": 0.8145,
+      "importance_score": 0.8145,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8052,
+        "recency": 0.7471,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1338,8 +1516,8 @@
       "latest_at": "2026-12-11T00:00:00Z",
       "primary_item": {
         "id": "b90e249ec1723335395375dac52a0d68276e48d3",
-        "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-        "title_zh": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？",
+        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "title_zh": null,
         "title_en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
         "title_original": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
         "summary": null,
@@ -1367,7 +1545,7 @@
           "source": "Hugging Face Blog",
           "site_id": "official_ai",
           "url": "https://huggingface.co/blog/training-swarms-part-2",
-          "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1376,7 +1554,7 @@
       ],
       "key_claims": [
         {
-          "claim": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "claim": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
           "claim_type": "confirmed",
           "basis_source": "Hugging Face Blog",
           "basis_url": "https://huggingface.co/blog/training-swarms-part-2",
@@ -1446,15 +1624,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8048,
-      "importance": 0.8048,
-      "importance_score": 0.8048,
+      "score": 0.7952,
+      "importance": 0.7952,
+      "importance_score": 0.7952,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7378,
+        "recency": 0.6846,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1522,6 +1700,135 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_af4ab249baee",
+      "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+      "url": "https://www.aibase.com/news/32859",
+      "primary_url": "https://www.aibase.com/news/32859",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
+          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "title_en": null,
+          "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32859",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-11T18:11:10.919496Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
+          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "title_en": null,
+          "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32859",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-11T18:11:10.919496Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7625,
+      "importance": 0.7625,
+      "importance_score": 0.7625,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9715,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T18:11:10.919496Z",
+      "latest_at": "2026-12-11T18:11:10.919496Z",
+      "primary_item": {
+        "id": "33a974319de85e405d851dc4aa2f669c9d163932",
+        "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+        "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+        "title_en": null,
+        "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32859",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/32859",
+          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/32859",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_1993f50f5bf7",
       "title": "Seed Audio 1.5 简介：专业制作的音频创作 / Introducing Seed Audio 1.5: Audio Creation for Professional Production",
       "url": "https://seed.bytedance.com/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
@@ -1576,15 +1883,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8325,
-      "importance": 0.8325,
-      "importance_score": 0.8325,
+      "score": 0.8203,
+      "importance": 0.8203,
+      "importance_score": 0.8203,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9361,
+        "recency": 0.8685,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1651,264 +1958,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_af4ab249baee",
-      "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-      "url": "https://www.aibase.com/news/32859",
-      "primary_url": "https://www.aibase.com/news/32859",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
-          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "title_en": null,
-          "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32859",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-11T15:00:04.367824Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
-          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "title_en": null,
-          "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32859",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-11T15:00:04.367824Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-11T15:00:04.367824Z",
-      "latest_at": "2026-12-11T15:00:04.367824Z",
-      "primary_item": {
-        "id": "33a974319de85e405d851dc4aa2f669c9d163932",
-        "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-        "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-        "title_en": null,
-        "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32859",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32859",
-          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32859",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_f79bc0480dbb",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "primary_url": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "d9aafcb67a333f25e998c709880340e27d826b37",
-          "title": "Honoring human rights defenders",
-          "title_zh": null,
-          "title_en": "Honoring human rights defenders",
-          "title_original": "Honoring human rights defenders",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/honoring-human-rights-defenders",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-10T14:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "d9aafcb67a333f25e998c709880340e27d826b37",
-          "title": "Honoring human rights defenders",
-          "title_zh": null,
-          "title_en": "Honoring human rights defenders",
-          "title_original": "Honoring human rights defenders",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/honoring-human-rights-defenders",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-10T14:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7975,
-      "importance": 0.7975,
-      "importance_score": 0.7975,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.697,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T14:00:00Z",
-      "latest_at": "2026-12-10T14:00:00Z",
-      "primary_item": {
-        "id": "d9aafcb67a333f25e998c709880340e27d826b37",
-        "title": "Honoring human rights defenders",
-        "title_zh": null,
-        "title_en": "Honoring human rights defenders",
-        "title_original": "Honoring human rights defenders",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/honoring-human-rights-defenders",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://openai.com/index/honoring-human-rights-defenders",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "OpenAI News",
-          "site_id": "official_ai",
-          "url": "https://openai.com/index/honoring-human-rights-defenders",
-          "title": "Honoring human rights defenders",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Honoring human rights defenders",
-          "claim_type": "confirmed",
-          "basis_source": "OpenAI News",
-          "basis_url": "https://openai.com/index/honoring-human-rights-defenders",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_7f73efe555b4",
       "title": "Accurate, robust transcription for real-world audio",
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
@@ -1963,15 +2012,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7952,
-      "importance": 0.7952,
-      "importance_score": 0.7952,
+      "score": 0.7858,
+      "importance": 0.7858,
+      "importance_score": 0.7858,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.729,
+        "recency": 0.6764,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2092,15 +2141,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.795,
-      "importance": 0.795,
-      "importance_score": 0.795,
+      "score": 0.7856,
+      "importance": 0.7856,
+      "importance_score": 0.7856,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7278,
+        "recency": 0.6753,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2221,15 +2270,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7925,
-      "importance": 0.7925,
-      "importance_score": 0.7925,
+      "score": 0.7851,
+      "importance": 0.7851,
+      "importance_score": 0.7851,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 1.0,
-        "recency": 0.5694,
+        "recency": 0.5283,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2350,15 +2399,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8153,
-      "importance": 0.8153,
-      "importance_score": 0.8153,
+      "score": 0.8056,
+      "importance": 0.8056,
+      "importance_score": 0.8056,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7519,
+        "recency": 0.6976,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2480,15 +2529,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8043,
-      "importance": 0.8043,
-      "importance_score": 0.8043,
+      "score": 0.7948,
+      "importance": 0.7948,
+      "importance_score": 0.7948,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7352,
+        "recency": 0.6822,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2610,15 +2659,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7689,
-      "importance": 0.7689,
-      "importance_score": 0.7689,
+      "score": 0.7613,
+      "importance": 0.7613,
+      "importance_score": 0.7613,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.5828,
+        "recency": 0.5407,
         "story_heat": 0.0
       },
       "category": "official",
