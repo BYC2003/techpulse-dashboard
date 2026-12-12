@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:47:18.596367+00:00",
+  "generated_at": "2026-12-12T10:39:42.511861+00:00",
   "source": "GitHub Trending",
   "methodology": "抓取 GitHub 官方 Trending 页面，读取页面展示的周期新增 Star 与仓库信息。",
   "periods": {
@@ -15,7 +15,7 @@
           "url": "https://github.com/magnitudedev/magnitude",
           "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
           "language": "Rust",
-          "total_stars": 17801,
+          "total_stars": 17905,
           "period_stars": 7587,
           "period_label": "本周新增 Star",
           "period_text": "7,587 stars this week"
@@ -28,7 +28,7 @@
           "url": "https://github.com/jesdga95/basalt",
           "description": "Local inference engine optimized for NVIDIA Blackwell",
           "language": "C++",
-          "total_stars": 6212,
+          "total_stars": 6253,
           "period_stars": 3232,
           "period_label": "本周新增 Star",
           "period_text": "3,232 stars this week"
@@ -41,7 +41,7 @@
           "url": "https://github.com/thesysdev/openui",
           "description": "The Open Standard for Generative UI",
           "language": "TypeScript",
-          "total_stars": 22876,
+          "total_stars": 22920,
           "period_stars": 5928,
           "period_label": "本周新增 Star",
           "period_text": "5,928 stars this week"
@@ -54,7 +54,7 @@
           "url": "https://github.com/Niko1221/Strata",
           "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
           "language": "C++",
-          "total_stars": 60921,
+          "total_stars": 61023,
           "period_stars": 9831,
           "period_label": "本周新增 Star",
           "period_text": "9,831 stars this week"
@@ -67,7 +67,7 @@
           "url": "https://github.com/andrewyng/openworker",
           "description": "",
           "language": "Python",
-          "total_stars": 23237,
+          "total_stars": 23255,
           "period_stars": 2919,
           "period_label": "本周新增 Star",
           "period_text": "2,919 stars this week"
@@ -80,7 +80,7 @@
           "url": "https://github.com/VoltAgent/awesome-design-md",
           "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
           "language": "",
-          "total_stars": 139328,
+          "total_stars": 139379,
           "period_stars": 6685,
           "period_label": "本周新增 Star",
           "period_text": "6,685 stars this week"
@@ -93,7 +93,7 @@
           "url": "https://github.com/BitterSecurity/Decepticon",
           "description": "Autonomous Hacking Agent for Red Team",
           "language": "Python",
-          "total_stars": 11107,
+          "total_stars": 11138,
           "period_stars": 3748,
           "period_label": "本周新增 Star",
           "period_text": "3,748 stars this week"
@@ -106,7 +106,7 @@
           "url": "https://github.com/jundot/omlx",
           "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
           "language": "Python",
-          "total_stars": 25516,
+          "total_stars": 25530,
           "period_stars": 1236,
           "period_label": "本周新增 Star",
           "period_text": "1,236 stars this week"
@@ -119,7 +119,7 @@
           "url": "https://github.com/Infisical/infisical",
           "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
           "language": "TypeScript",
-          "total_stars": 33802,
+          "total_stars": 33815,
           "period_stars": 2684,
           "period_label": "本周新增 Star",
           "period_text": "2,684 stars this week"
@@ -130,9 +130,9 @@
           "owner": "langbot-app",
           "repo": "LangBot",
           "url": "https://github.com/langbot-app/LangBot",
-          "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, Silic",
+          "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ol",
           "language": "Python",
-          "total_stars": 23333,
+          "total_stars": 23458,
           "period_stars": 3346,
           "period_label": "本周新增 Star",
           "period_text": "3,346 stars this week"
@@ -151,7 +151,7 @@
           "url": "https://github.com/BaaRai/ARTEX",
           "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
           "language": "Go",
-          "total_stars": 38357,
+          "total_stars": 38470,
           "period_stars": 35721,
           "period_label": "本月新增 Star",
           "period_text": "35,721 stars this month"
@@ -164,7 +164,7 @@
           "url": "https://github.com/elementalsouls/Claude-BugHunter",
           "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
           "language": "Python",
-          "total_stars": 37679,
+          "total_stars": 37706,
           "period_stars": 32361,
           "period_label": "本月新增 Star",
           "period_text": "32,361 stars this month"
@@ -177,7 +177,7 @@
           "url": "https://github.com/google-labs-code/stitch-skills",
           "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
           "language": "TypeScript",
-          "total_stars": 17860,
+          "total_stars": 17868,
           "period_stars": 9195,
           "period_label": "本月新增 Star",
           "period_text": "9,195 stars this month"
@@ -190,7 +190,7 @@
           "url": "https://github.com/backnotprop/plannotator",
           "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
           "language": "TypeScript",
-          "total_stars": 17224,
+          "total_stars": 17232,
           "period_stars": 7258,
           "period_label": "本月新增 Star",
           "period_text": "7,258 stars this month"
@@ -203,7 +203,7 @@
           "url": "https://github.com/mvanhorn/last30days-skill",
           "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
           "language": "Python",
-          "total_stars": 83639,
+          "total_stars": 83669,
           "period_stars": 16529,
           "period_label": "本月新增 Star",
           "period_text": "16,529 stars this month"
@@ -216,7 +216,7 @@
           "url": "https://github.com/p-e-w/heretic",
           "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
           "language": "Python",
-          "total_stars": 46841,
+          "total_stars": 46855,
           "period_stars": 6681,
           "period_label": "本月新增 Star",
           "period_text": "6,681 stars this month"
@@ -229,7 +229,7 @@
           "url": "https://github.com/HKUDS/CLI-Anything",
           "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
           "language": "Python",
-          "total_stars": 72815,
+          "total_stars": 72836,
           "period_stars": 14377,
           "period_label": "本月新增 Star",
           "period_text": "14,377 stars this month"
@@ -242,7 +242,7 @@
           "url": "https://github.com/lemomo-ai/lemo-opuscar",
           "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
           "language": "JavaScript",
-          "total_stars": 28603,
+          "total_stars": 28681,
           "period_stars": 13685,
           "period_label": "本月新增 Star",
           "period_text": "13,685 stars this month"
@@ -255,7 +255,7 @@
           "url": "https://github.com/kajisho5/ffmpeg-skill",
           "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
           "language": "Python",
-          "total_stars": 16061,
+          "total_stars": 16088,
           "period_stars": 10912,
           "period_label": "本月新增 Star",
           "period_text": "10,912 stars this month"
@@ -268,7 +268,7 @@
           "url": "https://github.com/pingdotgg/t3code",
           "description": "The best way to control Claude Code, Codex and more from any computer or phone",
           "language": "TypeScript",
-          "total_stars": 97386,
+          "total_stars": 97532,
           "period_stars": 40904,
           "period_label": "本月新增 Star",
           "period_text": "40,904 stars this month"
