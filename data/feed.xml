@@ -5,8 +5,16 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 11 Dec 2026 20:11:10 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 07:42:59 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
+<item>
+<title>Codex CLI 0.176.1</title>
+<link>https://developers.openai.com/codex/changelog</link>
+<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
+<description>OpenAI Codex Changelog</description>
+<category>官方更新</category>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 <item>
 <title>Introducing GPT‑6.3 Astra</title>
 <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
@@ -16,12 +24,12 @@
 <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Codex CLI 0.176.1</title>
-<link>https://developers.openai.com/codex/changelog</link>
-<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
-<description>OpenAI Codex Changelog</description>
+<title>GPT-6.3 Astra in GitHub Copilot</title>
+<link>https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot</guid>
+<description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 00:36:06 +0000</pubDate>
 </item>
 <item>
 <title>Easing power grid congestion</title>
@@ -32,14 +40,21 @@
 <pubDate>Fri, 11 Dec 2026 14:59:34 +0000</pubDate>
 </item>
 <item>
-<title>SeedRealtime视听全双工法学硕士发布
-迈向全模态自然交互 / SeedRealtime Audio-Visual Full-Duplex LLM Released
+<title>SeedRealtime Audio-Visual Full-Duplex LLM Released
 Toward Omni-Modal Natural Interaction</title>
 <link>https://seed.bytedance.com/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction</link>
 <guid isPermaLink="true">https://seed.bytedance.com/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction</guid>
 <description>ByteDance Seed Blog</description>
 <category>官方更新</category>
 <pubDate>Fri, 11 Dec 2026 10:40:16 +0000</pubDate>
+</item>
+<item>
+<title>GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting</title>
+<link>https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Sat, 12 Dec 2026 00:11:13 +0000</pubDate>
 </item>
 <item>
 <title>Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
@@ -50,14 +65,6 @@ Toward Omni-Modal Natural Interaction</title>
 <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Programmatic tool calling in GitHub Copilot</title>
-<link>https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 19:34:24 +0000</pubDate>
-</item>
-<item>
 <title>Update on the May 2026 GitHub security incident</title>
 <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident</link>
 <guid isPermaLink="true">https://blog.github.com/security/update-on-the-may-2026-github-security-incident</guid>
@@ -66,8 +73,7 @@ Toward Omni-Modal Natural Interaction</title>
 <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
 </item>
 <item>
-<title>一次创作，灵活参考
-Seedance 2.5 简介 / One-take Creation, Flexible Referencing
+<title>One-take Creation, Flexible Referencing
 Introducing Seedance 2.5</title>
 <link>https://seed.bytedance.com/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5</link>
 <guid isPermaLink="true">https://seed.bytedance.com/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5</guid>
@@ -100,30 +106,6 @@ Introducing Seedance 2.5</title>
 <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>GitHub Desktop 4.0: Copilot-assisted and per-account commits</title>
-<link>https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 17:56:49 +0000</pubDate>
-</item>
-<item>
-<title>AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖</title>
-<link>https://www.aibase.com/news/32859</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32859</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Fri, 11 Dec 2026 18:11:10 +0000</pubDate>
-</item>
-<item>
-<title>Seed Audio 1.5 简介：专业制作的音频创作 / Introducing Seed Audio 1.5: Audio Creation for Professional Production</title>
-<link>https://seed.bytedance.com/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production</link>
-<guid isPermaLink="true">https://seed.bytedance.com/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production</guid>
-<description>ByteDance Seed Blog</description>
-<category>官方更新</category>
-<pubDate>Fri, 11 Dec 2026 10:25:32 +0000</pubDate>
-</item>
-<item>
 <title>Accurate, robust transcription for real-world audio</title>
 <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio</link>
 <guid isPermaLink="true">https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio</guid>
@@ -140,12 +122,20 @@ Introducing Seedance 2.5</title>
 <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>ChatGPT for iOS 1.2026.336</title>
-<link>https://developers.openai.com/codex/changelog</link>
-<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
-<description>OpenAI Codex Changelog</description>
+<title>Introducing Seed Audio 1.5: Audio Creation for Professional Production</title>
+<link>https://seed.bytedance.com/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production</link>
+<guid isPermaLink="true">https://seed.bytedance.com/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production</guid>
+<description>ByteDance Seed Blog</description>
 <category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 10:25:32 +0000</pubDate>
+</item>
+<item>
+<title>AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖</title>
+<link>https://www.aibase.com/news/32859</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32859</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Fri, 11 Dec 2026 17:42:59 +0000</pubDate>
 </item>
 <item>
 <title>The Open Data Behind Nemotron Models</title>
@@ -156,20 +146,28 @@ Introducing Seedance 2.5</title>
 <pubDate>Thu, 10 Dec 2026 19:15:09 +0000</pubDate>
 </item>
 <item>
-<title>Image generation in GitHub Copilot is generally available</title>
-<link>https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga</guid>
+<title>Programmatic tool calling in GitHub Copilot</title>
+<link>https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 17:42:01 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 19:34:24 +0000</pubDate>
 </item>
 <item>
-<title>GitHub availability report: November 2026</title>
-<link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026</link>
-<guid isPermaLink="true">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026</guid>
-<description>GitHub AI &amp; ML</description>
+<title>Investing in San Francisco</title>
+<link>https://openai.com/index/investing-in-san-francisco-housing</link>
+<guid isPermaLink="true">https://openai.com/index/investing-in-san-francisco-housing</guid>
+<description>OpenAI News</description>
 <category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Search Live adds new visual responses for your voice conversations.</title>
+<link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live</link>
+<guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live</guid>
+<description>Google AI Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>

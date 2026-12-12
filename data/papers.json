@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:15:45.777492+00:00",
+  "generated_at": "2026-12-12T07:47:26.217039+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Runyi Yang"
         ],
         "published_at": "2026-12-10T00:00:00+00:00",
-        "upvotes": 115,
-        "comments": 1,
-        "discussion_score": 1152.91,
+        "upvotes": 125,
+        "comments": 2,
+        "discussion_score": 1254.89,
         "summary": "3D coding unifies programmatic representations of spatial and dynamic content, surveys generation and evaluation methods, and outlines applications and open challenges for editable, simulatable, and manufacturable 3D content.",
         "keywords": [
           "3D generative models",
@@ -419,9 +419,9 @@
           "Xiaoguang Han"
         ],
         "published_at": "2026-12-09T00:00:00+00:00",
-        "upvotes": 86,
-        "comments": 1,
-        "discussion_score": 862.86,
+        "upvotes": 88,
+        "comments": 2,
+        "discussion_score": 884.84,
         "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observa…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.14777",
@@ -443,9 +443,9 @@
           "Jian Yu"
         ],
         "published_at": "2026-12-10T00:00:00+00:00",
-        "upvotes": 83,
-        "comments": 1,
-        "discussion_score": 832.91,
+        "upvotes": 86,
+        "comments": 2,
+        "discussion_score": 864.89,
         "summary": "Latent knowledge in large foundation models is defined and examined through behavioral comparisons, probes, interventions, and reuse tests to determine when models access, use, or acquire information.",
         "keywords": [
           "large foundation models",
@@ -476,9 +476,9 @@
           "Kaiyu Jiang"
         ],
         "published_at": "2026-12-07T00:00:00+00:00",
-        "upvotes": 73,
+        "upvotes": 75,
         "comments": 2,
-        "discussion_score": 734.77,
+        "discussion_score": 754.75,
         "summary": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighborhoods, backed by…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.11463",
@@ -502,7 +502,7 @@
         "published_at": "2026-12-09T00:00:00+00:00",
         "upvotes": 58,
         "comments": 2,
-        "discussion_score": 584.86,
+        "discussion_score": 584.84,
         "summary": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher d…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.15097",
@@ -524,9 +524,9 @@
           "Yintianrun Zhang"
         ],
         "published_at": "2026-12-10T00:00:00+00:00",
-        "upvotes": 49,
-        "comments": 2,
-        "discussion_score": 494.91,
+        "upvotes": 50,
+        "comments": 3,
+        "discussion_score": 506.89,
         "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-tho…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.17172",
@@ -548,9 +548,9 @@
           "Chenfei Wu"
         ],
         "published_at": "2026-12-09T00:00:00+00:00",
-        "upvotes": 45,
-        "comments": 1,
-        "discussion_score": 452.86,
+        "upvotes": 49,
+        "comments": 2,
+        "discussion_score": 494.84,
         "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.15631",
@@ -572,14 +572,43 @@
           "Andrew Chen"
         ],
         "published_at": "2026-12-09T00:00:00+00:00",
-        "upvotes": 39,
+        "upvotes": 40,
         "comments": 2,
-        "discussion_score": 394.86,
+        "discussion_score": 404.84,
         "summary": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and tenant adapters are independent, each GPU can run batches without synchronizing with peers. We present MintZero, an asyn…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.15016",
         "arxiv_url": "https://arxiv.org/abs/2612.15016",
         "discussion_url": "https://huggingface.co/papers/2612.15016",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.15910",
+        "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+        "authors": [
+          "Mingrui Zhao",
+          "Pengkai Zhu",
+          "Sunil Hadap",
+          "Seungbae Bang"
+        ],
+        "published_at": "2026-12-09T00:00:00+00:00",
+        "upvotes": 37,
+        "comments": 3,
+        "discussion_score": 376.84,
+        "summary": "StruC generates editable SVGs from raster images by learning layered contour occupancy and local contour fragments with structured latent flow models, improving structural recovery and editability.",
+        "keywords": [
+          "image-conditioned SVG generation",
+          "spatially structured contour representation",
+          "contour occupancy",
+          "ordered layers",
+          "local contour fragments",
+          "on-contour points",
+          "structured latent flow models",
+          "contour support"
+        ],
+        "url": "https://arxiv.org/abs/2612.15910",
+        "arxiv_url": "https://arxiv.org/abs/2612.15910",
+        "discussion_url": "https://huggingface.co/papers/2612.15910",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -598,45 +627,12 @@
         "published_at": "2026-12-09T00:00:00+00:00",
         "upvotes": 36,
         "comments": 4,
-        "discussion_score": 368.86,
+        "discussion_score": 368.84,
         "summary": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and types in the input document, or check the correctness of a submission against a reference solution. W…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.13254",
         "arxiv_url": "https://arxiv.org/abs/2612.13254",
         "discussion_url": "https://huggingface.co/papers/2612.13254",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.16918",
-        "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
-        "authors": [
-          "Weiyu Zhao",
-          "Haozhe Xie",
-          "Shuo Yang",
-          "Sizhe Zhao",
-          "Huan Wang",
-          "Shuigen Wang",
-          "Qinglin Liu",
-          "Chenyang Wang"
-        ],
-        "published_at": "2026-12-10T00:00:00+00:00",
-        "upvotes": 35,
-        "comments": 1,
-        "discussion_score": 352.91,
-        "summary": "A framework learns latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling, uses them as pseudo-labels to pretrain vision-language-action models, and adapts with limited robot data to improve manipulation success.",
-        "keywords": [
-          "vision-language-action models",
-          "VLA models",
-          "latent actions",
-          "multi-scale decoupled dynamics modeling",
-          "quantization scales",
-          "degeneration constraint",
-          "temporal composition branch",
-          "action leakage"
-        ],
-        "url": "https://arxiv.org/abs/2612.16918",
-        "arxiv_url": "https://arxiv.org/abs/2612.16918",
-        "discussion_url": "https://huggingface.co/papers/2612.16918",
         "source": "Hugging Face Daily Papers"
       }
     ]
