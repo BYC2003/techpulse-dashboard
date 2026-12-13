@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:09:22.168711+00:00",
+  "generated_at": "2026-12-13T02:18:57.310181+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Runyi Yang"
         ],
         "published_at": "2026-12-10T00:00:00+00:00",
-        "upvotes": 128,
+        "upvotes": 129,
         "comments": 2,
-        "discussion_score": 1284.86,
+        "discussion_score": 1294.85,
         "summary": "3D coding unifies programmatic representations of spatial and dynamic content, surveys generation and evaluation methods, and outlines applications and open challenges for editable, simulatable, and manufacturable 3D content.",
         "keywords": [
           "3D generative models",
@@ -421,7 +421,7 @@
         "published_at": "2026-12-09T00:00:00+00:00",
         "upvotes": 93,
         "comments": 2,
-        "discussion_score": 934.81,
+        "discussion_score": 934.8,
         "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observa…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.14777",
@@ -443,9 +443,9 @@
           "Jian Yu"
         ],
         "published_at": "2026-12-10T00:00:00+00:00",
-        "upvotes": 86,
+        "upvotes": 87,
         "comments": 2,
-        "discussion_score": 864.86,
+        "discussion_score": 874.85,
         "summary": "Latent knowledge in large foundation models is defined and examined through behavioral comparisons, probes, interventions, and reuse tests to determine when models access, use, or acquire information.",
         "keywords": [
           "large foundation models",
@@ -502,7 +502,7 @@
         "published_at": "2026-12-09T00:00:00+00:00",
         "upvotes": 60,
         "comments": 2,
-        "discussion_score": 604.81,
+        "discussion_score": 604.8,
         "summary": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher d…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.15097",
@@ -526,7 +526,7 @@
         "published_at": "2026-12-09T00:00:00+00:00",
         "upvotes": 57,
         "comments": 3,
-        "discussion_score": 576.81,
+        "discussion_score": 576.8,
         "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.15631",
@@ -550,7 +550,7 @@
         "published_at": "2026-12-10T00:00:00+00:00",
         "upvotes": 52,
         "comments": 3,
-        "discussion_score": 526.86,
+        "discussion_score": 526.85,
         "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-tho…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.17172",
@@ -574,7 +574,7 @@
         "published_at": "2026-12-09T00:00:00+00:00",
         "upvotes": 42,
         "comments": 2,
-        "discussion_score": 424.81,
+        "discussion_score": 424.8,
         "summary": "EditAnimate enables text-guided edits to motion attributes in character image animation while preserving the reference video's remaining motion, using instruction contrast in a flow-matching objective to avoid copying the reference motion.",
         "keywords": [
           "character image animation",
@@ -592,6 +592,30 @@
         "source": "Hugging Face Daily Papers"
       },
       {
+        "id": "2612.15016",
+        "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
+        "authors": [
+          "Nemo Lv",
+          "Rio Yang",
+          "Nolan Ho",
+          "Steven Chiang",
+          "Kieran Liu",
+          "Atlas Zeng",
+          "Bosong Yang",
+          "Andrew Chen"
+        ],
+        "published_at": "2026-12-09T00:00:00+00:00",
+        "upvotes": 41,
+        "comments": 2,
+        "discussion_score": 414.8,
+        "summary": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and tenant adapters are independent, each GPU can run batches without synchronizing with peers. We present MintZero, an asyn…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.15016",
+        "arxiv_url": "https://arxiv.org/abs/2612.15016",
+        "discussion_url": "https://huggingface.co/papers/2612.15016",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2612.15910",
         "title": "StruC: Structured SVG Generation via Contour Latent Flow",
         "authors": [
@@ -603,7 +627,7 @@
         "published_at": "2026-12-09T00:00:00+00:00",
         "upvotes": 40,
         "comments": 3,
-        "discussion_score": 406.81,
+        "discussion_score": 406.8,
         "summary": "StruC generates editable SVGs from raster images by learning layered contour occupancy and local contour fragments with structured latent flow models, improving structural recovery and editability.",
         "keywords": [
           "image-conditioned SVG generation",
@@ -618,30 +642,6 @@
         "url": "https://arxiv.org/abs/2612.15910",
         "arxiv_url": "https://arxiv.org/abs/2612.15910",
         "discussion_url": "https://huggingface.co/papers/2612.15910",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.15016",
-        "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
-        "authors": [
-          "Nemo Lv",
-          "Rio Yang",
-          "Nolan Ho",
-          "Steven Chiang",
-          "Kieran Liu",
-          "Atlas Zeng",
-          "Bosong Yang",
-          "Andrew Chen"
-        ],
-        "published_at": "2026-12-09T00:00:00+00:00",
-        "upvotes": 40,
-        "comments": 2,
-        "discussion_score": 404.81,
-        "summary": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and tenant adapters are independent, each GPU can run batches without synchronizing with peers. We present MintZero, an asyn…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.15016",
-        "arxiv_url": "https://arxiv.org/abs/2612.15016",
-        "discussion_url": "https://huggingface.co/papers/2612.15016",
         "source": "Hugging Face Daily Papers"
       }
     ]
