@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:18:57.310181+00:00",
+  "generated_at": "2026-12-13T13:29:30.133155+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Runyi Yang"
         ],
         "published_at": "2026-12-10T00:00:00+00:00",
-        "upvotes": 129,
-        "comments": 2,
-        "discussion_score": 1294.85,
+        "upvotes": 133,
+        "comments": 3,
+        "discussion_score": 1336.83,
         "summary": "3D coding unifies programmatic representations of spatial and dynamic content, surveys generation and evaluation methods, and outlines applications and open challenges for editable, simulatable, and manufacturable 3D content.",
         "keywords": [
           "3D generative models",
@@ -421,12 +421,36 @@
         "published_at": "2026-12-09T00:00:00+00:00",
         "upvotes": 93,
         "comments": 2,
-        "discussion_score": 934.8,
+        "discussion_score": 934.78,
         "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observa…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.14777",
         "arxiv_url": "https://arxiv.org/abs/2612.14777",
         "discussion_url": "https://huggingface.co/papers/2612.14777",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.17172",
+        "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+        "authors": [
+          "Ruiyang Si",
+          "Guodong Lv",
+          "Jiayu Huang",
+          "Haoqing Wang",
+          "Xiaoyi Zhang",
+          "Kewei Zhang",
+          "Feixiang Ruan",
+          "Yintianrun Zhang"
+        ],
+        "published_at": "2026-12-10T00:00:00+00:00",
+        "upvotes": 90,
+        "comments": 3,
+        "discussion_score": 906.83,
+        "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-tho…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.17172",
+        "arxiv_url": "https://arxiv.org/abs/2612.17172",
+        "discussion_url": "https://huggingface.co/papers/2612.17172",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -443,9 +467,9 @@
           "Jian Yu"
         ],
         "published_at": "2026-12-10T00:00:00+00:00",
-        "upvotes": 87,
+        "upvotes": 89,
         "comments": 2,
-        "discussion_score": 874.85,
+        "discussion_score": 894.83,
         "summary": "Latent knowledge in large foundation models is defined and examined through behavioral comparisons, probes, interventions, and reuse tests to determine when models access, use, or acquire information.",
         "keywords": [
           "large foundation models",
@@ -478,12 +502,36 @@
         "published_at": "2026-12-07T00:00:00+00:00",
         "upvotes": 75,
         "comments": 2,
-        "discussion_score": 754.71,
+        "discussion_score": 754.69,
         "summary": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighborhoods, backed by…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.11463",
         "arxiv_url": "https://arxiv.org/abs/2612.11463",
         "discussion_url": "https://huggingface.co/papers/2612.11463",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.15631",
+        "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+        "authors": [
+          "Zekai Zhang",
+          "Yanran Zhang",
+          "Shengming Yin",
+          "Kun Yan",
+          "Xiao Xu",
+          "Dayiheng Liu",
+          "Bo Zheng",
+          "Chenfei Wu"
+        ],
+        "published_at": "2026-12-09T00:00:00+00:00",
+        "upvotes": 65,
+        "comments": 5,
+        "discussion_score": 660.78,
+        "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.15631",
+        "arxiv_url": "https://arxiv.org/abs/2612.15631",
+        "discussion_url": "https://huggingface.co/papers/2612.15631",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -502,60 +550,12 @@
         "published_at": "2026-12-09T00:00:00+00:00",
         "upvotes": 60,
         "comments": 2,
-        "discussion_score": 604.8,
+        "discussion_score": 604.78,
         "summary": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher d…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.15097",
         "arxiv_url": "https://arxiv.org/abs/2612.15097",
         "discussion_url": "https://huggingface.co/papers/2612.15097",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.15631",
-        "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-        "authors": [
-          "Zekai Zhang",
-          "Yanran Zhang",
-          "Shengming Yin",
-          "Kun Yan",
-          "Xiao Xu",
-          "Dayiheng Liu",
-          "Bo Zheng",
-          "Chenfei Wu"
-        ],
-        "published_at": "2026-12-09T00:00:00+00:00",
-        "upvotes": 57,
-        "comments": 3,
-        "discussion_score": 576.8,
-        "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.15631",
-        "arxiv_url": "https://arxiv.org/abs/2612.15631",
-        "discussion_url": "https://huggingface.co/papers/2612.15631",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.17172",
-        "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-        "authors": [
-          "Ruiyang Si",
-          "Guodong Lv",
-          "Jiayu Huang",
-          "Haoqing Wang",
-          "Xiaoyi Zhang",
-          "Kewei Zhang",
-          "Feixiang Ruan",
-          "Yintianrun Zhang"
-        ],
-        "published_at": "2026-12-10T00:00:00+00:00",
-        "upvotes": 52,
-        "comments": 3,
-        "discussion_score": 526.85,
-        "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-tho…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.17172",
-        "arxiv_url": "https://arxiv.org/abs/2612.17172",
-        "discussion_url": "https://huggingface.co/papers/2612.17172",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -574,7 +574,7 @@
         "published_at": "2026-12-09T00:00:00+00:00",
         "upvotes": 42,
         "comments": 2,
-        "discussion_score": 424.8,
+        "discussion_score": 424.78,
         "summary": "EditAnimate enables text-guided edits to motion attributes in character image animation while preserving the reference video's remaining motion, using instruction contrast in a flow-matching objective to avoid copying the reference motion.",
         "keywords": [
           "character image animation",
@@ -605,9 +605,9 @@
           "Andrew Chen"
         ],
         "published_at": "2026-12-09T00:00:00+00:00",
-        "upvotes": 41,
+        "upvotes": 42,
         "comments": 2,
-        "discussion_score": 414.8,
+        "discussion_score": 424.78,
         "summary": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and tenant adapters are independent, each GPU can run batches without synchronizing with peers. We present MintZero, an asyn…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.15016",
@@ -627,7 +627,7 @@
         "published_at": "2026-12-09T00:00:00+00:00",
         "upvotes": 40,
         "comments": 3,
-        "discussion_score": 406.8,
+        "discussion_score": 406.78,
         "summary": "StruC generates editable SVGs from raster images by learning layered contour occupancy and local contour fragments with structured latent flow models, improving structural recovery and editability.",
         "keywords": [
           "image-conditioned SVG generation",

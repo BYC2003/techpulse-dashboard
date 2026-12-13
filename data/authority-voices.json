@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:18:52.957723+00:00",
+  "generated_at": "2026-12-13T13:29:25.849379+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -17,7 +17,7 @@
       "items_scanned": 10,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-12-08T15:13:59+00:00"
+      "latest_at": "2026-12-13T07:36:41+00:00"
     },
     {
       "id": "iclr_blog",
@@ -128,6 +128,21 @@
     }
   ],
   "items": [
+    {
+      "id": "709cdad6d628f60b",
+      "title": "NeurIPS 2026 Test of Time Paper Award",
+      "url": "https://blog.neurips.cc/2026/12/12/neurips-2026-test-of-time-paper-award/",
+      "summary": "Each year, the NeurIPS Test of Time Paper Award recognizes a paper published ten years earlier that has had a lasting impact on the field. This year, we celebrate a paper from NeurIPS 2016 that has profoundly shaped how the machine learning community thinks about fairness. The NeurIPS 2026 Test of Time Paper Award goe…",
+      "published_at": "2026-12-13T07:36:41+00:00",
+      "source_id": "neurips_blog",
+      "source_name": "NeurIPS Blog",
+      "source_kind": "conference",
+      "category": "conference",
+      "trust": "official",
+      "trust_label": "会议官方",
+      "verification": "会议官方页面，具体安排以原文为准",
+      "is_opinion": false
+    },
     {
       "id": "dda2a39a5f8b4457",
       "title": "10 years: From a landmark paper to one million AI eye screenings",
@@ -389,21 +404,6 @@
       "url": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-evaluations-datasets-track/",
       "summary": "NeurIPS 2026 ED Track Chairs&#160;Konstantina Palla, Joaquin Vanschoren, Jessica Schrouff, Alexandre Drouin, Lijun Wu NeurIPS 2026 ED Assistant ChairsPrabhant Singh, Shubham Gupta This Year at a Glance The NeurIPS 2026 Evaluations &#38; Datasets Track received 3,757 valid submissions, over 80% more than the 2,064 vali…",
       "published_at": "2026-12-04T12:58:10+00:00",
-      "source_id": "neurips_blog",
-      "source_name": "NeurIPS Blog",
-      "source_kind": "conference",
-      "category": "conference",
-      "trust": "official",
-      "trust_label": "会议官方",
-      "verification": "会议官方页面，具体安排以原文为准",
-      "is_opinion": false
-    },
-    {
-      "id": "64e779e1bbe2e12b",
-      "title": "Reflections on the NeurIPS 2026 Position Paper Track",
-      "url": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-position-paper-track/",
-      "summary": "NeurIPS 2026 Position Paper Track ChairsAlex Lu, David Rügamer, Seth Lazar NeurIPS 2026 Assistant Position Paper ChairsStan Hua, Kate Metcalf, Theo Murray This year at a glance This year, the NeurIPS Position Paper Track received 1070 submissions. After 365 desk rejections and 119 withdrawals, the track assessed 586 a…",
-      "published_at": "2026-12-04T12:56:49+00:00",
       "source_id": "neurips_blog",
       "source_name": "NeurIPS Blog",
       "source_kind": "conference",
