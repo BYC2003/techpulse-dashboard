@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:07:03.232877+00:00",
+  "generated_at": "2026-12-14T06:27:10.194620+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -573,6 +573,30 @@
         "source": "Hugging Face Daily Papers"
       },
       {
+        "id": "2612.18627",
+        "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+        "authors": [
+          "Yixian Zhang",
+          "Yi Nie",
+          "Zuojun Li",
+          "Huanming Zhang",
+          "Jing Wei",
+          "Zhipeng Hu",
+          "Wenbo Li",
+          "Jiakai Zhou"
+        ],
+        "published_at": "2026-12-11T00:00:00+00:00",
+        "upvotes": 43,
+        "comments": 1,
+        "discussion_score": 432.84,
+        "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot I…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.18627",
+        "arxiv_url": "https://arxiv.org/abs/2612.18627",
+        "discussion_url": "https://huggingface.co/papers/2612.18627",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2612.15016",
         "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
         "authors": [
@@ -627,39 +651,6 @@
         "url": "https://arxiv.org/abs/2612.17346",
         "arxiv_url": "https://arxiv.org/abs/2612.17346",
         "discussion_url": "https://huggingface.co/papers/2612.17346",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.16918",
-        "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
-        "authors": [
-          "Weiyu Zhao",
-          "Haozhe Xie",
-          "Shuo Yang",
-          "Sizhe Zhao",
-          "Huan Wang",
-          "Shuigen Wang",
-          "Qinglin Liu",
-          "Chenyang Wang"
-        ],
-        "published_at": "2026-12-10T00:00:00+00:00",
-        "upvotes": 38,
-        "comments": 2,
-        "discussion_score": 384.8,
-        "summary": "A framework learns latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling, uses them as pseudo-labels to pretrain vision-language-action models, and adapts with limited robot data to improve manipulation success.",
-        "keywords": [
-          "vision-language-action models",
-          "VLA models",
-          "latent actions",
-          "multi-scale decoupled dynamics modeling",
-          "quantization scales",
-          "degeneration constraint",
-          "temporal composition branch",
-          "action leakage"
-        ],
-        "url": "https://arxiv.org/abs/2612.16918",
-        "arxiv_url": "https://arxiv.org/abs/2612.16918",
-        "discussion_url": "https://huggingface.co/papers/2612.16918",
         "source": "Hugging Face Daily Papers"
       }
     ]
