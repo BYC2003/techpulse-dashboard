@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:52:46.297896+00:00",
+  "generated_at": "2026-12-15T22:07:16.600177+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -17,7 +17,7 @@
       "items_scanned": 10,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-12-13T07:36:41+00:00"
+      "latest_at": "2026-12-15T17:05:00+00:00"
     },
     {
       "id": "iclr_blog",
@@ -88,7 +88,7 @@
       "items_scanned": 100,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-10T13:59:25+00:00"
+      "latest_at": "2026-12-15T17:53:30+00:00"
     },
     {
       "id": "openai",
@@ -97,7 +97,7 @@
       "kind": "lab",
       "trust": "official",
       "ok": true,
-      "items_scanned": 1467,
+      "items_scanned": 1470,
       "items_kept": 3,
       "error": "",
       "latest_at": "2026-12-14T18:00:00+00:00"
@@ -124,10 +124,55 @@
       "items_scanned": 20,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-10T21:51:50+00:00"
+      "latest_at": "2026-12-15T21:51:03+00:00"
     }
   ],
   "items": [
+    {
+      "id": "654d418127a96269",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://latent.space/p/harbor/",
+      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+      "published_at": "2026-12-15T21:51:03+00:00",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "source_kind": "interview",
+      "category": "interview",
+      "trust": "interview",
+      "trust_label": "访谈观点",
+      "verification": "访谈观点，需区分事实与受访者判断",
+      "is_opinion": true
+    },
+    {
+      "id": "a68d54d1bb749b3a",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "published_at": "2026-12-15T17:53:30+00:00",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "source_kind": "lab",
+      "category": "viewpoint",
+      "trust": "official",
+      "trust_label": "官方实验室",
+      "verification": "机构官方发布，以原文为准",
+      "is_opinion": true
+    },
+    {
+      "id": "4c58325b8b1641a2",
+      "title": "Our Continued Support for OpenReview",
+      "url": "https://blog.neurips.cc/2026/12/15/our-continued-support-for-openreview/",
+      "summary": "NeurIPS Foundation Board, December 15, 2026 Today, OpenReview published a letter to the AI research community outlining plans to improve the peer review process and fund OpenReview through submission fees beginning in 2027. NeurIPS shares the goal of a stronger peer review platform. OpenReview hosts the review of Neur…",
+      "published_at": "2026-12-15T17:05:00+00:00",
+      "source_id": "neurips_blog",
+      "source_name": "NeurIPS Blog",
+      "source_kind": "conference",
+      "category": "conference",
+      "trust": "official",
+      "trust_label": "会议官方",
+      "verification": "会议官方页面，具体安排以原文为准",
+      "is_opinion": false
+    },
     {
       "id": "41bc0bac7597f5b5",
       "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
@@ -399,21 +444,6 @@
       "is_opinion": false
     },
     {
-      "id": "40a1299152d1c344",
-      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
-      "url": "https://latent.space/p/time-travel/",
-      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
-      "published_at": "2026-12-08T15:00:00+00:00",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
-    },
-    {
       "id": "43ece576cffea78b",
       "title": "Announcing the 2026 Sejnowski-Hinton Prize",
       "url": "https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize/",
@@ -449,36 +479,6 @@
       "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
       "summary": "General Science",
       "published_at": "2026-12-04T16:05:00+00:00",
-      "source_id": "google_research",
-      "source_name": "Google Research",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
-      "is_opinion": false
-    },
-    {
-      "id": "44725de4af7ef443",
-      "title": "Reflections on the NeurIPS 2026 Evaluations & Datasets Track",
-      "url": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-evaluations-datasets-track/",
-      "summary": "NeurIPS 2026 ED Track Chairs&#160;Konstantina Palla, Joaquin Vanschoren, Jessica Schrouff, Alexandre Drouin, Lijun Wu NeurIPS 2026 ED Assistant ChairsPrabhant Singh, Shubham Gupta This Year at a Glance The NeurIPS 2026 Evaluations &#38; Datasets Track received 3,757 valid submissions, over 80% more than the 2,064 vali…",
-      "published_at": "2026-12-04T12:58:10+00:00",
-      "source_id": "neurips_blog",
-      "source_name": "NeurIPS Blog",
-      "source_kind": "conference",
-      "category": "conference",
-      "trust": "official",
-      "trust_label": "会议官方",
-      "verification": "会议官方页面，具体安排以原文为准",
-      "is_opinion": false
-    },
-    {
-      "id": "d577fb67b9e83cd0",
-      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-      "summary": "Generative AI",
-      "published_at": "2026-12-03T17:11:00+00:00",
       "source_id": "google_research",
       "source_name": "Google Research",
       "source_kind": "research",
