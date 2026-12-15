@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:38:02.186595+00:00",
+  "generated_at": "2026-12-15T02:36:52.358613+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -381,9 +381,9 @@
           "LingSante Team"
         ],
         "published_at": "2026-12-10T00:00:00+00:00",
-        "upvotes": 126,
-        "comments": 3,
-        "discussion_score": 1266.76,
+        "upvotes": 127,
+        "comments": 4,
+        "discussion_score": 1278.76,
         "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical deci…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.16318",
@@ -462,7 +462,7 @@
         "published_at": "2026-12-09T00:00:00+00:00",
         "upvotes": 95,
         "comments": 2,
-        "discussion_score": 954.72,
+        "discussion_score": 954.71,
         "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observa…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.14777",
@@ -517,9 +517,9 @@
           "Chenfei Wu"
         ],
         "published_at": "2026-12-09T00:00:00+00:00",
-        "upvotes": 80,
+        "upvotes": 82,
         "comments": 6,
-        "discussion_score": 812.72,
+        "discussion_score": 832.71,
         "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.15631",
@@ -541,9 +541,9 @@
           "Zihan Wang"
         ],
         "published_at": "2026-12-11T00:00:00+00:00",
-        "upvotes": 65,
-        "comments": 1,
-        "discussion_score": 652.81,
+        "upvotes": 66,
+        "comments": 2,
+        "discussion_score": 664.8,
         "summary": "OpenSauce separates platform-agnostic task skills from platform-specific environment interfaces, allowing coding agents to transfer robot experience across embodiments and scenes without new data or retraining.",
         "keywords": [
           "coding agents",
@@ -574,9 +574,9 @@
           "Jiakai Zhou"
         ],
         "published_at": "2026-12-11T00:00:00+00:00",
-        "upvotes": 51,
-        "comments": 1,
-        "discussion_score": 512.81,
+        "upvotes": 52,
+        "comments": 2,
+        "discussion_score": 524.8,
         "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot I…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.18627",
@@ -596,7 +596,7 @@
         "published_at": "2026-12-09T00:00:00+00:00",
         "upvotes": 45,
         "comments": 3,
-        "discussion_score": 456.72,
+        "discussion_score": 456.71,
         "summary": "StruC generates editable SVGs from raster images by learning layered contour occupancy and local contour fragments with structured latent flow models, improving structural recovery and editability.",
         "keywords": [
           "image-conditioned SVG generation",

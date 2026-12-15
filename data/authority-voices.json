@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:37:57.270125+00:00",
+  "generated_at": "2026-12-15T02:36:46.449519+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -97,7 +97,7 @@
       "kind": "lab",
       "trust": "official",
       "ok": true,
-      "items_scanned": 1463,
+      "items_scanned": 1466,
       "items_kept": 3,
       "error": "",
       "latest_at": "2026-12-14T18:00:00+00:00"
@@ -172,6 +172,21 @@
       "trust_label": "研究机构",
       "verification": "研究机构原文，以论文或原文为准",
       "is_opinion": false
+    },
+    {
+      "id": "38498c49704218a6",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "source_kind": "lab",
+      "category": "viewpoint",
+      "trust": "official",
+      "trust_label": "官方实验室",
+      "verification": "机构官方发布，以原文为准",
+      "is_opinion": true
     },
     {
       "id": "112f90ea764ecd26",
@@ -301,21 +316,6 @@
       "published_at": "2026-12-10T13:59:25+00:00",
       "source_id": "deepmind",
       "source_name": "Google DeepMind",
-      "source_kind": "lab",
-      "category": "viewpoint",
-      "trust": "official",
-      "trust_label": "官方实验室",
-      "verification": "机构官方发布，以原文为准",
-      "is_opinion": true
-    },
-    {
-      "id": "17e75c8e6ad59950",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "published_at": "2026-12-10T08:00:00+00:00",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
       "source_kind": "lab",
       "category": "viewpoint",
       "trust": "official",
