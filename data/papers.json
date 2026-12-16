@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:08:08.684565+00:00",
+  "generated_at": "2026-12-16T09:50:53.146703+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,50 +388,14 @@
           "Xinyang Han"
         ],
         "published_at": "2026-12-11T00:00:00+00:00",
-        "upvotes": 149,
+        "upvotes": 151,
         "comments": 2,
-        "discussion_score": 1494.75,
+        "discussion_score": 1514.74,
         "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review,…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.18501",
         "arxiv_url": "https://arxiv.org/abs/2612.18501",
         "discussion_url": "https://huggingface.co/papers/2612.18501",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.16318",
-        "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-        "authors": [
-          "LingSante Team"
-        ],
-        "published_at": "2026-12-10T00:00:00+00:00",
-        "upvotes": 131,
-        "comments": 6,
-        "discussion_score": 1322.7,
-        "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical deci…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.16318",
-        "arxiv_url": "https://arxiv.org/abs/2612.16318",
-        "discussion_url": "https://huggingface.co/papers/2612.16318",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.20313",
-        "title": "NexTron: Next-Generation Training Engine for Frontier Models",
-        "authors": [
-          "Zhengqing Yuan",
-          "Jiahao Li",
-          "Qin Zhang"
-        ],
-        "published_at": "2026-12-12T00:00:00+00:00",
-        "upvotes": 95,
-        "comments": 2,
-        "discussion_score": 954.79,
-        "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputa…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.20313",
-        "arxiv_url": "https://arxiv.org/abs/2612.20313",
-        "discussion_url": "https://huggingface.co/papers/2612.20313",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -448,9 +412,9 @@
           "Kai Hu"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 91,
+        "upvotes": 123,
         "comments": 1,
-        "discussion_score": 912.89,
+        "discussion_score": 1232.89,
         "summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
         "keywords": [
           "visual encoders",
@@ -465,6 +429,25 @@
         "url": "https://arxiv.org/abs/2612.22573",
         "arxiv_url": "https://arxiv.org/abs/2612.22573",
         "discussion_url": "https://huggingface.co/papers/2612.22573",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.20313",
+        "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+        "authors": [
+          "Zhengqing Yuan",
+          "Jiahao Li",
+          "Qin Zhang"
+        ],
+        "published_at": "2026-12-12T00:00:00+00:00",
+        "upvotes": 96,
+        "comments": 2,
+        "discussion_score": 964.79,
+        "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputa…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.20313",
+        "arxiv_url": "https://arxiv.org/abs/2612.20313",
+        "discussion_url": "https://huggingface.co/papers/2612.20313",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -483,7 +466,7 @@
         "published_at": "2026-12-11T00:00:00+00:00",
         "upvotes": 72,
         "comments": 2,
-        "discussion_score": 724.75,
+        "discussion_score": 724.74,
         "summary": "ArcheOne-3D is a 3D-native multimodal large language model that performs instruction-guided 3D object grounding with structured 3D bounding boxes and depth-enhanced spatial perception, outperforming specialist monocular 3D grounding and spatial understanding models.",
         "keywords": [
           "multimodal large language models (MLLMs)",
@@ -514,9 +497,9 @@
           "Tianyi Jin"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 51,
+        "upvotes": 52,
         "comments": 4,
-        "discussion_score": 518.89,
+        "discussion_score": 528.89,
         "summary": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we o…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.21487",
@@ -538,9 +521,9 @@
           "Weijie Wang"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 50,
+        "upvotes": 52,
         "comments": 2,
-        "discussion_score": 504.89,
+        "discussion_score": 524.89,
         "summary": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
         "keywords": [
           "agentic world model",
@@ -571,9 +554,9 @@
           "Yehao Li"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 47,
+        "upvotes": 49,
         "comments": 2,
-        "discussion_score": 474.89,
+        "discussion_score": 494.89,
         "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and d…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.22396",
@@ -630,7 +613,7 @@
         "published_at": "2026-12-11T00:00:00+00:00",
         "upvotes": 41,
         "comments": 4,
-        "discussion_score": 418.75,
+        "discussion_score": 418.74,
         "summary": "OpenOCRv2 combines scalable automated data construction with compact task-specific detection and recognition models to achieve accurate, efficient general OCR across diverse tasks and languages.",
         "keywords": [
           "vision-language models (VLMs)",
@@ -645,6 +628,39 @@
         "url": "https://arxiv.org/abs/2612.19433",
         "arxiv_url": "https://arxiv.org/abs/2612.19433",
         "discussion_url": "https://huggingface.co/papers/2612.19433",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.18082",
+        "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+        "authors": [
+          "CAMEL-AI. org",
+          "Guohao Li",
+          "Wendong Fan",
+          "Ziyi Yang",
+          "Aznaur Aliev",
+          "Ahmed Awelkair",
+          "Canyu Chen",
+          "Hongyi Chen"
+        ],
+        "published_at": "2026-12-11T00:00:00+00:00",
+        "upvotes": 37,
+        "comments": 2,
+        "discussion_score": 374.74,
+        "summary": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks.",
+        "keywords": [
+          "multi-agent systems",
+          "scaling laws of agents",
+          "CAMEL",
+          "multi-agent framework",
+          "evolvability",
+          "scalability",
+          "statefulness",
+          "code-as-prompt"
+        ],
+        "url": "https://arxiv.org/abs/2612.18082",
+        "arxiv_url": "https://arxiv.org/abs/2612.18082",
+        "discussion_url": "https://huggingface.co/papers/2612.18082",
         "source": "Hugging Face Daily Papers"
       }
     ]
