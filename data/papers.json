@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:07:22.152611+00:00",
+  "generated_at": "2026-12-16T08:08:08.684565+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -375,23 +375,6 @@
     "source_url": "https://huggingface.co/papers",
     "items": [
       {
-        "id": "2612.16318",
-        "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-        "authors": [
-          "LingSante Team"
-        ],
-        "published_at": "2026-12-10T00:00:00+00:00",
-        "upvotes": 131,
-        "comments": 4,
-        "discussion_score": 1318.72,
-        "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical deci…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.16318",
-        "arxiv_url": "https://arxiv.org/abs/2612.16318",
-        "discussion_url": "https://huggingface.co/papers/2612.16318",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.18501",
         "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
         "authors": [
@@ -405,9 +388,9 @@
           "Xinyang Han"
         ],
         "published_at": "2026-12-11T00:00:00+00:00",
-        "upvotes": 103,
-        "comments": 1,
-        "discussion_score": 1032.77,
+        "upvotes": 149,
+        "comments": 2,
+        "discussion_score": 1494.75,
         "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review,…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.18501",
@@ -416,36 +399,72 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.17072",
-        "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+        "id": "2612.16318",
+        "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
         "authors": [
-          "Peiyan Li",
-          "Tianyi Xia",
-          "Yunfan Lou",
-          "Yutao Wang",
-          "Xiyu Zhu",
-          "Tianle Jin",
-          "Chengdong Xu",
-          "Zihan Wang"
+          "LingSante Team"
         ],
-        "published_at": "2026-12-11T00:00:00+00:00",
-        "upvotes": 74,
+        "published_at": "2026-12-10T00:00:00+00:00",
+        "upvotes": 131,
+        "comments": 6,
+        "discussion_score": 1322.7,
+        "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical deci…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.16318",
+        "arxiv_url": "https://arxiv.org/abs/2612.16318",
+        "discussion_url": "https://huggingface.co/papers/2612.16318",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.20313",
+        "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+        "authors": [
+          "Zhengqing Yuan",
+          "Jiahao Li",
+          "Qin Zhang"
+        ],
+        "published_at": "2026-12-12T00:00:00+00:00",
+        "upvotes": 95,
         "comments": 2,
-        "discussion_score": 744.77,
-        "summary": "OpenSauce separates platform-agnostic task skills from platform-specific environment interfaces, allowing coding agents to transfer robot experience across embodiments and scenes without new data or retraining.",
-        "keywords": [
-          "coding agents",
-          "task skills",
-          "platform-agnostic task skills",
-          "environment MCPs",
-          "sim-to-sim transfer",
-          "sim-to-real transfer",
-          "real-to-real transfer",
-          "vision-language-action models"
+        "discussion_score": 954.79,
+        "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputa…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.20313",
+        "arxiv_url": "https://arxiv.org/abs/2612.20313",
+        "discussion_url": "https://huggingface.co/papers/2612.20313",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.22573",
+        "title": "360°-JEPA: Latent Prediction Is All You Need",
+        "authors": [
+          "Yao Zhang",
+          "Shijie Lian",
+          "Bin Yu",
+          "Haishan Liu",
+          "Changti Wu",
+          "Hang Phung",
+          "Zheng Hu",
+          "Kai Hu"
         ],
-        "url": "https://arxiv.org/abs/2612.17072",
-        "arxiv_url": "https://arxiv.org/abs/2612.17072",
-        "discussion_url": "https://huggingface.co/papers/2612.17072",
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "upvotes": 91,
+        "comments": 1,
+        "discussion_score": 912.89,
+        "summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
+        "keywords": [
+          "visual encoders",
+          "latent prediction",
+          "360° panoramic geometry",
+          "equirectangular grid",
+          "ray correspondence",
+          "360°-JEPA",
+          "momentum-teacher representations",
+          "continuous embeddings"
+        ],
+        "url": "https://arxiv.org/abs/2612.22573",
+        "arxiv_url": "https://arxiv.org/abs/2612.22573",
+        "discussion_url": "https://huggingface.co/papers/2612.22573",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -462,9 +481,9 @@
           "Xiang Bai"
         ],
         "published_at": "2026-12-11T00:00:00+00:00",
-        "upvotes": 69,
-        "comments": 1,
-        "discussion_score": 692.77,
+        "upvotes": 72,
+        "comments": 2,
+        "discussion_score": 724.75,
         "summary": "ArcheOne-3D is a 3D-native multimodal large language model that performs instruction-guided 3D object grounding with structured 3D bounding boxes and depth-enhanced spatial perception, outperforming specialist monocular 3D grounding and spatial understanding models.",
         "keywords": [
           "multimodal large language models (MLLMs)",
@@ -482,51 +501,84 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.18627",
-        "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+        "id": "2612.21487",
+        "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
         "authors": [
-          "Yixian Zhang",
-          "Yi Nie",
-          "Zuojun Li",
-          "Huanming Zhang",
-          "Jing Wei",
-          "Zhipeng Hu",
-          "Wenbo Li",
-          "Jiakai Zhou"
+          "Zirui Wang",
+          "Shishir G. Patil",
+          "Han Zhang",
+          "Wen Ye",
+          "Shixing Yu",
+          "Yichuan Wang",
+          "Qiuyang Mang",
+          "Tianyi Jin"
         ],
-        "published_at": "2026-12-11T00:00:00+00:00",
-        "upvotes": 56,
-        "comments": 2,
-        "discussion_score": 564.77,
-        "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot I…",
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "upvotes": 51,
+        "comments": 4,
+        "discussion_score": 518.89,
+        "summary": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we o…",
         "keywords": [],
-        "url": "https://arxiv.org/abs/2612.18627",
-        "arxiv_url": "https://arxiv.org/abs/2612.18627",
-        "discussion_url": "https://huggingface.co/papers/2612.18627",
+        "url": "https://arxiv.org/abs/2612.21487",
+        "arxiv_url": "https://arxiv.org/abs/2612.21487",
+        "discussion_url": "https://huggingface.co/papers/2612.21487",
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.17541",
-        "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+        "id": "2612.22951",
+        "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
         "authors": [
-          "Hyeongmin Lee",
-          "Seonghu Jeon",
-          "Sunghwan Hong",
-          "Jaeyoon Jung",
-          "Suhwan Choi",
-          "Jin Hyeon Kim",
-          "Seungryong Kim",
-          "Yunsung Lee"
+          "Canyu Zhao",
+          "Xunzhi Xiang",
+          "Zhu Yu",
+          "Wenbo Hu",
+          "Kunhao Liu",
+          "Hao Chen",
+          "Mingyu Liu",
+          "Weijie Wang"
         ],
-        "published_at": "2026-12-10T00:00:00+00:00",
-        "upvotes": 45,
-        "comments": 3,
-        "discussion_score": 456.72,
-        "summary": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partner keeps its role an…",
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "upvotes": 50,
+        "comments": 2,
+        "discussion_score": 504.89,
+        "summary": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
+        "keywords": [
+          "agentic world model",
+          "coding agents",
+          "streaming video model",
+          "video priors",
+          "2D boxes",
+          "3D boxes",
+          "world engine",
+          "camera pose"
+        ],
+        "url": "https://arxiv.org/abs/2612.22951",
+        "arxiv_url": "https://arxiv.org/abs/2612.22951",
+        "discussion_url": "https://huggingface.co/papers/2612.22951",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.22396",
+        "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+        "authors": [
+          "Hao Ai",
+          "Qi Cai",
+          "Jingwen Chen",
+          "Yang Chen",
+          "Chengmin Gao",
+          "Zijian Gong",
+          "Dong Li",
+          "Yehao Li"
+        ],
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "upvotes": 47,
+        "comments": 2,
+        "discussion_score": 474.89,
+        "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and d…",
         "keywords": [],
-        "url": "https://arxiv.org/abs/2612.17541",
-        "arxiv_url": "https://arxiv.org/abs/2612.17541",
-        "discussion_url": "https://huggingface.co/papers/2612.17541",
+        "url": "https://arxiv.org/abs/2612.22396",
+        "arxiv_url": "https://arxiv.org/abs/2612.22396",
+        "discussion_url": "https://huggingface.co/papers/2612.22396",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -543,9 +595,9 @@
           "Chengbo Yuan"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 43,
-        "comments": 1,
-        "discussion_score": 432.91,
+        "upvotes": 46,
+        "comments": 2,
+        "discussion_score": 464.89,
         "summary": "AuxGeoWAM uses an auxiliary geometry diffusion transformer to supervise a robotic policy backbone with ground-truth XYZ point maps, improving manipulation success without requiring geometric inputs at inference.",
         "keywords": [
           "World action models (WAMs)",
@@ -563,39 +615,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.18985",
-        "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
-        "authors": [
-          "Weiyang Jin",
-          "Haoyu Wu",
-          "Songchun Zhang",
-          "Jun-hao Zhuang",
-          "Yaowei Li",
-          "Zihan Su",
-          "Yuming Li",
-          "Haoran Li"
-        ],
-        "published_at": "2026-12-11T00:00:00+00:00",
-        "upvotes": 39,
-        "comments": 2,
-        "discussion_score": 394.77,
-        "summary": "An action-conditioned video world model is adapted into a robotic data platform that generates audited clips with commanded actions and provenance, improving video quality and action-following while supporting pretraining and task fine-tuning.",
-        "keywords": [
-          "action-conditioned video world model",
-          "head-camera views",
-          "end-effector targets",
-          "H-pack",
-          "WorldArena",
-          "aesthetic quality (AQ)",
-          "FID",
-          "FVD"
-        ],
-        "url": "https://arxiv.org/abs/2612.18985",
-        "arxiv_url": "https://arxiv.org/abs/2612.18985",
-        "discussion_url": "https://huggingface.co/papers/2612.18985",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.19433",
         "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
         "authors": [
@@ -609,9 +628,9 @@
           "Conghan Yue"
         ],
         "published_at": "2026-12-11T00:00:00+00:00",
-        "upvotes": 37,
-        "comments": 2,
-        "discussion_score": 374.77,
+        "upvotes": 41,
+        "comments": 4,
+        "discussion_score": 418.75,
         "summary": "OpenOCRv2 combines scalable automated data construction with compact task-specific detection and recognition models to achieve accurate, efficient general OCR across diverse tasks and languages.",
         "keywords": [
           "vision-language models (VLMs)",
@@ -626,25 +645,6 @@
         "url": "https://arxiv.org/abs/2612.19433",
         "arxiv_url": "https://arxiv.org/abs/2612.19433",
         "discussion_url": "https://huggingface.co/papers/2612.19433",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.20313",
-        "title": "NexTron: Next-Generation Training Engine for Frontier Models",
-        "authors": [
-          "Zhengqing Yuan",
-          "Jiahao Li",
-          "Qin Zhang"
-        ],
-        "published_at": "2026-12-12T00:00:00+00:00",
-        "upvotes": 36,
-        "comments": 1,
-        "discussion_score": 362.81,
-        "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputa…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.20313",
-        "arxiv_url": "https://arxiv.org/abs/2612.20313",
-        "discussion_url": "https://huggingface.co/papers/2612.20313",
         "source": "Hugging Face Daily Papers"
       }
     ]

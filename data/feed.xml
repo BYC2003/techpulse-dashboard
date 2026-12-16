@@ -5,10 +5,18 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 15 Dec 2026 22:02:26 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 08:03:21 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
-<title>NVIDIA Kumo-Labs 表格语言预测模型为法学硕士带来表格情境学习 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
+<title>MiniMax M4 的 RL 和 MOPD 背后：3T 规模的简单但有效的算法 - MiniMax Research / Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research</title>
+<link>https://www.minimax.io/blog/m4-rl-mopd</link>
+<guid isPermaLink="true">https://www.minimax.io/blog/m4-rl-mopd</guid>
+<description>MiniMax Blog</description>
+<category>官方更新</category>
+<pubDate>Wed, 16 Dec 2026 07:19:23 +0000</pubDate>
+</item>
+<item>
+<title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
 <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
 <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
 <description>Hugging Face Blog</description>
@@ -16,23 +24,23 @@
 <pubDate>Tue, 15 Dec 2026 18:00:53 +0000</pubDate>
 </item>
 <item>
-<title>Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot</title>
-<link>https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot</guid>
+<title>秘密扫描为 Datadog 和西门子添加探测器 / Secret scanning adds detectors for Datadog and Siemens</title>
+<link>https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 21:31:11 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 02:20:04 +0000</pubDate>
 </item>
 <item>
-<title>The judgement bubble</title>
-<link>https://openai.com/index/the-judgement-bubble</link>
-<guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
+<title>Dynamic Weird Machine Programming</title>
+<link>https://openai.com/index/dynamic-weird-machine-programming</link>
+<guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Gemini 4 如何帮助科学家加速他们的研究 / How Gemini 4 is helping scientists accelerate their research</title>
+<title>How Gemini 4 is helping scientists accelerate their research</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science</guid>
 <description>Google AI Blog</description>
@@ -48,12 +56,28 @@
 <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Lyria 4：将音乐生成发展为联合制作 / Lyria 4: Evolving music generation into co-production</title>
+<title>Lyria 4: Evolving music generation into co-production</title>
 <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production</link>
 <guid isPermaLink="true">https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production</guid>
 <description>Google DeepMind</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 18:01:30 +0000</pubDate>
+</item>
+<item>
+<title>按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat</title>
+<link>https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Wed, 16 Dec 2026 02:12:13 +0000</pubDate>
+</item>
+<item>
+<title>Codex CLI 0.178.0</title>
+<link>https://developers.openai.com/codex/changelog</link>
+<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
+<description>OpenAI Codex Changelog</description>
+<category>官方更新</category>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
@@ -64,26 +88,10 @@
 <pubDate>Tue, 15 Dec 2026 15:47:52 +0000</pubDate>
 </item>
 <item>
-<title>数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available</title>
-<link>https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 21:10:27 +0000</pubDate>
-</item>
-<item>
-<title>动态奇怪的机器编程 / Dynamic Weird Machine Programming</title>
-<link>https://openai.com/index/dynamic-weird-machine-programming</link>
-<guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
+<title>The judgement bubble</title>
+<link>https://openai.com/index/the-judgement-bubble</link>
+<guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
 <description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Google Flow 中更有用的广告素材代理 / A more helpful creative agent in Google Flow</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview</guid>
-<description>Google AI Blog</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
 </item>
@@ -96,6 +104,14 @@
 <pubDate>Tue, 15 Dec 2026 03:16:28 +0000</pubDate>
 </item>
 <item>
+<title>A more helpful creative agent in Google Flow</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview</guid>
+<description>Google AI Blog</description>
+<category>官方更新</category>
+<pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Gemini 决策 2：前沿决策模型 / Gemini Decision 2: A frontier decision model</title>
 <link>https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model</link>
 <guid isPermaLink="true">https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model</guid>
@@ -104,28 +120,20 @@
 <pubDate>Tue, 15 Dec 2026 09:55:26 +0000</pubDate>
 </item>
 <item>
-<title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
-<link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
-<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/rad-tfm</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 15:13:08 +0000</pubDate>
-</item>
-<item>
-<title>Skydive in the ChatGPT desktop app for Mac</title>
-<link>https://developers.openai.com/codex/changelog</link>
-<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
-<description>OpenAI Codex Changelog</description>
-<category>官方更新</category>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>GitHub Copilot now supports computer use in cloud sessions</title>
-<link>https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option</guid>
+<title>GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026</title>
+<link>https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 21:59:30 +0000</pubDate>
+</item>
+<item>
+<title>20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力</title>
+<link>https://www.aibase.com/news/32933</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32933</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Wed, 16 Dec 2026 08:03:21 +0000</pubDate>
 </item>
 <item>
 <title>DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort | DeepSeek API Docs</title>
@@ -134,6 +142,14 @@
 <description>DeepSeek News</description>
 <category>官方更新</category>
 <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
+<link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/rad-tfm</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Tue, 15 Dec 2026 15:13:08 +0000</pubDate>
 </item>
 <item>
 <title>How scientists really use AI, according to new data</title>
@@ -150,22 +166,6 @@
 <description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
-</item>
-<item>
-<title>阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒</title>
-<link>https://www.aibase.com/news/32912</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32912</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Tue, 15 Dec 2026 18:02:26 +0000</pubDate>
-</item>
-<item>
-<title>New ways to build and test with Copilot in the cloud</title>
-<link>https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
 </item>
 </channel>
 </rss>
