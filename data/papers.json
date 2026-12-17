@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:01:16.030667+00:00",
+  "generated_at": "2026-12-17T07:21:06.181310+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Kai Hu"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 223,
-        "comments": 1,
-        "discussion_score": 2232.86,
+        "upvotes": 243,
+        "comments": 2,
+        "discussion_score": 2434.84,
         "summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
         "keywords": [
           "visual encoders",
@@ -408,49 +408,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.18501",
-        "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-        "authors": [
-          "Yixiong Chen",
-          "Yue Ma",
-          "Shujia Liang",
-          "Bo Liu",
-          "Yichen Feng",
-          "Xinyi Bai",
-          "Yitong Li",
-          "Xinyang Han"
-        ],
-        "published_at": "2026-12-11T00:00:00+00:00",
-        "upvotes": 155,
-        "comments": 2,
-        "discussion_score": 1554.71,
-        "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review,…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.18501",
-        "arxiv_url": "https://arxiv.org/abs/2612.18501",
-        "discussion_url": "https://huggingface.co/papers/2612.18501",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.20313",
-        "title": "NexTron: Next-Generation Training Engine for Frontier Models",
-        "authors": [
-          "Zhengqing Yuan",
-          "Jiahao Li",
-          "Qin Zhang"
-        ],
-        "published_at": "2026-12-12T00:00:00+00:00",
-        "upvotes": 99,
-        "comments": 2,
-        "discussion_score": 994.76,
-        "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputa…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.20313",
-        "arxiv_url": "https://arxiv.org/abs/2612.20313",
-        "discussion_url": "https://huggingface.co/papers/2612.20313",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.22396",
         "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
         "authors": [
@@ -464,47 +421,14 @@
           "Yehao Li"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 96,
+        "upvotes": 123,
         "comments": 2,
-        "discussion_score": 964.86,
+        "discussion_score": 1234.84,
         "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and d…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.22396",
         "arxiv_url": "https://arxiv.org/abs/2612.22396",
         "discussion_url": "https://huggingface.co/papers/2612.22396",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.19038",
-        "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
-        "authors": [
-          "Dingkang Liang",
-          "Sifan Tu",
-          "Yilin Zhao",
-          "Luofei Tan",
-          "Xin Zhou",
-          "Xianjin Wu",
-          "Yiran Guan",
-          "Xiang Bai"
-        ],
-        "published_at": "2026-12-11T00:00:00+00:00",
-        "upvotes": 71,
-        "comments": 2,
-        "discussion_score": 714.71,
-        "summary": "ArcheOne-3D is a 3D-native multimodal large language model that performs instruction-guided 3D object grounding with structured 3D bounding boxes and depth-enhanced spatial perception, outperforming specialist monocular 3D grounding and spatial understanding models.",
-        "keywords": [
-          "multimodal large language models (MLLMs)",
-          "visual-language understanding",
-          "3D-native MLLM",
-          "instruction-guided 3D object grounding",
-          "structured 3D bounding boxes",
-          "depth input",
-          "spatial perception",
-          "3D grounding tasks"
-        ],
-        "url": "https://arxiv.org/abs/2612.19038",
-        "arxiv_url": "https://arxiv.org/abs/2612.19038",
-        "discussion_url": "https://huggingface.co/papers/2612.19038",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -521,9 +445,9 @@
           "Weijie Wang"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 64,
-        "comments": 2,
-        "discussion_score": 644.86,
+        "upvotes": 72,
+        "comments": 3,
+        "discussion_score": 726.84,
         "summary": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
         "keywords": [
           "agentic world model",
@@ -541,27 +465,36 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.21487",
-        "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+        "id": "2612.11568",
+        "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
         "authors": [
-          "Zirui Wang",
-          "Shishir G. Patil",
-          "Han Zhang",
-          "Wen Ye",
-          "Shixing Yu",
-          "Yichuan Wang",
-          "Qiuyang Mang",
-          "Tianyi Jin"
+          "Yang Liu",
+          "Bo Wang",
+          "Enxi Wang",
+          "Luozhijie Jin",
+          "Yuqian Yao",
+          "Yikai Zhang",
+          "Xiaojie Li",
+          "Jianhan Liao"
         ],
-        "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 56,
-        "comments": 6,
-        "discussion_score": 572.86,
-        "summary": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we o…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.21487",
-        "arxiv_url": "https://arxiv.org/abs/2612.21487",
-        "discussion_url": "https://huggingface.co/papers/2612.21487",
+        "published_at": "2026-12-07T00:00:00+00:00",
+        "upvotes": 65,
+        "comments": 1,
+        "discussion_score": 652.51,
+        "summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
+        "keywords": [
+          "User Attention Prediction",
+          "large language models",
+          "LLMs",
+          "supervised fine-tuning",
+          "catastrophic forgetting",
+          "position shortcuts",
+          "long-term memory",
+          "personal agent frameworks"
+        ],
+        "url": "https://arxiv.org/abs/2612.11568",
+        "arxiv_url": "https://arxiv.org/abs/2612.11568",
+        "discussion_url": "https://huggingface.co/papers/2612.11568",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -578,9 +511,9 @@
           "Chengbo Yuan"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 48,
+        "upvotes": 49,
         "comments": 2,
-        "discussion_score": 484.86,
+        "discussion_score": 494.84,
         "summary": "AuxGeoWAM uses an auxiliary geometry diffusion transformer to supervise a robotic policy backbone with ground-truth XYZ point maps, improving manipulation success without requiring geometric inputs at inference.",
         "keywords": [
           "World action models (WAMs)",
@@ -598,36 +531,36 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.19433",
-        "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+        "id": "2612.18082",
+        "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
         "authors": [
-          "Xingsong Ye",
-          "Yongkun Du",
-          "Yuchen Su",
-          "Yanglin Huang",
-          "Zhixian Li",
-          "Cong Xu",
-          "Leyu Zhou",
-          "Conghan Yue"
+          "CAMEL-AI. org",
+          "Guohao Li",
+          "Wendong Fan",
+          "Ziyi Yang",
+          "Aznaur Aliev",
+          "Ahmed Awelkair",
+          "Canyu Chen",
+          "Hongyi Chen"
         ],
         "published_at": "2026-12-11T00:00:00+00:00",
         "upvotes": 41,
-        "comments": 5,
-        "discussion_score": 420.71,
-        "summary": "OpenOCRv2 combines scalable automated data construction with compact task-specific detection and recognition models to achieve accurate, efficient general OCR across diverse tasks and languages.",
+        "comments": 3,
+        "discussion_score": 416.7,
+        "summary": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks.",
         "keywords": [
-          "vision-language models (VLMs)",
-          "text localization",
-          "dedicated OCR systems",
-          "general OCR",
-          "text detection",
-          "text recognition",
-          "heterogeneous model predictions",
-          "text-instance level"
+          "multi-agent systems",
+          "scaling laws of agents",
+          "CAMEL",
+          "multi-agent framework",
+          "evolvability",
+          "scalability",
+          "statefulness",
+          "code-as-prompt"
         ],
-        "url": "https://arxiv.org/abs/2612.19433",
-        "arxiv_url": "https://arxiv.org/abs/2612.19433",
-        "discussion_url": "https://huggingface.co/papers/2612.19433",
+        "url": "https://arxiv.org/abs/2612.18082",
+        "arxiv_url": "https://arxiv.org/abs/2612.18082",
+        "discussion_url": "https://huggingface.co/papers/2612.18082",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -645,8 +578,8 @@
         ],
         "published_at": "2026-12-15T00:00:00+00:00",
         "upvotes": 41,
-        "comments": 1,
-        "discussion_score": 412.9,
+        "comments": 2,
+        "discussion_score": 414.89,
         "summary": "AV-DuplexBench provides a unified full-duplex audio-visual benchmark evaluating whether assistants should change or preserve behavior across speaking/silent states and audio/visual cues, while revealing gaps in current real-time systems.",
         "keywords": [
           "full-duplex audio-visual interaction",
@@ -661,6 +594,78 @@
         "url": "https://arxiv.org/abs/2612.11004",
         "arxiv_url": "https://arxiv.org/abs/2612.11004",
         "discussion_url": "https://huggingface.co/papers/2612.11004",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.25958",
+        "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+        "authors": [
+          "Lionel Deng",
+          "Muyuan Lin",
+          "Jason Chen",
+          "Muyao Chen",
+          "Xiran Chen",
+          "Yinuo Chen",
+          "Jingyi Chi",
+          "Xinyue Deng"
+        ],
+        "published_at": "2026-12-16T00:00:00+00:00",
+        "upvotes": 38,
+        "comments": 1,
+        "discussion_score": 382.94,
+        "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchang…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.25958",
+        "arxiv_url": "https://arxiv.org/abs/2612.25958",
+        "discussion_url": "https://huggingface.co/papers/2612.25958",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.24800",
+        "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+        "authors": [
+          "Guangran Cheng",
+          "Youqing Fang",
+          "Xincong Hu",
+          "Lingkai Kong",
+          "Xintian Shen",
+          "Hanyu Sun",
+          "Yanan Sun",
+          "Yinhao Tang"
+        ],
+        "published_at": "2026-12-15T00:00:00+00:00",
+        "upvotes": 37,
+        "comments": 4,
+        "discussion_score": 378.89,
+        "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.24800",
+        "arxiv_url": "https://arxiv.org/abs/2612.24800",
+        "discussion_url": "https://huggingface.co/papers/2612.24800",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.21257",
+        "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+        "authors": [
+          "Tianle Niu",
+          "Junjie Chen",
+          "Yuhang Han",
+          "Qinming Zhou",
+          "Delin Mao",
+          "Haocong He",
+          "Xi Fang",
+          "Qingyan Wei"
+        ],
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "upvotes": 37,
+        "comments": 2,
+        "discussion_score": 374.84,
+        "summary": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, failure-guided synthes…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.21257",
+        "arxiv_url": "https://arxiv.org/abs/2612.21257",
+        "discussion_url": "https://huggingface.co/papers/2612.21257",
         "source": "Hugging Face Daily Papers"
       }
     ]
