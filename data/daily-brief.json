@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-17T19:44:40.623402Z",
+  "generated_at": "2026-12-17T22:51:46.337775Z",
   "window_hours": 48,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_d02eeb275abe",
-      "title": "向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "primary_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "story_id": "story_397d1b11bc2b",
+      "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "primary_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "4e21c1ad1852e206acfaa27180febb6982728158",
-          "title": "向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "title_zh": "向 Molmo 3 的 vLLM 添加分段和无文本指向",
-          "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "title_original": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
+          "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "title_zh": "微调 NVIDIA Nemotron 3.5 代理模型切换决策",
+          "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-17T19:24:18Z",
+          "published_at": "2026-12-17T22:51:03Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -37,36 +37,36 @@
       ],
       "items": [
         {
-          "id": "4e21c1ad1852e206acfaa27180febb6982728158",
-          "title": "向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "title_zh": "向 Molmo 3 的 vLLM 添加分段和无文本指向",
-          "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "title_original": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
+          "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "title_zh": "微调 NVIDIA Nemotron 3.5 代理模型切换决策",
+          "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-17T19:24:18Z",
+          "published_at": "2026-12-17T22:51:03Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8671,
-      "importance": 0.8671,
-      "importance_score": 0.8671,
+      "score": 0.86,
+      "importance": 0.86,
+      "importance_score": 0.86,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.99,
-        "recency": 0.9951,
+        "ai_relevance": 0.95,
+        "recency": 0.9998,
         "story_heat": 0.0
       },
       "category": "official",
@@ -75,17 +75,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T19:24:18Z",
-      "latest_at": "2026-12-17T19:24:18Z",
+      "earliest_at": "2026-12-17T22:51:03Z",
+      "latest_at": "2026-12-17T22:51:03Z",
       "primary_item": {
-        "id": "4e21c1ad1852e206acfaa27180febb6982728158",
-        "title": "向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "title_zh": "向 Molmo 3 的 vLLM 添加分段和无文本指向",
-        "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "title_original": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
+        "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "title_zh": "微调 NVIDIA Nemotron 3.5 代理模型切换决策",
+        "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
@@ -97,7 +97,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "primary_source_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -107,8 +107,8 @@
         {
           "source": "Hugging Face Blog",
           "site_id": "official_ai",
-          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-          "title": "向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -117,15 +117,16 @@
       ],
       "key_claims": [
         {
-          "claim": "向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "claim": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
           "claim_type": "confirmed",
           "basis_source": "Hugging Face Blog",
-          "basis_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "basis_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
@@ -133,29 +134,29 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_214b1e9ba7cf",
-      "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "story_id": "story_f2227a9044d3",
+      "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
-          "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-          "title_zh": "使用点文件在云中自定义 GitHub Copilot",
-          "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
-          "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
+          "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+          "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+          "title_zh": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果",
+          "title_en": "List GitHub Code Quality findings with the GitHub MCP server",
+          "title_original": "List GitHub Code Quality findings with the GitHub MCP server",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-17T17:45:23Z",
+          "published_at": "2026-12-17T21:38:38Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -166,36 +167,36 @@
       ],
       "items": [
         {
-          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
-          "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-          "title_zh": "使用点文件在云中自定义 GitHub Copilot",
-          "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
-          "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
+          "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+          "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+          "title_zh": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果",
+          "title_en": "List GitHub Code Quality findings with the GitHub MCP server",
+          "title_original": "List GitHub Code Quality findings with the GitHub MCP server",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-17T17:45:23Z",
+          "published_at": "2026-12-17T21:38:38Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8529,
-      "importance": 0.8529,
-      "importance_score": 0.8529,
+      "score": 0.8489,
+      "importance": 0.8489,
+      "importance_score": 0.8489,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.94,
-        "recency": 0.9717,
+        "ai_relevance": 0.91,
+        "recency": 0.9826,
         "story_heat": 0.0
       },
       "category": "official",
@@ -204,17 +205,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T17:45:23Z",
-      "latest_at": "2026-12-17T17:45:23Z",
+      "earliest_at": "2026-12-17T21:38:38Z",
+      "latest_at": "2026-12-17T21:38:38Z",
       "primary_item": {
-        "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
-        "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-        "title_zh": "使用点文件在云中自定义 GitHub Copilot",
-        "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
-        "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
+        "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+        "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+        "title_zh": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果",
+        "title_en": "List GitHub Code Quality findings with the GitHub MCP server",
+        "title_original": "List GitHub Code Quality findings with the GitHub MCP server",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+        "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
@@ -226,7 +227,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "primary_source_url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -236,8 +237,8 @@
         {
           "source": "GitHub Changelog",
           "site_id": "official_ai",
-          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-          "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+          "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -246,10 +247,10 @@
       ],
       "key_claims": [
         {
-          "claim": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+          "claim": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
-          "basis_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+          "basis_url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -259,235 +260,6 @@
       ],
       "independent_source_count": 1,
       "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_359ddcdcf3b2",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "primary_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "source": "Google DeepMind",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "title_zh": null,
-          "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-16T20:03:38Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "32f1b8f9b59be3666e74ff84db92553370038961",
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "title_zh": null,
-          "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-          "source": "Google Blog",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "source_tier": "official",
-          "source_tier_label": "一手官方",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-16T20:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b00ea33614b5011015b9a899cad0d8f7a3d27575",
-          "title": "Gemini Live 1 and Gemini Live Duplex 1",
-          "title_zh": null,
-          "title_en": "Gemini Live 1 and Gemini Live Duplex 1",
-          "title_original": "Gemini Live 1 and Gemini Live Duplex 1",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "source_tier_rank": 5,
-          "published_at": "2026-12-16T20:07:25Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Google Blog",
-        "Google DeepMind",
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "title_zh": null,
-          "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-16T20:03:38Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "32f1b8f9b59be3666e74ff84db92553370038961",
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "title_zh": null,
-          "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-          "source": "Google Blog",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "source_tier": "official",
-          "source_tier_label": "一手官方",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-16T20:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b00ea33614b5011015b9a899cad0d8f7a3d27575",
-          "title": "Gemini Live 1 and Gemini Live Duplex 1",
-          "title_zh": null,
-          "title_en": "Gemini Live 1 and Gemini Live Duplex 1",
-          "title_original": "Gemini Live 1 and Gemini Live Duplex 1",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "source_tier_rank": 5,
-          "published_at": "2026-12-16T20:07:25Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.8499,
-      "importance": 0.8499,
-      "importance_score": 0.8499,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7103,
-        "story_heat": 0.5
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T20:00:00Z",
-      "latest_at": "2026-12-16T20:07:25Z",
-      "primary_item": {
-        "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
-        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "title_zh": null,
-        "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-        "source": "Google DeepMind",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 90,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Google DeepMind",
-          "site_id": "official_ai",
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_report",
-          "is_aggregator": false
-        },
-        {
-          "source": "Google Blog",
-          "site_id": "opmlrss",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        },
-        {
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-          "title": "Gemini Live 1 and Gemini Live Duplex 1",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "claim_type": "confirmed",
-          "basis_source": "Google Blog",
-          "basis_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 2,
-      "repost_count": 1,
       "summary_missing": true
     },
     {
@@ -545,15 +317,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.845,
-      "importance": 0.845,
-      "importance_score": 0.845,
+      "score": 0.8374,
+      "importance": 0.8374,
+      "importance_score": 0.8374,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9611,
+        "recency": 0.9188,
         "story_heat": 0.0
       },
       "category": "official",
@@ -674,15 +446,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
+      "score": 0.8294,
+      "importance": 0.8294,
+      "importance_score": 0.8294,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9611,
+        "recency": 0.9188,
         "story_heat": 0.0
       },
       "category": "official",
@@ -749,6 +521,831 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_d02eeb275abe",
+      "title": "向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "primary_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "4e21c1ad1852e206acfaa27180febb6982728158",
+          "title": "向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "title_zh": "向 Molmo 3 的 vLLM 添加分段和无文本指向",
+          "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "title_original": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-17T19:24:18Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "4e21c1ad1852e206acfaa27180febb6982728158",
+          "title": "向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "title_zh": "向 Molmo 3 的 vLLM 添加分段和无文本指向",
+          "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "title_original": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-17T19:24:18Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8592,
+      "importance": 0.8592,
+      "importance_score": 0.8592,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.99,
+        "recency": 0.9513,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T19:24:18Z",
+      "latest_at": "2026-12-17T19:24:18Z",
+      "primary_item": {
+        "id": "4e21c1ad1852e206acfaa27180febb6982728158",
+        "title": "向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "title_zh": "向 Molmo 3 的 vLLM 添加分段和无文本指向",
+        "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "title_original": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Hugging Face Blog",
+          "site_id": "official_ai",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "title": "向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "claim_type": "confirmed",
+          "basis_source": "Hugging Face Blog",
+          "basis_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_359ddcdcf3b2",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "primary_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "title_zh": null,
+          "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-16T20:03:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "32f1b8f9b59be3666e74ff84db92553370038961",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "title_zh": null,
+          "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+          "source": "Google Blog",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "source_tier": "official",
+          "source_tier_label": "一手官方",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-16T20:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Google Blog",
+        "Google DeepMind"
+      ],
+      "items": [
+        {
+          "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "title_zh": null,
+          "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-16T20:03:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "32f1b8f9b59be3666e74ff84db92553370038961",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "title_zh": null,
+          "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+          "source": "Google Blog",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "source_tier": "official",
+          "source_tier_label": "一手官方",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-16T20:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.8192,
+      "importance": 0.8192,
+      "importance_score": 0.8192,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.6791,
+        "story_heat": 0.25
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-16T20:00:00Z",
+      "latest_at": "2026-12-16T20:03:38Z",
+      "primary_item": {
+        "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "title_zh": null,
+        "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 90,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Google DeepMind",
+          "site_id": "official_ai",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_report",
+          "is_aggregator": false
+        },
+        {
+          "source": "Google Blog",
+          "site_id": "opmlrss",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "claim_type": "confirmed",
+          "basis_source": "Google Blog",
+          "basis_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 2,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_214b1e9ba7cf",
+      "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+          "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+          "title_zh": "使用点文件在云中自定义 GitHub Copilot",
+          "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
+          "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-17T17:45:23Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+          "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+          "title_zh": "使用点文件在云中自定义 GitHub Copilot",
+          "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
+          "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-17T17:45:23Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8452,
+      "importance": 0.8452,
+      "importance_score": 0.8452,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.94,
+        "recency": 0.9289,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T17:45:23Z",
+      "latest_at": "2026-12-17T17:45:23Z",
+      "primary_item": {
+        "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+        "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+        "title_zh": "使用点文件在云中自定义 GitHub Copilot",
+        "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
+        "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub Changelog",
+          "site_id": "official_ai",
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+          "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+          "claim_type": "confirmed",
+          "basis_source": "GitHub Changelog",
+          "basis_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_ba973748649f",
+      "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
+      "url": "https://www.minimax.io/blog/m4-rl-mopd",
+      "primary_url": "https://www.minimax.io/blog/m4-rl-mopd",
+      "source": "MiniMax Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "385a31697559ba51bee20873990d671127088c95",
+          "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
+          "title_zh": null,
+          "title_en": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
+          "title_original": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.minimax.io/blog/m4-rl-mopd",
+          "source": "MiniMax Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-17T03:56:33.600000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "MiniMax Blog"
+      ],
+      "items": [
+        {
+          "id": "385a31697559ba51bee20873990d671127088c95",
+          "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
+          "title_zh": null,
+          "title_en": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
+          "title_original": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.minimax.io/blog/m4-rl-mopd",
+          "source": "MiniMax Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-17T03:56:33.600000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.801,
+      "importance": 0.801,
+      "importance_score": 0.801,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.7609,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T03:56:33.600000Z",
+      "latest_at": "2026-12-17T03:56:33.600000Z",
+      "primary_item": {
+        "id": "385a31697559ba51bee20873990d671127088c95",
+        "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
+        "title_zh": null,
+        "title_en": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
+        "title_original": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.minimax.io/blog/m4-rl-mopd",
+        "source": "MiniMax Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://www.minimax.io/blog/m4-rl-mopd",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "MiniMax Blog",
+          "site_id": "official_ai",
+          "url": "https://www.minimax.io/blog/m4-rl-mopd",
+          "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
+          "claim_type": "confirmed",
+          "basis_source": "MiniMax Blog",
+          "basis_url": "https://www.minimax.io/blog/m4-rl-mopd",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_16753a22c19d",
+      "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "160ab760979daeefe0dc02461d795de50b51168a",
+          "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
+          "title_zh": "生物医学 EmbeddingGemma 简介",
+          "title_en": "Introducing EmbeddingGemma for Biomedicine",
+          "title_original": "Introducing EmbeddingGemma for Biomedicine",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-17T17:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "160ab760979daeefe0dc02461d795de50b51168a",
+          "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
+          "title_zh": "生物医学 EmbeddingGemma 简介",
+          "title_en": "Introducing EmbeddingGemma for Biomedicine",
+          "title_original": "Introducing EmbeddingGemma for Biomedicine",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-17T17:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8294,
+      "importance": 0.8294,
+      "importance_score": 0.8294,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9188,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T17:00:00Z",
+      "latest_at": "2026-12-17T17:00:00Z",
+      "primary_item": {
+        "id": "160ab760979daeefe0dc02461d795de50b51168a",
+        "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
+        "title_zh": "生物医学 EmbeddingGemma 简介",
+        "title_en": "Introducing EmbeddingGemma for Biomedicine",
+        "title_original": "Introducing EmbeddingGemma for Biomedicine",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Google AI Blog",
+          "site_id": "official_ai",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+          "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
+          "claim_type": "confirmed",
+          "basis_source": "Google AI Blog",
+          "basis_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_a183ecc637d2",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "9a1300fe04e79d06d130eebc6136c526fd387ae2",
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "title_zh": null,
+          "title_en": "How to use evals to make GitHub Copilot more effective",
+          "title_original": "How to use evals to make GitHub Copilot more effective",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-16T17:31:44Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "9a1300fe04e79d06d130eebc6136c526fd387ae2",
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "title_zh": null,
+          "title_en": "How to use evals to make GitHub Copilot more effective",
+          "title_original": "How to use evals to make GitHub Copilot more effective",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-16T17:31:44Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7958,
+      "importance": 0.7958,
+      "importance_score": 0.7958,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.94,
+        "recency": 0.6547,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-16T17:31:44Z",
+      "latest_at": "2026-12-16T17:31:44Z",
+      "primary_item": {
+        "id": "9a1300fe04e79d06d130eebc6136c526fd387ae2",
+        "title": "How to use evals to make GitHub Copilot more effective",
+        "title_zh": null,
+        "title_en": "How to use evals to make GitHub Copilot more effective",
+        "title_original": "How to use evals to make GitHub Copilot more effective",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub AI & ML",
+          "site_id": "official_ai",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "How to use evals to make GitHub Copilot more effective",
+          "claim_type": "confirmed",
+          "basis_source": "GitHub AI & ML",
+          "basis_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_d3933bba18d0",
       "title": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
@@ -803,15 +1400,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8552,
-      "importance": 0.8552,
-      "importance_score": 0.8552,
+      "score": 0.8475,
+      "importance": 0.8475,
+      "importance_score": 0.8475,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9734,
+        "recency": 0.9306,
         "story_heat": 0.0
       },
       "category": "official",
@@ -880,416 +1477,29 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_ba973748649f",
-      "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-      "url": "https://www.minimax.io/blog/m4-rl-mopd",
-      "primary_url": "https://www.minimax.io/blog/m4-rl-mopd",
-      "source": "MiniMax Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "385a31697559ba51bee20873990d671127088c95",
-          "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-          "title_zh": null,
-          "title_en": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-          "title_original": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.minimax.io/blog/m4-rl-mopd",
-          "source": "MiniMax Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-17T03:56:33.600000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "MiniMax Blog"
-      ],
-      "items": [
-        {
-          "id": "385a31697559ba51bee20873990d671127088c95",
-          "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-          "title_zh": null,
-          "title_en": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-          "title_original": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.minimax.io/blog/m4-rl-mopd",
-          "source": "MiniMax Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-17T03:56:33.600000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8073,
-      "importance": 0.8073,
-      "importance_score": 0.8073,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.796,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T03:56:33.600000Z",
-      "latest_at": "2026-12-17T03:56:33.600000Z",
-      "primary_item": {
-        "id": "385a31697559ba51bee20873990d671127088c95",
-        "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-        "title_zh": null,
-        "title_en": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-        "title_original": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.minimax.io/blog/m4-rl-mopd",
-        "source": "MiniMax Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://www.minimax.io/blog/m4-rl-mopd",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "MiniMax Blog",
-          "site_id": "official_ai",
-          "url": "https://www.minimax.io/blog/m4-rl-mopd",
-          "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-          "claim_type": "confirmed",
-          "basis_source": "MiniMax Blog",
-          "basis_url": "https://www.minimax.io/blog/m4-rl-mopd",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_2d4b375ae9da",
-      "title": "Deeper Thinking, More Accurate Generation\nIntroducing Seedream 5.0 Lite",
-      "url": "https://seed.bytedance.com/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
-      "primary_url": "https://seed.bytedance.com/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
-      "source": "ByteDance Seed Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "181b88d0551d407e1b58b95fb0203a7857a236be",
-          "title": "Deeper Thinking, More Accurate Generation\nIntroducing Seedream 5.0 Lite",
-          "title_zh": null,
-          "title_en": "Deeper Thinking, More Accurate Generation\nIntroducing Seedream 5.0 Lite",
-          "title_original": "Deeper Thinking, More Accurate Generation\nIntroducing Seedream 5.0 Lite",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://seed.bytedance.com/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
-          "source": "ByteDance Seed Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-17T03:52:40Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "ByteDance Seed Blog"
-      ],
-      "items": [
-        {
-          "id": "181b88d0551d407e1b58b95fb0203a7857a236be",
-          "title": "Deeper Thinking, More Accurate Generation\nIntroducing Seedream 5.0 Lite",
-          "title_zh": null,
-          "title_en": "Deeper Thinking, More Accurate Generation\nIntroducing Seedream 5.0 Lite",
-          "title_original": "Deeper Thinking, More Accurate Generation\nIntroducing Seedream 5.0 Lite",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://seed.bytedance.com/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
-          "source": "ByteDance Seed Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-17T03:52:40Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8071,
-      "importance": 0.8071,
-      "importance_score": 0.8071,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7952,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T03:52:40Z",
-      "latest_at": "2026-12-17T03:52:40Z",
-      "primary_item": {
-        "id": "181b88d0551d407e1b58b95fb0203a7857a236be",
-        "title": "Deeper Thinking, More Accurate Generation\nIntroducing Seedream 5.0 Lite",
-        "title_zh": null,
-        "title_en": "Deeper Thinking, More Accurate Generation\nIntroducing Seedream 5.0 Lite",
-        "title_original": "Deeper Thinking, More Accurate Generation\nIntroducing Seedream 5.0 Lite",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://seed.bytedance.com/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
-        "source": "ByteDance Seed Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://seed.bytedance.com/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "ByteDance Seed Blog",
-          "site_id": "official_ai",
-          "url": "https://seed.bytedance.com/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
-          "title": "Deeper Thinking, More Accurate Generation\nIntroducing Seedream 5.0 Lite",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Deeper Thinking, More Accurate Generation\nIntroducing Seedream 5.0 Lite",
-          "claim_type": "confirmed",
-          "basis_source": "ByteDance Seed Blog",
-          "basis_url": "https://seed.bytedance.com/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_16753a22c19d",
-      "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "160ab760979daeefe0dc02461d795de50b51168a",
-          "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
-          "title_zh": "生物医学 EmbeddingGemma 简介",
-          "title_en": "Introducing EmbeddingGemma for Biomedicine",
-          "title_original": "Introducing EmbeddingGemma for Biomedicine",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-17T17:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "160ab760979daeefe0dc02461d795de50b51168a",
-          "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
-          "title_zh": "生物医学 EmbeddingGemma 简介",
-          "title_en": "Introducing EmbeddingGemma for Biomedicine",
-          "title_original": "Introducing EmbeddingGemma for Biomedicine",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-17T17:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9611,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T17:00:00Z",
-      "latest_at": "2026-12-17T17:00:00Z",
-      "primary_item": {
-        "id": "160ab760979daeefe0dc02461d795de50b51168a",
-        "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
-        "title_zh": "生物医学 EmbeddingGemma 简介",
-        "title_en": "Introducing EmbeddingGemma for Biomedicine",
-        "title_original": "Introducing EmbeddingGemma for Biomedicine",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Google AI Blog",
-          "site_id": "official_ai",
-          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-          "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
-          "claim_type": "confirmed",
-          "basis_source": "Google AI Blog",
-          "basis_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_1e65795ca4b3",
-      "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
-      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "story_id": "story_c8477fc54656",
+      "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
+      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
-          "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
-          "title_zh": "秘密风险评估现在显示企业公开泄密",
-          "title_en": "Secret risk assessments now show enterprise public leaks",
-          "title_original": "Secret risk assessments now show enterprise public leaks",
+          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+          "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
+          "title_zh": "重新运行检查并管理拉取请求中的评论",
+          "title_en": "Rerun checks and manage reviews from pull request Overview",
+          "title_original": "Rerun checks and manage reviews from pull request Overview",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-17T16:46:51Z",
+          "published_at": "2026-12-17T20:17:50Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1300,36 +1510,36 @@
       ],
       "items": [
         {
-          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
-          "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
-          "title_zh": "秘密风险评估现在显示企业公开泄密",
-          "title_en": "Secret risk assessments now show enterprise public leaks",
-          "title_original": "Secret risk assessments now show enterprise public leaks",
+          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+          "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
+          "title_zh": "重新运行检查并管理拉取请求中的评论",
+          "title_en": "Rerun checks and manage reviews from pull request Overview",
+          "title_original": "Rerun checks and manage reviews from pull request Overview",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-17T16:46:51Z",
+          "published_at": "2026-12-17T20:17:50Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8365,
-      "importance": 0.8365,
-      "importance_score": 0.8365,
+      "score": 0.8375,
+      "importance": 0.8375,
+      "importance_score": 0.8375,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9581,
+        "recency": 0.9636,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1338,17 +1548,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T16:46:51Z",
-      "latest_at": "2026-12-17T16:46:51Z",
+      "earliest_at": "2026-12-17T20:17:50Z",
+      "latest_at": "2026-12-17T20:17:50Z",
       "primary_item": {
-        "id": "702f31da3bc94e3d680997f0d0219f822b992760",
-        "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
-        "title_zh": "秘密风险评估现在显示企业公开泄密",
-        "title_en": "Secret risk assessments now show enterprise public leaks",
-        "title_original": "Secret risk assessments now show enterprise public leaks",
+        "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+        "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
+        "title_zh": "重新运行检查并管理拉取请求中的评论",
+        "title_en": "Rerun checks and manage reviews from pull request Overview",
+        "title_original": "Rerun checks and manage reviews from pull request Overview",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+        "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
@@ -1360,7 +1570,7 @@
       "claim_status_note": "标题包含推测、判断或评论信号，只能作为观点，不应直接写成事实。",
       "claim_status_reason": "matched_analysis_signal",
       "is_opinion": true,
-      "primary_source_url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "primary_source_url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
       "official_source_present": true,
       "verification_level": "opinion",
       "verification_score": 53,
@@ -1370,8 +1580,8 @@
         {
           "source": "GitHub Changelog",
           "site_id": "official_ai",
-          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
-          "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
+          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+          "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1380,10 +1590,10 @@
       ],
       "key_claims": [
         {
-          "claim": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
+          "claim": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
           "claim_type": "analysis",
           "basis_source": "GitHub Changelog",
-          "basis_url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "basis_url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -1396,69 +1606,69 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_a183ecc637d2",
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-      "source": "GitHub AI & ML",
+      "story_id": "story_de01652ba6ef",
+      "title": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
+      "url": "https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
+      "primary_url": "https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
+      "source": "ByteDance Seed Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "9a1300fe04e79d06d130eebc6136c526fd387ae2",
-          "title": "How to use evals to make GitHub Copilot more effective",
+          "id": "24df0fc8cdc9d1b9081df544121473d55f6d4d96",
+          "title": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
           "title_zh": null,
-          "title_en": "How to use evals to make GitHub Copilot more effective",
-          "title_original": "How to use evals to make GitHub Copilot more effective",
+          "title_en": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
+          "title_original": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-          "source": "GitHub AI & ML",
+          "url": "https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
+          "source": "ByteDance Seed Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-16T17:31:44Z",
+          "published_at": "2026-12-16T09:35:34Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "GitHub AI & ML"
+        "ByteDance Seed Blog"
       ],
       "items": [
         {
-          "id": "9a1300fe04e79d06d130eebc6136c526fd387ae2",
-          "title": "How to use evals to make GitHub Copilot more effective",
+          "id": "24df0fc8cdc9d1b9081df544121473d55f6d4d96",
+          "title": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
           "title_zh": null,
-          "title_en": "How to use evals to make GitHub Copilot more effective",
-          "title_original": "How to use evals to make GitHub Copilot more effective",
+          "title_en": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
+          "title_original": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-          "source": "GitHub AI & ML",
+          "url": "https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
+          "source": "ByteDance Seed Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-16T17:31:44Z",
+          "published_at": "2026-12-16T09:35:34Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8013,
-      "importance": 0.8013,
-      "importance_score": 0.8013,
+      "score": 0.7771,
+      "importance": 0.7771,
+      "importance_score": 0.7771,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.94,
-        "recency": 0.6848,
+        "ai_relevance": 0.91,
+        "recency": 0.5838,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1467,18 +1677,18 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-16T17:31:44Z",
-      "latest_at": "2026-12-16T17:31:44Z",
+      "earliest_at": "2026-12-16T09:35:34Z",
+      "latest_at": "2026-12-16T09:35:34Z",
       "primary_item": {
-        "id": "9a1300fe04e79d06d130eebc6136c526fd387ae2",
-        "title": "How to use evals to make GitHub Copilot more effective",
+        "id": "24df0fc8cdc9d1b9081df544121473d55f6d4d96",
+        "title": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
         "title_zh": null,
-        "title_en": "How to use evals to make GitHub Copilot more effective",
-        "title_original": "How to use evals to make GitHub Copilot more effective",
+        "title_en": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
+        "title_original": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-        "source": "GitHub AI & ML",
+        "url": "https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
+        "source": "ByteDance Seed Blog",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
         "source_tier": "official",
@@ -1489,7 +1699,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "primary_source_url": "https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -1497,10 +1707,10 @@
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "GitHub AI & ML",
+          "source": "ByteDance Seed Blog",
           "site_id": "official_ai",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-          "title": "How to use evals to make GitHub Copilot more effective",
+          "url": "https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
+          "title": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1509,10 +1719,10 @@
       ],
       "key_claims": [
         {
-          "claim": "How to use evals to make GitHub Copilot more effective",
+          "claim": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
           "claim_type": "confirmed",
-          "basis_source": "GitHub AI & ML",
-          "basis_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+          "basis_source": "ByteDance Seed Blog",
+          "basis_url": "https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -1579,15 +1789,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8073,
-      "importance": 0.8073,
-      "importance_score": 0.8073,
+      "score": 0.8014,
+      "importance": 0.8014,
+      "importance_score": 0.8014,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7519,
+        "recency": 0.7188,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1654,266 +1864,8 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_1ad8e50c88ba",
-      "title": "Seedance 2.0 Official Launch",
-      "url": "https://seed.bytedance.com/blog/seedance-2-0-official-launch",
-      "primary_url": "https://seed.bytedance.com/blog/seedance-2-0-official-launch",
-      "source": "ByteDance Seed Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "7cb388aac10e217ad706b6e7fb6b8f76c1138ef0",
-          "title": "Seedance 2.0 Official Launch",
-          "title_zh": null,
-          "title_en": "Seedance 2.0 Official Launch",
-          "title_original": "Seedance 2.0 Official Launch",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://seed.bytedance.com/blog/seedance-2-0-official-launch",
-          "source": "ByteDance Seed Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-17T03:48:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "ByteDance Seed Blog"
-      ],
-      "items": [
-        {
-          "id": "7cb388aac10e217ad706b6e7fb6b8f76c1138ef0",
-          "title": "Seedance 2.0 Official Launch",
-          "title_zh": null,
-          "title_en": "Seedance 2.0 Official Launch",
-          "title_original": "Seedance 2.0 Official Launch",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://seed.bytedance.com/blog/seedance-2-0-official-launch",
-          "source": "ByteDance Seed Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-17T03:48:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.807,
-      "importance": 0.807,
-      "importance_score": 0.807,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7945,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T03:48:56Z",
-      "latest_at": "2026-12-17T03:48:56Z",
-      "primary_item": {
-        "id": "7cb388aac10e217ad706b6e7fb6b8f76c1138ef0",
-        "title": "Seedance 2.0 Official Launch",
-        "title_zh": null,
-        "title_en": "Seedance 2.0 Official Launch",
-        "title_original": "Seedance 2.0 Official Launch",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://seed.bytedance.com/blog/seedance-2-0-official-launch",
-        "source": "ByteDance Seed Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://seed.bytedance.com/blog/seedance-2-0-official-launch",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "ByteDance Seed Blog",
-          "site_id": "official_ai",
-          "url": "https://seed.bytedance.com/blog/seedance-2-0-official-launch",
-          "title": "Seedance 2.0 Official Launch",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Seedance 2.0 Official Launch",
-          "claim_type": "confirmed",
-          "basis_source": "ByteDance Seed Blog",
-          "basis_url": "https://seed.bytedance.com/blog/seedance-2-0-official-launch",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_f9a38e10a1b1",
-      "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
-      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
-          "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
-          "title_zh": "启用之前，GitHub 代码质量会检查计费",
-          "title_en": "GitHub Code Quality checks billing before you enable it",
-          "title_original": "GitHub Code Quality checks billing before you enable it",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-17T16:20:31Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
-          "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
-          "title_zh": "启用之前，GitHub 代码质量会检查计费",
-          "title_en": "GitHub Code Quality checks billing before you enable it",
-          "title_original": "GitHub Code Quality checks billing before you enable it",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-17T16:20:31Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8354,
-      "importance": 0.8354,
-      "importance_score": 0.8354,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9521,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T16:20:31Z",
-      "latest_at": "2026-12-17T16:20:31Z",
-      "primary_item": {
-        "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
-        "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
-        "title_zh": "启用之前，GitHub 代码质量会检查计费",
-        "title_en": "GitHub Code Quality checks billing before you enable it",
-        "title_original": "GitHub Code Quality checks billing before you enable it",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "GitHub Changelog",
-          "site_id": "official_ai",
-          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-          "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
-          "claim_type": "confirmed",
-          "basis_source": "GitHub Changelog",
-          "basis_url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_dd39ce7dde47",
-      "title": "2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026",
+      "title": "What artists taught us about creative tools in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
       "primary_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
       "source": "Google AI Blog",
@@ -1921,8 +1873,8 @@
       "sources": [
         {
           "id": "45767615b3c7134359bdba389bedb14324303132",
-          "title": "2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026",
-          "title_zh": "2026 年艺术家教给我们哪些创意工具",
+          "title": "What artists taught us about creative tools in 2026",
+          "title_zh": null,
           "title_en": "What artists taught us about creative tools in 2026",
           "title_original": "What artists taught us about creative tools in 2026",
           "summary": null,
@@ -1946,8 +1898,8 @@
       "items": [
         {
           "id": "45767615b3c7134359bdba389bedb14324303132",
-          "title": "2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026",
-          "title_zh": "2026 年艺术家教给我们哪些创意工具",
+          "title": "What artists taught us about creative tools in 2026",
+          "title_zh": null,
           "title_en": "What artists taught us about creative tools in 2026",
           "title_original": "What artists taught us about creative tools in 2026",
           "summary": null,
@@ -1966,15 +1918,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8297,
-      "importance": 0.8297,
-      "importance_score": 0.8297,
+      "score": 0.8224,
+      "importance": 0.8224,
+      "importance_score": 0.8224,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9204,
+        "recency": 0.8799,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1987,8 +1939,8 @@
       "latest_at": "2026-12-17T14:00:00Z",
       "primary_item": {
         "id": "45767615b3c7134359bdba389bedb14324303132",
-        "title": "2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026",
-        "title_zh": "2026 年艺术家教给我们哪些创意工具",
+        "title": "What artists taught us about creative tools in 2026",
+        "title_zh": null,
         "title_en": "What artists taught us about creative tools in 2026",
         "title_original": "What artists taught us about creative tools in 2026",
         "summary": null,
@@ -2016,7 +1968,7 @@
           "source": "Google AI Blog",
           "site_id": "official_ai",
           "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
-          "title": "2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026",
+          "title": "What artists taught us about creative tools in 2026",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -2025,10 +1977,399 @@
       ],
       "key_claims": [
         {
-          "claim": "2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026",
+          "claim": "What artists taught us about creative tools in 2026",
           "claim_type": "confirmed",
           "basis_source": "Google AI Blog",
           "basis_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_77910c4e2029",
+      "title": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
+      "url": "https://www.aibase.com/news/32964",
+      "primary_url": "https://www.aibase.com/news/32964",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "682e6837e9459737ee92f12de3e8d33bb7f92a93",
+          "title": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
+          "title_zh": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
+          "title_en": null,
+          "title_original": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32964",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-17T16:51:46.337775Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "682e6837e9459737ee92f12de3e8d33bb7f92a93",
+          "title": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
+          "title_zh": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
+          "title_en": null,
+          "title_original": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32964",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-17T16:51:46.337775Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.917,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T16:51:46.337775Z",
+      "latest_at": "2026-12-17T16:51:46.337775Z",
+      "primary_item": {
+        "id": "682e6837e9459737ee92f12de3e8d33bb7f92a93",
+        "title": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
+        "title_zh": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
+        "title_en": null,
+        "title_original": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32964",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/32964",
+          "title": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/32964",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "价格、币种、优惠期限和适用套餐需以官方页面为准。",
+        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_42bec840314d",
+      "title": "Sound and Vision, All in One Take\nThe Official Release of Seedance 1.5 pro",
+      "url": "https://seed.bytedance.com/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro",
+      "primary_url": "https://seed.bytedance.com/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro",
+      "source": "ByteDance Seed Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "08d9235d0058e398e5b2adb42b96266849fadaf1",
+          "title": "Sound and Vision, All in One Take\nThe Official Release of Seedance 1.5 pro",
+          "title_zh": null,
+          "title_en": "Sound and Vision, All in One Take\nThe Official Release of Seedance 1.5 pro",
+          "title_original": "Sound and Vision, All in One Take\nThe Official Release of Seedance 1.5 pro",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://seed.bytedance.com/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro",
+          "source": "ByteDance Seed Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-16T09:06:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "ByteDance Seed Blog"
+      ],
+      "items": [
+        {
+          "id": "08d9235d0058e398e5b2adb42b96266849fadaf1",
+          "title": "Sound and Vision, All in One Take\nThe Official Release of Seedance 1.5 pro",
+          "title_zh": null,
+          "title_en": "Sound and Vision, All in One Take\nThe Official Release of Seedance 1.5 pro",
+          "title_original": "Sound and Vision, All in One Take\nThe Official Release of Seedance 1.5 pro",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://seed.bytedance.com/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro",
+          "source": "ByteDance Seed Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-16T09:06:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7743,
+      "importance": 0.7743,
+      "importance_score": 0.7743,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.9,
+        "recency": 0.5797,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-16T09:06:24Z",
+      "latest_at": "2026-12-16T09:06:24Z",
+      "primary_item": {
+        "id": "08d9235d0058e398e5b2adb42b96266849fadaf1",
+        "title": "Sound and Vision, All in One Take\nThe Official Release of Seedance 1.5 pro",
+        "title_zh": null,
+        "title_en": "Sound and Vision, All in One Take\nThe Official Release of Seedance 1.5 pro",
+        "title_original": "Sound and Vision, All in One Take\nThe Official Release of Seedance 1.5 pro",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://seed.bytedance.com/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro",
+        "source": "ByteDance Seed Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://seed.bytedance.com/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "ByteDance Seed Blog",
+          "site_id": "official_ai",
+          "url": "https://seed.bytedance.com/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro",
+          "title": "Sound and Vision, All in One Take\nThe Official Release of Seedance 1.5 pro",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Sound and Vision, All in One Take\nThe Official Release of Seedance 1.5 pro",
+          "claim_type": "confirmed",
+          "basis_source": "ByteDance Seed Blog",
+          "basis_url": "https://seed.bytedance.com/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_1e65795ca4b3",
+      "title": "Secret risk assessments now show enterprise public leaks",
+      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
+          "title": "Secret risk assessments now show enterprise public leaks",
+          "title_zh": null,
+          "title_en": "Secret risk assessments now show enterprise public leaks",
+          "title_original": "Secret risk assessments now show enterprise public leaks",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-17T16:46:51Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
+          "title": "Secret risk assessments now show enterprise public leaks",
+          "title_zh": null,
+          "title_en": "Secret risk assessments now show enterprise public leaks",
+          "title_original": "Secret risk assessments now show enterprise public leaks",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-17T16:46:51Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8289,
+      "importance": 0.8289,
+      "importance_score": 0.8289,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9159,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T16:46:51Z",
+      "latest_at": "2026-12-17T16:46:51Z",
+      "primary_item": {
+        "id": "702f31da3bc94e3d680997f0d0219f822b992760",
+        "title": "Secret risk assessments now show enterprise public leaks",
+        "title_zh": null,
+        "title_en": "Secret risk assessments now show enterprise public leaks",
+        "title_original": "Secret risk assessments now show enterprise public leaks",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub Changelog",
+          "site_id": "official_ai",
+          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "title": "Secret risk assessments now show enterprise public leaks",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Secret risk assessments now show enterprise public leaks",
+          "claim_type": "confirmed",
+          "basis_source": "GitHub Changelog",
+          "basis_url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -2095,15 +2436,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8253,
-      "importance": 0.8253,
-      "importance_score": 0.8253,
+      "score": 0.8194,
+      "importance": 0.8194,
+      "importance_score": 0.8194,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 1.0,
-        "recency": 0.7519,
+        "recency": 0.7188,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2193,7 +2534,7 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-17T16:44:40.623402Z",
+          "published_at": "2026-12-17T15:51:46.337775Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2218,22 +2559,22 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-17T16:44:40.623402Z",
+          "published_at": "2026-12-17T15:51:46.337775Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.7503,
+      "importance": 0.7503,
+      "importance_score": 0.7503,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9576,
+        "recency": 0.9039,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2241,8 +2582,8 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T16:44:40.623402Z",
-      "latest_at": "2026-12-17T16:44:40.623402Z",
+      "earliest_at": "2026-12-17T15:51:46.337775Z",
+      "latest_at": "2026-12-17T15:51:46.337775Z",
       "primary_item": {
         "id": "279da74942db9ade0c76532ae97bde9daed58dde",
         "title": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
@@ -2294,395 +2635,6 @@
       "limits": [
         "可用地区、账号资格、版本和灰度范围可能有额外限制。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_77910c4e2029",
-      "title": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-      "url": "https://www.aibase.com/news/32964",
-      "primary_url": "https://www.aibase.com/news/32964",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "682e6837e9459737ee92f12de3e8d33bb7f92a93",
-          "title": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-          "title_zh": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-          "title_en": null,
-          "title_original": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32964",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-17T16:44:40.623402Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "682e6837e9459737ee92f12de3e8d33bb7f92a93",
-          "title": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-          "title_zh": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-          "title_en": null,
-          "title_original": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32964",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-17T16:44:40.623402Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9576,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T16:44:40.623402Z",
-      "latest_at": "2026-12-17T16:44:40.623402Z",
-      "primary_item": {
-        "id": "682e6837e9459737ee92f12de3e8d33bb7f92a93",
-        "title": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-        "title_zh": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-        "title_en": null,
-        "title_original": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32964",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/32964",
-          "title": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/32964",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "价格、币种、优惠期限和适用套餐需以官方页面为准。",
-        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_c7b4af000ea9",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "primary_url": "https://huggingface.co/blog/smolswarm",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "363af2106e1fb67499eb9081f15697e7ff318a02",
-          "title": "SmolSwarm: learning to collaborate through self-distillation",
-          "title_zh": null,
-          "title_en": "SmolSwarm: learning to collaborate through self-distillation",
-          "title_original": "SmolSwarm: learning to collaborate through self-distillation",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/smolswarm",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-17T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "363af2106e1fb67499eb9081f15697e7ff318a02",
-          "title": "SmolSwarm: learning to collaborate through self-distillation",
-          "title_zh": null,
-          "title_en": "SmolSwarm: learning to collaborate through self-distillation",
-          "title_original": "SmolSwarm: learning to collaborate through self-distillation",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/smolswarm",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-17T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8153,
-      "importance": 0.8153,
-      "importance_score": 0.8153,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7519,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T00:00:00Z",
-      "latest_at": "2026-12-17T00:00:00Z",
-      "primary_item": {
-        "id": "363af2106e1fb67499eb9081f15697e7ff318a02",
-        "title": "SmolSwarm: learning to collaborate through self-distillation",
-        "title_zh": null,
-        "title_en": "SmolSwarm: learning to collaborate through self-distillation",
-        "title_original": "SmolSwarm: learning to collaborate through self-distillation",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/smolswarm",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://huggingface.co/blog/smolswarm",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "Hugging Face Blog",
-          "site_id": "official_ai",
-          "url": "https://huggingface.co/blog/smolswarm",
-          "title": "SmolSwarm: learning to collaborate through self-distillation",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "SmolSwarm: learning to collaborate through self-distillation",
-          "claim_type": "confirmed",
-          "basis_source": "Hugging Face Blog",
-          "basis_url": "https://huggingface.co/blog/smolswarm",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_de01652ba6ef",
-      "title": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
-      "url": "https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
-      "primary_url": "https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
-      "source": "ByteDance Seed Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "24df0fc8cdc9d1b9081df544121473d55f6d4d96",
-          "title": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
-          "title_zh": null,
-          "title_en": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
-          "title_original": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
-          "source": "ByteDance Seed Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-16T09:35:34Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "ByteDance Seed Blog"
-      ],
-      "items": [
-        {
-          "id": "24df0fc8cdc9d1b9081df544121473d55f6d4d96",
-          "title": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
-          "title_zh": null,
-          "title_en": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
-          "title_original": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
-          "source": "ByteDance Seed Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-16T09:35:34Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7819,
-      "importance": 0.7819,
-      "importance_score": 0.7819,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.6107,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T09:35:34Z",
-      "latest_at": "2026-12-16T09:35:34Z",
-      "primary_item": {
-        "id": "24df0fc8cdc9d1b9081df544121473d55f6d4d96",
-        "title": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
-        "title_zh": null,
-        "title_en": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
-        "title_original": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
-        "source": "ByteDance Seed Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "ByteDance Seed Blog",
-          "site_id": "official_ai",
-          "url": "https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
-          "title": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
-          "claim_type": "confirmed",
-          "basis_source": "ByteDance Seed Blog",
-          "basis_url": "https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
