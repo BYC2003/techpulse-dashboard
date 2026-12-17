@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:19:43.401212+00:00",
+  "generated_at": "2026-12-17T19:49:35.290109+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -421,9 +421,9 @@
           "Yehao Li"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 192,
+        "upvotes": 194,
         "comments": 2,
-        "discussion_score": 1924.82,
+        "discussion_score": 1944.82,
         "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and d…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.22396",
@@ -471,7 +471,7 @@
         "published_at": "2026-12-07T00:00:00+00:00",
         "upvotes": 97,
         "comments": 2,
-        "discussion_score": 974.49,
+        "discussion_score": 974.48,
         "summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
         "keywords": [
           "User Attention Prediction",

@@ -5,15 +5,15 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 17 Dec 2026 19:14:53 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 19:44:40 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
-<title>Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
-<link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
-<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
+<title>向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+<link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
 </item>
 <item>
 <title>使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles</title>
@@ -48,12 +48,29 @@
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+<link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
+</item>
+<item>
 <title>Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research</title>
 <link>https://www.minimax.io/blog/m4-rl-mopd</link>
 <guid isPermaLink="true">https://www.minimax.io/blog/m4-rl-mopd</guid>
 <description>MiniMax Blog</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 03:56:33 +0000</pubDate>
+</item>
+<item>
+<title>Deeper Thinking, More Accurate Generation
+Introducing Seedream 5.0 Lite</title>
+<link>https://seed.bytedance.com/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite</link>
+<guid isPermaLink="true">https://seed.bytedance.com/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite</guid>
+<description>ByteDance Seed Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 03:52:40 +0000</pubDate>
 </item>
 <item>
 <title>生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine</title>
@@ -80,28 +97,20 @@
 <pubDate>Wed, 16 Dec 2026 17:31:44 +0000</pubDate>
 </item>
 <item>
-<title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
-<link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
-<guid isPermaLink="true">https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction</title>
-<link>https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction</link>
-<guid isPermaLink="true">https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction</guid>
-<description>ByteDance Seed Blog</description>
-<category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 09:35:34 +0000</pubDate>
-</item>
-<item>
 <title>PerfectTed is making AI everyone’s advantage</title>
 <link>https://openai.com/business/customer-stories/perfectted</link>
 <guid isPermaLink="true">https://openai.com/business/customer-stories/perfectted</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Seedance 2.0 Official Launch</title>
+<link>https://seed.bytedance.com/blog/seedance-2-0-official-launch</link>
+<guid isPermaLink="true">https://seed.bytedance.com/blog/seedance-2-0-official-launch</guid>
+<description>ByteDance Seed Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 03:48:56 +0000</pubDate>
 </item>
 <item>
 <title>启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it</title>
@@ -120,12 +129,28 @@
 <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
+<link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
+<guid isPermaLink="true">https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件</title>
+<link>https://www.aibase.com/news/32963</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32963</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Thu, 17 Dec 2026 16:44:40 +0000</pubDate>
+</item>
+<item>
 <title>HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标</title>
 <link>https://www.aibase.com/news/32964</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32964</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Thu, 17 Dec 2026 17:14:53 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:44:40 +0000</pubDate>
 </item>
 <item>
 <title>SmolSwarm: learning to collaborate through self-distillation</title>
@@ -136,37 +161,12 @@
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Sound and Vision, All in One Take
-The Official Release of Seedance 1.5 pro</title>
-<link>https://seed.bytedance.com/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro</link>
-<guid isPermaLink="true">https://seed.bytedance.com/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro</guid>
+<title>Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction</title>
+<link>https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction</link>
+<guid isPermaLink="true">https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction</guid>
 <description>ByteDance Seed Blog</description>
 <category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 09:06:24 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件</title>
-<link>https://www.aibase.com/news/32963</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32963</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Thu, 17 Dec 2026 16:14:53 +0000</pubDate>
-</item>
-<item>
-<title>GitHub Copilot is now generally available in Xcode</title>
-<link>https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 01:09:56 +0000</pubDate>
-</item>
-<item>
-<title>Seed 2.0 Official Launch</title>
-<link>https://seed.bytedance.com/blog/seed-2-0-official-launch</link>
-<guid isPermaLink="true">https://seed.bytedance.com/blog/seed-2-0-official-launch</guid>
-<description>ByteDance Seed Blog</description>
-<category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 10:56:20 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 09:35:34 +0000</pubDate>
 </item>
 </channel>
 </rss>
