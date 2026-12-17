@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:21:06.181310+00:00",
+  "generated_at": "2026-12-17T14:34:54.162754+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Kai Hu"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 243,
+        "upvotes": 256,
         "comments": 2,
-        "discussion_score": 2434.84,
+        "discussion_score": 2564.83,
         "summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
         "keywords": [
           "visual encoders",
@@ -408,6 +408,30 @@
         "source": "Hugging Face Daily Papers"
       },
       {
+        "id": "2612.21936",
+        "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+        "authors": [
+          "Chaozhuo Li",
+          "Xin Yao",
+          "Yuhui Wang",
+          "Zihao Xiao",
+          "Zelong Yu",
+          "You Wu",
+          "Yuanbo Zhao",
+          "Chenxi Li"
+        ],
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "upvotes": 190,
+        "comments": 1,
+        "discussion_score": 1902.83,
+        "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuse…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.21936",
+        "arxiv_url": "https://arxiv.org/abs/2612.21936",
+        "discussion_url": "https://huggingface.co/papers/2612.21936",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2612.22396",
         "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
         "authors": [
@@ -421,14 +445,47 @@
           "Yehao Li"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 123,
+        "upvotes": 164,
         "comments": 2,
-        "discussion_score": 1234.84,
+        "discussion_score": 1644.83,
         "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and d…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.22396",
         "arxiv_url": "https://arxiv.org/abs/2612.22396",
         "discussion_url": "https://huggingface.co/papers/2612.22396",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.11568",
+        "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+        "authors": [
+          "Yang Liu",
+          "Bo Wang",
+          "Enxi Wang",
+          "Luozhijie Jin",
+          "Yuqian Yao",
+          "Yikai Zhang",
+          "Xiaojie Li",
+          "Jianhan Liao"
+        ],
+        "published_at": "2026-12-07T00:00:00+00:00",
+        "upvotes": 96,
+        "comments": 2,
+        "discussion_score": 964.49,
+        "summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
+        "keywords": [
+          "User Attention Prediction",
+          "large language models",
+          "LLMs",
+          "supervised fine-tuning",
+          "catastrophic forgetting",
+          "position shortcuts",
+          "long-term memory",
+          "personal agent frameworks"
+        ],
+        "url": "https://arxiv.org/abs/2612.11568",
+        "arxiv_url": "https://arxiv.org/abs/2612.11568",
+        "discussion_url": "https://huggingface.co/papers/2612.11568",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -445,9 +502,9 @@
           "Weijie Wang"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 72,
+        "upvotes": 75,
         "comments": 3,
-        "discussion_score": 726.84,
+        "discussion_score": 756.83,
         "summary": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
         "keywords": [
           "agentic world model",
@@ -465,36 +522,27 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.11568",
-        "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+        "id": "2612.25958",
+        "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
         "authors": [
-          "Yang Liu",
-          "Bo Wang",
-          "Enxi Wang",
-          "Luozhijie Jin",
-          "Yuqian Yao",
-          "Yikai Zhang",
-          "Xiaojie Li",
-          "Jianhan Liao"
+          "Lionel Deng",
+          "Muyuan Lin",
+          "Jason Chen",
+          "Muyao Chen",
+          "Xiran Chen",
+          "Yinuo Chen",
+          "Jingyi Chi",
+          "Xinyue Deng"
         ],
-        "published_at": "2026-12-07T00:00:00+00:00",
-        "upvotes": 65,
+        "published_at": "2026-12-16T00:00:00+00:00",
+        "upvotes": 53,
         "comments": 1,
-        "discussion_score": 652.51,
-        "summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
-        "keywords": [
-          "User Attention Prediction",
-          "large language models",
-          "LLMs",
-          "supervised fine-tuning",
-          "catastrophic forgetting",
-          "position shortcuts",
-          "long-term memory",
-          "personal agent frameworks"
-        ],
-        "url": "https://arxiv.org/abs/2612.11568",
-        "arxiv_url": "https://arxiv.org/abs/2612.11568",
-        "discussion_url": "https://huggingface.co/papers/2612.11568",
+        "discussion_score": 532.92,
+        "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchang…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.25958",
+        "arxiv_url": "https://arxiv.org/abs/2612.25958",
+        "discussion_url": "https://huggingface.co/papers/2612.25958",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -513,7 +561,7 @@
         "published_at": "2026-12-14T00:00:00+00:00",
         "upvotes": 49,
         "comments": 2,
-        "discussion_score": 494.84,
+        "discussion_score": 494.83,
         "summary": "AuxGeoWAM uses an auxiliary geometry diffusion transformer to supervise a robotic policy backbone with ground-truth XYZ point maps, improving manipulation success without requiring geometric inputs at inference.",
         "keywords": [
           "World action models (WAMs)",
@@ -546,7 +594,7 @@
         "published_at": "2026-12-11T00:00:00+00:00",
         "upvotes": 41,
         "comments": 3,
-        "discussion_score": 416.7,
+        "discussion_score": 416.69,
         "summary": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks.",
         "keywords": [
           "multi-agent systems",
@@ -579,7 +627,7 @@
         "published_at": "2026-12-15T00:00:00+00:00",
         "upvotes": 41,
         "comments": 2,
-        "discussion_score": 414.89,
+        "discussion_score": 414.88,
         "summary": "AV-DuplexBench provides a unified full-duplex audio-visual benchmark evaluating whether assistants should change or preserve behavior across speaking/silent states and audio/visual cues, while revealing gaps in current real-time systems.",
         "keywords": [
           "full-duplex audio-visual interaction",
@@ -597,75 +645,32 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.25958",
-        "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+        "id": "2612.26075",
+        "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
         "authors": [
-          "Lionel Deng",
-          "Muyuan Lin",
-          "Jason Chen",
-          "Muyao Chen",
-          "Xiran Chen",
-          "Yinuo Chen",
-          "Jingyi Chi",
-          "Xinyue Deng"
+          "Junwei Chen",
+          "Jinrui Zhang",
+          "Zhiyuan Qi",
+          "Lei Zhang"
         ],
         "published_at": "2026-12-16T00:00:00+00:00",
-        "upvotes": 38,
-        "comments": 1,
-        "discussion_score": 382.94,
-        "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchang…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.25958",
-        "arxiv_url": "https://arxiv.org/abs/2612.25958",
-        "discussion_url": "https://huggingface.co/papers/2612.25958",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.24800",
-        "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-        "authors": [
-          "Guangran Cheng",
-          "Youqing Fang",
-          "Xincong Hu",
-          "Lingkai Kong",
-          "Xintian Shen",
-          "Hanyu Sun",
-          "Yanan Sun",
-          "Yinhao Tang"
-        ],
-        "published_at": "2026-12-15T00:00:00+00:00",
-        "upvotes": 37,
-        "comments": 4,
-        "discussion_score": 378.89,
-        "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.24800",
-        "arxiv_url": "https://arxiv.org/abs/2612.24800",
-        "discussion_url": "https://huggingface.co/papers/2612.24800",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.21257",
-        "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
-        "authors": [
-          "Tianle Niu",
-          "Junjie Chen",
-          "Yuhang Han",
-          "Qinming Zhou",
-          "Delin Mao",
-          "Haocong He",
-          "Xi Fang",
-          "Qingyan Wei"
-        ],
-        "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 37,
+        "upvotes": 40,
         "comments": 2,
-        "discussion_score": 374.84,
-        "summary": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, failure-guided synthes…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.21257",
-        "arxiv_url": "https://arxiv.org/abs/2612.21257",
-        "discussion_url": "https://huggingface.co/papers/2612.21257",
+        "discussion_score": 404.92,
+        "summary": "StreamDuo harmonizes past and present by distilling history and realtime teachers into a unified student for streaming video understanding under fixed memory.",
+        "keywords": [
+          "streaming video understanding",
+          "multimodal large language models",
+          "memory budget",
+          "historical memory",
+          "recent frames",
+          "clip captions",
+          "on-policy self-distillation",
+          "privileged information"
+        ],
+        "url": "https://arxiv.org/abs/2612.26075",
+        "arxiv_url": "https://arxiv.org/abs/2612.26075",
+        "discussion_url": "https://huggingface.co/papers/2612.26075",
         "source": "Hugging Face Daily Papers"
       }
     ]
