@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:46:18.708041+00:00",
+  "generated_at": "2026-12-17T01:01:16.030667+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Kai Hu"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 218,
+        "upvotes": 223,
         "comments": 1,
-        "discussion_score": 2182.87,
+        "discussion_score": 2232.86,
         "summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
         "keywords": [
           "visual encoders",
@@ -423,7 +423,7 @@
         "published_at": "2026-12-11T00:00:00+00:00",
         "upvotes": 155,
         "comments": 2,
-        "discussion_score": 1554.72,
+        "discussion_score": 1554.71,
         "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review,…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.18501",
@@ -440,9 +440,9 @@
           "Qin Zhang"
         ],
         "published_at": "2026-12-12T00:00:00+00:00",
-        "upvotes": 98,
+        "upvotes": 99,
         "comments": 2,
-        "discussion_score": 984.77,
+        "discussion_score": 994.76,
         "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputa…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.20313",
@@ -464,9 +464,9 @@
           "Yehao Li"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 85,
+        "upvotes": 96,
         "comments": 2,
-        "discussion_score": 854.87,
+        "discussion_score": 964.86,
         "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and d…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.22396",
@@ -490,7 +490,7 @@
         "published_at": "2026-12-11T00:00:00+00:00",
         "upvotes": 71,
         "comments": 2,
-        "discussion_score": 714.72,
+        "discussion_score": 714.71,
         "summary": "ArcheOne-3D is a 3D-native multimodal large language model that performs instruction-guided 3D object grounding with structured 3D bounding boxes and depth-enhanced spatial perception, outperforming specialist monocular 3D grounding and spatial understanding models.",
         "keywords": [
           "multimodal large language models (MLLMs)",
@@ -521,9 +521,9 @@
           "Weijie Wang"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 60,
+        "upvotes": 64,
         "comments": 2,
-        "discussion_score": 604.87,
+        "discussion_score": 644.86,
         "summary": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
         "keywords": [
           "agentic world model",
@@ -554,9 +554,9 @@
           "Tianyi Jin"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 54,
+        "upvotes": 56,
         "comments": 6,
-        "discussion_score": 552.87,
+        "discussion_score": 572.86,
         "summary": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we o…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.21487",
@@ -580,7 +580,7 @@
         "published_at": "2026-12-14T00:00:00+00:00",
         "upvotes": 48,
         "comments": 2,
-        "discussion_score": 484.87,
+        "discussion_score": 484.86,
         "summary": "AuxGeoWAM uses an auxiliary geometry diffusion transformer to supervise a robotic policy backbone with ground-truth XYZ point maps, improving manipulation success without requiring geometric inputs at inference.",
         "keywords": [
           "World action models (WAMs)",
@@ -613,7 +613,7 @@
         "published_at": "2026-12-11T00:00:00+00:00",
         "upvotes": 41,
         "comments": 5,
-        "discussion_score": 420.72,
+        "discussion_score": 420.71,
         "summary": "OpenOCRv2 combines scalable automated data construction with compact task-specific detection and recognition models to achieve accurate, efficient general OCR across diverse tasks and languages.",
         "keywords": [
           "vision-language models (VLMs)",
@@ -631,36 +631,36 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.18082",
-        "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+        "id": "2612.11004",
+        "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
         "authors": [
-          "CAMEL-AI. org",
-          "Guohao Li",
-          "Wendong Fan",
-          "Ziyi Yang",
-          "Aznaur Aliev",
-          "Ahmed Awelkair",
-          "Canyu Chen",
-          "Hongyi Chen"
+          "Yijing Chen",
+          "Shaojie Zhang",
+          "Kaipeng Huang",
+          "Wenhui Tan",
+          "Ruoceng Zhang",
+          "Xin Cheng",
+          "Kaisi Guan",
+          "Pei Fu"
         ],
-        "published_at": "2026-12-11T00:00:00+00:00",
-        "upvotes": 39,
-        "comments": 2,
-        "discussion_score": 394.72,
-        "summary": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks.",
+        "published_at": "2026-12-15T00:00:00+00:00",
+        "upvotes": 41,
+        "comments": 1,
+        "discussion_score": 412.9,
+        "summary": "AV-DuplexBench provides a unified full-duplex audio-visual benchmark evaluating whether assistants should change or preserve behavior across speaking/silent states and audio/visual cues, while revealing gaps in current real-time systems.",
         "keywords": [
-          "multi-agent systems",
-          "scaling laws of agents",
-          "CAMEL",
-          "multi-agent framework",
-          "evolvability",
-          "scalability",
-          "statefulness",
-          "code-as-prompt"
+          "full-duplex audio-visual interaction",
+          "audio-visual interaction systems",
+          "real-time audio-visual interaction systems",
+          "continuous visual streams",
+          "audio-visual streams",
+          "behavior change",
+          "behavior preservation",
+          "assistant state"
         ],
-        "url": "https://arxiv.org/abs/2612.18082",
-        "arxiv_url": "https://arxiv.org/abs/2612.18082",
-        "discussion_url": "https://huggingface.co/papers/2612.18082",
+        "url": "https://arxiv.org/abs/2612.11004",
+        "arxiv_url": "https://arxiv.org/abs/2612.11004",
+        "discussion_url": "https://huggingface.co/papers/2612.11004",
         "source": "Hugging Face Daily Papers"
       }
     ]
