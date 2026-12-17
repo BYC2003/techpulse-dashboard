@@ -5,44 +5,50 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 17 Dec 2026 14:29:34 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 19:14:53 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
+<item>
+<title>Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+<link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
+</item>
+<item>
+<title>使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles</title>
+<link>https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
+</item>
 <item>
 <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
 <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</link>
 <guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</guid>
 <description>Google DeepMind</description>
 <category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 21:35:39 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 20:07:25 +0000</pubDate>
 </item>
 <item>
-<title>2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026</title>
-<link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026</guid>
+<title>Global post-election report</title>
+<link>https://openai.com/index/global-post-election-report</link>
+<guid isPermaLink="true">https://openai.com/index/global-post-election-report</guid>
+<description>OpenAI News</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+</item>
+<item>
+<title>尝试 iOS 上的新 Google 财经应用，获取实时市场数据和即时见解。 / Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
+<link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app</link>
+<guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/google-finance-ios-app</guid>
 <description>Google AI Blog</description>
 <category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>声音与视觉，合二为一
-Seedance 1.5 pro 正式发布 / Sound and Vision, All in One Take
-The Official Release of Seedance 1.5 pro</title>
-<link>https://seed.bytedance.com/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro</link>
-<guid isPermaLink="true">https://seed.bytedance.com/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro</guid>
-<description>ByteDance Seed Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 06:43:20 +0000</pubDate>
-</item>
-<item>
-<title>GitHub Copilot is now generally available in Xcode</title>
-<link>https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 01:09:56 +0000</pubDate>
-</item>
-<item>
-<title>MiniMax M4 的 RL 和 MOPD 背后：3T 规模的简单但有效的算法 - MiniMax Research / Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research</title>
+<title>Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research</title>
 <link>https://www.minimax.io/blog/m4-rl-mopd</link>
 <guid isPermaLink="true">https://www.minimax.io/blog/m4-rl-mopd</guid>
 <description>MiniMax Blog</description>
@@ -50,12 +56,20 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Thu, 17 Dec 2026 03:56:33 +0000</pubDate>
 </item>
 <item>
-<title>PerfectTed is making AI everyone’s advantage</title>
-<link>https://openai.com/business/customer-stories/perfectted</link>
-<guid isPermaLink="true">https://openai.com/business/customer-stories/perfectted</guid>
-<description>OpenAI News</description>
+<title>生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine</title>
+<link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</guid>
+<description>Google AI Blog</description>
 <category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+</item>
+<item>
+<title>秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks</title>
+<link>https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 16:46:51 +0000</pubDate>
 </item>
 <item>
 <title>How to use evals to make GitHub Copilot more effective</title>
@@ -66,76 +80,44 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Wed, 16 Dec 2026 17:31:44 +0000</pubDate>
 </item>
 <item>
-<title>Hugging Face Memo Series</title>
-<link>https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</link>
-<guid isPermaLink="true">https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</guid>
+<title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
+<link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
+<guid isPermaLink="true">https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 12:20:44 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Advancing frontier cyber defense with Gemini Titanium</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense</guid>
-<description>Google AI Blog</description>
-<category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 16:03:28 +0000</pubDate>
-</item>
-<item>
-<title>Seed1.8正式发布：广义代理模型 / Official Release of Seed1.8: A Generalized Agentic Model</title>
-<link>https://seed.bytedance.com/blog/official-release-of-seed1-8-a-generalized-agentic-model</link>
-<guid isPermaLink="true">https://seed.bytedance.com/blog/official-release-of-seed1-8-a-generalized-agentic-model</guid>
+<title>Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction</title>
+<link>https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction</link>
+<guid isPermaLink="true">https://seed.bytedance.com/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction</guid>
 <description>ByteDance Seed Blog</description>
 <category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 06:13:55 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 09:35:34 +0000</pubDate>
 </item>
 <item>
-<title>MCP Apps in the GitHub Copilot app</title>
-<link>https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 16:50:08 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件</title>
-<link>https://www.aibase.com/news/32963</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32963</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Thu, 17 Dec 2026 14:29:34 +0000</pubDate>
-</item>
-<item>
-<title>Seed Prover 1.5：通过新颖的代理架构进行高级数学推理 / Seed Prover 1.5: Advanced Mathematical Reasoning through a Novel Agentic Architecture</title>
-<link>https://seed.bytedance.com/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture</link>
-<guid isPermaLink="true">https://seed.bytedance.com/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture</guid>
-<description>ByteDance Seed Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 06:06:08 +0000</pubDate>
-</item>
-<item>
-<title>动态奇异机器编程 / Dynamic Weird Machine Programming</title>
-<link>https://openai.com/index/dynamic-weird-machine-programming</link>
-<guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
+<title>PerfectTed is making AI everyone’s advantage</title>
+<link>https://openai.com/business/customer-stories/perfectted</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/perfectted</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 01:03:53 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
-<link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 18:00:53 +0000</pubDate>
-</item>
-<item>
-<title>GitHub CLI: Expiring tokens by default for new sign-ins</title>
-<link>https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga</guid>
+<title>启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it</title>
+<link>https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 21:58:26 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:20:31 +0000</pubDate>
+</item>
+<item>
+<title>2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026</title>
+<link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026</guid>
+<description>Google AI Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
 <title>HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标</title>
@@ -143,33 +125,48 @@ The Official Release of Seedance 1.5 pro</title>
 <guid isPermaLink="true">https://www.aibase.com/news/32964</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Thu, 17 Dec 2026 14:29:34 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 17:14:53 +0000</pubDate>
 </item>
 <item>
-<title>How GitHub Copilot Fusion can save energy on coding agent tasks</title>
-<link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks</link>
-<guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks</guid>
-<description>GitHub AI &amp; ML</description>
+<title>SmolSwarm: learning to collaborate through self-distillation</title>
+<link>https://huggingface.co/blog/smolswarm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/smolswarm</guid>
+<description>Hugging Face Blog</description>
 <category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>思考更深入，生成更精准
-Seedream 5.0 Lite 简介 / Deeper Thinking, More Accurate Generation
-Introducing Seedream 5.0 Lite</title>
-<link>https://seed.bytedance.com/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite</link>
-<guid isPermaLink="true">https://seed.bytedance.com/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite</guid>
+<title>Sound and Vision, All in One Take
+The Official Release of Seedance 1.5 pro</title>
+<link>https://seed.bytedance.com/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro</link>
+<guid isPermaLink="true">https://seed.bytedance.com/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro</guid>
 <description>ByteDance Seed Blog</description>
 <category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 06:04:39 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 09:06:24 +0000</pubDate>
 </item>
 <item>
-<title>Lyria 4: Evolving music generation into co-production</title>
-<link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production</link>
-<guid isPermaLink="true">https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production</guid>
-<description>Google DeepMind</description>
+<title>Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件</title>
+<link>https://www.aibase.com/news/32963</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32963</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Thu, 17 Dec 2026 16:14:53 +0000</pubDate>
+</item>
+<item>
+<title>GitHub Copilot is now generally available in Xcode</title>
+<link>https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga</guid>
+<description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 18:01:30 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 01:09:56 +0000</pubDate>
+</item>
+<item>
+<title>Seed 2.0 Official Launch</title>
+<link>https://seed.bytedance.com/blog/seed-2-0-official-launch</link>
+<guid isPermaLink="true">https://seed.bytedance.com/blog/seed-2-0-official-launch</guid>
+<description>ByteDance Seed Blog</description>
+<category>官方更新</category>
+<pubDate>Wed, 16 Dec 2026 10:56:20 +0000</pubDate>
 </item>
 </channel>
 </rss>

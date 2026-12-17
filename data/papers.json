@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:34:54.162754+00:00",
+  "generated_at": "2026-12-17T19:19:43.401212+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Kai Hu"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 256,
+        "upvotes": 257,
         "comments": 2,
-        "discussion_score": 2564.83,
+        "discussion_score": 2574.82,
         "summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
         "keywords": [
           "visual encoders",
@@ -408,30 +408,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.21936",
-        "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-        "authors": [
-          "Chaozhuo Li",
-          "Xin Yao",
-          "Yuhui Wang",
-          "Zihao Xiao",
-          "Zelong Yu",
-          "You Wu",
-          "Yuanbo Zhao",
-          "Chenxi Li"
-        ],
-        "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 190,
-        "comments": 1,
-        "discussion_score": 1902.83,
-        "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuse…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.21936",
-        "arxiv_url": "https://arxiv.org/abs/2612.21936",
-        "discussion_url": "https://huggingface.co/papers/2612.21936",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.22396",
         "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
         "authors": [
@@ -445,14 +421,38 @@
           "Yehao Li"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 164,
+        "upvotes": 192,
         "comments": 2,
-        "discussion_score": 1644.83,
+        "discussion_score": 1924.82,
         "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and d…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.22396",
         "arxiv_url": "https://arxiv.org/abs/2612.22396",
         "discussion_url": "https://huggingface.co/papers/2612.22396",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.21936",
+        "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+        "authors": [
+          "Chaozhuo Li",
+          "Xin Yao",
+          "Yuhui Wang",
+          "Zihao Xiao",
+          "Zelong Yu",
+          "You Wu",
+          "Yuanbo Zhao",
+          "Chenxi Li"
+        ],
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "upvotes": 191,
+        "comments": 1,
+        "discussion_score": 1912.82,
+        "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuse…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.21936",
+        "arxiv_url": "https://arxiv.org/abs/2612.21936",
+        "discussion_url": "https://huggingface.co/papers/2612.21936",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -469,9 +469,9 @@
           "Jianhan Liao"
         ],
         "published_at": "2026-12-07T00:00:00+00:00",
-        "upvotes": 96,
+        "upvotes": 97,
         "comments": 2,
-        "discussion_score": 964.49,
+        "discussion_score": 974.49,
         "summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
         "keywords": [
           "User Attention Prediction",
@@ -502,9 +502,9 @@
           "Weijie Wang"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 75,
+        "upvotes": 77,
         "comments": 3,
-        "discussion_score": 756.83,
+        "discussion_score": 776.82,
         "summary": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
         "keywords": [
           "agentic world model",
@@ -537,7 +537,7 @@
         "published_at": "2026-12-16T00:00:00+00:00",
         "upvotes": 53,
         "comments": 1,
-        "discussion_score": 532.92,
+        "discussion_score": 532.91,
         "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchang…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.25958",
@@ -546,69 +546,32 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.21728",
-        "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+        "id": "2612.26075",
+        "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
         "authors": [
-          "ZhiYuan Feng",
-          "Zhenhua Liu",
-          "Yu Deng",
-          "Jianfeng Xiang",
-          "Sicheng Xu",
-          "Qixiu Li",
-          "Sen Ye",
-          "Chengbo Yuan"
+          "Junwei Chen",
+          "Jinrui Zhang",
+          "Zhiyuan Qi",
+          "Lei Zhang"
         ],
-        "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 49,
-        "comments": 2,
-        "discussion_score": 494.83,
-        "summary": "AuxGeoWAM uses an auxiliary geometry diffusion transformer to supervise a robotic policy backbone with ground-truth XYZ point maps, improving manipulation success without requiring geometric inputs at inference.",
-        "keywords": [
-          "World action models (WAMs)",
-          "robotic manipulation",
-          "joint visual prediction and action generation",
-          "geometry diffusion transformer",
-          "XYZ point maps",
-          "visual features",
-          "asymmetric attention",
-          "policy learning"
-        ],
-        "url": "https://arxiv.org/abs/2612.21728",
-        "arxiv_url": "https://arxiv.org/abs/2612.21728",
-        "discussion_url": "https://huggingface.co/papers/2612.21728",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.18082",
-        "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
-        "authors": [
-          "CAMEL-AI. org",
-          "Guohao Li",
-          "Wendong Fan",
-          "Ziyi Yang",
-          "Aznaur Aliev",
-          "Ahmed Awelkair",
-          "Canyu Chen",
-          "Hongyi Chen"
-        ],
-        "published_at": "2026-12-11T00:00:00+00:00",
+        "published_at": "2026-12-16T00:00:00+00:00",
         "upvotes": 41,
-        "comments": 3,
-        "discussion_score": 416.69,
-        "summary": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks.",
+        "comments": 2,
+        "discussion_score": 414.91,
+        "summary": "StreamDuo harmonizes past and present by distilling history and realtime teachers into a unified student for streaming video understanding under fixed memory.",
         "keywords": [
-          "multi-agent systems",
-          "scaling laws of agents",
-          "CAMEL",
-          "multi-agent framework",
-          "evolvability",
-          "scalability",
-          "statefulness",
-          "code-as-prompt"
+          "streaming video understanding",
+          "multimodal large language models",
+          "memory budget",
+          "historical memory",
+          "recent frames",
+          "clip captions",
+          "on-policy self-distillation",
+          "privileged information"
         ],
-        "url": "https://arxiv.org/abs/2612.18082",
-        "arxiv_url": "https://arxiv.org/abs/2612.18082",
-        "discussion_url": "https://huggingface.co/papers/2612.18082",
+        "url": "https://arxiv.org/abs/2612.26075",
+        "arxiv_url": "https://arxiv.org/abs/2612.26075",
+        "discussion_url": "https://huggingface.co/papers/2612.26075",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -627,7 +590,7 @@
         "published_at": "2026-12-15T00:00:00+00:00",
         "upvotes": 41,
         "comments": 2,
-        "discussion_score": 414.88,
+        "discussion_score": 414.87,
         "summary": "AV-DuplexBench provides a unified full-duplex audio-visual benchmark evaluating whether assistants should change or preserve behavior across speaking/silent states and audio/visual cues, while revealing gaps in current real-time systems.",
         "keywords": [
           "full-duplex audio-visual interaction",
@@ -645,32 +608,51 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.26075",
-        "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+        "id": "2612.21257",
+        "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
         "authors": [
-          "Junwei Chen",
-          "Jinrui Zhang",
-          "Zhiyuan Qi",
-          "Lei Zhang"
+          "Tianle Niu",
+          "Junjie Chen",
+          "Yuhang Han",
+          "Qinming Zhou",
+          "Delin Mao",
+          "Haocong He",
+          "Xi Fang",
+          "Qingyan Wei"
         ],
-        "published_at": "2026-12-16T00:00:00+00:00",
-        "upvotes": 40,
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "upvotes": 39,
         "comments": 2,
-        "discussion_score": 404.92,
-        "summary": "StreamDuo harmonizes past and present by distilling history and realtime teachers into a unified student for streaming video understanding under fixed memory.",
-        "keywords": [
-          "streaming video understanding",
-          "multimodal large language models",
-          "memory budget",
-          "historical memory",
-          "recent frames",
-          "clip captions",
-          "on-policy self-distillation",
-          "privileged information"
+        "discussion_score": 394.82,
+        "summary": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, failure-guided synthes…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.21257",
+        "arxiv_url": "https://arxiv.org/abs/2612.21257",
+        "discussion_url": "https://huggingface.co/papers/2612.21257",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.24800",
+        "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+        "authors": [
+          "Guangran Cheng",
+          "Youqing Fang",
+          "Xincong Hu",
+          "Lingkai Kong",
+          "Xintian Shen",
+          "Hanyu Sun",
+          "Yanan Sun",
+          "Yinhao Tang"
         ],
-        "url": "https://arxiv.org/abs/2612.26075",
-        "arxiv_url": "https://arxiv.org/abs/2612.26075",
-        "discussion_url": "https://huggingface.co/papers/2612.26075",
+        "published_at": "2026-12-15T00:00:00+00:00",
+        "upvotes": 38,
+        "comments": 4,
+        "discussion_score": 388.87,
+        "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.24800",
+        "arxiv_url": "https://arxiv.org/abs/2612.24800",
+        "discussion_url": "https://huggingface.co/papers/2612.24800",
         "source": "Hugging Face Daily Papers"
       }
     ]

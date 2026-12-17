@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:34:49.621798+00:00",
+  "generated_at": "2026-12-17T19:19:38.639293+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -97,10 +97,10 @@
       "kind": "lab",
       "trust": "official",
       "ok": true,
-      "items_scanned": 1473,
+      "items_scanned": 1474,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-14T18:00:00+00:00"
+      "latest_at": "2026-12-17T17:00:00+00:00"
     },
     {
       "id": "dwarkesh",
@@ -124,10 +124,40 @@
       "items_scanned": 20,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-17T14:07:52+00:00"
+      "latest_at": "2026-12-17T15:00:00+00:00"
     }
   ],
   "items": [
+    {
+      "id": "667163dc3c34599d",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "source_kind": "lab",
+      "category": "viewpoint",
+      "trust": "official",
+      "trust_label": "官方实验室",
+      "verification": "机构官方发布，以原文为准",
+      "is_opinion": true
+    },
+    {
+      "id": "e575e20c0ca23081",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "source_kind": "interview",
+      "category": "interview",
+      "trust": "interview",
+      "trust_label": "访谈观点",
+      "verification": "访谈观点，需区分事实与受访者判断",
+      "is_opinion": true
+    },
     {
       "id": "fd797a60763bb12c",
       "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
@@ -185,21 +215,6 @@
       "category": "interview",
       "trust": "official",
       "trust_label": "官方实验室",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
-    },
-    {
-      "id": "654d418127a96269",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "url": "https://latent.space/p/harbor/",
-      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
-      "published_at": "2026-12-15T21:51:03+00:00",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
       "verification": "访谈观点，需区分事实与受访者判断",
       "is_opinion": true
     },
@@ -382,21 +397,6 @@
       "trust_label": "研究机构",
       "verification": "会议官方页面，具体安排以原文为准",
       "is_opinion": false
-    },
-    {
-      "id": "3a15b205601c57c7",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "published_at": "2026-12-10T14:00:00+00:00",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "source_kind": "lab",
-      "category": "viewpoint",
-      "trust": "official",
-      "trust_label": "官方实验室",
-      "verification": "机构官方发布，以原文为准",
-      "is_opinion": true
     },
     {
       "id": "037f9343acc96694",
