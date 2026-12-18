@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 17:42:31 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 21:56:45 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>支持全双工视频的 GPT‑Live‑1.2 / Introducing GPT-Live-1.2 with full-duplex video</title>
@@ -16,18 +16,26 @@
 <pubDate>Fri, 18 Dec 2026 16:47:51 +0000</pubDate>
 </item>
 <item>
-<title>GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile</title>
-<link>https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga</guid>
+<title>Gemini Helium in GitHub Copilot</title>
+<link>https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 13:32:36 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 18:58:43 +0000</pubDate>
 </item>
 <item>
 <title>将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning</title>
 <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning</link>
 <guid isPermaLink="true">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning</guid>
 <description>GitHub AI &amp; ML</description>
+<category>官方更新</category>
+<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+</item>
+<item>
+<title>谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
+<link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review</guid>
+<description>Google AI Blog</description>
 <category>官方更新</category>
 <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
 </item>
@@ -40,36 +48,20 @@
 <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
 </item>
 <item>
+<title>GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026</title>
+<link>https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Fri, 18 Dec 2026 19:18:01 +0000</pubDate>
+</item>
+<item>
 <title>How we built Intelligent UI in ChatGPT</title>
 <link>https://openai.com/index/how-we-built-intelligent-ui</link>
 <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-</item>
-<item>
-<title>AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography</title>
-<link>https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 13:37:18 +0000</pubDate>
-</item>
-<item>
-<title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
-<link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</link>
-<guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</guid>
-<description>Google DeepMind</description>
-<category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 20:03:38 +0000</pubDate>
-</item>
-<item>
-<title>Introducing EmbeddingGemma for Biomedicine</title>
-<link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</guid>
-<description>Google AI Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
 <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
@@ -86,6 +78,14 @@
 <description>OpenAI Codex Changelog</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials</title>
+<link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Fri, 18 Dec 2026 19:13:01 +0000</pubDate>
 </item>
 <item>
 <title>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
@@ -105,6 +105,14 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Thu, 17 Dec 2026 06:43:20 +0000</pubDate>
 </item>
 <item>
+<title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
+<link>https://openai.com/index/human-oversight-of-ai-research</link>
+<guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
+<description>OpenAI News</description>
+<category>官方更新</category>
+<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
+</item>
+<item>
 <title>Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research</title>
 <link>https://www.minimax.io/blog/m4-rl-mopd</link>
 <guid isPermaLink="true">https://www.minimax.io/blog/m4-rl-mopd</guid>
@@ -113,17 +121,17 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Thu, 17 Dec 2026 03:56:33 +0000</pubDate>
 </item>
 <item>
-<title>DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话</title>
-<link>https://www.aibase.com/news/32990</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32990</guid>
+<title>Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证</title>
+<link>https://www.aibase.com/news/32989</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32989</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 16:57:31 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 16:56:45 +0000</pubDate>
 </item>
 <item>
-<title>Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
-<link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app</link>
-<guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/google-finance-ios-app</guid>
+<title>Introducing EmbeddingGemma for Biomedicine</title>
+<link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</guid>
 <description>Google AI Blog</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
@@ -137,20 +145,12 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
 </item>
 <item>
-<title>Corrected VS Code agent counts in Copilot usage metrics</title>
-<link>https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics</guid>
+<title>GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile</title>
+<link>https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 00:58:37 +0000</pubDate>
-</item>
-<item>
-<title>Market beyond your means</title>
-<link>https://openai.com/index/market-beyond-your-means</link>
-<guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
-<description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 13:32:36 +0000</pubDate>
 </item>
 <item>
 <title>Official Release of Seed1.8: A Generalized Agentic Model</title>
@@ -161,12 +161,12 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Thu, 17 Dec 2026 06:13:55 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证</title>
-<link>https://www.aibase.com/news/32989</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32989</guid>
+<title>Anthropic发布“Claude猜想”目录含270条生物学假设，最高资助1亿美元推进验证</title>
+<link>https://www.aibase.com/news/32988</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32988</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 16:50:31 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 16:56:45 +0000</pubDate>
 </item>
 </channel>
 </rss>

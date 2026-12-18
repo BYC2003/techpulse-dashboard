@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:47:23.346709+00:00",
+  "generated_at": "2026-12-18T22:03:13.093870+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -97,10 +97,10 @@
       "kind": "lab",
       "trust": "official",
       "ok": true,
-      "items_scanned": 1477,
+      "items_scanned": 1478,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-18T00:00:00+00:00"
+      "latest_at": "2026-12-18T11:30:00+00:00"
     },
     {
       "id": "dwarkesh",
@@ -124,10 +124,25 @@
       "items_scanned": 20,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-17T15:00:00+00:00"
+      "latest_at": "2026-12-18T17:59:00+00:00"
     }
   ],
   "items": [
+    {
+      "id": "27cbbd4903610c50",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "published_at": "2026-12-18T17:59:00+00:00",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "source_kind": "interview",
+      "category": "interview",
+      "trust": "interview",
+      "trust_label": "访谈观点",
+      "verification": "访谈观点，需区分事实与受访者判断",
+      "is_opinion": true
+    },
     {
       "id": "eee80289424e4bff",
       "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
@@ -157,6 +172,21 @@
       "trust_label": "研究机构",
       "verification": "研究机构原文，以论文或原文为准",
       "is_opinion": false
+    },
+    {
+      "id": "8e55e49e14244c52",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "source_kind": "lab",
+      "category": "viewpoint",
+      "trust": "official",
+      "trust_label": "官方实验室",
+      "verification": "机构官方发布，以原文为准",
+      "is_opinion": true
     },
     {
       "id": "125c1421d91fffd7",
@@ -224,21 +254,6 @@
       "url": "https://latent.space/p/langchain-agents/",
       "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
       "published_at": "2026-12-17T14:07:52+00:00",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
-    },
-    {
-      "id": "c9adb85f5ba739b5",
-      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-      "url": "https://latent.space/p/dyno/",
-      "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
-      "published_at": "2026-12-17T02:22:56+00:00",
       "source_id": "latent_space",
       "source_name": "Latent Space",
       "source_kind": "interview",
@@ -322,21 +337,6 @@
       "trust_label": "研究机构",
       "verification": "研究机构原文，以论文或原文为准",
       "is_opinion": false
-    },
-    {
-      "id": "870dec7001fcabb5",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "published_at": "2026-12-14T18:00:00+00:00",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "source_kind": "lab",
-      "category": "viewpoint",
-      "trust": "official",
-      "trust_label": "官方实验室",
-      "verification": "机构官方发布，以原文为准",
-      "is_opinion": true
     },
     {
       "id": "dc54c3660419c558",

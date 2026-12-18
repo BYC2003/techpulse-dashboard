@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:47:19.477922+00:00",
+  "generated_at": "2026-12-18T22:03:10.769372+00:00",
   "source": "GitHub Trending",
   "methodology": "抓取 GitHub 官方 Trending 页面，读取页面展示的周期新增 Star 与仓库信息。",
   "periods": {
@@ -15,7 +15,7 @@
           "url": "https://github.com/BitterSecurity/Decepticon",
           "description": "Autonomous Hacking Agent for Red Team",
           "language": "Python",
-          "total_stars": 19828,
+          "total_stars": 19939,
           "period_stars": 8324,
           "period_label": "本周新增 Star",
           "period_text": "8,324 stars this week"
@@ -28,7 +28,7 @@
           "url": "https://github.com/twobirdsfly/Hentai-Park",
           "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
           "language": "TypeScript",
-          "total_stars": 19825,
+          "total_stars": 19858,
           "period_stars": 13305,
           "period_label": "本周新增 Star",
           "period_text": "13,305 stars this week"
@@ -41,7 +41,7 @@
           "url": "https://github.com/mksglu/context-mode",
           "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
           "language": "JavaScript",
-          "total_stars": 42434,
+          "total_stars": 42483,
           "period_stars": 6461,
           "period_label": "本周新增 Star",
           "period_text": "6,461 stars this week"
@@ -54,7 +54,7 @@
           "url": "https://github.com/openai/plugins",
           "description": "OpenAI Plugins",
           "language": "JavaScript",
-          "total_stars": 11894,
+          "total_stars": 11960,
           "period_stars": 2209,
           "period_label": "本周新增 Star",
           "period_text": "2,209 stars this week"
@@ -67,7 +67,7 @@
           "url": "https://github.com/langbot-app/LangBot",
           "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Ge",
           "language": "Python",
-          "total_stars": 25794,
+          "total_stars": 25816,
           "period_stars": 4378,
           "period_label": "本周新增 Star",
           "period_text": "4,378 stars this week"
@@ -80,7 +80,7 @@
           "url": "https://github.com/Ray-lea/Argus",
           "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
           "language": "Rust",
-          "total_stars": 25873,
+          "total_stars": 26028,
           "period_stars": 11560,
           "period_label": "本周新增 Star",
           "period_text": "11,560 stars this week"
@@ -93,7 +93,7 @@
           "url": "https://github.com/zed-industries/gpui",
           "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
           "language": "Rust",
-          "total_stars": 7724,
+          "total_stars": 7752,
           "period_stars": 3244,
           "period_label": "本周新增 Star",
           "period_text": "3,244 stars this week"
@@ -106,7 +106,7 @@
           "url": "https://github.com/shanraisshan/claude-code-best-practice",
           "description": "from vibe coding to agentic engineering - practice makes claude perfect",
           "language": "HTML",
-          "total_stars": 73295,
+          "total_stars": 73465,
           "period_stars": 2256,
           "period_label": "本周新增 Star",
           "period_text": "2,256 stars this week"
@@ -119,7 +119,7 @@
           "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
           "description": "",
           "language": "Lua",
-          "total_stars": 2332,
+          "total_stars": 2335,
           "period_stars": 307,
           "period_label": "本周新增 Star",
           "period_text": "307 stars this week"
@@ -132,7 +132,7 @@
           "url": "https://github.com/magnitudedev/magnitude",
           "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
           "language": "Rust",
-          "total_stars": 22183,
+          "total_stars": 22279,
           "period_stars": 5835,
           "period_label": "本周新增 Star",
           "period_text": "5,835 stars this week"
@@ -151,7 +151,7 @@
           "url": "https://github.com/BaaRai/ARTEX",
           "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
           "language": "Go",
-          "total_stars": 45930,
+          "total_stars": 46096,
           "period_stars": 39703,
           "period_label": "本月新增 Star",
           "period_text": "39,703 stars this month"
@@ -164,7 +164,7 @@
           "url": "https://github.com/elementalsouls/Claude-BugHunter",
           "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
           "language": "Python",
-          "total_stars": 39411,
+          "total_stars": 39461,
           "period_stars": 31430,
           "period_label": "本月新增 Star",
           "period_text": "31,430 stars this month"
@@ -177,7 +177,7 @@
           "url": "https://github.com/openai/plugins",
           "description": "OpenAI Plugins",
           "language": "JavaScript",
-          "total_stars": 11894,
+          "total_stars": 11960,
           "period_stars": 2840,
           "period_label": "本月新增 Star",
           "period_text": "2,840 stars this month"
@@ -190,7 +190,7 @@
           "url": "https://github.com/mvanhorn/last30days-skill",
           "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
           "language": "Python",
-          "total_stars": 85593,
+          "total_stars": 85636,
           "period_stars": 17109,
           "period_label": "本月新增 Star",
           "period_text": "17,109 stars this month"
@@ -203,7 +203,7 @@
           "url": "https://github.com/HKUDS/CLI-Anything",
           "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
           "language": "Python",
-          "total_stars": 74574,
+          "total_stars": 74593,
           "period_stars": 15649,
           "period_label": "本月新增 Star",
           "period_text": "15,649 stars this month"
@@ -216,7 +216,7 @@
           "url": "https://github.com/google-labs-code/stitch-skills",
           "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
           "language": "TypeScript",
-          "total_stars": 18418,
+          "total_stars": 18425,
           "period_stars": 8556,
           "period_label": "本月新增 Star",
           "period_text": "8,556 stars this month"
@@ -229,7 +229,7 @@
           "url": "https://github.com/pingdotgg/t3code",
           "description": "The best way to control Claude Code, Codex and more from any computer or phone",
           "language": "TypeScript",
-          "total_stars": 104685,
+          "total_stars": 104849,
           "period_stars": 40810,
           "period_label": "本月新增 Star",
           "period_text": "40,810 stars this month"
@@ -242,7 +242,7 @@
           "url": "https://github.com/p-e-w/heretic",
           "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
           "language": "Python",
-          "total_stars": 47752,
+          "total_stars": 47784,
           "period_stars": 6440,
           "period_label": "本月新增 Star",
           "period_text": "6,440 stars this month"
@@ -255,7 +255,7 @@
           "url": "https://github.com/cursor/plugins",
           "description": "Cursor plugin specification and official plugins",
           "language": "TypeScript",
-          "total_stars": 26168,
+          "total_stars": 26193,
           "period_stars": 9261,
           "period_label": "本月新增 Star",
           "period_text": "9,261 stars this month"
@@ -268,7 +268,7 @@
           "url": "https://github.com/stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
           "language": "TypeScript",
-          "total_stars": 194130,
+          "total_stars": 194347,
           "period_stars": 64558,
           "period_label": "本月新增 Star",
           "period_text": "64,558 stars this month"
