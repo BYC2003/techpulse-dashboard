@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 07:21:34 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 11:24:49 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
@@ -48,20 +48,12 @@
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+<title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
 <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
 <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
-</item>
-<item>
-<title>GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API</title>
-<link>https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 00:46:43 +0000</pubDate>
 </item>
 <item>
 <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
@@ -70,6 +62,14 @@
 <description>Google DeepMind</description>
 <category>官方更新</category>
 <pubDate>Wed, 16 Dec 2026 20:03:38 +0000</pubDate>
+</item>
+<item>
+<title>GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API</title>
+<link>https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Fri, 18 Dec 2026 00:46:43 +0000</pubDate>
 </item>
 <item>
 <title>Codex CLI 0.179.0</title>
@@ -105,12 +105,12 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server</title>
-<link>https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 21:38:38 +0000</pubDate>
+<title>Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证</title>
+<link>https://www.aibase.com/news/32989</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32989</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Fri, 18 Dec 2026 11:24:49 +0000</pubDate>
 </item>
 <item>
 <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
@@ -121,12 +121,12 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别</title>
-<link>https://www.aibase.com/news/32970</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32970</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 07:21:34 +0000</pubDate>
+<title>使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server</title>
+<link>https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 21:38:38 +0000</pubDate>
 </item>
 <item>
 <title>Official Release of Seed1.8: A Generalized Agentic Model</title>
@@ -153,20 +153,20 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Wed, 16 Dec 2026 17:31:44 +0000</pubDate>
 </item>
 <item>
+<title>Anthropic发布“Claude猜想”目录含270条生物学假设，最高资助1亿美元推进验证</title>
+<link>https://www.aibase.com/news/32988</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32988</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Fri, 18 Dec 2026 11:24:49 +0000</pubDate>
+</item>
+<item>
 <title>What artists taught us about creative tools in 2026</title>
 <link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026</guid>
 <description>Google AI Blog</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-</item>
-<item>
-<title>B站网页内容发布平台Toy开放公测：一键把网页变小游戏</title>
-<link>https://www.aibase.com/news/32977</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32977</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 07:21:34 +0000</pubDate>
 </item>
 </channel>
 </rss>
