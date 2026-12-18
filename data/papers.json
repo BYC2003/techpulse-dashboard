@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:09:36.517527+00:00",
+  "generated_at": "2026-12-18T17:47:28.631207+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Grach Mkrtchian"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 262,
+        "upvotes": 315,
         "comments": 2,
-        "discussion_score": 2624.78,
+        "discussion_score": 3154.77,
         "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%,…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.23279",
@@ -414,7 +414,7 @@
         "published_at": "2026-12-07T00:00:00+00:00",
         "upvotes": 102,
         "comments": 3,
-        "discussion_score": 1026.45,
+        "discussion_score": 1026.44,
         "summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
         "keywords": [
           "User Attention Prediction",
@@ -429,6 +429,39 @@
         "url": "https://arxiv.org/abs/2612.11568",
         "arxiv_url": "https://arxiv.org/abs/2612.11568",
         "discussion_url": "https://huggingface.co/papers/2612.11568",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.29160",
+        "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+        "authors": [
+          "Zhixuan Liu",
+          "Ziyue Xu",
+          "Yixing Zhang",
+          "Zhuoyu Wu",
+          "Yufan Deng",
+          "Ruiyang Si",
+          "Kewei Zhang",
+          "Zhen Dong"
+        ],
+        "published_at": "2026-12-17T17:08:15+00:00",
+        "upvotes": 58,
+        "comments": 1,
+        "discussion_score": 582.95,
+        "summary": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.",
+        "keywords": [
+          "on-device inference",
+          "local inference",
+          "frontier models",
+          "model weights",
+          "memory hierarchy",
+          "inference throughput",
+          "cache reuse patterns",
+          "hierarchical expert caching engine"
+        ],
+        "url": "https://arxiv.org/abs/2612.29160",
+        "arxiv_url": "https://arxiv.org/abs/2612.29160",
+        "discussion_url": "https://huggingface.co/papers/2612.29160",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -447,45 +480,12 @@
         "published_at": "2026-12-16T00:00:00+00:00",
         "upvotes": 57,
         "comments": 2,
-        "discussion_score": 574.88,
+        "discussion_score": 574.87,
         "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchang…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.25958",
         "arxiv_url": "https://arxiv.org/abs/2612.25958",
         "discussion_url": "https://huggingface.co/papers/2612.25958",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.29160",
-        "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-        "authors": [
-          "Zhixuan Liu",
-          "Ziyue Xu",
-          "Yixing Zhang",
-          "Zhuoyu Wu",
-          "Yufan Deng",
-          "Ruiyang Si",
-          "Kewei Zhang",
-          "Zhen Dong"
-        ],
-        "published_at": "2026-12-17T17:08:15+00:00",
-        "upvotes": 56,
-        "comments": 1,
-        "discussion_score": 562.96,
-        "summary": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.",
-        "keywords": [
-          "on-device inference",
-          "local inference",
-          "frontier models",
-          "model weights",
-          "memory hierarchy",
-          "inference throughput",
-          "cache reuse patterns",
-          "hierarchical expert caching engine"
-        ],
-        "url": "https://arxiv.org/abs/2612.29160",
-        "arxiv_url": "https://arxiv.org/abs/2612.29160",
-        "discussion_url": "https://huggingface.co/papers/2612.29160",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -502,9 +502,9 @@
           "Haitian Zheng"
         ],
         "published_at": "2026-12-17T17:43:42+00:00",
-        "upvotes": 54,
+        "upvotes": 56,
         "comments": 1,
-        "discussion_score": 542.96,
+        "discussion_score": 562.95,
         "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned wo…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.29238",
@@ -526,14 +526,62 @@
           "Junhyeok Choi"
         ],
         "published_at": "2026-12-16T19:04:53+00:00",
-        "upvotes": 44,
+        "upvotes": 46,
         "comments": 2,
-        "discussion_score": 444.91,
+        "discussion_score": 464.91,
         "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllabora…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.27404",
         "arxiv_url": "https://arxiv.org/abs/2612.27404",
         "discussion_url": "https://huggingface.co/papers/2612.27404",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.29132",
+        "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+        "authors": [
+          "Yilong Xu",
+          "Zilin Wang",
+          "Hangyu Ran",
+          "Shuangjie Fan",
+          "Zhuang Yu",
+          "Minrui Xu",
+          "Jiaqi Yuan",
+          "Haochen Tan"
+        ],
+        "published_at": "2026-12-17T16:56:37+00:00",
+        "upvotes": 44,
+        "comments": 1,
+        "discussion_score": 442.95,
+        "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debu…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.29132",
+        "arxiv_url": "https://arxiv.org/abs/2612.29132",
+        "discussion_url": "https://huggingface.co/papers/2612.29132",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.28817",
+        "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+        "authors": [
+          "Haoyuan Chen",
+          "Shuo Liang",
+          "Hexin Wang",
+          "Yixing Ma",
+          "Zhongjie Lao",
+          "Hongzhan Lin",
+          "Enqiao Lu",
+          "Guangyang Wu"
+        ],
+        "published_at": "2026-12-17T14:40:56+00:00",
+        "upvotes": 44,
+        "comments": 1,
+        "discussion_score": 442.95,
+        "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.28817",
+        "arxiv_url": "https://arxiv.org/abs/2612.28817",
+        "discussion_url": "https://huggingface.co/papers/2612.28817",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -548,7 +596,7 @@
         "published_at": "2026-12-16T00:00:00+00:00",
         "upvotes": 42,
         "comments": 3,
-        "discussion_score": 426.88,
+        "discussion_score": 426.87,
         "summary": "StreamDuo harmonizes past and present by distilling history and realtime teachers into a unified student for streaming video understanding under fixed memory.",
         "keywords": [
           "streaming video understanding",
@@ -566,54 +614,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.29132",
-        "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-        "authors": [
-          "Yilong Xu",
-          "Zilin Wang",
-          "Hangyu Ran",
-          "Shuangjie Fan",
-          "Zhuang Yu",
-          "Minrui Xu",
-          "Jiaqi Yuan",
-          "Haochen Tan"
-        ],
-        "published_at": "2026-12-17T16:56:37+00:00",
-        "upvotes": 42,
-        "comments": 1,
-        "discussion_score": 422.96,
-        "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debu…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.29132",
-        "arxiv_url": "https://arxiv.org/abs/2612.29132",
-        "discussion_url": "https://huggingface.co/papers/2612.29132",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.21936",
-        "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-        "authors": [
-          "Chaozhuo Li",
-          "Xin Yao",
-          "Yuhui Wang",
-          "Zihao Xiao",
-          "Zelong Yu",
-          "You Wu",
-          "Yuanbo Zhao",
-          "Chenxi Li"
-        ],
-        "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 41,
-        "comments": 2,
-        "discussion_score": 414.78,
-        "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuse…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.21936",
-        "arxiv_url": "https://arxiv.org/abs/2612.21936",
-        "discussion_url": "https://huggingface.co/papers/2612.21936",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.21769",
         "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
         "authors": [
@@ -624,9 +624,9 @@
           "Jeonghoon Kim"
         ],
         "published_at": "2026-12-15T00:00:00+00:00",
-        "upvotes": 40,
+        "upvotes": 41,
         "comments": 2,
-        "discussion_score": 404.83,
+        "discussion_score": 414.82,
         "summary": "Pull-Push Vector Quantization replaces auxiliary codebook and commitment losses by passing reconstruction gradients to all codes through a Gaussian kernel, improving VQ tokenizer training and autoregressive image generation.",
         "keywords": [
           "Autoregressive image generators",
