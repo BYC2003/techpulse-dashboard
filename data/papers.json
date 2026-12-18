@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:30:36.759680+00:00",
+  "generated_at": "2026-12-18T14:09:36.517527+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -375,30 +375,6 @@
     "source_url": "https://huggingface.co/papers",
     "items": [
       {
-        "id": "2612.21936",
-        "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-        "authors": [
-          "Chaozhuo Li",
-          "Xin Yao",
-          "Yuhui Wang",
-          "Zihao Xiao",
-          "Zelong Yu",
-          "You Wu",
-          "Yuanbo Zhao",
-          "Chenxi Li"
-        ],
-        "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 194,
-        "comments": 2,
-        "discussion_score": 1944.79,
-        "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuse…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.21936",
-        "arxiv_url": "https://arxiv.org/abs/2612.21936",
-        "discussion_url": "https://huggingface.co/papers/2612.21936",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.23279",
         "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
         "authors": [
@@ -412,9 +388,9 @@
           "Grach Mkrtchian"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 169,
-        "comments": 1,
-        "discussion_score": 1692.79,
+        "upvotes": 262,
+        "comments": 2,
+        "discussion_score": 2624.78,
         "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%,…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.23279",
@@ -436,9 +412,9 @@
           "Jianhan Liao"
         ],
         "published_at": "2026-12-07T00:00:00+00:00",
-        "upvotes": 100,
+        "upvotes": 102,
         "comments": 3,
-        "discussion_score": 1006.45,
+        "discussion_score": 1026.45,
         "summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
         "keywords": [
           "User Attention Prediction",
@@ -480,6 +456,39 @@
         "source": "Hugging Face Daily Papers"
       },
       {
+        "id": "2612.29160",
+        "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+        "authors": [
+          "Zhixuan Liu",
+          "Ziyue Xu",
+          "Yixing Zhang",
+          "Zhuoyu Wu",
+          "Yufan Deng",
+          "Ruiyang Si",
+          "Kewei Zhang",
+          "Zhen Dong"
+        ],
+        "published_at": "2026-12-17T17:08:15+00:00",
+        "upvotes": 56,
+        "comments": 1,
+        "discussion_score": 562.96,
+        "summary": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.",
+        "keywords": [
+          "on-device inference",
+          "local inference",
+          "frontier models",
+          "model weights",
+          "memory hierarchy",
+          "inference throughput",
+          "cache reuse patterns",
+          "hierarchical expert caching engine"
+        ],
+        "url": "https://arxiv.org/abs/2612.29160",
+        "arxiv_url": "https://arxiv.org/abs/2612.29160",
+        "discussion_url": "https://huggingface.co/papers/2612.29160",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2612.29238",
         "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
         "authors": [
@@ -493,9 +502,9 @@
           "Haitian Zheng"
         ],
         "published_at": "2026-12-17T17:43:42+00:00",
-        "upvotes": 50,
+        "upvotes": 54,
         "comments": 1,
-        "discussion_score": 502.96,
+        "discussion_score": 542.96,
         "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned wo…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.29238",
@@ -519,7 +528,7 @@
         "published_at": "2026-12-16T19:04:53+00:00",
         "upvotes": 44,
         "comments": 2,
-        "discussion_score": 444.92,
+        "discussion_score": 444.91,
         "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllabora…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.27404",
@@ -557,6 +566,54 @@
         "source": "Hugging Face Daily Papers"
       },
       {
+        "id": "2612.29132",
+        "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+        "authors": [
+          "Yilong Xu",
+          "Zilin Wang",
+          "Hangyu Ran",
+          "Shuangjie Fan",
+          "Zhuang Yu",
+          "Minrui Xu",
+          "Jiaqi Yuan",
+          "Haochen Tan"
+        ],
+        "published_at": "2026-12-17T16:56:37+00:00",
+        "upvotes": 42,
+        "comments": 1,
+        "discussion_score": 422.96,
+        "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debu…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.29132",
+        "arxiv_url": "https://arxiv.org/abs/2612.29132",
+        "discussion_url": "https://huggingface.co/papers/2612.29132",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.21936",
+        "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+        "authors": [
+          "Chaozhuo Li",
+          "Xin Yao",
+          "Yuhui Wang",
+          "Zihao Xiao",
+          "Zelong Yu",
+          "You Wu",
+          "Yuanbo Zhao",
+          "Chenxi Li"
+        ],
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "upvotes": 41,
+        "comments": 2,
+        "discussion_score": 414.78,
+        "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuse…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.21936",
+        "arxiv_url": "https://arxiv.org/abs/2612.21936",
+        "discussion_url": "https://huggingface.co/papers/2612.21936",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2612.21769",
         "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
         "authors": [
@@ -584,59 +641,6 @@
         "url": "https://arxiv.org/abs/2612.21769",
         "arxiv_url": "https://arxiv.org/abs/2612.21769",
         "discussion_url": "https://huggingface.co/papers/2612.21769",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.29072",
-        "title": "PEAR-Go: Learning to Use Robots Efficiently",
-        "authors": [
-          "Zigeng Chen",
-          "Zhenxiong Tan",
-          "Ruonan Yu",
-          "Xinchao Wang"
-        ],
-        "published_at": "2026-12-17T16:26:37+00:00",
-        "upvotes": 37,
-        "comments": 2,
-        "discussion_score": 374.96,
-        "summary": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context dropping.",
-        "keywords": [
-          "Robot-use agents (RUAs)",
-          "general-purpose reasoning models",
-          "reinforcement learning",
-          "binary success reward",
-          "post-training",
-          "Atomic-Task Training",
-          "Thinking Allowance Reward",
-          "Action-aware Context Dropping"
-        ],
-        "url": "https://arxiv.org/abs/2612.29072",
-        "arxiv_url": "https://arxiv.org/abs/2612.29072",
-        "discussion_url": "https://huggingface.co/papers/2612.29072",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.26709",
-        "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-        "authors": [
-          "Yaqi Zhao",
-          "Zeyue Tian",
-          "Lin Wang",
-          "Mingzhe Zheng",
-          "Mengtian Li",
-          "Weijia Chen",
-          "Ziyu Wan",
-          "Qifeng Chen"
-        ],
-        "published_at": "2026-12-16T00:00:00+00:00",
-        "upvotes": 37,
-        "comments": 2,
-        "discussion_score": 374.88,
-        "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve the video diffusion…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.26709",
-        "arxiv_url": "https://arxiv.org/abs/2612.26709",
-        "discussion_url": "https://huggingface.co/papers/2612.26709",
         "source": "Hugging Face Daily Papers"
       }
     ]
