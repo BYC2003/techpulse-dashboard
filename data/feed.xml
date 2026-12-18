@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 17 Dec 2026 23:37:27 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 01:49:50 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
@@ -16,12 +16,20 @@
 <pubDate>Thu, 17 Dec 2026 22:51:03 +0000</pubDate>
 </item>
 <item>
-<title>使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server</title>
-<link>https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</guid>
+<title>更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics</title>
+<link>https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 21:38:38 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 00:58:37 +0000</pubDate>
+</item>
+<item>
+<title>GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
+<link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</link>
+<guid isPermaLink="true">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</guid>
+<description>GitHub AI &amp; ML</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
 </item>
 <item>
 <title>Global post-election report</title>
@@ -48,6 +56,14 @@
 <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
 </item>
 <item>
+<title>GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API</title>
+<link>https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Fri, 18 Dec 2026 00:46:43 +0000</pubDate>
+</item>
+<item>
 <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
 <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</link>
 <guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</guid>
@@ -62,14 +78,6 @@
 <description>OpenAI Codex Changelog</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles</title>
-<link>https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
 </item>
 <item>
 <title>Sound and Vision, All in One Take
@@ -97,28 +105,20 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>How to use evals to make GitHub Copilot more effective</title>
-<link>https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective</link>
-<guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective</guid>
-<description>GitHub AI &amp; ML</description>
+<title>使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server</title>
+<link>https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</guid>
+<description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 17:31:44 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 21:38:38 +0000</pubDate>
 </item>
 <item>
-<title>Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+<title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
 <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
 <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
-</item>
-<item>
-<title>重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview</title>
-<link>https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 20:17:50 +0000</pubDate>
 </item>
 <item>
 <title>Official Release of Seed1.8: A Generalized Agentic Model</title>
@@ -129,12 +129,28 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Thu, 17 Dec 2026 06:13:55 +0000</pubDate>
 </item>
 <item>
+<title>Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别</title>
+<link>https://www.aibase.com/news/32970</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32970</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Fri, 18 Dec 2026 01:49:50 +0000</pubDate>
+</item>
+<item>
 <title>PerfectTed is making AI everyone’s advantage</title>
 <link>https://openai.com/business/customer-stories/perfectted</link>
 <guid isPermaLink="true">https://openai.com/business/customer-stories/perfectted</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>How to use evals to make GitHub Copilot more effective</title>
+<link>https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective</link>
+<guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective</guid>
+<description>GitHub AI &amp; ML</description>
+<category>官方更新</category>
+<pubDate>Wed, 16 Dec 2026 17:31:44 +0000</pubDate>
 </item>
 <item>
 <title>What artists taught us about creative tools in 2026</title>
@@ -145,28 +161,12 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件</title>
-<link>https://www.aibase.com/news/32963</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32963</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Thu, 17 Dec 2026 16:37:27 +0000</pubDate>
-</item>
-<item>
-<title>Seed Prover 1.5: Advanced Mathematical Reasoning through a Novel Agentic Architecture</title>
-<link>https://seed.bytedance.com/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture</link>
-<guid isPermaLink="true">https://seed.bytedance.com/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture</guid>
-<description>ByteDance Seed Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 06:06:08 +0000</pubDate>
-</item>
-<item>
-<title>Secret risk assessments now show enterprise public leaks</title>
-<link>https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks</guid>
+<title>Customize GitHub Copilot in the cloud with dotfiles</title>
+<link>https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 16:46:51 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
 </item>
 </channel>
 </rss>
