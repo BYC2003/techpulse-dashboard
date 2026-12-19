@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:14:34.895096Z",
+  "generated_at": "2026-12-19T23:23:32.934455Z",
   "window_hours": 48,
   "total_items": 20,
   "items": [
@@ -58,15 +58,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8032,
-      "importance": 0.8032,
-      "importance_score": 0.8032,
+      "score": 0.7994,
+      "importance": 0.7994,
+      "importance_score": 0.7994,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.6844,
+        "recency": 0.6634,
         "story_heat": 0.0
       },
       "category": "official",
@@ -134,7 +134,7 @@
     },
     {
       "story_id": "story_d7fd1369124f",
-      "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "primary_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "source": "Hugging Face Blog",
@@ -142,8 +142,8 @@
       "sources": [
         {
           "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
-          "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "title_zh": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要",
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "title_zh": null,
           "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
           "title_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
           "summary": null,
@@ -167,8 +167,8 @@
       "items": [
         {
           "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
-          "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "title_zh": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要",
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "title_zh": null,
           "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
           "title_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
           "summary": null,
@@ -187,15 +187,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7887,
-      "importance": 0.7887,
-      "importance_score": 0.7887,
+      "score": 0.7856,
+      "importance": 0.7856,
+      "importance_score": 0.7856,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.99,
-        "recency": 0.5593,
+        "recency": 0.5422,
         "story_heat": 0.0
       },
       "category": "official",
@@ -208,8 +208,8 @@
       "latest_at": "2026-12-18T05:00:13Z",
       "primary_item": {
         "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
-        "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-        "title_zh": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要",
+        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "title_zh": null,
         "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
         "title_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
         "summary": null,
@@ -237,7 +237,7 @@
           "source": "Hugging Face Blog",
           "site_id": "official_ai",
           "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-          "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -246,7 +246,7 @@
       ],
       "key_claims": [
         {
-          "claim": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "claim": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
           "claim_type": "analysis",
           "basis_source": "Hugging Face Blog",
           "basis_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -263,7 +263,7 @@
     },
     {
       "story_id": "story_421112a64e6c",
-      "title": "我们如何在 ChatGPT 中构建智能 UI / How we built Intelligent UI in ChatGPT",
+      "title": "How we built Intelligent UI in ChatGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "primary_url": "https://openai.com/index/how-we-built-intelligent-ui",
       "source": "OpenAI News",
@@ -271,8 +271,8 @@
       "sources": [
         {
           "id": "7c41ce35a301c7bb21532533511ec8fc7af1765e",
-          "title": "我们如何在 ChatGPT 中构建智能 UI / How we built Intelligent UI in ChatGPT",
-          "title_zh": "我们如何在 ChatGPT 中构建智能 UI",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "title_zh": null,
           "title_en": "How we built Intelligent UI in ChatGPT",
           "title_original": "How we built Intelligent UI in ChatGPT",
           "summary": null,
@@ -296,8 +296,8 @@
       "items": [
         {
           "id": "7c41ce35a301c7bb21532533511ec8fc7af1765e",
-          "title": "我们如何在 ChatGPT 中构建智能 UI / How we built Intelligent UI in ChatGPT",
-          "title_zh": "我们如何在 ChatGPT 中构建智能 UI",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "title_zh": null,
           "title_en": "How we built Intelligent UI in ChatGPT",
           "title_original": "How we built Intelligent UI in ChatGPT",
           "summary": null,
@@ -316,15 +316,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7851,
-      "importance": 0.7851,
-      "importance_score": 0.7851,
+      "score": 0.7819,
+      "importance": 0.7819,
+      "importance_score": 0.7819,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.584,
+        "recency": 0.5662,
         "story_heat": 0.0
       },
       "category": "official",
@@ -337,8 +337,8 @@
       "latest_at": "2026-12-18T08:00:00Z",
       "primary_item": {
         "id": "7c41ce35a301c7bb21532533511ec8fc7af1765e",
-        "title": "我们如何在 ChatGPT 中构建智能 UI / How we built Intelligent UI in ChatGPT",
-        "title_zh": "我们如何在 ChatGPT 中构建智能 UI",
+        "title": "How we built Intelligent UI in ChatGPT",
+        "title_zh": null,
         "title_en": "How we built Intelligent UI in ChatGPT",
         "title_original": "How we built Intelligent UI in ChatGPT",
         "summary": null,
@@ -366,7 +366,7 @@
           "source": "OpenAI News",
           "site_id": "official_ai",
           "url": "https://openai.com/index/how-we-built-intelligent-ui",
-          "title": "我们如何在 ChatGPT 中构建智能 UI / How we built Intelligent UI in ChatGPT",
+          "title": "How we built Intelligent UI in ChatGPT",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -375,7 +375,7 @@
       ],
       "key_claims": [
         {
-          "claim": "我们如何在 ChatGPT 中构建智能 UI / How we built Intelligent UI in ChatGPT",
+          "claim": "How we built Intelligent UI in ChatGPT",
           "claim_type": "confirmed",
           "basis_source": "OpenAI News",
           "basis_url": "https://openai.com/index/how-we-built-intelligent-ui",
@@ -392,7 +392,7 @@
     },
     {
       "story_id": "story_6d479058974b",
-      "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
+      "title": "Adding custom CodeQL queries to Code Scanning",
       "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
       "primary_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
       "source": "GitHub AI & ML",
@@ -400,8 +400,8 @@
       "sources": [
         {
           "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "title_zh": null,
           "title_en": "Adding custom CodeQL queries to Code Scanning",
           "title_original": "Adding custom CodeQL queries to Code Scanning",
           "summary": null,
@@ -425,8 +425,8 @@
       "items": [
         {
           "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "title_zh": null,
           "title_en": "Adding custom CodeQL queries to Code Scanning",
           "title_original": "Adding custom CodeQL queries to Code Scanning",
           "summary": null,
@@ -445,15 +445,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.782,
-      "importance": 0.782,
-      "importance_score": 0.782,
+      "score": 0.7784,
+      "importance": 0.7784,
+      "importance_score": 0.7784,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6555,
+        "recency": 0.6355,
         "story_heat": 0.0
       },
       "category": "official",
@@ -466,8 +466,8 @@
       "latest_at": "2026-12-18T16:00:00Z",
       "primary_item": {
         "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-        "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-        "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
+        "title": "Adding custom CodeQL queries to Code Scanning",
+        "title_zh": null,
         "title_en": "Adding custom CodeQL queries to Code Scanning",
         "title_original": "Adding custom CodeQL queries to Code Scanning",
         "summary": null,
@@ -495,7 +495,7 @@
           "source": "GitHub AI & ML",
           "site_id": "official_ai",
           "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
+          "title": "Adding custom CodeQL queries to Code Scanning",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -504,7 +504,7 @@
       ],
       "key_claims": [
         {
-          "claim": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
+          "claim": "Adding custom CodeQL queries to Code Scanning",
           "claim_type": "confirmed",
           "basis_source": "GitHub AI & ML",
           "basis_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
@@ -521,7 +521,7 @@
     },
     {
       "story_id": "story_46db83d6d02e",
-      "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
       "primary_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
       "source": "Google AI Blog",
@@ -529,8 +529,8 @@
       "sources": [
         {
           "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "title_zh": null,
           "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
           "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
           "summary": null,
@@ -554,8 +554,8 @@
       "items": [
         {
           "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "title_zh": null,
           "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
           "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
           "summary": null,
@@ -574,15 +574,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.782,
-      "importance": 0.782,
-      "importance_score": 0.782,
+      "score": 0.7784,
+      "importance": 0.7784,
+      "importance_score": 0.7784,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6555,
+        "recency": 0.6355,
         "story_heat": 0.0
       },
       "category": "official",
@@ -595,8 +595,8 @@
       "latest_at": "2026-12-18T16:00:00Z",
       "primary_item": {
         "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-        "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "title_zh": "谷歌2026年回顾：代理时代的研究突破",
+        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "title_zh": null,
         "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
         "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
         "summary": null,
@@ -624,7 +624,7 @@
           "source": "Google AI Blog",
           "site_id": "official_ai",
           "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -633,7 +633,7 @@
       ],
       "key_claims": [
         {
-          "claim": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "claim": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
           "claim_type": "confirmed",
           "basis_source": "Google AI Blog",
           "basis_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
@@ -650,7 +650,7 @@
     },
     {
       "story_id": "story_3d90968c8468",
-      "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
       "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
       "primary_url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
       "source": "GitHub Changelog",
@@ -658,8 +658,8 @@
       "sources": [
         {
           "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
+          "title": "GitHub Copilot models deprecated on December 18, 2026",
+          "title_zh": null,
           "title_en": "GitHub Copilot models deprecated on December 18, 2026",
           "title_original": "GitHub Copilot models deprecated on December 18, 2026",
           "summary": null,
@@ -683,8 +683,8 @@
       "items": [
         {
           "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
+          "title": "GitHub Copilot models deprecated on December 18, 2026",
+          "title_zh": null,
           "title_en": "GitHub Copilot models deprecated on December 18, 2026",
           "title_original": "GitHub Copilot models deprecated on December 18, 2026",
           "summary": null,
@@ -703,15 +703,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7958,
-      "importance": 0.7958,
-      "importance_score": 0.7958,
+      "score": 0.792,
+      "importance": 0.792,
+      "importance_score": 0.792,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.6875,
+        "recency": 0.6665,
         "story_heat": 0.0
       },
       "category": "official",
@@ -724,8 +724,8 @@
       "latest_at": "2026-12-18T19:18:01Z",
       "primary_item": {
         "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-        "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-        "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
+        "title": "GitHub Copilot models deprecated on December 18, 2026",
+        "title_zh": null,
         "title_en": "GitHub Copilot models deprecated on December 18, 2026",
         "title_original": "GitHub Copilot models deprecated on December 18, 2026",
         "summary": null,
@@ -753,7 +753,7 @@
           "source": "GitHub Changelog",
           "site_id": "official_ai",
           "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
+          "title": "GitHub Copilot models deprecated on December 18, 2026",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -762,7 +762,7 @@
       ],
       "key_claims": [
         {
-          "claim": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
+          "claim": "GitHub Copilot models deprecated on December 18, 2026",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
           "basis_url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
@@ -780,7 +780,7 @@
     },
     {
       "story_id": "story_95da44b6d290",
-      "title": "推出具有全双工视频的 GPT-Live-1.2 / Introducing GPT-Live-1.2 with full-duplex video",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "primary_url": "https://openai.com/index/introducing-gpt-live-1-2",
       "source": "OpenAI News",
@@ -788,8 +788,8 @@
       "sources": [
         {
           "id": "7ed42910b5d666083aecd4133e72cbc334d9dd4f",
-          "title": "推出具有全双工视频的 GPT-Live-1.2 / Introducing GPT-Live-1.2 with full-duplex video",
-          "title_zh": "推出具有全双工视频的 GPT-Live-1.2",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "title_zh": null,
           "title_en": "Introducing GPT-Live-1.2 with full-duplex video",
           "title_original": "Introducing GPT-Live-1.2 with full-duplex video",
           "summary": null,
@@ -813,8 +813,8 @@
       "items": [
         {
           "id": "7ed42910b5d666083aecd4133e72cbc334d9dd4f",
-          "title": "推出具有全双工视频的 GPT-Live-1.2 / Introducing GPT-Live-1.2 with full-duplex video",
-          "title_zh": "推出具有全双工视频的 GPT-Live-1.2",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "title_zh": null,
           "title_en": "Introducing GPT-Live-1.2 with full-duplex video",
           "title_original": "Introducing GPT-Live-1.2 with full-duplex video",
           "summary": null,
@@ -833,15 +833,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7851,
-      "importance": 0.7851,
-      "importance_score": 0.7851,
+      "score": 0.7819,
+      "importance": 0.7819,
+      "importance_score": 0.7819,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.584,
+        "recency": 0.5662,
         "story_heat": 0.0
       },
       "category": "official",
@@ -854,8 +854,8 @@
       "latest_at": "2026-12-18T08:00:00Z",
       "primary_item": {
         "id": "7ed42910b5d666083aecd4133e72cbc334d9dd4f",
-        "title": "推出具有全双工视频的 GPT-Live-1.2 / Introducing GPT-Live-1.2 with full-duplex video",
-        "title_zh": "推出具有全双工视频的 GPT-Live-1.2",
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "title_zh": null,
         "title_en": "Introducing GPT-Live-1.2 with full-duplex video",
         "title_original": "Introducing GPT-Live-1.2 with full-duplex video",
         "summary": null,
@@ -883,7 +883,7 @@
           "source": "OpenAI News",
           "site_id": "official_ai",
           "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "title": "推出具有全双工视频的 GPT-Live-1.2 / Introducing GPT-Live-1.2 with full-duplex video",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -892,7 +892,7 @@
       ],
       "key_claims": [
         {
-          "claim": "推出具有全双工视频的 GPT-Live-1.2 / Introducing GPT-Live-1.2 with full-duplex video",
+          "claim": "Introducing GPT-Live-1.2 with full-duplex video",
           "claim_type": "confirmed",
           "basis_source": "OpenAI News",
           "basis_url": "https://openai.com/index/introducing-gpt-live-1-2",
@@ -901,7 +901,6 @@
         }
       ],
       "limits": [
-        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
@@ -963,15 +962,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7737,
-      "importance": 0.7737,
-      "importance_score": 0.7737,
+      "score": 0.7708,
+      "importance": 0.7708,
+      "importance_score": 0.7708,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.5203,
+        "recency": 0.5044,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1092,15 +1091,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7651,
-      "importance": 0.7651,
-      "importance_score": 0.7651,
+      "score": 0.7622,
+      "importance": 0.7622,
+      "importance_score": 0.7622,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.5171,
+        "recency": 0.5013,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1169,7 +1168,7 @@
     },
     {
       "story_id": "story_0ca638711cb6",
-      "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
+      "title": "GitHub Apps now trust Actions workflows as credentials",
       "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
       "primary_url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
       "source": "GitHub Changelog",
@@ -1177,8 +1176,8 @@
       "sources": [
         {
           "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-          "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
+          "title": "GitHub Apps now trust Actions workflows as credentials",
+          "title_zh": null,
           "title_en": "GitHub Apps now trust Actions workflows as credentials",
           "title_original": "GitHub Apps now trust Actions workflows as credentials",
           "summary": null,
@@ -1202,8 +1201,8 @@
       "items": [
         {
           "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-          "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
+          "title": "GitHub Apps now trust Actions workflows as credentials",
+          "title_zh": null,
           "title_en": "GitHub Apps now trust Actions workflows as credentials",
           "title_original": "GitHub Apps now trust Actions workflows as credentials",
           "summary": null,
@@ -1222,15 +1221,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7876,
-      "importance": 0.7876,
-      "importance_score": 0.7876,
+      "score": 0.7838,
+      "importance": 0.7838,
+      "importance_score": 0.7838,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6867,
+        "recency": 0.6657,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1243,8 +1242,8 @@
       "latest_at": "2026-12-18T19:13:01Z",
       "primary_item": {
         "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-        "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-        "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
+        "title": "GitHub Apps now trust Actions workflows as credentials",
+        "title_zh": null,
         "title_en": "GitHub Apps now trust Actions workflows as credentials",
         "title_original": "GitHub Apps now trust Actions workflows as credentials",
         "summary": null,
@@ -1272,7 +1271,7 @@
           "source": "GitHub Changelog",
           "site_id": "official_ai",
           "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
+          "title": "GitHub Apps now trust Actions workflows as credentials",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1281,7 +1280,7 @@
       ],
       "key_claims": [
         {
-          "claim": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
+          "claim": "GitHub Apps now trust Actions workflows as credentials",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
           "basis_url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
@@ -1298,7 +1297,7 @@
     },
     {
       "story_id": "story_d6e090885571",
-      "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督 / Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "primary_url": "https://openai.com/index/human-oversight-of-ai-research",
       "source": "OpenAI News",
@@ -1306,8 +1305,8 @@
       "sources": [
         {
           "id": "1df426554047a014cf6262e649a7cfdd6742071c",
-          "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督 / Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "title_zh": "保持在循环中：衡量人类对代理介导的人工智能研究的监督",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "title_zh": null,
           "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "title_original": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "summary": null,
@@ -1331,8 +1330,8 @@
       "items": [
         {
           "id": "1df426554047a014cf6262e649a7cfdd6742071c",
-          "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督 / Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "title_zh": "保持在循环中：衡量人类对代理介导的人工智能研究的监督",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "title_zh": null,
           "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "title_original": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "summary": null,
@@ -1351,15 +1350,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7826,
-      "importance": 0.7826,
-      "importance_score": 0.7826,
+      "score": 0.7792,
+      "importance": 0.7792,
+      "importance_score": 0.7792,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.6143,
+        "recency": 0.5955,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1372,8 +1371,8 @@
       "latest_at": "2026-12-18T11:30:00Z",
       "primary_item": {
         "id": "1df426554047a014cf6262e649a7cfdd6742071c",
-        "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督 / Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "title_zh": "保持在循环中：衡量人类对代理介导的人工智能研究的监督",
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "title_zh": null,
         "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
         "title_original": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
         "summary": null,
@@ -1401,7 +1400,7 @@
           "source": "OpenAI News",
           "site_id": "official_ai",
           "url": "https://openai.com/index/human-oversight-of-ai-research",
-          "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督 / Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1410,7 +1409,7 @@
       ],
       "key_claims": [
         {
-          "claim": "保持在循环中：衡量人类对代理介导的人工智能研究的监督 / Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "claim": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "claim_type": "confirmed",
           "basis_source": "OpenAI News",
           "basis_url": "https://openai.com/index/human-oversight-of-ai-research",
@@ -1427,7 +1426,7 @@
     },
     {
       "story_id": "story_185e99471056",
-      "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
+      "title": "Separate policy for Copilot in GitHub Mobile",
       "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
       "primary_url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
       "source": "GitHub Changelog",
@@ -1435,8 +1434,8 @@
       "sources": [
         {
           "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
-          "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
-          "title_zh": "GitHub Mobile 中针对 Copilot 的单独政策",
+          "title": "Separate policy for Copilot in GitHub Mobile",
+          "title_zh": null,
           "title_en": "Separate policy for Copilot in GitHub Mobile",
           "title_original": "Separate policy for Copilot in GitHub Mobile",
           "summary": null,
@@ -1460,8 +1459,8 @@
       "items": [
         {
           "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
-          "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
-          "title_zh": "GitHub Mobile 中针对 Copilot 的单独政策",
+          "title": "Separate policy for Copilot in GitHub Mobile",
+          "title_zh": null,
           "title_en": "Separate policy for Copilot in GitHub Mobile",
           "title_original": "Separate policy for Copilot in GitHub Mobile",
           "summary": null,
@@ -1480,15 +1479,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7859,
-      "importance": 0.7859,
-      "importance_score": 0.7859,
+      "score": 0.7824,
+      "importance": 0.7824,
+      "importance_score": 0.7824,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.6327,
+        "recency": 0.6134,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1501,8 +1500,8 @@
       "latest_at": "2026-12-18T13:32:36Z",
       "primary_item": {
         "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
-        "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
-        "title_zh": "GitHub Mobile 中针对 Copilot 的单独政策",
+        "title": "Separate policy for Copilot in GitHub Mobile",
+        "title_zh": null,
         "title_en": "Separate policy for Copilot in GitHub Mobile",
         "title_original": "Separate policy for Copilot in GitHub Mobile",
         "summary": null,
@@ -1530,7 +1529,7 @@
           "source": "GitHub Changelog",
           "site_id": "official_ai",
           "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-          "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
+          "title": "Separate policy for Copilot in GitHub Mobile",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1539,7 +1538,7 @@
       ],
       "key_claims": [
         {
-          "claim": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
+          "claim": "Separate policy for Copilot in GitHub Mobile",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
           "basis_url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
@@ -1557,7 +1556,7 @@
     },
     {
       "story_id": "story_6fb8589b548e",
-      "title": "一家小型财富公司如何运用 ChatGPT、Codex 和dots / How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "primary_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "source": "OpenAI News",
@@ -1565,8 +1564,8 @@
       "sources": [
         {
           "id": "33b3b2f58129888631c781ea736ae1c60605f437",
-          "title": "一家小型财富公司如何运用 ChatGPT、Codex 和dots / How a small wealth firm puts ChatGPT, Codex, and dots to work",
-          "title_zh": "一家小型财富公司如何运用 ChatGPT、Codex 和dots",
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "title_zh": null,
           "title_en": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
           "title_original": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
           "summary": null,
@@ -1590,8 +1589,8 @@
       "items": [
         {
           "id": "33b3b2f58129888631c781ea736ae1c60605f437",
-          "title": "一家小型财富公司如何运用 ChatGPT、Codex 和dots / How a small wealth firm puts ChatGPT, Codex, and dots to work",
-          "title_zh": "一家小型财富公司如何运用 ChatGPT、Codex 和dots",
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "title_zh": null,
           "title_en": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
           "title_original": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
           "summary": null,
@@ -1610,15 +1609,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7817,
-      "importance": 0.7817,
-      "importance_score": 0.7817,
+      "score": 0.7788,
+      "importance": 0.7788,
+      "importance_score": 0.7788,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.99,
-        "recency": 0.5203,
+        "recency": 0.5044,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1631,8 +1630,8 @@
       "latest_at": "2026-12-18T00:00:00Z",
       "primary_item": {
         "id": "33b3b2f58129888631c781ea736ae1c60605f437",
-        "title": "一家小型财富公司如何运用 ChatGPT、Codex 和dots / How a small wealth firm puts ChatGPT, Codex, and dots to work",
-        "title_zh": "一家小型财富公司如何运用 ChatGPT、Codex 和dots",
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "title_zh": null,
         "title_en": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
         "title_original": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
         "summary": null,
@@ -1660,7 +1659,7 @@
           "source": "OpenAI News",
           "site_id": "official_ai",
           "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-          "title": "一家小型财富公司如何运用 ChatGPT、Codex 和dots / How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1669,7 +1668,7 @@
       ],
       "key_claims": [
         {
-          "claim": "一家小型财富公司如何运用 ChatGPT、Codex 和dots / How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "claim": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
           "claim_type": "confirmed",
           "basis_source": "OpenAI News",
           "basis_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
@@ -1686,7 +1685,7 @@
     },
     {
       "story_id": "story_77543f6498a1",
-      "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
+      "title": "AI Scan adds alerts for weak and classical cryptography",
       "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
       "primary_url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
       "source": "GitHub Changelog",
@@ -1694,8 +1693,8 @@
       "sources": [
         {
           "id": "bb3b81fc8878408953a227409becb506ded315a0",
-          "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
-          "title_zh": "AI Scan 添加了针对弱加密和经典加密的警报",
+          "title": "AI Scan adds alerts for weak and classical cryptography",
+          "title_zh": null,
           "title_en": "AI Scan adds alerts for weak and classical cryptography",
           "title_original": "AI Scan adds alerts for weak and classical cryptography",
           "summary": null,
@@ -1719,8 +1718,8 @@
       "items": [
         {
           "id": "bb3b81fc8878408953a227409becb506ded315a0",
-          "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
-          "title_zh": "AI Scan 添加了针对弱加密和经典加密的警报",
+          "title": "AI Scan adds alerts for weak and classical cryptography",
+          "title_zh": null,
           "title_en": "AI Scan adds alerts for weak and classical cryptography",
           "title_original": "AI Scan adds alerts for weak and classical cryptography",
           "summary": null,
@@ -1739,15 +1738,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.778,
-      "importance": 0.778,
-      "importance_score": 0.778,
+      "score": 0.7745,
+      "importance": 0.7745,
+      "importance_score": 0.7745,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6334,
+        "recency": 0.6141,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1760,8 +1759,8 @@
       "latest_at": "2026-12-18T13:37:18Z",
       "primary_item": {
         "id": "bb3b81fc8878408953a227409becb506ded315a0",
-        "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
-        "title_zh": "AI Scan 添加了针对弱加密和经典加密的警报",
+        "title": "AI Scan adds alerts for weak and classical cryptography",
+        "title_zh": null,
         "title_en": "AI Scan adds alerts for weak and classical cryptography",
         "title_original": "AI Scan adds alerts for weak and classical cryptography",
         "summary": null,
@@ -1789,7 +1788,7 @@
           "source": "GitHub Changelog",
           "site_id": "official_ai",
           "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-          "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
+          "title": "AI Scan adds alerts for weak and classical cryptography",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1798,7 +1797,7 @@
       ],
       "key_claims": [
         {
-          "claim": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
+          "claim": "AI Scan adds alerts for weak and classical cryptography",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
           "basis_url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
@@ -1861,8 +1860,8 @@
         },
         {
           "id": "e07ba6da163d282179b2ea9b0d4c04469916ee7d",
-          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-          "title_zh": null,
+          "title": "MIT + 无条款许可证 (MITNC-1.0) / MIT + NO CLAUDE License (MITNC-1.0)",
+          "title_zh": "MIT + 无条款许可证 (MITNC-1.0)",
           "title_en": "MIT + NO CLAUDE License (MITNC-1.0)",
           "title_original": "MIT + NO CLAUDE License (MITNC-1.0)",
           "summary": null,
@@ -1946,8 +1945,8 @@
         },
         {
           "id": "e07ba6da163d282179b2ea9b0d4c04469916ee7d",
-          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-          "title_zh": null,
+          "title": "MIT + 无条款许可证 (MITNC-1.0) / MIT + NO CLAUDE License (MITNC-1.0)",
+          "title_zh": "MIT + 无条款许可证 (MITNC-1.0)",
           "title_en": "MIT + NO CLAUDE License (MITNC-1.0)",
           "title_original": "MIT + NO CLAUDE License (MITNC-1.0)",
           "summary": null,
@@ -1985,15 +1984,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.6566,
-      "importance": 0.6566,
-      "importance_score": 0.6566,
+      "score": 0.6515,
+      "importance": 0.6515,
+      "importance_score": 0.6515,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.54,
         "ai_relevance": 0.71,
-        "recency": 0.9304,
+        "recency": 0.902,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -2053,7 +2052,7 @@
           "source": "hackernews",
           "site_id": "newsnow",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "title": "MIT + 无条款许可证 (MITNC-1.0) / MIT + NO CLAUDE License (MITNC-1.0)",
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "role": "aggregator",
@@ -2144,15 +2143,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7657,
-      "importance": 0.7657,
-      "importance_score": 0.7657,
+      "score": 0.7628,
+      "importance": 0.7628,
+      "importance_score": 0.7628,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.5203,
+        "recency": 0.5044,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2261,7 +2260,7 @@
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-12-19T21:05:22.499000Z",
+          "published_at": "2026-12-19T23:05:41.721000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2306,7 +2305,7 @@
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-12-19T21:05:22.499000Z",
+          "published_at": "2026-12-19T23:05:41.721000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2328,8 +2327,8 @@
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-19T21:05:22.499000Z",
-      "latest_at": "2026-12-19T21:14:34.895096Z",
+      "earliest_at": "2026-12-19T23:05:41.721000Z",
+      "latest_at": "2026-12-19T23:23:32.934455Z",
       "primary_item": {
         "id": "676140d10049023bf480495c5374f9cd0fe1e376",
         "title": "0x4m4/hexstrike-ai — HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
@@ -2415,7 +2414,7 @@
     },
     {
       "story_id": "story_7ae9faac1bb6",
-      "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
       "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
       "primary_url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
       "source": "GitHub Changelog",
@@ -2423,8 +2422,8 @@
       "sources": [
         {
           "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
-          "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
-          "title_zh": "更正了 Copilot 使用指标中的 VS Code 代理计数",
+          "title": "Corrected VS Code agent counts in Copilot usage metrics",
+          "title_zh": null,
           "title_en": "Corrected VS Code agent counts in Copilot usage metrics",
           "title_original": "Corrected VS Code agent counts in Copilot usage metrics",
           "summary": null,
@@ -2448,8 +2447,8 @@
       "items": [
         {
           "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
-          "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
-          "title_zh": "更正了 Copilot 使用指标中的 VS Code 代理计数",
+          "title": "Corrected VS Code agent counts in Copilot usage metrics",
+          "title_zh": null,
           "title_en": "Corrected VS Code agent counts in Copilot usage metrics",
           "title_original": "Corrected VS Code agent counts in Copilot usage metrics",
           "summary": null,
@@ -2468,15 +2467,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.767,
-      "importance": 0.767,
-      "importance_score": 0.767,
+      "score": 0.7641,
+      "importance": 0.7641,
+      "importance_score": 0.7641,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.5277,
+        "recency": 0.5116,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2489,8 +2488,8 @@
       "latest_at": "2026-12-18T00:58:37Z",
       "primary_item": {
         "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
-        "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
-        "title_zh": "更正了 Copilot 使用指标中的 VS Code 代理计数",
+        "title": "Corrected VS Code agent counts in Copilot usage metrics",
+        "title_zh": null,
         "title_en": "Corrected VS Code agent counts in Copilot usage metrics",
         "title_original": "Corrected VS Code agent counts in Copilot usage metrics",
         "summary": null,
@@ -2518,7 +2517,7 @@
           "source": "GitHub Changelog",
           "site_id": "official_ai",
           "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
-          "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+          "title": "Corrected VS Code agent counts in Copilot usage metrics",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -2527,7 +2526,7 @@
       ],
       "key_claims": [
         {
-          "claim": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+          "claim": "Corrected VS Code agent counts in Copilot usage metrics",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
           "basis_url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
@@ -2597,15 +2596,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7657,
-      "importance": 0.7657,
-      "importance_score": 0.7657,
+      "score": 0.7628,
+      "importance": 0.7628,
+      "importance_score": 0.7628,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.5203,
+        "recency": 0.5044,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2672,169 +2671,130 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_4b2ff71455f3",
-      "title": "Anthropic 正在成为对科学自由最大的威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "primary_url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "Hacker News 首页",
-      "source_name": "OPML RSS",
+      "story_id": "story_3414631f57bb",
+      "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+      "url": "https://www.producthunt.com/products/deepseek",
+      "primary_url": "https://www.producthunt.com/products/deepseek",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "03176bd8e0c714921328f4fe8ecb5da6fe78d783",
-          "title": "Anthropic 正在成为对科学自由最大的威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
-          "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "summary": null,
+          "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
+          "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
+          "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "summary": "Open-weight 1M-context model with parallel tool execution",
           "recommend_reason_zh": null,
-          "url": "https://twitter.com/mark_k/status/2134189805395120497",
-          "source": "Hacker News 首页",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
           "source_tier": "community",
-          "source_tier_label": "社区发现",
+          "source_tier_label": "新产品",
           "source_tier_rank": 2,
-          "published_at": "2026-12-19T14:06:24Z",
-          "updated_at": null,
-          "recency_basis": null
+          "published_at": "2026-12-14T12:34:12Z",
+          "updated_at": "2026-12-19T23:23:58Z",
+          "recency_basis": "updated_at"
         },
         {
-          "id": "47e262b6a19c6d768d69800f736e98620e0c727b",
-          "title": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "title_en": null,
-          "title_original": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/mark_k/status/2134189805395120497",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "source_tier_rank": 5,
-          "published_at": "2026-12-19T15:27:40.656000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "1fdef7cfd2af526abcfdbe6d2da1523c545c993e",
-          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "id": "2466163aeba3c991b1c47368ac339e0a3afcf6f6",
+          "title": "DeepSeek-V4.1-Flash-1214",
           "title_zh": null,
-          "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_en": "DeepSeek-V4.1-Flash-1214",
+          "title_original": "DeepSeek-V4.1-Flash-1214",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50965083",
-          "source": "hackernews",
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-12-19T14:06:24Z",
+          "published_at": "2026-12-19T23:16:12.485000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
-        "Hacker News 首页",
-        "hackernews",
-        "twitter.com"
+        "Product Hunt",
+        "producthunt"
       ],
       "items": [
         {
-          "id": "03176bd8e0c714921328f4fe8ecb5da6fe78d783",
-          "title": "Anthropic 正在成为对科学自由最大的威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
-          "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "summary": null,
+          "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
+          "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
+          "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "summary": "Open-weight 1M-context model with parallel tool execution",
           "recommend_reason_zh": null,
-          "url": "https://twitter.com/mark_k/status/2134189805395120497",
-          "source": "Hacker News 首页",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
           "source_tier": "community",
-          "source_tier_label": "社区发现",
+          "source_tier_label": "新产品",
           "source_tier_rank": 2,
-          "published_at": "2026-12-19T14:06:24Z",
-          "updated_at": null,
-          "recency_basis": null
+          "published_at": "2026-12-14T12:34:12Z",
+          "updated_at": "2026-12-19T23:23:58Z",
+          "recency_basis": "updated_at"
         },
         {
-          "id": "47e262b6a19c6d768d69800f736e98620e0c727b",
-          "title": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "title_en": null,
-          "title_original": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/mark_k/status/2134189805395120497",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "source_tier_rank": 5,
-          "published_at": "2026-12-19T15:27:40.656000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "1fdef7cfd2af526abcfdbe6d2da1523c545c993e",
-          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "id": "2466163aeba3c991b1c47368ac339e0a3afcf6f6",
+          "title": "DeepSeek-V4.1-Flash-1214",
           "title_zh": null,
-          "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_en": "DeepSeek-V4.1-Flash-1214",
+          "title_original": "DeepSeek-V4.1-Flash-1214",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50965083",
-          "source": "hackernews",
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-12-19T14:06:24Z",
+          "published_at": "2026-12-19T23:16:12.485000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.6265,
-      "importance": 0.6265,
-      "importance_score": 0.6265,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.5112,
+        "editorial": 0.468,
         "source_tier": 0.54,
-        "ai_relevance": 0.71,
-        "recency": 0.9021,
-        "story_heat": 0.5
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-19T14:06:24Z",
-      "latest_at": "2026-12-19T15:27:40.656000Z",
+      "earliest_at": "2026-12-19T23:16:12.485000Z",
+      "latest_at": "2026-12-19T23:23:58Z",
       "primary_item": {
-        "id": "03176bd8e0c714921328f4fe8ecb5da6fe78d783",
-        "title": "Anthropic 正在成为对科学自由最大的威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
-        "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
-        "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
-        "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
-        "summary": null,
+        "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
+        "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+        "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
+        "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+        "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+        "summary": "Open-weight 1M-context model with parallel tool execution",
         "recommend_reason_zh": null,
-        "url": "https://twitter.com/mark_k/status/2134189805395120497",
-        "source": "Hacker News 首页",
-        "source_name": "OPML RSS",
-        "site_id": "opmlrss",
+        "url": "https://www.producthunt.com/products/deepseek",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
+        "site_id": "producthunt",
         "source_tier": "community",
-        "source_tier_label": "社区发现"
+        "source_tier_label": "新产品"
       },
       "claim_status": "reported",
       "claim_status_label": "媒体报道",
@@ -2844,35 +2804,25 @@
       "primary_source_url": null,
       "official_source_present": false,
       "verification_level": "single_report",
-      "verification_score": 43,
+      "verification_score": 48,
       "review_required": true,
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "Hacker News 首页",
-          "site_id": "opmlrss",
-          "url": "https://twitter.com/mark_k/status/2134189805395120497",
-          "title": "Anthropic 正在成为对科学自由最大的威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
+          "source": "Product Hunt",
+          "site_id": "producthunt",
+          "url": "https://www.producthunt.com/products/deepseek",
+          "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
           "source_tier": "community",
           "source_tier_label": "社区发现",
           "role": "primary_report",
           "is_aggregator": false
         },
         {
-          "source": "twitter.com",
-          "site_id": "buzzing",
-          "url": "https://twitter.com/mark_k/status/2134189805395120497",
-          "title": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "role": "aggregator",
-          "is_aggregator": true
-        },
-        {
-          "source": "hackernews",
+          "source": "producthunt",
           "site_id": "newsnow",
-          "url": "https://news.ycombinator.com/item?id=50965083",
-          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "url": "https://www.producthunt.com/products/deepseek",
+          "title": "DeepSeek-V4.1-Flash-1214",
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "role": "aggregator",
@@ -2881,22 +2831,30 @@
       ],
       "key_claims": [
         {
-          "claim": "Anthropic 正在成为对科学自由最大的威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
+          "claim": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
           "claim_type": "reported",
-          "basis_source": "Hacker News 首页",
-          "basis_url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "basis_source": "Product Hunt",
+          "basis_url": "https://www.producthunt.com/products/deepseek",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        },
+        {
+          "claim": "Open-weight 1M-context model with parallel tool execution",
+          "claim_type": "reported",
+          "basis_source": "Product Hunt",
+          "basis_url": "https://www.producthunt.com/products/deepseek",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
         "社区榜单或产品发现页不等于官方发布，不能直接当成已确认新闻。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。"
       ],
       "independent_source_count": 1,
-      "repost_count": 2,
-      "summary_missing": true
+      "repost_count": 1,
+      "summary_missing": false
     }
   ]
 }
