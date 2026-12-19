@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:27:41.580075+00:00",
+  "generated_at": "2026-12-19T17:41:58.185221+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -375,30 +375,6 @@
     "source_url": "https://huggingface.co/papers",
     "items": [
       {
-        "id": "2612.23279",
-        "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-        "authors": [
-          "Kirill Borodin",
-          "Maxim Maslov",
-          "Vasilii Kudryavtsev",
-          "German Berezin",
-          "Ksenia Lysikova",
-          "Nikita Vasiliev",
-          "Ivan Viakhirev",
-          "Grach Mkrtchian"
-        ],
-        "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 346,
-        "comments": 4,
-        "discussion_score": 3468.74,
-        "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%,…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.23279",
-        "arxiv_url": "https://arxiv.org/abs/2612.23279",
-        "discussion_url": "https://huggingface.co/papers/2612.23279",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.11568",
         "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
         "authors": [
@@ -412,9 +388,9 @@
           "Jianhan Liao"
         ],
         "published_at": "2026-12-07T00:00:00+00:00",
-        "upvotes": 103,
+        "upvotes": 105,
         "comments": 3,
-        "discussion_score": 1036.4,
+        "discussion_score": 1056.39,
         "summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
         "keywords": [
           "User Attention Prediction",
@@ -445,14 +421,38 @@
           "Guangyang Wu"
         ],
         "published_at": "2026-12-17T14:40:56+00:00",
-        "upvotes": 77,
+        "upvotes": 80,
         "comments": 2,
-        "discussion_score": 774.91,
+        "discussion_score": 804.9,
         "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.28817",
         "arxiv_url": "https://arxiv.org/abs/2612.28817",
         "discussion_url": "https://huggingface.co/papers/2612.28817",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.23279",
+        "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+        "authors": [
+          "Kirill Borodin",
+          "Maxim Maslov",
+          "Vasilii Kudryavtsev",
+          "German Berezin",
+          "Ksenia Lysikova",
+          "Nikita Vasiliev",
+          "Ivan Viakhirev",
+          "Grach Mkrtchian"
+        ],
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "upvotes": 69,
+        "comments": 4,
+        "discussion_score": 698.73,
+        "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%,…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.23279",
+        "arxiv_url": "https://arxiv.org/abs/2612.23279",
+        "discussion_url": "https://huggingface.co/papers/2612.23279",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -469,9 +469,9 @@
           "Zhen Dong"
         ],
         "published_at": "2026-12-17T17:08:15+00:00",
-        "upvotes": 63,
+        "upvotes": 64,
         "comments": 2,
-        "discussion_score": 634.91,
+        "discussion_score": 644.9,
         "summary": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.",
         "keywords": [
           "on-device inference",
@@ -502,9 +502,9 @@
           "Xinyue Deng"
         ],
         "published_at": "2026-12-16T00:00:00+00:00",
-        "upvotes": 58,
+        "upvotes": 59,
         "comments": 2,
-        "discussion_score": 584.83,
+        "discussion_score": 594.82,
         "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchang…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.25958",
@@ -528,12 +528,36 @@
         "published_at": "2026-12-17T17:43:42+00:00",
         "upvotes": 57,
         "comments": 2,
-        "discussion_score": 574.92,
+        "discussion_score": 574.9,
         "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned wo…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.29238",
         "arxiv_url": "https://arxiv.org/abs/2612.29238",
         "discussion_url": "https://huggingface.co/papers/2612.29238",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.25628",
+        "title": "FEAL: The First Exam for Agentic Laboratories",
+        "authors": [
+          "Renxiong Wang",
+          "Jingxuan Fan",
+          "Xueying Ding",
+          "Harish Adsule",
+          "Summer Eunhyung Ann",
+          "Yiran Cheng",
+          "Emma Covey",
+          "Xiangfeng \"William\" Deng"
+        ],
+        "published_at": "2026-12-15T00:00:00+00:00",
+        "upvotes": 51,
+        "comments": 2,
+        "discussion_score": 514.77,
+        "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.25628",
+        "arxiv_url": "https://arxiv.org/abs/2612.25628",
+        "discussion_url": "https://huggingface.co/papers/2612.25628",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -552,7 +576,7 @@
         "published_at": "2026-12-16T19:04:53+00:00",
         "upvotes": 50,
         "comments": 2,
-        "discussion_score": 504.87,
+        "discussion_score": 504.86,
         "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllabora…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.27404",
@@ -576,7 +600,7 @@
         "published_at": "2026-12-17T16:56:37+00:00",
         "upvotes": 48,
         "comments": 1,
-        "discussion_score": 482.91,
+        "discussion_score": 482.9,
         "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debu…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.29132",
@@ -598,43 +622,14 @@
           "Fadillah Adamsyah Maani"
         ],
         "published_at": "2026-12-17T18:54:49+00:00",
-        "upvotes": 43,
+        "upvotes": 46,
         "comments": 3,
-        "discussion_score": 436.92,
+        "discussion_score": 466.91,
         "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier model…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.29408",
         "arxiv_url": "https://arxiv.org/abs/2612.29408",
         "discussion_url": "https://huggingface.co/papers/2612.29408",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.26075",
-        "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
-        "authors": [
-          "Junwei Chen",
-          "Jinrui Zhang",
-          "Zhiyuan Qi",
-          "Lei Zhang"
-        ],
-        "published_at": "2026-12-16T00:00:00+00:00",
-        "upvotes": 43,
-        "comments": 3,
-        "discussion_score": 436.83,
-        "summary": "StreamDuo harmonizes past and present by distilling history and realtime teachers into a unified student for streaming video understanding under fixed memory.",
-        "keywords": [
-          "streaming video understanding",
-          "multimodal large language models",
-          "memory budget",
-          "historical memory",
-          "recent frames",
-          "clip captions",
-          "on-policy self-distillation",
-          "privileged information"
-        ],
-        "url": "https://arxiv.org/abs/2612.26075",
-        "arxiv_url": "https://arxiv.org/abs/2612.26075",
-        "discussion_url": "https://huggingface.co/papers/2612.26075",
         "source": "Hugging Face Daily Papers"
       }
     ]
