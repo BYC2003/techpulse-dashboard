@@ -5,15 +5,15 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 19 Dec 2026 01:16:08 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 06:17:37 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
-<title>支持全双工视频的 GPT‑Live‑1.2 / Introducing GPT-Live-1.2 with full-duplex video</title>
+<title>Introducing GPT-Live-1.2 with full-duplex video</title>
 <link>https://openai.com/index/introducing-gpt-live-1-2</link>
 <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 16:47:51 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 16:04:39 +0000</pubDate>
 </item>
 <item>
 <title>Gemini Helium in GitHub Copilot</title>
@@ -64,20 +64,12 @@
 <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
-<link>https://huggingface.co/blog/qwen4-harness-adapters</link>
-<guid isPermaLink="true">https://huggingface.co/blog/qwen4-harness-adapters</guid>
+<title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+<link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials</title>
-<link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 19:13:01 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
 </item>
 <item>
 <title>Sound and Vision, All in One Take
@@ -97,28 +89,20 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
 </item>
 <item>
+<title>GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials</title>
+<link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Fri, 18 Dec 2026 19:13:01 +0000</pubDate>
+</item>
+<item>
 <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
 <link>https://openai.com/index/human-oversight-of-ai-research</link>
 <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-</item>
-<item>
-<title>Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research</title>
-<link>https://www.minimax.io/blog/m4-rl-mopd</link>
-<guid isPermaLink="true">https://www.minimax.io/blog/m4-rl-mopd</guid>
-<description>MiniMax Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 03:56:33 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证</title>
-<link>https://www.aibase.com/news/32989</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32989</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 17:16:08 +0000</pubDate>
 </item>
 <item>
 <title>Introducing EmbeddingGemma for Biomedicine</title>
@@ -129,12 +113,20 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
-<link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+<title>Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证</title>
+<link>https://www.aibase.com/news/32989</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32989</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Fri, 18 Dec 2026 17:17:37 +0000</pubDate>
+</item>
+<item>
+<title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
+<link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+<guid isPermaLink="true">https://huggingface.co/blog/qwen4-harness-adapters</guid>
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Separate policy for Copilot in GitHub Mobile</title>
@@ -145,14 +137,6 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Fri, 18 Dec 2026 13:32:36 +0000</pubDate>
 </item>
 <item>
-<title>Official Release of Seed1.8: A Generalized Agentic Model</title>
-<link>https://seed.bytedance.com/blog/official-release-of-seed1-8-a-generalized-agentic-model</link>
-<guid isPermaLink="true">https://seed.bytedance.com/blog/official-release-of-seed1-8-a-generalized-agentic-model</guid>
-<description>ByteDance Seed Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 06:13:55 +0000</pubDate>
-</item>
-<item>
 <title>How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
 <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
 <guid isPermaLink="true">https://openai.com/business/customer-stories/abundance-wealth-counselors</guid>
@@ -161,12 +145,28 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
+<link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app</link>
+<guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/google-finance-ios-app</guid>
+<description>Google AI Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Anthropic发布“Claude猜想”目录含270条生物学假设，最高资助1亿美元推进验证</title>
 <link>https://www.aibase.com/news/32988</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32988</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 17:16:08 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 17:17:37 +0000</pubDate>
+</item>
+<item>
+<title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+<link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
 </item>
 </channel>
 </rss>
