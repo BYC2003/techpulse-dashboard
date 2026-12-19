@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 21:56:45 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 01:16:08 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>支持全双工视频的 GPT‑Live‑1.2 / Introducing GPT-Live-1.2 with full-duplex video</title>
@@ -24,6 +24,14 @@
 <pubDate>Fri, 18 Dec 2026 18:58:43 +0000</pubDate>
 </item>
 <item>
+<title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+<link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
+</item>
+<item>
 <title>将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning</title>
 <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning</link>
 <guid isPermaLink="true">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning</guid>
@@ -38,14 +46,6 @@
 <description>Google AI Blog</description>
 <category>官方更新</category>
 <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-<link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
 </item>
 <item>
 <title>GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026</title>
@@ -72,28 +72,12 @@
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Codex CLI 0.179.0</title>
-<link>https://developers.openai.com/codex/changelog</link>
-<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
-<description>OpenAI Codex Changelog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials</title>
 <link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Fri, 18 Dec 2026 19:13:01 +0000</pubDate>
-</item>
-<item>
-<title>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
-<link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</link>
-<guid isPermaLink="true">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</guid>
-<description>GitHub AI &amp; ML</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
 </item>
 <item>
 <title>Sound and Vision, All in One Take
@@ -103,6 +87,14 @@ The Official Release of Seedance 1.5 pro</title>
 <description>ByteDance Seed Blog</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 06:43:20 +0000</pubDate>
+</item>
+<item>
+<title>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
+<link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</link>
+<guid isPermaLink="true">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</guid>
+<description>GitHub AI &amp; ML</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
 </item>
 <item>
 <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
@@ -126,7 +118,7 @@ The Official Release of Seedance 1.5 pro</title>
 <guid isPermaLink="true">https://www.aibase.com/news/32989</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 16:56:45 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 17:16:08 +0000</pubDate>
 </item>
 <item>
 <title>Introducing EmbeddingGemma for Biomedicine</title>
@@ -145,7 +137,7 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
 </item>
 <item>
-<title>GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile</title>
+<title>Separate policy for Copilot in GitHub Mobile</title>
 <link>https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga</guid>
 <description>GitHub Changelog</description>
@@ -161,12 +153,20 @@ The Official Release of Seedance 1.5 pro</title>
 <pubDate>Thu, 17 Dec 2026 06:13:55 +0000</pubDate>
 </item>
 <item>
+<title>How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
+<link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/abundance-wealth-counselors</guid>
+<description>OpenAI News</description>
+<category>官方更新</category>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Anthropic发布“Claude猜想”目录含270条生物学假设，最高资助1亿美元推进验证</title>
 <link>https://www.aibase.com/news/32988</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32988</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 16:56:45 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 17:16:08 +0000</pubDate>
 </item>
 </channel>
 </rss>
