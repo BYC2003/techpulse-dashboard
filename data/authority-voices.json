@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T05:00:32.740482+00:00",
+  "generated_at": "2026-12-20T08:23:01.649783+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
   "item_count": 24,
-  "ok_source_count": 10,
+  "ok_source_count": 8,
   "source_count": 10,
   "sources": [
     {
@@ -13,11 +13,10 @@
       "url": "https://blog.neurips.cc/feed/",
       "kind": "conference",
       "trust": "official",
-      "ok": true,
-      "items_scanned": 10,
-      "items_kept": 4,
-      "error": "",
-      "latest_at": "2026-12-15T17:05:00+00:00"
+      "ok": false,
+      "items_scanned": 0,
+      "items_kept": 0,
+      "error": "feed has no entries"
     },
     {
       "id": "iclr_blog",
@@ -25,10 +24,10 @@
       "url": "https://blog.iclr.cc/feed/",
       "kind": "conference",
       "trust": "official",
-      "ok": true,
-      "items_scanned": 10,
+      "ok": false,
+      "items_scanned": 0,
       "items_kept": 0,
-      "error": ""
+      "error": "feed has no entries"
     },
     {
       "id": "google_research",
@@ -309,21 +308,6 @@
       "is_opinion": true
     },
     {
-      "id": "4c58325b8b1641a2",
-      "title": "Our Continued Support for OpenReview",
-      "url": "https://blog.neurips.cc/2026/12/15/our-continued-support-for-openreview/",
-      "summary": "NeurIPS Foundation Board, December 15, 2026 Today, OpenReview published a letter to the AI research community outlining plans to improve the peer review process and fund OpenReview through submission fees beginning in 2027. NeurIPS shares the goal of a stronger peer review platform. OpenReview hosts the review of Neur…",
-      "published_at": "2026-12-15T17:05:00+00:00",
-      "source_id": "neurips_blog",
-      "source_name": "NeurIPS Blog",
-      "source_kind": "conference",
-      "category": "conference",
-      "trust": "official",
-      "trust_label": "会议官方",
-      "verification": "会议官方页面，具体安排以原文为准",
-      "is_opinion": false
-    },
-    {
       "id": "41bc0bac7597f5b5",
       "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
       "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
@@ -399,21 +383,6 @@
       "is_opinion": false
     },
     {
-      "id": "709cdad6d628f60b",
-      "title": "NeurIPS 2026 Test of Time Paper Award",
-      "url": "https://blog.neurips.cc/2026/12/12/neurips-2026-test-of-time-paper-award/",
-      "summary": "Each year, the NeurIPS Test of Time Paper Award recognizes a paper published ten years earlier that has had a lasting impact on the field. This year, we celebrate a paper from NeurIPS 2016 that has profoundly shaped how the machine learning community thinks about fairness. The NeurIPS 2026 Test of Time Paper Award goe…",
-      "published_at": "2026-12-13T07:36:41+00:00",
-      "source_id": "neurips_blog",
-      "source_name": "NeurIPS Blog",
-      "source_kind": "conference",
-      "category": "conference",
-      "trust": "official",
-      "trust_label": "会议官方",
-      "verification": "会议官方页面，具体安排以原文为准",
-      "is_opinion": false
-    },
-    {
       "id": "dda2a39a5f8b4457",
       "title": "10 years: From a landmark paper to one million AI eye screenings",
       "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
@@ -474,18 +443,48 @@
       "is_opinion": false
     },
     {
-      "id": "0cf1e07bf8dbfad3",
-      "title": "NeurIPS 2026 Best Paper Awards",
-      "url": "https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/",
-      "summary": "Congratulate the recipients of this year’s five Best Paper Awards and four Best Paper Runner-Up awards, which are announced at the opening of NeurIPS 2026. Six papers are recognized in the Main Track and three in the Evaluations and Datasets Track. The authors will present their work in Sydney, Paris, and Atlanta. All…",
-      "published_at": "2026-12-08T15:13:59+00:00",
-      "source_id": "neurips_blog",
-      "source_name": "NeurIPS Blog",
-      "source_kind": "conference",
+      "id": "6bed0dc13403bf97",
+      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs trac…",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "source_id": "bair",
+      "source_name": "Berkeley AI Research",
+      "source_kind": "research",
       "category": "conference",
-      "trust": "official",
-      "trust_label": "会议官方",
+      "trust": "research",
+      "trust_label": "研究机构",
       "verification": "会议官方页面，具体安排以原文为准",
+      "is_opinion": false
+    },
+    {
+      "id": "87f11c926c7c4e52",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "summary": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
+      "published_at": "2026-12-02T19:23:03+00:00",
+      "source_id": "dwarkesh",
+      "source_name": "Dwarkesh Podcast",
+      "source_kind": "interview",
+      "category": "interview",
+      "trust": "interview",
+      "trust_label": "访谈观点",
+      "verification": "访谈观点，需区分事实与受访者判断",
+      "is_opinion": true
+    },
+    {
+      "id": "4a324d064f1311a5",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like…",
+      "published_at": "2026-11-30T17:00:54+00:00",
+      "source_id": "microsoft_research",
+      "source_name": "Microsoft Research",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
       "is_opinion": false
     }
   ]
