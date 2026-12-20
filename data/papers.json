@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:07:04.348868+00:00",
+  "generated_at": "2026-12-20T22:19:52.842480+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -421,9 +421,9 @@
           "Grach Mkrtchian"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 94,
+        "upvotes": 98,
         "comments": 4,
-        "discussion_score": 948.67,
+        "discussion_score": 988.67,
         "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%,…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.23279",
@@ -447,7 +447,7 @@
         "published_at": "2026-12-17T14:40:56+00:00",
         "upvotes": 88,
         "comments": 4,
-        "discussion_score": 888.85,
+        "discussion_score": 888.84,
         "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.28817",
@@ -550,9 +550,9 @@
           "Xiangfeng \"William\" Deng"
         ],
         "published_at": "2026-12-15T00:00:00+00:00",
-        "upvotes": 52,
+        "upvotes": 53,
         "comments": 2,
-        "discussion_score": 524.72,
+        "discussion_score": 534.72,
         "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.25628",
@@ -600,7 +600,7 @@
         "published_at": "2026-12-16T19:04:53+00:00",
         "upvotes": 50,
         "comments": 4,
-        "discussion_score": 508.81,
+        "discussion_score": 508.8,
         "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllabora…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.27404",
