@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:14:08.187629+00:00",
+  "generated_at": "2026-12-21T22:42:34.077398+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Grach Mkrtchian"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 128,
+        "upvotes": 133,
         "comments": 4,
-        "discussion_score": 1288.63,
+        "discussion_score": 1338.62,
         "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%,…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.23279",
@@ -411,9 +411,9 @@
           "Yijiang Li"
         ],
         "published_at": "2026-12-08T00:00:00+00:00",
-        "upvotes": 113,
+        "upvotes": 133,
         "comments": 3,
-        "discussion_score": 1136.35,
+        "discussion_score": 1336.34,
         "summary": "Systematic ablations reveal that Thinking With Images functions primarily as a learned resolution gap-filling strategy rather than a general reasoning scaffold, with gains tied to resolution mismatch and crop feedback.",
         "keywords": [
           "Thinking With Images (TWI)",
@@ -446,7 +446,7 @@
         "published_at": "2026-12-17T14:40:56+00:00",
         "upvotes": 89,
         "comments": 4,
-        "discussion_score": 898.8,
+        "discussion_score": 898.79,
         "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.28817",
@@ -468,9 +468,9 @@
           "Jinhao Zhang"
         ],
         "published_at": "2026-12-18T00:00:00+00:00",
-        "upvotes": 80,
+        "upvotes": 81,
         "comments": 2,
-        "discussion_score": 804.82,
+        "discussion_score": 814.81,
         "summary": "Delta3R uses frame-wise delta attention and anchored sliding-window attention to perform streaming 3D reconstruction with bounded memory, improving pose and geometry accuracy on SpatialBench Dense.",
         "keywords": [
           "Delta3R",
@@ -503,7 +503,7 @@
         "published_at": "2026-12-17T17:08:15+00:00",
         "upvotes": 70,
         "comments": 3,
-        "discussion_score": 706.81,
+        "discussion_score": 706.8,
         "summary": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.",
         "keywords": [
           "on-device inference",
@@ -518,6 +518,39 @@
         "url": "https://arxiv.org/abs/2612.29160",
         "arxiv_url": "https://arxiv.org/abs/2612.29160",
         "discussion_url": "https://huggingface.co/papers/2612.29160",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.10994",
+        "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+        "authors": [
+          "Derek Li",
+          "Shaopeng Guo",
+          "Chen Zhong",
+          "Zhenhang Weng",
+          "Siyu Qi",
+          "Qianyi Sun",
+          "Kaiyang Guo",
+          "Longfei Li"
+        ],
+        "published_at": "2026-12-07T12:52:03+00:00",
+        "upvotes": 68,
+        "comments": 1,
+        "discussion_score": 682.31,
+        "summary": "A recursive task-evolution method uses an agent's failed attempts and intermediate states to generate new training tasks, improving terminal-agent performance on Terminal-Bench 2.1.",
+        "keywords": [
+          "Recursive Task Evolution",
+          "terminal agents",
+          "skill grafting",
+          "state grafting",
+          "Environment Builder",
+          "Verifier Author",
+          "supervised fine-tuning",
+          "pass@1"
+        ],
+        "url": "https://arxiv.org/abs/2612.10994",
+        "arxiv_url": "https://arxiv.org/abs/2612.10994",
+        "discussion_url": "https://huggingface.co/papers/2612.10994",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -536,45 +569,12 @@
         "published_at": "2026-12-17T17:43:42+00:00",
         "upvotes": 61,
         "comments": 3,
-        "discussion_score": 616.81,
+        "discussion_score": 616.8,
         "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned wo…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.29238",
         "arxiv_url": "https://arxiv.org/abs/2612.29238",
         "discussion_url": "https://huggingface.co/papers/2612.29238",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.10994",
-        "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
-        "authors": [
-          "Derek Li",
-          "Shaopeng Guo",
-          "Chen Zhong",
-          "Zhenhang Weng",
-          "Siyu Qi",
-          "Qianyi Sun",
-          "Kaiyang Guo",
-          "Longfei Li"
-        ],
-        "published_at": "2026-12-07T12:52:03+00:00",
-        "upvotes": 56,
-        "comments": 1,
-        "discussion_score": 562.32,
-        "summary": "A recursive task-evolution method uses an agent's failed attempts and intermediate states to generate new training tasks, improving terminal-agent performance on Terminal-Bench 2.1.",
-        "keywords": [
-          "Recursive Task Evolution",
-          "terminal agents",
-          "skill grafting",
-          "state grafting",
-          "Environment Builder",
-          "Verifier Author",
-          "supervised fine-tuning",
-          "pass@1"
-        ],
-        "url": "https://arxiv.org/abs/2612.10994",
-        "arxiv_url": "https://arxiv.org/abs/2612.10994",
-        "discussion_url": "https://huggingface.co/papers/2612.10994",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -593,7 +593,7 @@
         "published_at": "2026-12-17T16:56:37+00:00",
         "upvotes": 55,
         "comments": 2,
-        "discussion_score": 554.81,
+        "discussion_score": 554.8,
         "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debu…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.29132",
@@ -617,7 +617,7 @@
         "published_at": "2026-12-15T00:00:00+00:00",
         "upvotes": 54,
         "comments": 2,
-        "discussion_score": 544.68,
+        "discussion_score": 544.67,
         "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.25628",
@@ -639,9 +639,9 @@
           "Zile Wang"
         ],
         "published_at": "2026-12-12T00:00:00+00:00",
-        "upvotes": 52,
+        "upvotes": 53,
         "comments": 1,
-        "discussion_score": 522.54,
+        "discussion_score": 532.53,
         "summary": "Post-training alone does not make video generation models learn generalizable visual reasoning; they improve only on familiar task patterns and fail on unseen or combined-rule tasks, suggesting that large-scale pretraining on visual reasoning tasks is needed.",
         "keywords": [
           "pretrained video generation models",

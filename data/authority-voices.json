@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T17:14:04.526891+00:00",
+  "generated_at": "2026-12-21T22:42:29.024066+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
   "item_count": 24,
-  "ok_source_count": 8,
+  "ok_source_count": 10,
   "source_count": 10,
   "sources": [
     {
@@ -13,10 +13,11 @@
       "url": "https://blog.neurips.cc/feed/",
       "kind": "conference",
       "trust": "official",
-      "ok": false,
-      "items_scanned": 0,
-      "items_kept": 0,
-      "error": "feed has no entries"
+      "ok": true,
+      "items_scanned": 10,
+      "items_kept": 4,
+      "error": "",
+      "latest_at": "2026-12-15T17:05:00+00:00"
     },
     {
       "id": "iclr_blog",
@@ -24,10 +25,10 @@
       "url": "https://blog.iclr.cc/feed/",
       "kind": "conference",
       "trust": "official",
-      "ok": false,
-      "items_scanned": 0,
+      "ok": true,
+      "items_scanned": 10,
       "items_kept": 0,
-      "error": "feed has no entries"
+      "error": ""
     },
     {
       "id": "google_research",
@@ -75,7 +76,7 @@
       "items_scanned": 10,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-12-14T09:00:00+00:00"
+      "latest_at": "2026-12-21T21:30:00+00:00"
     },
     {
       "id": "deepmind",
@@ -96,7 +97,7 @@
       "kind": "lab",
       "trust": "official",
       "ok": true,
-      "items_scanned": 1484,
+      "items_scanned": 1486,
       "items_kept": 3,
       "error": "",
       "latest_at": "2026-12-18T11:30:00+00:00"
@@ -123,10 +124,55 @@
       "items_scanned": 20,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-21T16:00:00+00:00"
+      "latest_at": "2026-12-21T19:58:55+00:00"
     }
   ],
   "items": [
+    {
+      "id": "eb1f9f1a0c4599bb",
+      "title": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, rema…",
+      "published_at": "2026-12-21T21:30:00+00:00",
+      "source_id": "bair",
+      "source_name": "Berkeley AI Research",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
+    {
+      "id": "2575bdde4d130c85",
+      "title": "Learning Continually from Inference Compute",
+      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+      "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve use…",
+      "published_at": "2026-12-21T20:54:00+00:00",
+      "source_id": "bair",
+      "source_name": "Berkeley AI Research",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
+    {
+      "id": "2ef5c6c08f8fdaf2",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+      "published_at": "2026-12-21T19:58:55+00:00",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "source_kind": "interview",
+      "category": "interview",
+      "trust": "interview",
+      "trust_label": "访谈观点",
+      "verification": "访谈观点，需区分事实与受访者判断",
+      "is_opinion": true
+    },
     {
       "id": "de078aa761d2b402",
       "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
@@ -248,21 +294,6 @@
       "is_opinion": true
     },
     {
-      "id": "e575e20c0ca23081",
-      "title": "Top 5 AI Software Development Trends of 2026",
-      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
-      "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
-      "published_at": "2026-12-17T15:00:00+00:00",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
-    },
-    {
       "id": "3f45faeee19c1f8f",
       "title": "Building planetary resilience against disease outbreaks",
       "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
@@ -306,6 +337,21 @@
       "trust_label": "官方实验室",
       "verification": "机构官方发布，以原文为准",
       "is_opinion": true
+    },
+    {
+      "id": "4c58325b8b1641a2",
+      "title": "Our Continued Support for OpenReview",
+      "url": "https://blog.neurips.cc/2026/12/15/our-continued-support-for-openreview/",
+      "summary": "NeurIPS Foundation Board, December 15, 2026 Today, OpenReview published a letter to the AI research community outlining plans to improve the peer review process and fund OpenReview through submission fees beginning in 2027. NeurIPS shares the goal of a stronger peer review platform. OpenReview hosts the review of Neur…",
+      "published_at": "2026-12-15T17:05:00+00:00",
+      "source_id": "neurips_blog",
+      "source_name": "NeurIPS Blog",
+      "source_kind": "conference",
+      "category": "conference",
+      "trust": "official",
+      "trust_label": "会议官方",
+      "verification": "会议官方页面，具体安排以原文为准",
+      "is_opinion": false
     },
     {
       "id": "41bc0bac7597f5b5",
@@ -368,18 +414,18 @@
       "is_opinion": false
     },
     {
-      "id": "792965dd23379f48",
-      "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
-      "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
-      "summary": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow Optim…",
-      "published_at": "2026-12-13T09:00:00+00:00",
-      "source_id": "bair",
-      "source_name": "Berkeley AI Research",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
+      "id": "709cdad6d628f60b",
+      "title": "NeurIPS 2026 Test of Time Paper Award",
+      "url": "https://blog.neurips.cc/2026/12/12/neurips-2026-test-of-time-paper-award/",
+      "summary": "Each year, the NeurIPS Test of Time Paper Award recognizes a paper published ten years earlier that has had a lasting impact on the field. This year, we celebrate a paper from NeurIPS 2016 that has profoundly shaped how the machine learning community thinks about fairness. The NeurIPS 2026 Test of Time Paper Award goe…",
+      "published_at": "2026-12-13T07:36:41+00:00",
+      "source_id": "neurips_blog",
+      "source_name": "NeurIPS Blog",
+      "source_kind": "conference",
+      "category": "conference",
+      "trust": "official",
+      "trust_label": "会议官方",
+      "verification": "会议官方页面，具体安排以原文为准",
       "is_opinion": false
     },
     {
@@ -435,51 +481,6 @@
       "published_at": "2026-12-10T05:00:00+00:00",
       "source_id": "mit_ai",
       "source_name": "MIT News · AI",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
-      "is_opinion": false
-    },
-    {
-      "id": "6bed0dc13403bf97",
-      "title": "Fantastic ML Discoveries and Where to Find Them",
-      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
-      "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs trac…",
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "source_id": "bair",
-      "source_name": "Berkeley AI Research",
-      "source_kind": "research",
-      "category": "conference",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "会议官方页面，具体安排以原文为准",
-      "is_opinion": false
-    },
-    {
-      "id": "87f11c926c7c4e52",
-      "title": "Anthropic & OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "summary": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
-      "published_at": "2026-12-02T19:23:03+00:00",
-      "source_id": "dwarkesh",
-      "source_name": "Dwarkesh Podcast",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
-    },
-    {
-      "id": "4a324d064f1311a5",
-      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
-      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like…",
-      "published_at": "2026-11-30T17:00:54+00:00",
-      "source_id": "microsoft_research",
-      "source_name": "Microsoft Research",
       "source_kind": "research",
       "category": "viewpoint",
       "trust": "research",
