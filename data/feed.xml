@@ -5,16 +5,8 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 21 Dec 2026 22:37:31 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 03:54:46 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
-<item>
-<title>OpenAI Voyager 已发布 / Introducing OpenAI Voyager</title>
-<link>https://openai.com/index/voyager</link>
-<guid isPermaLink="true">https://openai.com/index/voyager</guid>
-<description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Mon, 21 Dec 2026 14:55:38 +0000</pubDate>
-</item>
 <item>
 <title>Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot</title>
 <link>https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot</link>
@@ -24,20 +16,20 @@
 <pubDate>Mon, 21 Dec 2026 22:00:36 +0000</pubDate>
 </item>
 <item>
-<title>从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制 / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
+<title>Introducing OpenAI Voyager</title>
+<link>https://openai.com/index/voyager</link>
+<guid isPermaLink="true">https://openai.com/index/voyager</guid>
+<description>OpenAI News</description>
+<category>官方更新</category>
+<pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+</item>
+<item>
+<title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
 <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
 <guid isPermaLink="true">https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</guid>
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
 <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
-</item>
-<item>
-<title>GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems</title>
-<link>https://openai.com/index/gpt-ada-physics</link>
-<guid isPermaLink="true">https://openai.com/index/gpt-ada-physics</guid>
-<description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Mon, 21 Dec 2026 15:59:46 +0000</pubDate>
 </item>
 <item>
 <title>70 of our most helpful tips and prompts of 2026</title>
@@ -64,6 +56,14 @@
 <pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
 </item>
 <item>
+<title>GPT-Ada helps physicists make progress on decades-old problems</title>
+<link>https://openai.com/index/gpt-ada-physics</link>
+<guid isPermaLink="true">https://openai.com/index/gpt-ada-physics</guid>
+<description>OpenAI News</description>
+<category>官方更新</category>
+<pubDate>Mon, 21 Dec 2026 13:56:21 +0000</pubDate>
+</item>
+<item>
 <title>MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research</title>
 <link>https://www.minimax.io/blog/minimax-h3</link>
 <guid isPermaLink="true">https://www.minimax.io/blog/minimax-h3</guid>
@@ -72,12 +72,12 @@
 <pubDate>Mon, 21 Dec 2026 08:54:36 +0000</pubDate>
 </item>
 <item>
-<title>GPT-Ada is now in private preview for GitHub Copilot</title>
-<link>https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</guid>
+<title>github.com 上的电子邮件通知修复 / Email notification fixes on github.com</title>
+<link>https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Mon, 21 Dec 2026 14:43:59 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 22:29:48 +0000</pubDate>
 </item>
 <item>
 <title>Highlights from Git 2.98</title>
@@ -88,38 +88,6 @@
 <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
 </item>
 <item>
-<title>MiniMax M3.1 Flash: Redefining Agent Performance and Cost - MiniMax Research</title>
-<link>https://www.minimax.io/blog/minimax-m31f</link>
-<guid isPermaLink="true">https://www.minimax.io/blog/minimax-m31f</guid>
-<description>MiniMax Blog</description>
-<category>官方更新</category>
-<pubDate>Mon, 21 Dec 2026 08:34:40 +0000</pubDate>
-</item>
-<item>
-<title>默认情况下的问题时间表预览和草稿问题状态 / Issue timeline preview on by default and draft issue status</title>
-<link>https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Mon, 21 Dec 2026 18:07:50 +0000</pubDate>
-</item>
-<item>
-<title>GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量</title>
-<link>https://www.aibase.com/news/33020</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33020</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Mon, 21 Dec 2026 17:37:31 +0000</pubDate>
-</item>
-<item>
-<title>The next generation of game development</title>
-<link>https://openai.com/index/next-generation-game-development</link>
-<guid isPermaLink="true">https://openai.com/index/next-generation-game-development</guid>
-<description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
-</item>
-<item>
 <title>MiniMax Music 3.0: Next-Generation Open-Weights, Production-Ready &amp; Versatile Music Model - MiniMax Research</title>
 <link>https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model</link>
 <guid isPermaLink="true">https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model</guid>
@@ -128,20 +96,28 @@
 <pubDate>Mon, 21 Dec 2026 08:34:52 +0000</pubDate>
 </item>
 <item>
-<title>OpenAI开发ChatGPT忠诚度计划，Plus和Pro用户续订可获奖励积分</title>
-<link>https://www.aibase.com/news/33021</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33021</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Mon, 21 Dec 2026 17:37:31 +0000</pubDate>
-</item>
-<item>
-<title>Code scanning webhook for completed SARIF uploads</title>
-<link>https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion</guid>
+<title>GPT-Ada is now in private preview for GitHub Copilot</title>
+<link>https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Mon, 21 Dec 2026 08:46:08 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 14:43:59 +0000</pubDate>
+</item>
+<item>
+<title>AI 不能盲听同伴指令、删库先问人，Claude 新版“宪法”划定红线</title>
+<link>https://www.aibase.com/news/33024</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33024</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Tue, 22 Dec 2026 03:54:46 +0000</pubDate>
+</item>
+<item>
+<title>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
+<link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+<guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-2-cyber</guid>
+<description>OpenAI News</description>
+<category>官方更新</category>
+<pubDate>Mon, 21 Dec 2026 20:36:38 +0000</pubDate>
 </item>
 <item>
 <title>Introducing MiniMax Code Mini App</title>
@@ -152,20 +128,44 @@
 <pubDate>Mon, 21 Dec 2026 08:34:30 +0000</pubDate>
 </item>
 <item>
-<title>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
-<link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
-<guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-2-cyber</guid>
-<description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>免动手喊一句就行，OpenAI 被曝为三星开发“Hey ChatGPT”</title>
-<link>https://www.aibase.com/news/33017</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33017</guid>
+<title>DeepSeek或将推出C端付费功能:告别完全免费，采用按量计费模式</title>
+<link>https://www.aibase.com/news/33029</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33029</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Mon, 21 Dec 2026 16:37:31 +0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 03:54:46 +0000</pubDate>
+</item>
+<item>
+<title>默认情况下的问题时间表预览和草稿问题状态 / Issue timeline preview on by default and draft issue status</title>
+<link>https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Mon, 21 Dec 2026 18:07:50 +0000</pubDate>
+</item>
+<item>
+<title>The next generation of game development</title>
+<link>https://openai.com/index/next-generation-game-development</link>
+<guid isPermaLink="true">https://openai.com/index/next-generation-game-development</guid>
+<description>OpenAI News</description>
+<category>官方更新</category>
+<pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
+</item>
+<item>
+<title>MiniMax H3-Image: Bringing 4K Image Generation into the 10-Second Era - MiniMax Research</title>
+<link>https://www.minimax.io/blog/minimax-h3-image</link>
+<guid isPermaLink="true">https://www.minimax.io/blog/minimax-h3-image</guid>
+<description>MiniMax Blog</description>
+<category>官方更新</category>
+<pubDate>Mon, 21 Dec 2026 08:34:19 +0000</pubDate>
+</item>
+<item>
+<title>Muse AI 收集的提示词将永久留存并投放广告，Meta 广告模式向代理层延伸</title>
+<link>https://www.aibase.com/news/33022</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33022</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Tue, 22 Dec 2026 03:54:46 +0000</pubDate>
 </item>
 </channel>
 </rss>
