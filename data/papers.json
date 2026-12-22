@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:59:13.241945+00:00",
+  "generated_at": "2026-12-22T11:36:53.010314+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -387,9 +387,9 @@
           "Yijiang Li"
         ],
         "published_at": "2026-12-08T00:00:00+00:00",
-        "upvotes": 141,
+        "upvotes": 147,
         "comments": 4,
-        "discussion_score": 1418.33,
+        "discussion_score": 1478.31,
         "summary": "Systematic ablations reveal that Thinking With Images functions primarily as a learned resolution gap-filling strategy rather than a general reasoning scaffold, with gains tied to resolution mismatch and crop feedback.",
         "keywords": [
           "Thinking With Images (TWI)",
@@ -420,9 +420,9 @@
           "Grach Mkrtchian"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 134,
+        "upvotes": 136,
         "comments": 4,
-        "discussion_score": 1348.61,
+        "discussion_score": 1368.6,
         "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%,…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.23279",
@@ -446,12 +446,43 @@
         "published_at": "2026-12-17T14:40:56+00:00",
         "upvotes": 90,
         "comments": 4,
-        "discussion_score": 908.78,
+        "discussion_score": 908.77,
         "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.28817",
         "arxiv_url": "https://arxiv.org/abs/2612.28817",
         "discussion_url": "https://huggingface.co/papers/2612.28817",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.34628",
+        "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+        "authors": [
+          "Xinglang Zhang",
+          "Hang Li",
+          "Donglin Bai",
+          "Yiqiu Guo",
+          "Xueting Han",
+          "Jing Bai"
+        ],
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "upvotes": 90,
+        "comments": 2,
+        "discussion_score": 904.93,
+        "summary": "Self-managing language model agent teams that collectively organize roles and shared context outperform independent, orchestrator-led, and fixed decentralized teams and can build an SMT solver that beats competition winners.",
+        "keywords": [
+          "language model agents",
+          "multi-agent systems",
+          "self-managing agent teams",
+          "orchestrator-led teams",
+          "fixed-size decentralized teams",
+          "shared context",
+          "ProgramBench",
+          "SWE-sweep"
+        ],
+        "url": "https://arxiv.org/abs/2612.34628",
+        "arxiv_url": "https://arxiv.org/abs/2612.34628",
+        "discussion_url": "https://huggingface.co/papers/2612.34628",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -468,9 +499,9 @@
           "Jinhao Zhang"
         ],
         "published_at": "2026-12-18T00:00:00+00:00",
-        "upvotes": 82,
+        "upvotes": 83,
         "comments": 3,
-        "discussion_score": 826.8,
+        "discussion_score": 836.79,
         "summary": "Delta3R uses frame-wise delta attention and anchored sliding-window attention to perform streaming 3D reconstruction with bounded memory, improving pose and geometry accuracy on SpatialBench Dense.",
         "keywords": [
           "Delta3R",
@@ -485,6 +516,39 @@
         "url": "https://arxiv.org/abs/2612.31363",
         "arxiv_url": "https://arxiv.org/abs/2612.31363",
         "discussion_url": "https://huggingface.co/papers/2612.31363",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.18102",
+        "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+        "authors": [
+          "Yiyang Chen",
+          "Longfei Chen",
+          "Junjie Li",
+          "Zihan Wang",
+          "Keyun Luo",
+          "Jiaming Wang",
+          "Long Wang",
+          "XiaoFeng Wang"
+        ],
+        "published_at": "2026-12-11T00:00:00+00:00",
+        "upvotes": 77,
+        "comments": 1,
+        "discussion_score": 772.45,
+        "summary": "A controllable, realistic benchmark of synthesized vulnerabilities across real open-source projects evaluates LLM agents on repository-level vulnerability discovery and exposes bottlenecks in exploration, identification, and exhaustiveness.",
+        "keywords": [
+          "LLM agents",
+          "agentic vulnerability discovery",
+          "pre-training contamination",
+          "synthetic vulnerabilities",
+          "repository-level agentic vulnerability discovery",
+          "frontier models",
+          "verified recall",
+          "agentic auditing behavior"
+        ],
+        "url": "https://arxiv.org/abs/2612.18102",
+        "arxiv_url": "https://arxiv.org/abs/2612.18102",
+        "discussion_url": "https://huggingface.co/papers/2612.18102",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -503,7 +567,7 @@
         "published_at": "2026-12-07T12:52:03+00:00",
         "upvotes": 75,
         "comments": 2,
-        "discussion_score": 754.3,
+        "discussion_score": 754.29,
         "summary": "A recursive task-evolution method uses an agent's failed attempts and intermediate states to generate new training tasks, improving terminal-agent performance on Terminal-Bench 2.1.",
         "keywords": [
           "Recursive Task Evolution",
@@ -521,63 +585,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.29160",
-        "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-        "authors": [
-          "Zhixuan Liu",
-          "Ziyue Xu",
-          "Yixing Zhang",
-          "Zhuoyu Wu",
-          "Yufan Deng",
-          "Ruiyang Si",
-          "Kewei Zhang",
-          "Zhen Dong"
-        ],
-        "published_at": "2026-12-17T17:08:15+00:00",
-        "upvotes": 71,
-        "comments": 3,
-        "discussion_score": 716.79,
-        "summary": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.",
-        "keywords": [
-          "on-device inference",
-          "local inference",
-          "frontier models",
-          "model weights",
-          "memory hierarchy",
-          "inference throughput",
-          "cache reuse patterns",
-          "hierarchical expert caching engine"
-        ],
-        "url": "https://arxiv.org/abs/2612.29160",
-        "arxiv_url": "https://arxiv.org/abs/2612.29160",
-        "discussion_url": "https://huggingface.co/papers/2612.29160",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.29238",
-        "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-        "authors": [
-          "Juanxi Tian",
-          "Jiadong Hou",
-          "Xin Lin",
-          "Baiang Li",
-          "Boxue Yang",
-          "Hanqing Wang",
-          "Zhenhao Zhang",
-          "Haitian Zheng"
-        ],
-        "published_at": "2026-12-17T17:43:42+00:00",
-        "upvotes": 61,
-        "comments": 3,
-        "discussion_score": 616.79,
-        "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned wo…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.29238",
-        "arxiv_url": "https://arxiv.org/abs/2612.29238",
-        "discussion_url": "https://huggingface.co/papers/2612.29238",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.19990",
         "title": "Can Video Generation Models Really Learn to Reason?",
         "authors": [
@@ -591,9 +598,9 @@
           "Zile Wang"
         ],
         "published_at": "2026-12-12T00:00:00+00:00",
-        "upvotes": 57,
+        "upvotes": 62,
         "comments": 2,
-        "discussion_score": 574.52,
+        "discussion_score": 624.5,
         "summary": "Post-training alone does not make video generation models learn generalizable visual reasoning; they improve only on familiar task patterns and fail on unseen or combined-rule tasks, suggesting that large-scale pretraining on visual reasoning tasks is needed.",
         "keywords": [
           "pretrained video generation models",
@@ -608,30 +615,6 @@
         "url": "https://arxiv.org/abs/2612.19990",
         "arxiv_url": "https://arxiv.org/abs/2612.19990",
         "discussion_url": "https://huggingface.co/papers/2612.19990",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.29132",
-        "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-        "authors": [
-          "Yilong Xu",
-          "Zilin Wang",
-          "Hangyu Ran",
-          "Shuangjie Fan",
-          "Zhuang Yu",
-          "Minrui Xu",
-          "Jiaqi Yuan",
-          "Haochen Tan"
-        ],
-        "published_at": "2026-12-17T16:56:37+00:00",
-        "upvotes": 56,
-        "comments": 2,
-        "discussion_score": 564.79,
-        "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debu…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.29132",
-        "arxiv_url": "https://arxiv.org/abs/2612.29132",
-        "discussion_url": "https://huggingface.co/papers/2612.29132",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -650,12 +633,36 @@
         "published_at": "2026-12-15T00:00:00+00:00",
         "upvotes": 55,
         "comments": 2,
-        "discussion_score": 554.66,
+        "discussion_score": 554.64,
         "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.25628",
         "arxiv_url": "https://arxiv.org/abs/2612.25628",
         "discussion_url": "https://huggingface.co/papers/2612.25628",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.28863",
+        "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+        "authors": [
+          "Hengjie Zhu",
+          "Yongxin Wang",
+          "Dayan Wu",
+          "Jingxuan Yu",
+          "Sijia Yao",
+          "Siyuan Liu",
+          "Peng Fu",
+          "Zheng Lin"
+        ],
+        "published_at": "2026-12-17T00:00:00+00:00",
+        "upvotes": 47,
+        "comments": 5,
+        "discussion_score": 480.74,
+        "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers,…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.28863",
+        "arxiv_url": "https://arxiv.org/abs/2612.28863",
+        "discussion_url": "https://huggingface.co/papers/2612.28863",
         "source": "Hugging Face Daily Papers"
       }
     ]

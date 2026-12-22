@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T03:59:09.890728+00:00",
+  "generated_at": "2026-12-22T11:36:48.299042+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
   "item_count": 24,
-  "ok_source_count": 8,
+  "ok_source_count": 10,
   "source_count": 10,
   "sources": [
     {
@@ -13,10 +13,11 @@
       "url": "https://blog.neurips.cc/feed/",
       "kind": "conference",
       "trust": "official",
-      "ok": false,
-      "items_scanned": 0,
-      "items_kept": 0,
-      "error": "feed has no entries"
+      "ok": true,
+      "items_scanned": 10,
+      "items_kept": 4,
+      "error": "",
+      "latest_at": "2026-12-15T17:05:00+00:00"
     },
     {
       "id": "iclr_blog",
@@ -24,10 +25,10 @@
       "url": "https://blog.iclr.cc/feed/",
       "kind": "conference",
       "trust": "official",
-      "ok": false,
-      "items_scanned": 0,
+      "ok": true,
+      "items_scanned": 10,
       "items_kept": 0,
-      "error": "feed has no entries"
+      "error": ""
     },
     {
       "id": "google_research",
@@ -63,7 +64,7 @@
       "items_scanned": 50,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-12-18T16:00:00+00:00"
+      "latest_at": "2026-12-22T10:00:00+00:00"
     },
     {
       "id": "bair",
@@ -127,6 +128,21 @@
     }
   ],
   "items": [
+    {
+      "id": "51c4183a05a57455",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+      "published_at": "2026-12-22T10:00:00+00:00",
+      "source_id": "mit_ai",
+      "source_name": "MIT News · AI",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
     {
       "id": "eb1f9f1a0c4599bb",
       "title": "Hardening Neural Networks for Space",
@@ -338,6 +354,21 @@
       "is_opinion": true
     },
     {
+      "id": "4c58325b8b1641a2",
+      "title": "Our Continued Support for OpenReview",
+      "url": "https://blog.neurips.cc/2026/12/15/our-continued-support-for-openreview/",
+      "summary": "NeurIPS Foundation Board, December 15, 2026 Today, OpenReview published a letter to the AI research community outlining plans to improve the peer review process and fund OpenReview through submission fees beginning in 2027. NeurIPS shares the goal of a stronger peer review platform. OpenReview hosts the review of Neur…",
+      "published_at": "2026-12-15T17:05:00+00:00",
+      "source_id": "neurips_blog",
+      "source_name": "NeurIPS Blog",
+      "source_kind": "conference",
+      "category": "conference",
+      "trust": "official",
+      "trust_label": "会议官方",
+      "verification": "会议官方页面，具体安排以原文为准",
+      "is_opinion": false
+    },
+    {
       "id": "41bc0bac7597f5b5",
       "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
       "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
@@ -398,6 +429,21 @@
       "is_opinion": false
     },
     {
+      "id": "709cdad6d628f60b",
+      "title": "NeurIPS 2026 Test of Time Paper Award",
+      "url": "https://blog.neurips.cc/2026/12/12/neurips-2026-test-of-time-paper-award/",
+      "summary": "Each year, the NeurIPS Test of Time Paper Award recognizes a paper published ten years earlier that has had a lasting impact on the field. This year, we celebrate a paper from NeurIPS 2016 that has profoundly shaped how the machine learning community thinks about fairness. The NeurIPS 2026 Test of Time Paper Award goe…",
+      "published_at": "2026-12-13T07:36:41+00:00",
+      "source_id": "neurips_blog",
+      "source_name": "NeurIPS Blog",
+      "source_kind": "conference",
+      "category": "conference",
+      "trust": "official",
+      "trust_label": "会议官方",
+      "verification": "会议官方页面，具体安排以原文为准",
+      "is_opinion": false
+    },
+    {
       "id": "dda2a39a5f8b4457",
       "title": "10 years: From a landmark paper to one million AI eye screenings",
       "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
@@ -441,51 +487,6 @@
       "trust_label": "官方实验室",
       "verification": "机构官方发布，以原文为准",
       "is_opinion": true
-    },
-    {
-      "id": "31b078eb55a42d5e",
-      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-      "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-      "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "source_id": "mit_ai",
-      "source_name": "MIT News · AI",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
-      "is_opinion": false
-    },
-    {
-      "id": "87f11c926c7c4e52",
-      "title": "Anthropic & OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "summary": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
-      "published_at": "2026-12-02T19:23:03+00:00",
-      "source_id": "dwarkesh",
-      "source_name": "Dwarkesh Podcast",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
-    },
-    {
-      "id": "4a324d064f1311a5",
-      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
-      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like…",
-      "published_at": "2026-11-30T17:00:54+00:00",
-      "source_id": "microsoft_research",
-      "source_name": "Microsoft Research",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
-      "is_opinion": false
     }
   ]
 }
