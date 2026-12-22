@@ -1,8 +1,446 @@
 {
-  "generated_at": "2026-12-22T11:32:06.010336Z",
+  "generated_at": "2026-12-22T18:19:58.674231Z",
   "window_hours": 48,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_e60377ad35f3",
+      "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "primary_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
+          "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+          "title_zh": "为人工智能代理带来实时安全监督",
+          "title_en": "Bringing real-time security oversight to AI agents",
+          "title_original": "Bringing real-time security oversight to AI agents",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-22T14:02:46Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "c8ade95ef69178135eec1516881f627da82eeda9",
+          "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+          "title_zh": "为人工智能代理带来实时安全监督",
+          "title_en": "Bringing real-time security oversight to AI agents",
+          "title_original": "Bringing real-time security oversight to AI agents",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
+          "source": "Google Blog",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "source_tier": "official",
+          "source_tier_label": "一手官方",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-22T14:30:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Google Blog",
+        "Google DeepMind"
+      ],
+      "items": [
+        {
+          "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
+          "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+          "title_zh": "为人工智能代理带来实时安全监督",
+          "title_en": "Bringing real-time security oversight to AI agents",
+          "title_original": "Bringing real-time security oversight to AI agents",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-22T14:02:46Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "c8ade95ef69178135eec1516881f627da82eeda9",
+          "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+          "title_zh": "为人工智能代理带来实时安全监督",
+          "title_en": "Bringing real-time security oversight to AI agents",
+          "title_original": "Bringing real-time security oversight to AI agents",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
+          "source": "Google Blog",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "source_tier": "official",
+          "source_tier_label": "一手官方",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-22T14:30:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.8582,
+      "importance": 0.8582,
+      "importance_score": 0.8582,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.94,
+        "story_heat": 0.25
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T14:02:46Z",
+      "latest_at": "2026-12-22T14:30:00Z",
+      "primary_item": {
+        "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
+        "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+        "title_zh": "为人工智能代理带来实时安全监督",
+        "title_en": "Bringing real-time security oversight to AI agents",
+        "title_original": "Bringing real-time security oversight to AI agents",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 90,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "Google DeepMind",
+          "site_id": "official_ai",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+          "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_report",
+          "is_aggregator": false
+        },
+        {
+          "source": "Google Blog",
+          "site_id": "opmlrss",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
+          "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+          "claim_type": "confirmed",
+          "basis_source": "Google Blog",
+          "basis_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "监管、法律或政策口径需核对适用地区、生效日期和原文。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 2,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_2ba9ebd4ffac",
+      "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
+      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+      "primary_url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
+          "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
+          "title_zh": "秘密扫描增加了 Confluence 检测器",
+          "title_en": "Secret scanning adds a detector for Confluent",
+          "title_original": "Secret scanning adds a detector for Confluent",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-22T17:07:53Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
+          "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
+          "title_zh": "秘密扫描增加了 Confluence 检测器",
+          "title_en": "Secret scanning adds a detector for Confluent",
+          "title_original": "Secret scanning adds a detector for Confluent",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-22T17:07:53Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8409,
+      "importance": 0.8409,
+      "importance_score": 0.8409,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9828,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T17:07:53Z",
+      "latest_at": "2026-12-22T17:07:53Z",
+      "primary_item": {
+        "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
+        "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
+        "title_zh": "秘密扫描增加了 Confluence 检测器",
+        "title_en": "Secret scanning adds a detector for Confluent",
+        "title_original": "Secret scanning adds a detector for Confluent",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub Changelog",
+          "site_id": "official_ai",
+          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+          "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
+          "claim_type": "confirmed",
+          "basis_source": "GitHub Changelog",
+          "basis_url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_1e5478972e05",
+      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
+          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+          "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
+          "title_en": "What if your data analytics agent can learn in between requests?",
+          "title_original": "What if your data analytics agent can learn in between requests?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-22T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
+          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+          "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
+          "title_en": "What if your data analytics agent can learn in between requests?",
+          "title_original": "What if your data analytics agent can learn in between requests?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-22T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.838,
+      "importance": 0.838,
+      "importance_score": 0.838,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9669,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T16:00:00Z",
+      "latest_at": "2026-12-22T16:00:00Z",
+      "primary_item": {
+        "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
+        "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+        "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
+        "title_en": "What if your data analytics agent can learn in between requests?",
+        "title_original": "What if your data analytics agent can learn in between requests?",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "analysis",
+      "claim_status_label": "分析观点",
+      "claim_status_note": "标题包含推测、判断或评论信号，只能作为观点，不应直接写成事实。",
+      "claim_status_reason": "matched_analysis_signal",
+      "is_opinion": true,
+      "primary_source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "official_source_present": true,
+      "verification_level": "opinion",
+      "verification_score": 53,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub AI & ML",
+          "site_id": "official_ai",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+          "claim_type": "analysis",
+          "basis_source": "GitHub AI & ML",
+          "basis_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
     {
       "story_id": "story_4cec839882bd",
       "title": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design - MiniMax Research",
@@ -58,15 +496,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8381,
-      "importance": 0.8381,
-      "importance_score": 0.8381,
+      "score": 0.8224,
+      "importance": 0.8224,
+      "importance_score": 0.8224,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.9,
-        "recency": 0.9339,
+        "recency": 0.8466,
         "story_heat": 0.0
       },
       "category": "official",
@@ -133,314 +571,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_c582a68e3337",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "primary_url": "https://openai.com/index/voyager",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "92a618814fbd7536d8c082fb8c420dbe81935c44",
-          "title": "Introducing OpenAI Voyager",
-          "title_zh": null,
-          "title_en": "Introducing OpenAI Voyager",
-          "title_original": "Introducing OpenAI Voyager",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/voyager",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T14:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "84c3d54faf60012a2c937c280b31efe1d9f025ec",
-          "title": "OpenAI Voyager",
-          "title_zh": null,
-          "title_en": "OpenAI Voyager",
-          "title_original": "OpenAI Voyager",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/voyager",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "source_tier_rank": 5,
-          "published_at": "2026-12-21T13:58:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "92a618814fbd7536d8c082fb8c420dbe81935c44",
-          "title": "Introducing OpenAI Voyager",
-          "title_zh": null,
-          "title_en": "Introducing OpenAI Voyager",
-          "title_original": "Introducing OpenAI Voyager",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/voyager",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T14:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "84c3d54faf60012a2c937c280b31efe1d9f025ec",
-          "title": "OpenAI Voyager",
-          "title_zh": null,
-          "title_en": "OpenAI Voyager",
-          "title_original": "OpenAI Voyager",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/voyager",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "source_tier_rank": 5,
-          "published_at": "2026-12-21T13:58:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8289,
-      "importance": 0.8289,
-      "importance_score": 0.8289,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7327,
-        "story_heat": 0.25
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T13:58:01Z",
-      "latest_at": "2026-12-21T14:00:00Z",
-      "primary_item": {
-        "id": "92a618814fbd7536d8c082fb8c420dbe81935c44",
-        "title": "Introducing OpenAI Voyager",
-        "title_zh": null,
-        "title_en": "Introducing OpenAI Voyager",
-        "title_original": "Introducing OpenAI Voyager",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/voyager",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://openai.com/index/voyager",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "OpenAI News",
-          "site_id": "official_ai",
-          "url": "https://openai.com/index/voyager",
-          "title": "Introducing OpenAI Voyager",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        },
-        {
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "url": "https://openai.com/index/voyager",
-          "title": "OpenAI Voyager",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Introducing OpenAI Voyager",
-          "claim_type": "confirmed",
-          "basis_source": "OpenAI News",
-          "basis_url": "https://openai.com/index/voyager",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 1,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_4cfd93707643",
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-      "primary_url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "dffb3300edd6039db64889855ae78d3fa028154e",
-          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-          "title_zh": null,
-          "title_en": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-          "title_original": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T22:00:36Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "dffb3300edd6039db64889855ae78d3fa028154e",
-          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-          "title_zh": null,
-          "title_en": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-          "title_original": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T22:00:36Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8281,
-      "importance": 0.8281,
-      "importance_score": 0.8281,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.8226,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T22:00:36Z",
-      "latest_at": "2026-12-21T22:00:36Z",
-      "primary_item": {
-        "id": "dffb3300edd6039db64889855ae78d3fa028154e",
-        "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-        "title_zh": null,
-        "title_en": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-        "title_original": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "GitHub Changelog",
-          "site_id": "official_ai",
-          "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-          "claim_type": "confirmed",
-          "basis_source": "GitHub Changelog",
-          "basis_url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_b3833c4f20af",
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -495,15 +625,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.826,
-      "importance": 0.826,
-      "importance_score": 0.826,
+      "score": 0.8131,
+      "importance": 0.8131,
+      "importance_score": 0.8131,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.99,
-        "recency": 0.7668,
+        "recency": 0.6951,
         "story_heat": 0.0
       },
       "category": "official",
@@ -570,6 +700,264 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_98b72ab5bebf",
+      "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+      "primary_url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "007b703168f18081473512740aeb2e83cf1676a0",
+          "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+          "title_zh": "公共监控增加了针对通用模式的警报",
+          "title_en": "Public monitoring adds alerts for generic patterns",
+          "title_original": "Public monitoring adds alerts for generic patterns",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-22T17:03:34Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "007b703168f18081473512740aeb2e83cf1676a0",
+          "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+          "title_zh": "公共监控增加了针对通用模式的警报",
+          "title_en": "Public monitoring adds alerts for generic patterns",
+          "title_original": "Public monitoring adds alerts for generic patterns",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-22T17:03:34Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8407,
+      "importance": 0.8407,
+      "importance_score": 0.8407,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9818,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T17:03:34Z",
+      "latest_at": "2026-12-22T17:03:34Z",
+      "primary_item": {
+        "id": "007b703168f18081473512740aeb2e83cf1676a0",
+        "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+        "title_zh": "公共监控增加了针对通用模式的警报",
+        "title_en": "Public monitoring adds alerts for generic patterns",
+        "title_original": "Public monitoring adds alerts for generic patterns",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub Changelog",
+          "site_id": "official_ai",
+          "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+          "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+          "claim_type": "confirmed",
+          "basis_source": "GitHub Changelog",
+          "basis_url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_a2556cc715c6",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "primary_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "aff91b32ebd526fe7d97d5982e84f3d91a06f095",
+          "title": "Opening an OpenAI Office in Canada",
+          "title_zh": null,
+          "title_en": "Opening an OpenAI Office in Canada",
+          "title_original": "Opening an OpenAI Office in Canada",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-22T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "aff91b32ebd526fe7d97d5982e84f3d91a06f095",
+          "title": "Opening an OpenAI Office in Canada",
+          "title_zh": null,
+          "title_en": "Opening an OpenAI Office in Canada",
+          "title_original": "Opening an OpenAI Office in Canada",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-22T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8101,
+      "importance": 0.8101,
+      "importance_score": 0.8101,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.7674,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T00:00:00Z",
+      "latest_at": "2026-12-22T00:00:00Z",
+      "primary_item": {
+        "id": "aff91b32ebd526fe7d97d5982e84f3d91a06f095",
+        "title": "Opening an OpenAI Office in Canada",
+        "title_zh": null,
+        "title_en": "Opening an OpenAI Office in Canada",
+        "title_original": "Opening an OpenAI Office in Canada",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "OpenAI News",
+          "site_id": "official_ai",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "title": "Opening an OpenAI Office in Canada",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Opening an OpenAI Office in Canada",
+          "claim_type": "confirmed",
+          "basis_source": "OpenAI News",
+          "basis_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_1c292073e79c",
       "title": "70 of our most helpful tips and prompts of 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
@@ -624,15 +1012,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8078,
-      "importance": 0.8078,
-      "importance_score": 0.8078,
+      "score": 0.7951,
+      "importance": 0.7951,
+      "importance_score": 0.7951,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7542,
+        "recency": 0.6837,
         "story_heat": 0.0
       },
       "category": "official",
@@ -699,314 +1087,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_30b3eeb7645e",
-      "title": "These are the Copilot skills GitHub employees use every day",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "6d283278e29ed75cb04951f45292207f71f9afe3",
-          "title": "These are the Copilot skills GitHub employees use every day",
-          "title_zh": null,
-          "title_en": "These are the Copilot skills GitHub employees use every day",
-          "title_original": "These are the Copilot skills GitHub employees use every day",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "6d283278e29ed75cb04951f45292207f71f9afe3",
-          "title": "These are the Copilot skills GitHub employees use every day",
-          "title_zh": null,
-          "title_en": "These are the Copilot skills GitHub employees use every day",
-          "title_original": "These are the Copilot skills GitHub employees use every day",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8078,
-      "importance": 0.8078,
-      "importance_score": 0.8078,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7542,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T16:00:00Z",
-      "latest_at": "2026-12-21T16:00:00Z",
-      "primary_item": {
-        "id": "6d283278e29ed75cb04951f45292207f71f9afe3",
-        "title": "These are the Copilot skills GitHub employees use every day",
-        "title_zh": null,
-        "title_en": "These are the Copilot skills GitHub employees use every day",
-        "title_original": "These are the Copilot skills GitHub employees use every day",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "GitHub AI & ML",
-          "site_id": "official_ai",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-          "title": "These are the Copilot skills GitHub employees use every day",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "These are the Copilot skills GitHub employees use every day",
-          "claim_type": "confirmed",
-          "basis_source": "GitHub AI & ML",
-          "basis_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_10d70c2df4c1",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "primary_url": "https://openai.com/index/gpt-ada-physics",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "bdb37a7d4b6eeb2b763c99baddad8d3ccb678963",
-          "title": "GPT-Ada helps physicists make progress on decades-old problems",
-          "title_zh": null,
-          "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
-          "title_original": "GPT-Ada helps physicists make progress on decades-old problems",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T06:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "640da8acc156f6337afc3e722a6807c4cca7f10f",
-          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-          "title_zh": null,
-          "title_en": "GPT‑Ada helps physicists make progress on decades-old problems",
-          "title_original": "GPT‑Ada helps physicists make progress on decades-old problems",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "source_tier_rank": 5,
-          "published_at": "2026-12-21T13:56:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "bdb37a7d4b6eeb2b763c99baddad8d3ccb678963",
-          "title": "GPT-Ada helps physicists make progress on decades-old problems",
-          "title_zh": null,
-          "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
-          "title_original": "GPT-Ada helps physicists make progress on decades-old problems",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T06:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "640da8acc156f6337afc3e722a6807c4cca7f10f",
-          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-          "title_zh": null,
-          "title_en": "GPT‑Ada helps physicists make progress on decades-old problems",
-          "title_original": "GPT‑Ada helps physicists make progress on decades-old problems",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "source_tier_rank": 5,
-          "published_at": "2026-12-21T13:56:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8225,
-      "importance": 0.8225,
-      "importance_score": 0.8225,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.6528,
-        "story_heat": 0.25
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T06:00:00Z",
-      "latest_at": "2026-12-21T13:56:21Z",
-      "primary_item": {
-        "id": "bdb37a7d4b6eeb2b763c99baddad8d3ccb678963",
-        "title": "GPT-Ada helps physicists make progress on decades-old problems",
-        "title_zh": null,
-        "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
-        "title_original": "GPT-Ada helps physicists make progress on decades-old problems",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/gpt-ada-physics",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://openai.com/index/gpt-ada-physics",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "OpenAI News",
-          "site_id": "official_ai",
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "title": "GPT-Ada helps physicists make progress on decades-old problems",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        },
-        {
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "role": "aggregator",
-          "is_aggregator": true
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "GPT-Ada helps physicists make progress on decades-old problems",
-          "claim_type": "confirmed",
-          "basis_source": "OpenAI News",
-          "basis_url": "https://openai.com/index/gpt-ada-physics",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 1,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_4d0e90f71a43",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -1061,15 +1141,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8202,
-      "importance": 0.8202,
-      "importance_score": 0.8202,
+      "score": 0.8071,
+      "importance": 0.8071,
+      "importance_score": 0.8071,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7787,
+        "recency": 0.7059,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1124,652 +1204,6 @@
           "claim_type": "confirmed",
           "basis_source": "Hugging Face Blog",
           "basis_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_0fd2b8b9d616",
-      "title": "GPT-Ada is now in private preview for GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-      "primary_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
-          "title": "GPT-Ada is now in private preview for GitHub Copilot",
-          "title_zh": null,
-          "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
-          "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T14:43:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
-          "title": "GPT-Ada is now in private preview for GitHub Copilot",
-          "title_zh": null,
-          "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
-          "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T14:43:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8133,
-      "importance": 0.8133,
-      "importance_score": 0.8133,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7405,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T14:43:59Z",
-      "latest_at": "2026-12-21T14:43:59Z",
-      "primary_item": {
-        "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
-        "title": "GPT-Ada is now in private preview for GitHub Copilot",
-        "title_zh": null,
-        "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
-        "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "GitHub Changelog",
-          "site_id": "official_ai",
-          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-          "title": "GPT-Ada is now in private preview for GitHub Copilot",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "GPT-Ada is now in private preview for GitHub Copilot",
-          "claim_type": "confirmed",
-          "basis_source": "GitHub Changelog",
-          "basis_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_574ed171a578",
-      "title": "Highlights from Git 2.98",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-      "primary_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "5f290affa1ba0e949335aa0b3bfc0756242e97cf",
-          "title": "Highlights from Git 2.98",
-          "title_zh": null,
-          "title_en": "Highlights from Git 2.98",
-          "title_original": "Highlights from Git 2.98",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T17:30:16Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "5f290affa1ba0e949335aa0b3bfc0756242e97cf",
-          "title": "Highlights from Git 2.98",
-          "title_zh": null,
-          "title_en": "Highlights from Git 2.98",
-          "title_original": "Highlights from Git 2.98",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T17:30:16Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8027,
-      "importance": 0.8027,
-      "importance_score": 0.8027,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7708,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T17:30:16Z",
-      "latest_at": "2026-12-21T17:30:16Z",
-      "primary_item": {
-        "id": "5f290affa1ba0e949335aa0b3bfc0756242e97cf",
-        "title": "Highlights from Git 2.98",
-        "title_zh": null,
-        "title_en": "Highlights from Git 2.98",
-        "title_original": "Highlights from Git 2.98",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "GitHub AI & ML",
-          "site_id": "official_ai",
-          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-          "title": "Highlights from Git 2.98",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Highlights from Git 2.98",
-          "claim_type": "confirmed",
-          "basis_source": "GitHub AI & ML",
-          "basis_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_bba3d69fe9a4",
-      "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-      "url": "https://www.aibase.com/news/33045",
-      "primary_url": "https://www.aibase.com/news/33045",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
-          "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-          "title_zh": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-          "title_en": null,
-          "title_original": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33045",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-22T11:32:06.010336Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
-          "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-          "title_zh": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-          "title_en": null,
-          "title_original": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33045",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-22T11:32:06.010336Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T11:32:06.010336Z",
-      "latest_at": "2026-12-22T11:32:06.010336Z",
-      "primary_item": {
-        "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
-        "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-        "title_zh": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-        "title_en": null,
-        "title_original": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33045",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/33045",
-          "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/33045",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_42dd494b8ea2",
-      "title": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
-      "url": "https://www.minimax.io/blog/minimax-h3",
-      "primary_url": "https://www.minimax.io/blog/minimax-h3",
-      "source": "MiniMax Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "d489756b5183dbfa57f2ff5140a73110b418c165",
-          "title": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
-          "title_zh": null,
-          "title_en": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
-          "title_original": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.minimax.io/blog/minimax-h3",
-          "source": "MiniMax Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T08:54:36.777000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "MiniMax Blog"
-      ],
-      "items": [
-        {
-          "id": "d489756b5183dbfa57f2ff5140a73110b418c165",
-          "title": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
-          "title_zh": null,
-          "title_en": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
-          "title_original": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.minimax.io/blog/minimax-h3",
-          "source": "MiniMax Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T08:54:36.777000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7865,
-      "importance": 0.7865,
-      "importance_score": 0.7865,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.6808,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T08:54:36.777000Z",
-      "latest_at": "2026-12-21T08:54:36.777000Z",
-      "primary_item": {
-        "id": "d489756b5183dbfa57f2ff5140a73110b418c165",
-        "title": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
-        "title_zh": null,
-        "title_en": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
-        "title_original": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.minimax.io/blog/minimax-h3",
-        "source": "MiniMax Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://www.minimax.io/blog/minimax-h3",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "MiniMax Blog",
-          "site_id": "official_ai",
-          "url": "https://www.minimax.io/blog/minimax-h3",
-          "title": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
-          "claim_type": "confirmed",
-          "basis_source": "MiniMax Blog",
-          "basis_url": "https://www.minimax.io/blog/minimax-h3",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_45ccf17e51ee",
-      "title": "github.com 上的电子邮件通知修复 / Email notification fixes on github.com",
-      "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
-      "primary_url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "aa1387ad32ddf314088ee49c5a20251a8313774c",
-          "title": "github.com 上的电子邮件通知修复 / Email notification fixes on github.com",
-          "title_zh": "github.com 上的电子邮件通知修复",
-          "title_en": "Email notification fixes on github.com",
-          "title_original": "Email notification fixes on github.com",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T22:29:48Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "aa1387ad32ddf314088ee49c5a20251a8313774c",
-          "title": "github.com 上的电子邮件通知修复 / Email notification fixes on github.com",
-          "title_zh": "github.com 上的电子邮件通知修复",
-          "title_en": "Email notification fixes on github.com",
-          "title_original": "Email notification fixes on github.com",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T22:29:48Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8131,
-      "importance": 0.8131,
-      "importance_score": 0.8131,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8284,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T22:29:48Z",
-      "latest_at": "2026-12-21T22:29:48Z",
-      "primary_item": {
-        "id": "aa1387ad32ddf314088ee49c5a20251a8313774c",
-        "title": "github.com 上的电子邮件通知修复 / Email notification fixes on github.com",
-        "title_zh": "github.com 上的电子邮件通知修复",
-        "title_en": "Email notification fixes on github.com",
-        "title_original": "Email notification fixes on github.com",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "GitHub Changelog",
-          "site_id": "official_ai",
-          "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
-          "title": "github.com 上的电子邮件通知修复 / Email notification fixes on github.com",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "github.com 上的电子邮件通知修复 / Email notification fixes on github.com",
-          "claim_type": "confirmed",
-          "basis_source": "GitHub Changelog",
-          "basis_url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -1875,15 +1309,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8127,
-      "importance": 0.8127,
-      "importance_score": 0.8127,
+      "score": 0.8027,
+      "importance": 0.8027,
+      "importance_score": 0.8027,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.5986,
+        "recency": 0.5426,
         "story_heat": 0.25
       },
       "category": "official",
@@ -1962,6 +1396,523 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_f1b90911c081",
+      "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+      "url": "https://www.aibase.com/news/33050",
+      "primary_url": "https://www.aibase.com/news/33050",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "292e722062124dee65469e289474ed6ecfa773b7",
+          "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+          "title_zh": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+          "title_en": null,
+          "title_original": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33050",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-22T17:32:58.674231Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "292e722062124dee65469e289474ed6ecfa773b7",
+          "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+          "title_zh": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+          "title_en": null,
+          "title_original": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33050",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-22T17:32:58.674231Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7656,
+      "importance": 0.7656,
+      "importance_score": 0.7656,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9888,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T17:32:58.674231Z",
+      "latest_at": "2026-12-22T17:32:58.674231Z",
+      "primary_item": {
+        "id": "292e722062124dee65469e289474ed6ecfa773b7",
+        "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+        "title_zh": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+        "title_en": null,
+        "title_original": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33050",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/33050",
+          "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/33050",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_30b3eeb7645e",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "6d283278e29ed75cb04951f45292207f71f9afe3",
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "title_zh": null,
+          "title_en": "These are the Copilot skills GitHub employees use every day",
+          "title_original": "These are the Copilot skills GitHub employees use every day",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-21T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "6d283278e29ed75cb04951f45292207f71f9afe3",
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "title_zh": null,
+          "title_en": "These are the Copilot skills GitHub employees use every day",
+          "title_original": "These are the Copilot skills GitHub employees use every day",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-21T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7951,
+      "importance": 0.7951,
+      "importance_score": 0.7951,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.6837,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T16:00:00Z",
+      "latest_at": "2026-12-21T16:00:00Z",
+      "primary_item": {
+        "id": "6d283278e29ed75cb04951f45292207f71f9afe3",
+        "title": "These are the Copilot skills GitHub employees use every day",
+        "title_zh": null,
+        "title_en": "These are the Copilot skills GitHub employees use every day",
+        "title_original": "These are the Copilot skills GitHub employees use every day",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub AI & ML",
+          "site_id": "official_ai",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "These are the Copilot skills GitHub employees use every day",
+          "claim_type": "confirmed",
+          "basis_source": "GitHub AI & ML",
+          "basis_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_4cfd93707643",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+      "primary_url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "dffb3300edd6039db64889855ae78d3fa028154e",
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+          "title_zh": null,
+          "title_en": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+          "title_original": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-21T22:00:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "dffb3300edd6039db64889855ae78d3fa028154e",
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+          "title_zh": null,
+          "title_en": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+          "title_original": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-21T22:00:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8142,
+      "importance": 0.8142,
+      "importance_score": 0.8142,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.7457,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T22:00:36Z",
+      "latest_at": "2026-12-21T22:00:36Z",
+      "primary_item": {
+        "id": "dffb3300edd6039db64889855ae78d3fa028154e",
+        "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+        "title_zh": null,
+        "title_en": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+        "title_original": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub Changelog",
+          "site_id": "official_ai",
+          "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+          "claim_type": "confirmed",
+          "basis_source": "GitHub Changelog",
+          "basis_url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_42dd494b8ea2",
+      "title": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
+      "url": "https://www.minimax.io/blog/minimax-h3",
+      "primary_url": "https://www.minimax.io/blog/minimax-h3",
+      "source": "MiniMax Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "d489756b5183dbfa57f2ff5140a73110b418c165",
+          "title": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
+          "title_zh": null,
+          "title_en": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
+          "title_original": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.minimax.io/blog/minimax-h3",
+          "source": "MiniMax Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-21T08:54:36.777000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "MiniMax Blog"
+      ],
+      "items": [
+        {
+          "id": "d489756b5183dbfa57f2ff5140a73110b418c165",
+          "title": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
+          "title_zh": null,
+          "title_en": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
+          "title_original": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.minimax.io/blog/minimax-h3",
+          "source": "MiniMax Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-21T08:54:36.777000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7751,
+      "importance": 0.7751,
+      "importance_score": 0.7751,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.6171,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T08:54:36.777000Z",
+      "latest_at": "2026-12-21T08:54:36.777000Z",
+      "primary_item": {
+        "id": "d489756b5183dbfa57f2ff5140a73110b418c165",
+        "title": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
+        "title_zh": null,
+        "title_en": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
+        "title_original": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.minimax.io/blog/minimax-h3",
+        "source": "MiniMax Blog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://www.minimax.io/blog/minimax-h3",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "MiniMax Blog",
+          "site_id": "official_ai",
+          "url": "https://www.minimax.io/blog/minimax-h3",
+          "title": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research",
+          "claim_type": "confirmed",
+          "basis_source": "MiniMax Blog",
+          "basis_url": "https://www.minimax.io/blog/minimax-h3",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_deb6c7b1aeaf",
       "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
       "url": "https://www.aibase.com/news/33049",
@@ -1984,7 +1935,7 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-22T11:32:06.010336Z",
+          "published_at": "2026-12-22T17:19:58.674231Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2009,22 +1960,22 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-22T11:32:06.010336Z",
+          "published_at": "2026-12-22T17:19:58.674231Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.765,
+      "importance": 0.765,
+      "importance_score": 0.765,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9857,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2032,8 +1983,8 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-22T11:32:06.010336Z",
-      "latest_at": "2026-12-22T11:32:06.010336Z",
+      "earliest_at": "2026-12-22T17:19:58.674231Z",
+      "latest_at": "2026-12-22T17:19:58.674231Z",
       "primary_item": {
         "id": "35c5e469cd8e6fb955dd1ed9d325d2adca7cef9d",
         "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
@@ -2084,6 +2035,264 @@
       ],
       "limits": [
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_6da3c107f1a4",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "primary_url": "https://openai.com/index/voyager",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "92a618814fbd7536d8c082fb8c420dbe81935c44",
+          "title": "Introducing OpenAI Voyager",
+          "title_zh": null,
+          "title_en": "Introducing OpenAI Voyager",
+          "title_original": "Introducing OpenAI Voyager",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/voyager",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-21T14:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "92a618814fbd7536d8c082fb8c420dbe81935c44",
+          "title": "Introducing OpenAI Voyager",
+          "title_zh": null,
+          "title_en": "Introducing OpenAI Voyager",
+          "title_original": "Introducing OpenAI Voyager",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/voyager",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-21T14:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7916,
+      "importance": 0.7916,
+      "importance_score": 0.7916,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.6642,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T14:00:00Z",
+      "latest_at": "2026-12-21T14:00:00Z",
+      "primary_item": {
+        "id": "92a618814fbd7536d8c082fb8c420dbe81935c44",
+        "title": "Introducing OpenAI Voyager",
+        "title_zh": null,
+        "title_en": "Introducing OpenAI Voyager",
+        "title_original": "Introducing OpenAI Voyager",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/voyager",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://openai.com/index/voyager",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "OpenAI News",
+          "site_id": "official_ai",
+          "url": "https://openai.com/index/voyager",
+          "title": "Introducing OpenAI Voyager",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Introducing OpenAI Voyager",
+          "claim_type": "confirmed",
+          "basis_source": "OpenAI News",
+          "basis_url": "https://openai.com/index/voyager",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_574ed171a578",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "primary_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "5f290affa1ba0e949335aa0b3bfc0756242e97cf",
+          "title": "Highlights from Git 2.98",
+          "title_zh": null,
+          "title_en": "Highlights from Git 2.98",
+          "title_original": "Highlights from Git 2.98",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-21T17:30:16Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "5f290affa1ba0e949335aa0b3bfc0756242e97cf",
+          "title": "Highlights from Git 2.98",
+          "title_zh": null,
+          "title_en": "Highlights from Git 2.98",
+          "title_original": "Highlights from Git 2.98",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-21T17:30:16Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7898,
+      "importance": 0.7898,
+      "importance_score": 0.7898,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.6987,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T17:30:16Z",
+      "latest_at": "2026-12-21T17:30:16Z",
+      "primary_item": {
+        "id": "5f290affa1ba0e949335aa0b3bfc0756242e97cf",
+        "title": "Highlights from Git 2.98",
+        "title_zh": null,
+        "title_en": "Highlights from Git 2.98",
+        "title_original": "Highlights from Git 2.98",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "GitHub AI & ML",
+          "site_id": "official_ai",
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+          "title": "Highlights from Git 2.98",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Highlights from Git 2.98",
+          "claim_type": "confirmed",
+          "basis_source": "GitHub AI & ML",
+          "basis_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
@@ -2145,15 +2354,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.786,
-      "importance": 0.786,
-      "importance_score": 0.786,
+      "score": 0.7746,
+      "importance": 0.7746,
+      "importance_score": 0.7746,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6775,
+        "recency": 0.6142,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2220,29 +2429,29 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_10807660431f",
-      "title": "Issue timeline preview on by default and draft issue status",
-      "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
-      "primary_url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+      "story_id": "story_0fd2b8b9d616",
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "primary_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "4c5d2fcc49bd02681c526c3a23cad947847873b0",
-          "title": "Issue timeline preview on by default and draft issue status",
+          "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
+          "title": "GPT-Ada is now in private preview for GitHub Copilot",
           "title_zh": null,
-          "title_en": "Issue timeline preview on by default and draft issue status",
-          "title_original": "Issue timeline preview on by default and draft issue status",
+          "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
+          "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-21T18:07:50Z",
+          "published_at": "2026-12-21T14:43:59Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2253,36 +2462,36 @@
       ],
       "items": [
         {
-          "id": "4c5d2fcc49bd02681c526c3a23cad947847873b0",
-          "title": "Issue timeline preview on by default and draft issue status",
+          "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
+          "title": "GPT-Ada is now in private preview for GitHub Copilot",
           "title_zh": null,
-          "title_en": "Issue timeline preview on by default and draft issue status",
-          "title_original": "Issue timeline preview on by default and draft issue status",
+          "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
+          "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "source_tier": "official",
           "source_tier_label": "官方一手源",
           "source_tier_rank": 0,
-          "published_at": "2026-12-21T18:07:50Z",
+          "published_at": "2026-12-21T14:43:59Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.804,
-      "importance": 0.804,
-      "importance_score": 0.804,
+      "score": 0.8008,
+      "importance": 0.8008,
+      "importance_score": 0.8008,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7778,
+        "ai_relevance": 0.95,
+        "recency": 0.6713,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2291,17 +2500,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-21T18:07:50Z",
-      "latest_at": "2026-12-21T18:07:50Z",
+      "earliest_at": "2026-12-21T14:43:59Z",
+      "latest_at": "2026-12-21T14:43:59Z",
       "primary_item": {
-        "id": "4c5d2fcc49bd02681c526c3a23cad947847873b0",
-        "title": "Issue timeline preview on by default and draft issue status",
+        "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
+        "title": "GPT-Ada is now in private preview for GitHub Copilot",
         "title_zh": null,
-        "title_en": "Issue timeline preview on by default and draft issue status",
-        "title_original": "Issue timeline preview on by default and draft issue status",
+        "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
+        "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+        "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "site_id": "official_ai",
@@ -2313,7 +2522,7 @@
       "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
       "claim_status_reason": "primary_item_is_official",
       "is_opinion": false,
-      "primary_source_url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+      "primary_source_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
       "official_source_present": true,
       "verification_level": "primary_confirmed",
       "verification_score": 87,
@@ -2323,8 +2532,8 @@
         {
           "source": "GitHub Changelog",
           "site_id": "official_ai",
-          "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
-          "title": "Issue timeline preview on by default and draft issue status",
+          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+          "title": "GPT-Ada is now in private preview for GitHub Copilot",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -2333,10 +2542,10 @@
       ],
       "key_claims": [
         {
-          "claim": "Issue timeline preview on by default and draft issue status",
+          "claim": "GPT-Ada is now in private preview for GitHub Copilot",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
-          "basis_url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+          "basis_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
           "status": "source_available",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -2349,29 +2558,29 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_e9c40bc342f4",
-      "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
-      "url": "https://www.aibase.com/news/33042",
-      "primary_url": "https://www.aibase.com/news/33042",
+      "story_id": "story_bba3d69fe9a4",
+      "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
+      "url": "https://www.aibase.com/news/33045",
+      "primary_url": "https://www.aibase.com/news/33045",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "a44663c8e593536eba5bb7329f13ba1da534152f",
-          "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
-          "title_zh": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
+          "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
+          "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
+          "title_zh": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
           "title_en": null,
-          "title_original": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
+          "title_original": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33042",
+          "url": "https://www.aibase.com/news/33045",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-22T11:32:06.010336Z",
+          "published_at": "2026-12-22T16:19:58.674231Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2382,36 +2591,36 @@
       ],
       "items": [
         {
-          "id": "a44663c8e593536eba5bb7329f13ba1da534152f",
-          "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
-          "title_zh": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
+          "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
+          "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
+          "title_zh": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
           "title_en": null,
-          "title_original": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
+          "title_original": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33042",
+          "url": "https://www.aibase.com/news/33045",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-22T11:32:06.010336Z",
+          "published_at": "2026-12-22T16:19:58.674231Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7625,
+      "importance": 0.7625,
+      "importance_score": 0.7625,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9715,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2419,17 +2628,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-22T11:32:06.010336Z",
-      "latest_at": "2026-12-22T11:32:06.010336Z",
+      "earliest_at": "2026-12-22T16:19:58.674231Z",
+      "latest_at": "2026-12-22T16:19:58.674231Z",
       "primary_item": {
-        "id": "a44663c8e593536eba5bb7329f13ba1da534152f",
-        "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
-        "title_zh": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
+        "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
+        "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
+        "title_zh": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
         "title_en": null,
-        "title_original": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
+        "title_original": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33042",
+        "url": "https://www.aibase.com/news/33045",
         "source": "AIbase",
         "source_name": "AIbase",
         "site_id": "aibase",
@@ -2451,8 +2660,8 @@
         {
           "source": "AIbase",
           "site_id": "aibase",
-          "url": "https://www.aibase.com/news/33042",
-          "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
+          "url": "https://www.aibase.com/news/33045",
+          "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI 垂直源",
           "role": "primary_report",
@@ -2461,275 +2670,16 @@
       ],
       "key_claims": [
         {
-          "claim": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
+          "claim": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
           "claim_type": "reported",
           "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/33042",
+          "basis_url": "https://www.aibase.com/news/33045",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
-        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_71b0bffaf2a5",
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "primary_url": "https://openai.com/index/next-generation-game-development",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "932467ef522da2f65a557d89ce6b8cc189964993",
-          "title": "The next generation of game development",
-          "title_zh": null,
-          "title_en": "The next generation of game development",
-          "title_original": "The next generation of game development",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/next-generation-game-development",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T05:44:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "932467ef522da2f65a557d89ce6b8cc189964993",
-          "title": "The next generation of game development",
-          "title_zh": null,
-          "title_en": "The next generation of game development",
-          "title_original": "The next generation of game development",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/next-generation-game-development",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T05:44:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7891,
-      "importance": 0.7891,
-      "importance_score": 0.7891,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.6503,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T05:44:00Z",
-      "latest_at": "2026-12-21T05:44:00Z",
-      "primary_item": {
-        "id": "932467ef522da2f65a557d89ce6b8cc189964993",
-        "title": "The next generation of game development",
-        "title_zh": null,
-        "title_en": "The next generation of game development",
-        "title_original": "The next generation of game development",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/next-generation-game-development",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://openai.com/index/next-generation-game-development",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "OpenAI News",
-          "site_id": "official_ai",
-          "url": "https://openai.com/index/next-generation-game-development",
-          "title": "The next generation of game development",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "The next generation of game development",
-          "claim_type": "confirmed",
-          "basis_source": "OpenAI News",
-          "basis_url": "https://openai.com/index/next-generation-game-development",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_37febd91b091",
-      "title": "MiniMax M3.1 Flash: Redefining Agent Performance and Cost - MiniMax Research",
-      "url": "https://www.minimax.io/blog/minimax-m31f",
-      "primary_url": "https://www.minimax.io/blog/minimax-m31f",
-      "source": "MiniMax Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "030841766ff9c1b9620f9e8c63af08a2455fe200",
-          "title": "MiniMax M3.1 Flash: Redefining Agent Performance and Cost - MiniMax Research",
-          "title_zh": null,
-          "title_en": "MiniMax M3.1 Flash: Redefining Agent Performance and Cost - MiniMax Research",
-          "title_original": "MiniMax M3.1 Flash: Redefining Agent Performance and Cost - MiniMax Research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.minimax.io/blog/minimax-m31f",
-          "source": "MiniMax Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T08:34:40.938000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "MiniMax Blog"
-      ],
-      "items": [
-        {
-          "id": "030841766ff9c1b9620f9e8c63af08a2455fe200",
-          "title": "MiniMax M3.1 Flash: Redefining Agent Performance and Cost - MiniMax Research",
-          "title_zh": null,
-          "title_en": "MiniMax M3.1 Flash: Redefining Agent Performance and Cost - MiniMax Research",
-          "title_original": "MiniMax M3.1 Flash: Redefining Agent Performance and Cost - MiniMax Research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.minimax.io/blog/minimax-m31f",
-          "source": "MiniMax Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T08:34:40.938000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.786,
-      "importance": 0.786,
-      "importance_score": 0.786,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.6775,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T08:34:40.938000Z",
-      "latest_at": "2026-12-21T08:34:40.938000Z",
-      "primary_item": {
-        "id": "030841766ff9c1b9620f9e8c63af08a2455fe200",
-        "title": "MiniMax M3.1 Flash: Redefining Agent Performance and Cost - MiniMax Research",
-        "title_zh": null,
-        "title_en": "MiniMax M3.1 Flash: Redefining Agent Performance and Cost - MiniMax Research",
-        "title_original": "MiniMax M3.1 Flash: Redefining Agent Performance and Cost - MiniMax Research",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.minimax.io/blog/minimax-m31f",
-        "source": "MiniMax Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://www.minimax.io/blog/minimax-m31f",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "MiniMax Blog",
-          "site_id": "official_ai",
-          "url": "https://www.minimax.io/blog/minimax-m31f",
-          "title": "MiniMax M3.1 Flash: Redefining Agent Performance and Cost - MiniMax Research",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "MiniMax M3.1 Flash: Redefining Agent Performance and Cost - MiniMax Research",
-          "claim_type": "confirmed",
-          "basis_source": "MiniMax Blog",
-          "basis_url": "https://www.minimax.io/blog/minimax-m31f",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,

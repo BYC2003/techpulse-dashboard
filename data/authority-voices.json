@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:36:48.299042+00:00",
+  "generated_at": "2026-12-22T18:25:07.187168+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -97,7 +97,7 @@
       "kind": "lab",
       "trust": "official",
       "ok": true,
-      "items_scanned": 1487,
+      "items_scanned": 1488,
       "items_kept": 3,
       "error": "",
       "latest_at": "2026-12-18T11:30:00+00:00"
@@ -112,7 +112,7 @@
       "items_scanned": 20,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-02T19:23:03+00:00"
+      "latest_at": "2026-12-22T17:17:06+00:00"
     },
     {
       "id": "latent_space",
@@ -128,6 +128,21 @@
     }
   ],
   "items": [
+    {
+      "id": "c1c5a61b565134d2",
+      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "summary": "Watch now (71 mins) | The most important and neglected trend in AI.",
+      "published_at": "2026-12-22T17:17:06+00:00",
+      "source_id": "dwarkesh",
+      "source_name": "Dwarkesh Podcast",
+      "source_kind": "interview",
+      "category": "interview",
+      "trust": "interview",
+      "trust_label": "访谈观点",
+      "verification": "访谈观点，需区分事实与受访者判断",
+      "is_opinion": true
+    },
     {
       "id": "51c4183a05a57455",
       "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
@@ -472,21 +487,6 @@
       "trust_label": "研究机构",
       "verification": "会议官方页面，具体安排以原文为准",
       "is_opinion": false
-    },
-    {
-      "id": "037f9343acc96694",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "published_at": "2026-12-10T13:59:25+00:00",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "source_kind": "lab",
-      "category": "viewpoint",
-      "trust": "official",
-      "trust_label": "官方实验室",
-      "verification": "机构官方发布，以原文为准",
-      "is_opinion": true
     }
   ]
 }

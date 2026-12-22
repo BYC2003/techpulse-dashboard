@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:36:53.010314+00:00",
+  "generated_at": "2026-12-22T18:25:11.629246+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -375,6 +375,37 @@
     "source_url": "https://huggingface.co/papers",
     "items": [
       {
+        "id": "2612.34628",
+        "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+        "authors": [
+          "Xinglang Zhang",
+          "Hang Li",
+          "Donglin Bai",
+          "Yiqiu Guo",
+          "Xueting Han",
+          "Jing Bai"
+        ],
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "upvotes": 171,
+        "comments": 5,
+        "discussion_score": 1720.92,
+        "summary": "Self-managing language model agent teams that collectively organize roles and shared context outperform independent, orchestrator-led, and fixed decentralized teams and can build an SMT solver that beats competition winners.",
+        "keywords": [
+          "language model agents",
+          "multi-agent systems",
+          "self-managing agent teams",
+          "orchestrator-led teams",
+          "fixed-size decentralized teams",
+          "shared context",
+          "ProgramBench",
+          "SWE-sweep"
+        ],
+        "url": "https://arxiv.org/abs/2612.34628",
+        "arxiv_url": "https://arxiv.org/abs/2612.34628",
+        "discussion_url": "https://huggingface.co/papers/2612.34628",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2612.12272",
         "title": "Demystifying Thinking With Images",
         "authors": [
@@ -387,9 +418,9 @@
           "Yijiang Li"
         ],
         "published_at": "2026-12-08T00:00:00+00:00",
-        "upvotes": 147,
+        "upvotes": 148,
         "comments": 4,
-        "discussion_score": 1478.31,
+        "discussion_score": 1488.3,
         "summary": "Systematic ablations reveal that Thinking With Images functions primarily as a learned resolution gap-filling strategy rather than a general reasoning scaffold, with gains tied to resolution mismatch and crop feedback.",
         "keywords": [
           "Thinking With Images (TWI)",
@@ -407,6 +438,39 @@
         "source": "Hugging Face Daily Papers"
       },
       {
+        "id": "2612.18102",
+        "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+        "authors": [
+          "Yiyang Chen",
+          "Longfei Chen",
+          "Junjie Li",
+          "Zihan Wang",
+          "Keyun Luo",
+          "Jiaming Wang",
+          "Long Wang",
+          "XiaoFeng Wang"
+        ],
+        "published_at": "2026-12-11T00:00:00+00:00",
+        "upvotes": 138,
+        "comments": 3,
+        "discussion_score": 1386.44,
+        "summary": "A controllable, realistic benchmark of synthesized vulnerabilities across real open-source projects evaluates LLM agents on repository-level vulnerability discovery and exposes bottlenecks in exploration, identification, and exhaustiveness.",
+        "keywords": [
+          "LLM agents",
+          "agentic vulnerability discovery",
+          "pre-training contamination",
+          "synthetic vulnerabilities",
+          "repository-level agentic vulnerability discovery",
+          "frontier models",
+          "verified recall",
+          "agentic auditing behavior"
+        ],
+        "url": "https://arxiv.org/abs/2612.18102",
+        "arxiv_url": "https://arxiv.org/abs/2612.18102",
+        "discussion_url": "https://huggingface.co/papers/2612.18102",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2612.23279",
         "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
         "authors": [
@@ -420,9 +484,9 @@
           "Grach Mkrtchian"
         ],
         "published_at": "2026-12-14T00:00:00+00:00",
-        "upvotes": 136,
+        "upvotes": 137,
         "comments": 4,
-        "discussion_score": 1368.6,
+        "discussion_score": 1378.58,
         "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%,…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.23279",
@@ -446,43 +510,12 @@
         "published_at": "2026-12-17T14:40:56+00:00",
         "upvotes": 90,
         "comments": 4,
-        "discussion_score": 908.77,
+        "discussion_score": 908.75,
         "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.28817",
         "arxiv_url": "https://arxiv.org/abs/2612.28817",
         "discussion_url": "https://huggingface.co/papers/2612.28817",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.34628",
-        "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-        "authors": [
-          "Xinglang Zhang",
-          "Hang Li",
-          "Donglin Bai",
-          "Yiqiu Guo",
-          "Xueting Han",
-          "Jing Bai"
-        ],
-        "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 90,
-        "comments": 2,
-        "discussion_score": 904.93,
-        "summary": "Self-managing language model agent teams that collectively organize roles and shared context outperform independent, orchestrator-led, and fixed decentralized teams and can build an SMT solver that beats competition winners.",
-        "keywords": [
-          "language model agents",
-          "multi-agent systems",
-          "self-managing agent teams",
-          "orchestrator-led teams",
-          "fixed-size decentralized teams",
-          "shared context",
-          "ProgramBench",
-          "SWE-sweep"
-        ],
-        "url": "https://arxiv.org/abs/2612.34628",
-        "arxiv_url": "https://arxiv.org/abs/2612.34628",
-        "discussion_url": "https://huggingface.co/papers/2612.34628",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -501,7 +534,7 @@
         "published_at": "2026-12-18T00:00:00+00:00",
         "upvotes": 83,
         "comments": 3,
-        "discussion_score": 836.79,
+        "discussion_score": 836.77,
         "summary": "Delta3R uses frame-wise delta attention and anchored sliding-window attention to perform streaming 3D reconstruction with bounded memory, improving pose and geometry accuracy on SpatialBench Dense.",
         "keywords": [
           "Delta3R",
@@ -519,39 +552,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.18102",
-        "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-        "authors": [
-          "Yiyang Chen",
-          "Longfei Chen",
-          "Junjie Li",
-          "Zihan Wang",
-          "Keyun Luo",
-          "Jiaming Wang",
-          "Long Wang",
-          "XiaoFeng Wang"
-        ],
-        "published_at": "2026-12-11T00:00:00+00:00",
-        "upvotes": 77,
-        "comments": 1,
-        "discussion_score": 772.45,
-        "summary": "A controllable, realistic benchmark of synthesized vulnerabilities across real open-source projects evaluates LLM agents on repository-level vulnerability discovery and exposes bottlenecks in exploration, identification, and exhaustiveness.",
-        "keywords": [
-          "LLM agents",
-          "agentic vulnerability discovery",
-          "pre-training contamination",
-          "synthetic vulnerabilities",
-          "repository-level agentic vulnerability discovery",
-          "frontier models",
-          "verified recall",
-          "agentic auditing behavior"
-        ],
-        "url": "https://arxiv.org/abs/2612.18102",
-        "arxiv_url": "https://arxiv.org/abs/2612.18102",
-        "discussion_url": "https://huggingface.co/papers/2612.18102",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.10994",
         "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
         "authors": [
@@ -565,9 +565,9 @@
           "Longfei Li"
         ],
         "published_at": "2026-12-07T12:52:03+00:00",
-        "upvotes": 75,
+        "upvotes": 76,
         "comments": 2,
-        "discussion_score": 754.29,
+        "discussion_score": 764.27,
         "summary": "A recursive task-evolution method uses an agent's failed attempts and intermediate states to generate new training tasks, improving terminal-agent performance on Terminal-Bench 2.1.",
         "keywords": [
           "Recursive Task Evolution",
@@ -600,7 +600,7 @@
         "published_at": "2026-12-12T00:00:00+00:00",
         "upvotes": 62,
         "comments": 2,
-        "discussion_score": 624.5,
+        "discussion_score": 624.49,
         "summary": "Post-training alone does not make video generation models learn generalizable visual reasoning; they improve only on familiar task patterns and fail on unseen or combined-rule tasks, suggesting that large-scale pretraining on visual reasoning tasks is needed.",
         "keywords": [
           "pretrained video generation models",
@@ -633,7 +633,7 @@
         "published_at": "2026-12-15T00:00:00+00:00",
         "upvotes": 55,
         "comments": 2,
-        "discussion_score": 554.64,
+        "discussion_score": 554.63,
         "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.25628",
@@ -657,7 +657,7 @@
         "published_at": "2026-12-17T00:00:00+00:00",
         "upvotes": 47,
         "comments": 5,
-        "discussion_score": 480.74,
+        "discussion_score": 480.73,
         "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers,…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.28863",
