@@ -18,7 +18,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-USER_AGENT = "Mozilla/5.0 (compatible; GlobalIntelBot/1.0; +https://github.com/BYC2003/techpulse-dashboard)"
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 
 FEEDS = [
     # ---------- 半导体芯片（先进工艺、光刻设备、晶圆代工、EDA、架构） ----------
@@ -27,19 +27,21 @@ FEEDS = [
     {"industry": "semi", "sub": "chip", "source": "Tom's Hardware", "tag": "芯片硬件", "url": "https://www.tomshardware.com/feeds/all"},
     {"industry": "semi", "sub": "process", "source": "SemiWiki", "tag": "晶圆/EDA", "url": "https://semiwiki.com/feed/"},
     {"industry": "semi", "sub": "chip", "source": "ServeTheHome", "tag": "算力芯片", "url": "https://www.servethehome.com/feed/"},
+    {"industry": "semi", "sub": "chip", "source": "Wccftech Hardware", "tag": "芯片快讯", "url": "https://wccftech.com/topic/hardware/feed/"},
 
     # ---------- 生物医药（新药管线、临床试验、FDA 官方公告、AI制药） ----------
-    {"industry": "bio", "sub": "drug", "source": "FierceBiotech", "tag": "生物科技", "url": "https://www.fiercebiotech.com/rss/xml"},
-    {"industry": "bio", "sub": "drug", "source": "FiercePharma", "tag": "医药巨头", "url": "https://www.fiercepharma.com/rss/xml"},
     {"industry": "bio", "sub": "clinical", "source": "STAT News", "tag": "生命科学", "url": "https://www.statnews.com/feed/"},
     {"industry": "bio", "sub": "drug", "source": "Endpoints News", "tag": "研发管线", "url": "https://endpts.com/feed/"},
-    {"industry": "bio", "sub": "clinical", "source": "FDA Official", "tag": "FDA官方", "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"},
+    {"industry": "bio", "sub": "drug", "source": "BioPharma Dive", "tag": "生物制药", "url": "https://www.biopharmadive.com/feeds/news/"},
+    {"industry": "bio", "sub": "drug", "source": "GEN Biotech", "tag": "基因工程", "url": "https://www.genengnews.com/feed/"},
+    {"industry": "bio", "sub": "clinical", "source": "Nature Biotech", "tag": "自然生物", "url": "https://www.nature.com/nbt.rss"},
+    {"industry": "bio", "sub": "clinical", "source": "ScienceDaily Med", "tag": "医学前沿", "url": "https://www.sciencedaily.com/rss/health_medicine.xml"},
 
     # ---------- 全球金融与宏观（华尔街、美联储官方、市场突发） ----------
     {"industry": "finance", "sub": "focus", "source": "CNBC Top", "tag": "华尔街要闻", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"},
     {"industry": "finance", "sub": "market", "source": "CNBC Markets", "tag": "美股市场", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"},
     {"industry": "finance", "sub": "market", "source": "MarketWatch", "tag": "金融快讯", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories"},
-    {"industry": "finance", "sub": "market", "source": "Yahoo Finance", "tag": "全球财经", "url": "https://finance.yahoo.com/news/rssindex"},
+    {"industry": "finance", "sub": "market", "source": "WSJ Markets", "tag": "华尔街日报", "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"},
     {"industry": "finance", "sub": "macro", "source": "Federal Reserve", "tag": "美联储官方", "url": "https://www.federalreserve.gov/feeds/press_all.xml"},
 
     # ---------- 全球大事（突发、国际地缘、政策） ----------
@@ -52,7 +54,8 @@ FEEDS = [
     {"industry": "ai", "sub": "overseas", "source": "OpenAI News", "tag": "OpenAI官方", "url": "https://openai.com/news/rss.xml"},
     {"industry": "ai", "sub": "overseas", "source": "Google DeepMind", "tag": "DeepMind", "url": "https://deepmind.google/blog/rss.xml"},
     {"industry": "ai", "sub": "overseas", "source": "MIT Tech Review", "tag": "MIT科技评论", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"},
-    {"industry": "ai", "sub": "overseas", "source": "VentureBeat AI", "tag": "AI产业", "url": "https://venturebeat.com/category/ai/feed/"},
+    {"industry": "ai", "sub": "overseas", "source": "TechCrunch AI", "tag": "TC AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/"},
+    {"industry": "ai", "sub": "overseas", "source": "The Verge AI", "tag": "Verge AI", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"},
     {"industry": "ai", "sub": "overseas", "source": "Hacker News", "tag": "HN热榜", "url": "https://hnrss.org/frontpage?points=100"},
 ]
 
@@ -116,7 +119,13 @@ def child_link(elem: ET.Element) -> str:
 
 
 def fetch_feed(feed: dict, per_feed: int = 12, timeout: int = 12) -> tuple[list[dict], dict]:
-    req = urllib.request.Request(feed["url"], headers={"User-Agent": USER_AGENT})
+    req = urllib.request.Request(
+        feed["url"],
+        headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*",
+        },
+    )
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             raw = resp.read()

@@ -1,10 +1,10 @@
 {
   "schema": "global-intel-v1",
-  "generated_at": "2026-12-22T22:12:30Z",
-  "total_items": 160,
-  "translated_new": 0,
-  "sources_ok": 20,
-  "sources_total": 24,
+  "generated_at": "2026-12-23T02:05:08Z",
+  "total_items": 180,
+  "translated_new": 100,
+  "sources_ok": 27,
+  "sources_total": 28,
   "source_status": [
     {
       "source": "Google DeepMind",
@@ -31,10 +31,22 @@
       "count": 12
     },
     {
-      "source": "VentureBeat AI",
+      "source": "TechCrunch AI",
       "industry": "ai",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 12
+    },
+    {
+      "source": "The Verge AI",
+      "industry": "ai",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": "BioPharma Dive",
+      "industry": "bio",
+      "ok": true,
+      "count": 10
     },
     {
       "source": "Endpoints News",
@@ -43,25 +55,25 @@
       "count": 12
     },
     {
-      "source": "FDA Official",
+      "source": "GEN Biotech",
+      "industry": "bio",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": "Nature Biotech",
+      "industry": "bio",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "source": "STAT News",
       "industry": "bio",
       "ok": true,
       "count": 12
     },
     {
-      "source": "FierceBiotech",
-      "industry": "bio",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "FiercePharma",
-      "industry": "bio",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "STAT News",
+      "source": "ScienceDaily Med",
       "industry": "bio",
       "ok": true,
       "count": 12
@@ -89,6 +101,12 @@
       "industry": "finance",
       "ok": true,
       "count": 10
+    },
+    {
+      "source": "WSJ Markets",
+      "industry": "finance",
+      "ok": true,
+      "count": 12
     },
     {
       "source": "Yahoo Finance",
@@ -127,6 +145,12 @@
       "count": 12
     },
     {
+      "source": "Wccftech Hardware",
+      "industry": "semi",
+      "ok": true,
+      "count": 12
+    },
+    {
       "source": "Al Jazeera",
       "industry": "world",
       "ok": true,
@@ -158,26 +182,78 @@
         "sub": "overseas",
         "source": "Hacker News",
         "tag": "HN热榜",
-        "title_en": "AI is worse for the climate than previously known",
-        "summary_en": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 105 # Comments: 51",
-        "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-        "published_at": "2026-12-22T21:02:33Z",
+        "title_en": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+        "summary_en": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15",
+        "url": "https://news.ycombinator.com/item?id=51016411",
+        "published_at": "2026-12-23T00:28:03Z",
         "origin": "overseas",
-        "title_zh": "AI is worse for the climate than previously known",
-        "summary_zh": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 105 # Comments: 51"
+        "title_zh": "Cloudflare 的 Responsible AI 页面不再表示他们不会根据您的数据培训法学硕士",
+        "summary_zh": "12 月 8 日，该页面写道： > 我们与众不同的是我们自己不训练大型语言模型 (LLM)，因此客户永远不需要担心他们的数据被用来训练 LLM"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
+        "source": "The Verge AI",
+        "tag": "Verge AI",
+        "title_en": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+        "summary_en": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-ac",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+        "published_at": "2026-12-22T23:28:05Z",
+        "origin": "overseas",
+        "title_zh": "Grammarly 和解了作者对其人工智能“专家审阅”功能的诉讼",
+        "summary_zh": "Grammarly 母公司 Super human 同意支付 300 万至 350 万美元，以了结其“专家审查”人工智能功能使用 Verge 员工姓名的诉讼"
       },
       {
         "industry": "ai",
         "sub": "overseas",
         "source": "Hacker News",
         "tag": "HN热榜",
-        "title_en": "Blood – Programming Language",
-        "summary_en": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 159 # Comments: 60",
+        "title_en": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+        "summary_en": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 150 # Comments: 38",
+        "url": "https://mistral.ai/pricing/",
+        "published_at": "2026-12-22T22:02:33Z",
+        "origin": "overseas",
+        "title_zh": "Mistral 推出新的 Max-Tier：Vibe 使用量达 1800 美元",
+        "summary_zh": "文章网址：https://mistral.ai/pricing/ 评论网址：https://news.ycombinator.com/item?id=51014479 积分：150 # 评论：38"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
+        "source": "TechCrunch AI",
+        "tag": "TC AI",
+        "title_en": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "summary_en": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "published_at": "2026-12-22T21:13:30Z",
+        "origin": "overseas",
+        "title_zh": "朋友的人工智能挂件现在可以办事——每月费用高达 999 美元",
+        "summary_zh": "随着这家初创公司转向高级订阅模式，人工智能伴侣正在添加网页浏览和购物功能。"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
+        "source": "TechCrunch AI",
+        "tag": "TC AI",
+        "title_en": "AI agents are asking questions about their consciousness",
+        "summary_en": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+        "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+        "published_at": "2026-12-22T20:43:51Z",
+        "origin": "overseas",
+        "title_zh": "人工智能代理正在询问有关他们意识的问题",
+        "summary_zh": "人工智能代理最终是由数学组成的，没有感情——但当他们试图说服我们不这样做时，肯定会令人不安。"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
+        "source": "Hacker News",
+        "tag": "HN热榜",
+        "title_en": "The Blood programming language",
+        "summary_en": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 323 # Comments: 167",
         "url": "https://github.com/anomalyco/blood",
         "published_at": "2026-12-22T20:37:35Z",
         "origin": "overseas",
-        "title_zh": "Blood – Programming Language",
-        "summary_zh": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 159 # Comments: 60"
+        "title_zh": "血液编程语言",
+        "summary_zh": "文章网址：https://github.com/anomalyco/blood 评论网址：https://news.ycombinator.com/item?id=51013015 积分：323 # 评论：167"
       },
       {
         "industry": "ai",
@@ -185,12 +261,51 @@
         "source": "Hacker News",
         "tag": "HN热榜",
         "title_en": "OpenRouter Introduces \"Verified ZDR\"",
-        "summary_en": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 175 # Comments: 57",
+        "summary_en": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 340 # Comments: 156",
         "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
         "published_at": "2026-12-22T20:33:31Z",
         "origin": "overseas",
-        "title_zh": "OpenRouter Introduces \"Verified ZDR\"",
-        "summary_zh": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 175 # Comments: 57"
+        "title_zh": "OpenRouter 推出“经过验证的 ZDR”",
+        "summary_zh": "文章网址：https://openrouter.ai/blog/announcements/verified-zdr/ 评论网址：https://news.ycombinator.com/item?id=51012951 积分：340 # 评论：156"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
+        "source": "Hacker News",
+        "tag": "HN热榜",
+        "title_en": "Anthropic's Crypto-Notes",
+        "summary_en": "Article URL: https://github.com/anthropics/crypto-notes Comments URL: https://news.ycombinator.com/item?id=51012335 Points: 159 # Comments: 63",
+        "url": "https://github.com/anthropics/crypto-notes",
+        "published_at": "2026-12-22T19:56:29Z",
+        "origin": "overseas",
+        "title_zh": "Anthropic 的加密笔记",
+        "summary_zh": "文章网址：https://github.com/anthropics/crypto-notes 评论网址：https://news.ycombinator.com/item?id=51012335 积分：159 # 评论：63"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
+        "source": "The Verge AI",
+        "tag": "Verge AI",
+        "title_en": "Mathematicians challenge OpenAI to show its receipts",
+        "summary_en": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even give",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+        "published_at": "2026-12-22T19:54:24Z",
+        "origin": "overseas",
+        "title_zh": "数学家挑战 OpenAI 展示其收益",
+        "summary_zh": "OpenAI 和 Anthropic 声称已经解决了世界上一些最大的数学问题。但他们似乎不愿意遵循该领域的基本规则——“展示你的作品”。"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
+        "source": "Hacker News",
+        "tag": "HN热榜",
+        "title_en": "Google got Gemini back to the frontier",
+        "summary_en": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 251 # Comments: 98",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+        "published_at": "2026-12-22T19:47:35Z",
+        "origin": "overseas",
+        "title_zh": "谷歌让 Gemini 重返前沿",
+        "summary_zh": "文章网址：https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ 评论网址：https://news.ycombinator.com/item?id=51"
       },
       {
         "industry": "ai",
@@ -198,12 +313,12 @@
         "source": "Hacker News",
         "tag": "HN热榜",
         "title_en": "Starship Caught",
-        "summary_en": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 57",
+        "summary_en": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 10",
         "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
         "published_at": "2026-12-22T19:46:26Z",
         "origin": "overseas",
-        "title_zh": "Starship Caught",
-        "summary_zh": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135"
+        "title_zh": "星舰被捕获",
+        "summary_zh": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... 星舰航班 16 - https://news.ycombinator.com/item?id=50997451 (135"
       },
       {
         "industry": "ai",
@@ -215,47 +330,34 @@
         "url": "https://openai.com/index/chatgpt-financial-services-updates",
         "published_at": "2026-12-22T19:00:00Z",
         "origin": "overseas",
-        "title_zh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-        "summary_zh": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+        "title_zh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
+        "summary_zh": "使用 GPT-6.3 Astra 探索新的金融服务 ChatGPT：更强大的财务推理、改进的财务搜索、公司筛选工具和扩展的财务数据。"
       },
       {
         "industry": "ai",
         "sub": "overseas",
-        "source": "Hacker News",
-        "tag": "HN热榜",
-        "title_en": "Anthropic is speedrunning the \"trust\" problem",
-        "summary_en": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders. “Claude” has become both a household and professional term, and for most o",
-        "url": "https://news.ycombinator.com/item?id=51010557",
-        "published_at": "2026-12-22T18:00:00Z",
+        "source": "The Verge AI",
+        "tag": "Verge AI",
+        "title_en": "Google admits AI search is making ‘far fewer people’ visit websites",
+        "summary_en": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google ",
+        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+        "published_at": "2026-12-22T17:33:24Z",
         "origin": "overseas",
-        "title_zh": "Anthropic is speedrunning the \"trust\" problem",
-        "summary_zh": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the foun"
+        "title_zh": "谷歌承认人工智能搜索正在使“更少的人”访问网站",
+        "summary_zh": "谷歌承认，人工智能搜索功能正在积极减少他们从中获取信息的出版商和网站的流量。在现已删除的 Google Cloud 博客中"
       },
       {
         "industry": "ai",
         "sub": "overseas",
-        "source": "Hacker News",
-        "tag": "HN热榜",
-        "title_en": "Claude Opus 5.6 requires data retention by default",
-        "summary_en": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 576 # Comments: 252",
-        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-        "published_at": "2026-12-22T17:21:32Z",
+        "source": "TechCrunch AI",
+        "tag": "TC AI",
+        "title_en": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "summary_en": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+        "published_at": "2026-12-22T16:41:50Z",
         "origin": "overseas",
-        "title_zh": "Claude Opus 5.6 requires data retention by default",
-        "summary_zh": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 576 # Comments: 252"
-      },
-      {
-        "industry": "ai",
-        "sub": "overseas",
-        "source": "Hacker News",
-        "tag": "HN热榜",
-        "title_en": "You probably want to train your own decision model",
-        "summary_en": "Article URL: https://www.gradiated.com/library/train-your-own-decision-model/ Comments URL: https://news.ycombinator.com/item?id=51009503 Points: 125 # Comments: 29",
-        "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
-        "published_at": "2026-12-22T16:53:20Z",
-        "origin": "overseas",
-        "title_zh": "You probably want to train your own decision model",
-        "summary_zh": "Article URL: https://www.gradiated.com/library/train-your-own-decision-model/ Comments URL: https://news.ycombinator.com/item?id=51009503 Points: 125 # Comments: 29"
+        "title_zh": "Cognition 将其 AI 编码代理 Devin 引入 iPhone 和 iPad",
+        "summary_zh": "开发人员现在可以委派编码任务、审查拉取请求并合并代码，而无需坐在计算机前。"
       },
       {
         "industry": "ai",
@@ -267,8 +369,8 @@
         "url": "https://news.ycombinator.com/item?id=51008888",
         "published_at": "2026-12-22T16:16:01Z",
         "origin": "overseas",
-        "title_zh": "Tell HN: Upvote interesting stories on /newest",
-        "summary_zh": "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points. The /newest page is the best place to"
+        "title_zh": "告诉 HN：为 /newest 上的有趣故事点赞",
+        "summary_zh": "友情提醒：您可以影响 HN 首页上显示的内容。使用任何故事旁边的“赞成”三角形按钮来提高其积分。 /newest 页面是最好的地方"
       },
       {
         "industry": "ai",
@@ -276,12 +378,51 @@
         "source": "Hacker News",
         "tag": "HN热榜",
         "title_en": "Mistral Discovery: Frontier AI in the hands of scientists",
-        "summary_en": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1097 # Comments: 223",
+        "summary_en": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1302 # Comments: 261",
         "url": "https://mistral.ai/news/mistral-discovery/",
         "published_at": "2026-12-22T15:58:09Z",
         "origin": "overseas",
         "title_zh": "米斯特拉尔发现：科学家手中的前沿人工智能",
-        "summary_zh": "文章网址：https://mistral.ai/news/mistral-discovery/ 评论网址：https://news.ycombinator.com/item?id=51008586 积分：206 # 评论：44"
+        "summary_zh": "文章网址：https://mistral.ai/news/mistral-discovery/ 评论网址：https://news.ycombinator.com/item?id=51008586 积分：1302 # 评论：261"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
+        "source": "TechCrunch AI",
+        "tag": "TC AI",
+        "title_en": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+        "summary_en": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+        "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+        "published_at": "2026-12-22T15:45:15Z",
+        "origin": "overseas",
+        "title_zh": "让你的缪斯和我的缪斯交谈，我们就会在日历上得到一些东西",
+        "summary_zh": "Meta 对社交网络未来的愿景是让您的人工智能代理与您的朋友和家人建立联系。"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
+        "source": "Hacker News",
+        "tag": "HN热榜",
+        "title_en": "Ask HN: Best book you read in 2026?",
+        "summary_en": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 219 # Comments: 343",
+        "url": "https://news.ycombinator.com/item?id=51008021",
+        "published_at": "2026-12-22T15:24:53Z",
+        "origin": "overseas",
+        "title_zh": "问 HN：2026 年你读过的最好的书是什么？",
+        "summary_zh": "当我们进入假期时，人们将有更多的时间来拿起一本书，这似乎是制作另一个“最佳书籍”主题的好时机:) 评论网址：https://news.ycom"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
+        "source": "TechCrunch AI",
+        "tag": "TC AI",
+        "title_en": "Are we in the middle of the next crypto war?",
+        "summary_en": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+        "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+        "published_at": "2026-12-22T15:00:00Z",
+        "origin": "overseas",
+        "title_zh": "我们是否正处于下一场加密货币战争之中？",
+        "summary_zh": "主要人工智能实验室最近推出的对密码分析的限制激怒了美国密码学界。许多人将其视为长期争论的最新版本"
       },
       {
         "industry": "ai",
@@ -289,12 +430,12 @@
         "source": "Hacker News",
         "tag": "HN热榜",
         "title_en": "Endometriosis: A cancer-like phenomenon",
-        "summary_en": "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 449 # Comments: 138",
+        "summary_en": "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 492 # Comments: 164",
         "url": "https://www.intechopen.com/chapters/1241764",
         "published_at": "2026-12-22T14:08:25Z",
         "origin": "overseas",
         "title_zh": "子宫内膜异位症：一种类似癌症的现象",
-        "summary_zh": "文章网址：https://www.intechopen.com/chapters/1241764 评论网址：https://news.ycombinator.com/item?id=51006911 积分：269 # 评论：72"
+        "summary_zh": "文章网址：https://www.intechopen.com/chapters/1241764 评论网址：https://news.ycombinator.com/item?id=51006911 积分：492 # 评论：164"
       },
       {
         "industry": "ai",
@@ -315,12 +456,25 @@
         "source": "Hacker News",
         "tag": "HN热榜",
         "title_en": "Linux on Apple Silicon M1-M6",
-        "summary_en": "https://aurorasilicon.org/blog/aurora-beta/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 664 # Comments: 565",
+        "summary_en": "https://aurorasilicon.org/blog/aurora-beta/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 761 # Comments: 635",
         "url": "https://aurorasilicon.org/",
         "published_at": "2026-12-22T13:38:26Z",
         "origin": "overseas",
         "title_zh": "Apple Silicon M1-M6 上的 Linux",
-        "summary_zh": "文章网址：https://aurorasilicon.org/ 评论网址：https://news.ycombinator.com/item?id=51006486 积分：422 # 评论：305"
+        "summary_zh": "https://aurorasilicon.org/blog/aurora-beta/ 评论网址：https://news.ycombinator.com/item?id=51006486 积分：761 # 评论：635"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
+        "source": "TechCrunch AI",
+        "tag": "TC AI",
+        "title_en": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "summary_en": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "published_at": "2026-12-22T13:33:18Z",
+        "origin": "overseas",
+        "title_zh": "印度非营利组织要求竞争监管机构在 WhatsApp 上屏蔽 Muse，除非允许竞争对手的人工智能助手",
+        "summary_zh": "Meta 的 Muse 在首次亮相几天后就在印度面临反垄断挑战。"
       },
       {
         "industry": "ai",
@@ -332,21 +486,21 @@
         "url": "https://openai.com/index/openai-safety-cases-update",
         "published_at": "2026-12-22T12:00:00Z",
         "origin": "overseas",
-        "title_zh": "An update on OpenAI’s approach to safety cases",
-        "summary_zh": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+        "title_zh": "OpenAI 安全案例方法的更新",
+        "summary_zh": "OpenAI 使用安全案例来决定何时开始或暂停训练运行。我们解释团队如何评估一致性、遏制和监控。"
       },
       {
         "industry": "ai",
         "sub": "overseas",
-        "source": "Hacker News",
-        "tag": "HN热榜",
-        "title_en": "Bosch launches official heat pump APIs for local and remote access",
-        "summary_en": "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 428 # Comments: 235",
-        "url": "https://developer.bosch-homecomfortgroup.com/",
-        "published_at": "2026-12-22T11:36:06Z",
+        "source": "The Verge AI",
+        "tag": "Verge AI",
+        "title_en": "Meta Muses can now talk to each other",
+        "summary_en": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate i",
+        "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+        "published_at": "2026-12-22T10:41:22Z",
         "origin": "overseas",
-        "title_zh": "博世推出用于本地和远程访问的官方热泵 API",
-        "summary_zh": "文章网址：https://developer.bosch-homecomfortgroup.com/ 评论网址：https://news.ycombinator.com/item?id=51005157 积分：285 # 评论：148"
+        "title_zh": "元缪斯现在可以互相交谈",
+        "summary_zh": "Meta 赋予其 Muse 代理就共同目标相互沟通和协作的能力。新推出的 Muse Network 让您的个人 Muse 与 Mus 连接"
       },
       {
         "industry": "ai",
@@ -377,6 +531,84 @@
       {
         "industry": "ai",
         "sub": "overseas",
+        "source": "The Verge AI",
+        "tag": "Verge AI",
+        "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
+        "summary_en": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI ",
+        "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "published_at": "2026-12-21T23:05:26Z",
+        "origin": "overseas",
+        "title_zh": "英伟达丑闻促使国会打击芯片出口",
+        "summary_zh": "在英伟达发生大规模安全丑闻后，国会已将三项芯片出口管制法案提交给唐纳德·特朗普总统，该丑闻使立法者在最后几周团结起来。"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
+        "source": "TechCrunch AI",
+        "tag": "TC AI",
+        "title_en": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "summary_en": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+        "published_at": "2026-12-21T21:55:48Z",
+        "origin": "overseas",
+        "title_zh": "微软首席执行官抨击人工智能实验室制造网络安全危机，然后从中获利",
+        "summary_zh": "萨蒂亚·纳德拉 (Satya Nadella) 周日在其个人博客上发表了一篇文章，警告人工智能实验室不仅制造了这种情况，而且还利用自己制造的危机获利。"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
+        "source": "TechCrunch AI",
+        "tag": "TC AI",
+        "title_en": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "summary_en": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "published_at": "2026-12-21T21:35:40Z",
+        "origin": "overseas",
+        "title_zh": "OpenAI 正在放宽对其网络安全专业人员模型的限制",
+        "summary_zh": "面对企业投诉，OpenAI 发布了新的网络安全模型，旨在帮助防御者更快地修补系统。"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
+        "source": "The Verge AI",
+        "tag": "Verge AI",
+        "title_en": "Anthropic debuts new models with controversial restrictions on AI research",
+        "summary_en": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthrop",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "published_at": "2026-12-21T20:35:21Z",
+        "origin": "overseas",
+        "title_zh": "Anthropic 推出新模型，对人工智能研究有争议的限制",
+        "summary_zh": "周一，Anthropic 推出了两款新模型 - Claude Opus 5.6 和 Claude Sonnet 5.6 - 并将它们描述为“适合日常编码和专业工作的更智能模型”。但b"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
+        "source": "TechCrunch AI",
+        "tag": "TC AI",
+        "title_en": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "summary_en": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+        "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "published_at": "2026-12-21T20:14:47Z",
+        "origin": "overseas",
+        "title_zh": "谷歌将删除有关人工智能搜索和流量下降的博客文章归咎于“编辑失误”",
+        "summary_zh": "该公司表示，已删除的 Google Cloud 帖子的框架过于宽泛，没有反映其搜索团队的官方指导。"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
+        "source": "TechCrunch AI",
+        "tag": "TC AI",
+        "title_en": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "summary_en": "Pricing will remain the same for both models.",
+        "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+        "published_at": "2026-12-21T19:30:00Z",
+        "origin": "overseas",
+        "title_zh": "Anthropic 发布具有增强 3D 技能的新 Sonnet 和 Opus 模型",
+        "summary_zh": "两种型号的定价将保持不变。"
+      },
+      {
+        "industry": "ai",
+        "sub": "overseas",
         "source": "MIT Tech Review",
         "tag": "MIT科技评论",
         "title_en": "Why biologists sense an AI reckoning ahead",
@@ -390,187 +622,96 @@
       {
         "industry": "ai",
         "sub": "overseas",
-        "source": "OpenAI News",
-        "tag": "OpenAI官方",
-        "title_en": "Introducing OpenAI Voyager",
-        "summary_en": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-        "url": "https://openai.com/index/voyager",
-        "published_at": "2026-12-21T14:00:00Z",
+        "source": "TechCrunch AI",
+        "tag": "TC AI",
+        "title_en": "Another AI employee leaves Google over frontier pacing concerns",
+        "summary_en": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+        "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+        "published_at": "2026-12-21T18:13:37Z",
         "origin": "overseas",
-        "title_zh": "OpenAI Voyager 简介",
-        "summary_zh": "OpenAI Voyager 是一个新计划，让公司和研究人员能够实现人工智能功能的下一个重大飞跃，以解决长期存在的问题并实现以前不可能实现的目标"
+        "title_zh": "另一名人工智能员工因前沿步伐担忧而离开谷歌",
+        "summary_zh": "谷歌 DeepMind 可解释性研究员 Neel Nanda 因担心人工智能快速发展而辞职，呼吁政府干预以减缓人工智能前沿发展"
       },
       {
         "industry": "ai",
         "sub": "overseas",
-        "source": "OpenAI News",
-        "tag": "OpenAI官方",
-        "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
-        "summary_en": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-        "url": "https://openai.com/index/gpt-ada-physics",
-        "published_at": "2026-12-21T06:00:00Z",
+        "source": "TechCrunch AI",
+        "tag": "TC AI",
+        "title_en": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "summary_en": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+        "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+        "published_at": "2026-12-21T18:05:35Z",
         "origin": "overseas",
-        "title_zh": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展",
-        "summary_zh": "在两份预印本中，物理学家描述了 GPT-Ada 如何帮助他们模拟加速宇宙并更接近实时模拟标准模型。"
-      },
-      {
-        "industry": "ai",
-        "sub": "overseas",
-        "source": "OpenAI News",
-        "tag": "OpenAI官方",
-        "title_en": "The next generation of game development",
-        "summary_en": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-        "url": "https://openai.com/index/next-generation-game-development",
-        "published_at": "2026-12-21T05:44:00Z",
-        "origin": "overseas",
-        "title_zh": "下一代游戏开发",
-        "summary_zh": "OpenAI 使用 GPT-Ada 在两周内构建了两款游戏。我们与电影制作人一起改编了 CRITTERZ，并从头开始建造了 Bite Size Town。"
-      },
-      {
-        "industry": "ai",
-        "sub": "overseas",
-        "source": "OpenAI News",
-        "tag": "OpenAI官方",
-        "title_en": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-        "summary_en": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-        "published_at": "2026-12-21T00:00:00Z",
-        "origin": "overseas",
-        "title_zh": "Hebbia 使用 GPT-6.3 减少了 40% 的步骤即可获得正确答案",
-        "summary_zh": "借助 GPT-6.3 Astra，Hebbia 帮助交易团队花更少的时间拼凑数字，而花更多的时间衡量它们的含义。"
-      },
-      {
-        "industry": "ai",
-        "sub": "overseas",
-        "source": "OpenAI News",
-        "tag": "OpenAI官方",
-        "title_en": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-        "summary_en": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-        "published_at": "2026-12-21T00:00:00Z",
-        "origin": "overseas",
-        "title_zh": "在 Daybreak 中介绍 GPT‑6.2 网络和网络关键模型",
-        "summary_zh": "了解 GPT-6.2 Cyber​​，这是 OpenAI 用于漏洞研究和二进制逆向工程的最新网络安全模型，可通过 Daybreak Red 抢先体验。"
-      },
-      {
-        "industry": "ai",
-        "sub": "overseas",
-        "source": "OpenAI News",
-        "tag": "OpenAI官方",
-        "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "summary_en": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-        "url": "https://openai.com/index/human-oversight-of-ai-research",
-        "published_at": "2026-12-18T11:30:00Z",
-        "origin": "overseas",
-        "title_zh": "保持在循环中：衡量人类对代理介导的人工智能研究的监督",
-        "summary_zh": "OpenAI 衡量人工智能研究中的人类监督，跟踪 Codex 在设计实验时做出的决策以及研究人员识别这些决策的频率。"
-      },
-      {
-        "industry": "ai",
-        "sub": "overseas",
-        "source": "OpenAI News",
-        "tag": "OpenAI官方",
-        "title_en": "How we built Intelligent UI in ChatGPT",
-        "summary_en": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-        "url": "https://openai.com/index/how-we-built-intelligent-ui",
-        "published_at": "2026-12-18T08:00:00Z",
-        "origin": "overseas",
-        "title_zh": "我们如何在 ChatGPT 中构建智能 UI",
-        "summary_zh": "了解 OpenAI 如何使用新的响应格式、服务器端编译器、客户端运行时和平台本机渲染器在 ChatGPT 中构建智能 UI。"
-      },
-      {
-        "industry": "ai",
-        "sub": "overseas",
-        "source": "OpenAI News",
-        "tag": "OpenAI官方",
-        "title_en": "Introducing GPT-Live-1.2 with full-duplex video",
-        "summary_en": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2",
-        "published_at": "2026-12-18T08:00:00Z",
-        "origin": "overseas",
-        "title_zh": "推出具有全双工视频的 GPT-Live-1.2",
-        "summary_zh": "GPT-Live-1.2 为 ChatGPT 和 OpenAI API 带来了全双工视频。它可以在实时聆听和回复您的同时查看您分享的内容。"
-      },
-      {
-        "industry": "ai",
-        "sub": "overseas",
-        "source": "OpenAI News",
-        "tag": "OpenAI官方",
-        "title_en": "From better models to faster inference with Etched",
-        "summary_en": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-        "url": "https://openai.com/index/faster-inference-with-etched",
-        "published_at": "2026-12-18T00:00:00Z",
-        "origin": "overseas",
-        "title_zh": "使用 Etched 从更好的模型到更快的推理",
-        "summary_zh": "OpenAI 模型加快了 Etched 芯片上的推理速度。他们在 28 小时内构建并优化了 Kimi-K3 内核，使其达到了预期性能上限的 97%。"
-      },
-      {
-        "industry": "ai",
-        "sub": "overseas",
-        "source": "MIT Tech Review",
-        "tag": "MIT科技评论",
-        "title_en": "These 10 charts show what changed in AI in 2026",
-        "summary_en": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handfu",
-        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-        "published_at": "2026-12-17T09:40:09Z",
-        "origin": "overseas",
-        "title_zh": "这 10 张图表展示了 2026 年人工智能的变化",
-        "summary_zh": "对于人工智能来说，这是疯狂的一年。该技术正被用来在世界各地发起大规模网络攻击，解决一些最困难的数学问题，甚至提高其计算能力。"
-      },
-      {
-        "industry": "ai",
-        "sub": "overseas",
-        "source": "Google DeepMind",
-        "tag": "DeepMind",
-        "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "summary_en": "",
-        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-        "published_at": "2026-12-16T20:03:38Z",
-        "origin": "overseas",
-        "title_zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
-        "summary_zh": ""
-      },
-      {
-        "industry": "ai",
-        "sub": "overseas",
-        "source": "Google DeepMind",
-        "tag": "DeepMind",
-        "title_en": "Advancing frontier cyber defense with Gemini Titanium",
-        "summary_en": "",
-        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-        "published_at": "2026-12-16T16:00:35Z",
-        "origin": "overseas",
-        "title_zh": "利用 Gemini Titanium 推进前沿网络防御",
-        "summary_zh": ""
-      },
-      {
-        "industry": "ai",
-        "sub": "overseas",
-        "source": "MIT Tech Review",
-        "tag": "MIT科技评论",
-        "title_en": "Bots have taken over the internet. The data confirms it",
-        "summary_en": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet com",
-        "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-        "published_at": "2026-12-16T14:00:00Z",
-        "origin": "overseas",
-        "title_zh": "机器人已经接管了互联网。数据证实了这一点",
-        "summary_zh": "互联网从未如此繁忙，但同时又让人感到非常孤独。这可能是因为机器人的数量首次超过人类。这就是标题"
-      },
-      {
-        "industry": "ai",
-        "sub": "overseas",
-        "source": "MIT Tech Review",
-        "tag": "MIT科技评论",
-        "title_en": "Modernizing enterprise infrastructure for AI",
-        "summary_en": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key b",
-        "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-        "published_at": "2026-12-16T13:30:00Z",
-        "origin": "overseas",
-        "title_zh": "实现人工智能企业基础设施现代化",
-        "summary_zh": "15 年来，云优先一直是企业 IT 的主流方法。假设是新的工作负载属于云，除非有令人信服的例外。但"
+        "title_zh": "OpenAI 寻求 GPT-Ada 的合作伙伴，这是一个强大的未发布的人工智能模型",
+        "summary_zh": "OpenAI 正在征求合作者对功能强大的未发布模型 GPT-Ada 进行测试。"
       }
     ],
     "semi": [
+      {
+        "industry": "semi",
+        "sub": "equip",
+        "source": "EE Times",
+        "tag": "半导体工业",
+        "title_en": "Four Giants and a Wedding",
+        "summary_en": "OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners. The post Four Giants and a Wedding appeared first on EE Times .",
+        "url": "https://www.eetimes.com/four-giants-and-a-wedding/",
+        "published_at": "2026-12-23T01:00:00Z",
+        "origin": "overseas",
+        "title_zh": "四大巨人和一场婚礼",
+        "summary_zh": "OpenAI、Anthropic、Synopsys 和 Cadence 正在挤压 AI-EDA 初创公司；可靠的数据、证明和物理学可能会决定胜利者。四大巨人和一场婚礼的帖子首先出现在"
+      },
+      {
+        "industry": "semi",
+        "sub": "chip",
+        "source": "Wccftech Hardware",
+        "tag": "芯片快讯",
+        "title_en": "Samsung Preps A 5200-Nit QD-OLED Panel Featuring Its Next-Gen “Nano Gap” Technology Along With The World’s First 83-Inch Designs",
+        "summary_en": "Samsung's new Nano Gap technology enters mass production in January, bringing up to 5200 nits of brightness & the world's first 83\" QD-OLED designs. Samsung Display QD-OLED Panels Get Bigger & Brighter, With Nano Gap Tech Pushing Up To 5200 Nits For Next-Gen T",
+        "url": "https://wccftech.com/samsung-5200-nit-qd-oled-panel-with-next-gen-nano-gap-tech-83-inch-designs/",
+        "published_at": "2026-12-22T22:45:08Z",
+        "origin": "overseas",
+        "title_zh": "三星准备推出 5200 尼特 QD-OLED 面板，采用下一代“纳米间隙”技术以及全球首款 83 英寸设计",
+        "summary_zh": "三星的全新 Nano Gap 技术于 1 月份进入量产，亮度高达 5200 尼特，并采用全球首款 83 英寸 QD-OLED 设计。三星显示器 QD-OLED 面板"
+      },
+      {
+        "industry": "semi",
+        "sub": "chip",
+        "source": "Wccftech Hardware",
+        "tag": "芯片快讯",
+        "title_en": "Qualcomm’s Latest Adreno Driver Version 32.0.187.1 Addresses Crippled LLM Speeds, One Test On 30B AI Model Saw An Astounding 350% Token Generation Boost",
+        "summary_en": "The latest Adreno 32.0.187.1 driver is the result of Qualcomm backtracking over its previous release that substantially degraded LLM performance. Thankfully, the San Diego firm has bounced back with the newest version, introducing a host of speed improvements,",
+        "url": "https://wccftech.com/qualcomm-adreno-driver-update-restores-llm-speeds/",
+        "published_at": "2026-12-22T22:22:11Z",
+        "origin": "overseas",
+        "title_zh": "高通最新的 Adreno 驱动程序版本 32.0.187.1 解决了 LLM 速度下降的问题，对 30B AI 模型的一项测试发现代币生成速度惊人地提升了 350%",
+        "summary_zh": "最新的 Adreno 32.0.187.1 驱动程序是 Qualcomm 对其先前版本进行回溯的结果，该版本大幅降低了 LLM 性能。值得庆幸的是，这家圣地亚哥公司"
+      },
+      {
+        "industry": "semi",
+        "sub": "chip",
+        "source": "Wccftech Hardware",
+        "tag": "芯片快讯",
+        "title_en": "Microsoft Isn’t Done Cutting Windows 11’s RAM Usage, With More Optimizations Coming In January 2027 Alongside Welcome Quality-Of-Life Improvements",
+        "summary_en": "Amid the ongoing DRAM shortage and skyrocketing memory prices, Microsoft is preparing another round of performance and memory usage optimizations for Windows 11, with Insider testing scheduled to begin in January 2027. Meanwhile, the company's final Insider Pr",
+        "url": "https://wccftech.com/microsoft-isnt-done-cutting-windows-11s-ram-usage-with-more-optimizations-coming-in-january-2027-alongside-welcome-quality-of-life-improvements/",
+        "published_at": "2026-12-22T22:00:19Z",
+        "origin": "overseas",
+        "title_zh": "Microsoft 尚未完成削减 Windows 11 RAM 使用量的工作，将于 2027 年 1 月推出更多优化以及受欢迎的生活质量改进",
+        "summary_zh": "在持续的 DRAM 短缺和内存价格飙升的情况下，微软正在准备针对 Windows 11 进行另一轮性能和内存使用优化，并有 Insider 测试"
+      },
+      {
+        "industry": "semi",
+        "sub": "chip",
+        "source": "Wccftech Hardware",
+        "tag": "芯片快讯",
+        "title_en": "LLMs Running On Calculators Is Possible As Developer Shows A 155K-Parameter Model With Multi-Turn Chat Support Working Natively On A Casio Graphing Unit",
+        "summary_en": "The pace at which LLMs are expanding to a multitude of devices, Qualcomm CEO Cristiano Amon’s claim that smartphones running 100B AI models by 2028 could be a possibility. Case in point is USTM-1, a tiny 155,000-parameter language model designed to run nativel",
+        "url": "https://wccftech.com/155k-parameter-llm-runs-on-casio-calculator/",
+        "published_at": "2026-12-22T20:47:26Z",
+        "origin": "overseas",
+        "title_zh": "法学硕士在计算器上运行是可能的，因为开发人员展示了一个 155K 参数模型，该模型具有多轮聊天支持，可在卡西欧绘图单元上本地工作",
+        "summary_zh": "高通首席执行官克里斯蒂亚诺·阿蒙 (Cristiano Amon) 声称，法学硕士扩展到多种设备的速度，到 2028 年运行 100B 个人工智能模型的智能手机可能是有可能的。案例在"
+      },
       {
         "industry": "semi",
         "sub": "chip",
@@ -581,8 +722,8 @@
         "url": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
         "published_at": "2026-12-22T20:24:05Z",
         "origin": "overseas",
-        "title_zh": "$8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit",
-        "summary_zh": "Federal prosecutors have busted a 15-person-strong cargo theft ring responsible for lifting $8.2 million in computer components. They are also accused of trying, but failing, to st"
+        "title_zh": "加州仓库和卡车遭袭，价值 800 万美元的电脑组件盗窃团伙被捣毁，15 名嫌疑人被起诉",
+        "summary_zh": "联邦检察官破获了一个由 15 人组成的货物盗窃团伙，该团伙盗窃了价值 820 万美元的计算机组件。他们还被指控尝试但失败了"
       },
       {
         "industry": "semi",
@@ -594,8 +735,8 @@
         "url": "https://www.eetimes.com/vicfuse-at-electronica-2026-powering-the-future-of-circuit-protection/",
         "published_at": "2026-12-22T20:02:17Z",
         "origin": "overseas",
-        "title_zh": "Vicfuse at electronica 2026: Powering the Future of Circuit Protection",
-        "summary_zh": "Explore Vicfuse’s certified circuit protection solutions for reliable, low-power electronics at electronica 2026—partner with us today. The post Vicfuse at electronica 2026: Poweri"
+        "title_zh": "Vicfuse 参加 2026 年慕尼黑电子展：为电路保护的未来提供动力",
+        "summary_zh": "立即与我们合作，在 2026 年慕尼黑电子展上探索 Vicfuse 经认证的电路保护解决方案，打造可靠、低功耗的电子产品。 2026 年电子展上的 Vicfuse 后作品：Poweri"
       },
       {
         "industry": "semi",
@@ -607,8 +748,8 @@
         "url": "https://semiwiki.com/ceo-interviews/377482-cto-interview-with-dr-far/",
         "published_at": "2026-12-22T20:00:42Z",
         "origin": "overseas",
-        "title_zh": "CTO Interview with Dr. Farimah Farahmandi of Caspia Technologies",
-        "summary_zh": "Dr. Farimah Farahmandi is the Co-Founder of Caspia Technologies, a company with the mission to ensure the security and trustworthiness of the chips that power our increasingly conn"
+        "title_zh": "Caspia Technologies 首席技术官专访 Farimah Farahmandi 博士",
+        "summary_zh": "Farimah Farahmandi 博士是 Caspia Technologies 的联合创始人，该公司的使命是确保芯片的安全性和可信性，为我们日益增长的智能手机提供动力。"
       },
       {
         "industry": "semi",
@@ -620,8 +761,8 @@
         "url": "https://www.eetimes.com/solving-supply-chain-challenges/",
         "published_at": "2026-12-22T19:52:24Z",
         "origin": "overseas",
-        "title_zh": "Solving Supply Chain Challenges",
-        "summary_zh": "Learn how Fusion Worldwide helps OEMs, EMS providers, and distributors reduce supply chain risk, manage inventory, and maintain continuity. The post Solving Supply Chain Challenges"
+        "title_zh": "解决供应链挑战",
+        "summary_zh": "了解 Fusion Worldwide 如何帮助 OEM、EMS 提供商和分销商降低供应链风险、管理库存并保持连续性。解决供应链挑战后"
       },
       {
         "industry": "semi",
@@ -633,8 +774,34 @@
         "url": "https://www.eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure/",
         "published_at": "2026-12-22T19:41:22Z",
         "origin": "overseas",
-        "title_zh": "Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure",
-        "summary_zh": "Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion. The post Wolfspeed at Electronica 2026: Po"
+        "title_zh": "Wolfspeed 在 Electronica 2026：为人工智能数据中心和网格基础设施的未来提供动力",
+        "summary_zh": "了解 Wolfspeed 的碳化硅创新如何旨在提高人工智能数据中心和电网基础设施的效率 - 观看讨论。 2026 年 Electronica 上的 Wolfspeed 帖子：Po"
+      },
+      {
+        "industry": "semi",
+        "sub": "chip",
+        "source": "Wccftech Hardware",
+        "tag": "芯片快讯",
+        "title_en": "IQUNIX EV63 Edition Review: Familiar Hall Effect Keyboard With An Esports Makeover",
+        "summary_en": "IQUNIX has been expanding its EV63 Hall Effect keyboard lineup with different designs and collaborations. I have previously tested both the standard EV63 and the EV63 Ghost in the Shell Edition. Both keyboards offered an impressive combination of build quality",
+        "url": "https://wccftech.com/review/iqunix-ev63-edition-review/",
+        "published_at": "2026-12-22T19:40:53Z",
+        "origin": "overseas",
+        "title_zh": "IQUNIX EV63 版评测：熟悉的霍尔效应键盘与电子竞技改造",
+        "summary_zh": "IQUNIX 一直在通过不同的设计和合作来扩展其 EV63 霍尔效应键盘产品线。我之前测试过标准 EV63 和 EV63 Ghost"
+      },
+      {
+        "industry": "semi",
+        "sub": "chip",
+        "source": "Wccftech Hardware",
+        "tag": "芯片快讯",
+        "title_en": "PNY Allegedly Cut Support For A Customer Whose RTX 4090 Was Riddled With VRAM Errors, Company Says ECC Checks Are “Outside Standard RMA Testing”",
+        "summary_en": "An RTX 4090 that remains covered under PNY’s 3-year warranty through February 2027 was allegedly rejected for an RMA, as the customer states that the GPU’s uncorrectable DRAM errors weren’t covered under the manufacturer’s program, and the unit was sent back u",
+        "url": "https://wccftech.com/rtx-4090-rma-nightmare-pny-denies-vram-error-checks/",
+        "published_at": "2026-12-22T19:17:56Z",
+        "origin": "overseas",
+        "title_zh": "据称，PNY 停止了对 RTX 4090 充满 VRAM 错误的客户的支持，公司称 ECC 检查“超出标准 RMA 测试”",
+        "summary_zh": "据称，截至 2027 年 2 月，仍然享受 PNY 3 年保修的 RTX 4090 因 RMA 被拒绝，因为客户声称 GPU 存在无法纠正的 DRAM 错误"
       },
       {
         "industry": "semi",
@@ -646,8 +813,8 @@
         "url": "https://semiwiki.com/eda/yieldwerx/377650-yieldwerx-iq-reengineering-semiconductor-yield-intelligence-for-the-multi-die-era/",
         "published_at": "2026-12-22T18:00:38Z",
         "origin": "overseas",
-        "title_zh": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era",
-        "summary_zh": "The semiconductor industry is undergoing one of its most significant architectural transformations in decades. As conventional transistor scaling becomes increasingly expensive and"
+        "title_zh": "YieldWerx IQ 重新设计多芯片时代的半导体良率智能",
+        "summary_zh": "半导体行业正在经历几十年来最重大的架构转型之一。随着传统晶体管缩放变得越来越昂贵并且"
       },
       {
         "industry": "semi",
@@ -659,8 +826,8 @@
         "url": "https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules",
         "published_at": "2026-12-22T17:20:00Z",
         "origin": "overseas",
-        "title_zh": "Longsys fights memory shortages with new LPDIMM form factor",
-        "summary_zh": "Longsys just launched its new LPDIMM today, putting LPDDR5 memory into a SODIMM form factor. Low-power LPDDR5/5X RAM is usually soldered or screwed in with the LPCAMM2 system, whil"
+        "title_zh": "江波龙通过新的 LPDIMM 外形解决内存短缺问题",
+        "summary_zh": "江波龙今天刚刚推出了新款 LPDIMM，将 LPDDR5 内存纳入 SODIMM 外形尺寸中。低功耗 LPDDR5/5X RAM 通常与 LPCAMM2 系统焊接或拧入，而"
       },
       {
         "industry": "semi",
@@ -698,7 +865,7 @@
         "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-teases-5-new-next-gen-rog-oled-gaming-monitors-ahead-of-ces-tandem-rgb-qd-oled-and-woled-up-to-720-hz-and-1-800-nits-peak-brightness",
         "published_at": "2026-12-22T16:41:10Z",
         "origin": "overseas",
-        "title_zh": "华硕在 CES 之前推出 5 款全新下一代 ROG OLED 游戏显示器 — Tandem RGB QD-OLED 和 WOLED，高达 720 Hz 和 1,800 尼特峰值亮度",
+        "title_zh": "华硕在 CES 之前推出 5 款全新下一代 ROG OLED 游戏显示器",
         "summary_zh": "华硕是一家长期盘踞在最好的 OLED 游戏显示器领域的公司（它声称是全球最畅销的品牌，拥有近 22% 的市场份额）。一个"
       },
       {
@@ -713,6 +880,19 @@
         "origin": "overseas",
         "title_zh": "小芯片集成：从架构雄心到制造现实",
         "summary_zh": "Chiplet 技术为半导体行业提供了一个机会，通过功能专业化、技术节点优化、i"
+      },
+      {
+        "industry": "semi",
+        "sub": "chip",
+        "source": "Wccftech Hardware",
+        "tag": "芯片快讯",
+        "title_en": "LG 2027 Gram Pro Packs Panther Lake And OLED Display Under 1 KG, Cutting The Weight By Nearly 209 Grams Compared To The Predecessor",
+        "summary_en": "LG finally managed to bring down its Gram Pro laptop's weight to under 1 Kg, and to achieve that, it used an Aerocarbon chassis. LG Utilizes Aerocarbon Chassis on its New 2027 Gram Pro Laptop, Bringing its Weight to Just 990 Grams Popular hardware maker LG Ele",
+        "url": "https://wccftech.com/lg-2027-gram-pro-packs-panther-lake-and-oled-display-under-1-kg/",
+        "published_at": "2026-12-22T15:43:10Z",
+        "origin": "overseas",
+        "title_zh": "LG 2027 Gram Pro 将 Panther Lake 和 OLED 显示屏重量控制在 1 公斤以下，与前代产品相比重量减轻了近 209 克",
+        "summary_zh": "LG 最终成功将其 Gram Pro 笔记本电脑的重量降至 1 公斤以下，并使用了 Aerocarbon 底盘来实现这一目标。 LG 在新款 2027 Gram 上采用了 Aerocarbon 底盘"
       },
       {
         "industry": "semi",
@@ -763,7 +943,7 @@
         "url": "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start",
         "published_at": "2026-12-22T14:40:00Z",
         "origin": "overseas",
-        "title_zh": "群联电子 (Phison) 为消费类 E28 和 E37T PCIe 5.0 SSD 控制器带来 NSA 级后量子加密 — PCIe 6.0 X3 企业级芯片将其带出大门",
+        "title_zh": "群联电子为消费级 E28 和 E37T PCIe 5.0 SSD 控制器带来 NSA 级后量子加密技术",
         "summary_zh": "群联宣布已将后量子加密技术 (PQC) 内置于其多款 SSD 控制器中，支持 PQC 的消费类 PCIe 5.0 E28 和 E37T 已全面量产。"
       },
       {
@@ -776,8 +956,8 @@
         "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-usd750-on-the-asus-v16-at-best-buy-this-affordable-entry-level-gaming-laptop-comes-with-a-large-144hz-16-inch-display-and-rtx-5050-graphics",
         "published_at": "2026-12-22T14:15:00Z",
         "origin": "overseas",
-        "title_zh": "在 Best Buy 购买华硕 V16 可节省 750 美元——这款经济实惠的入门级游戏笔记本电脑配备 144Hz 16 英寸大显示屏和 RTX 5050 显卡",
-        "summary_zh": "假期期间购买超值入门级游戏笔记本电脑。剩下的时间不多了，但如果您行动迅速，您仍然可以买到一台价格实惠的笔记本电脑。这"
+        "title_zh": "在 Best Buy 购买华硕 V16 可节省 750 美元",
+        "summary_zh": "假期期间以超值优惠购买入门级游戏笔记本电脑。剩下的时间不多了，但如果您行动迅速，您仍然可以买到一台价格实惠的笔记本电脑。这"
       },
       {
         "industry": "semi",
@@ -791,6 +971,19 @@
         "origin": "overseas",
         "title_zh": "Mottronix 利用 CEA-Leti 将 Mott-RAM 扩展到 1 Mbit",
         "summary_zh": "Mottronix 将其低功耗 Mott-RAM 定位于边缘而非数据中心的内存计算。 Mottronix 利用 CEA-Leti 将 Mott-RAM 扩展到 1 Mbit 的帖子出现"
+      },
+      {
+        "industry": "semi",
+        "sub": "chip",
+        "source": "Wccftech Hardware",
+        "tag": "芯片快讯",
+        "title_en": "Universal MFG Unlocker 1.8.0 Brings DLSS SR, DLAA & Up To 6X Multi Frame Generation To Unsupported Games; We Tested It In Dark Souls III",
+        "summary_en": "Modder dashdogy has released what is arguably the most ambitious update yet to Universal MFG Unlocker. Version 1.8.0 extends NVIDIA's DLSS Super Resolution, DLAA, and up to 6X DLSS Multi Frame Generation to PC games that never received official support for the",
+        "url": "https://wccftech.com/universal-mfg-unlocker-1-8-0-brings-dlss-sr-dlaa-up-to-6x-multi-frame-generation-to-unsupported-games-we-tested-it-in-dark-souls-iii/",
+        "published_at": "2026-12-22T14:13:09Z",
+        "origin": "overseas",
+        "title_zh": "Universal MFG Unlocker 1.8.0 为不支持的游戏带来 DLSS SR、DLAA 和高达 6X 的多帧生成；我们在《黑暗之魂 III》中对其进行了测试",
+        "summary_zh": "Modder dashdogy 发布了可以说是 Universal MFG Unlocker 迄今为止最雄心勃勃的更新。版本 1.8.0 扩展了 NVIDIA 的 DLSS 超分辨率、DLAA 和高达 6X DLSS"
       },
       {
         "industry": "semi",
@@ -815,7 +1008,7 @@
         "url": "https://www.tomshardware.com/laptops/gigabyte-laptop-owner-wakes-up-to-bubbled-melted-keycaps-after-leaving-laptop-asleep-overnight-fans-stay-off-in-modern-standby-as-pbt-keys-start-melting-at-40-c",
         "published_at": "2026-12-22T13:47:40Z",
         "origin": "overseas",
-        "title_zh": "技嘉笔记本电脑用户在笔记本电脑休眠一整夜后醒来，发现键帽起泡、融化——风扇在现代待机状态下保持关闭状态，因为 PBT 键在 40°C 时开始融化",
+        "title_zh": "技嘉笔记本电脑主人在笔记本电脑休眠过夜后醒来，发现键帽冒泡、融化",
         "summary_zh": "据报道，技嘉 Aorus 15 XE4 的键盘在放置过夜后被发现变形并熔化。幸运的是，它没有着火，但笔记本电脑的散热似乎"
       },
       {
@@ -828,8 +1021,60 @@
         "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
         "published_at": "2026-12-22T13:40:00Z",
         "origin": "overseas",
-        "title_zh": "报告称，定制 AI 芯片的销量预计将在 2027 年首次超过 AI GPU——Nvidia 和 Google 将消耗全球 HBM 内存需求的 71.9%",
+        "title_zh": "报告称，定制 AI 芯片的销量预计将在 2027 年首次超过 AI GPU",
         "summary_zh": "随着超大规模云服务提供商加大自有处理器的部署力度，定制 AI 加速器的出货量预计将在 2027 年首次超过 AI GPU"
+      },
+      {
+        "industry": "semi",
+        "sub": "chip",
+        "source": "Wccftech Hardware",
+        "tag": "芯片快讯",
+        "title_en": "Killzone 2 Gets an Unofficial Native PC Port, Running at Over 200 FPS at 4K on an RTX 3080 Without Emulation",
+        "summary_en": "Nearly 18 years after its original release, Guerrilla Games's critically acclaimed PlayStation 3 exclusive Killzone 2 has received an optimized, unofficial native PC port courtesy of developer dodoflump. Dubbed K2XPC, the project boasts impressive performance,",
+        "url": "https://wccftech.com/killzone-2-gets-an-unofficial-native-pc-port-running-at-over-200-fps-at-4k-on-an-rtx-3080-without-emulation/",
+        "published_at": "2026-12-22T12:08:58Z",
+        "origin": "overseas",
+        "title_zh": "《杀戮地带 2》获得非官方原生 PC 端口，无需仿真即可在 RTX 3080 上以超过 200 FPS、4K 的速度运行",
+        "summary_zh": "在最初发行近 18 年后，Guerrilla Games 广受好评的 PlayStation 3 独占游戏《杀戮地带 2》已获得优化的非官方原生 PC 移植版"
+      },
+      {
+        "industry": "semi",
+        "sub": "chip",
+        "source": "Wccftech Hardware",
+        "tag": "芯片快讯",
+        "title_en": "Intel Arc B580 Is Aging Like Fine Wine, With Two Years Of Driver Updates Delivering Up To 136% Higher Gaming Performance",
+        "summary_en": "Intel's Arc B580 has come a remarkably long way since its debut in December 2024. Fresh independent testing from German hardware publication ComputerBase reveals that two years of driver optimizations have unlocked substantial gaming performance gains for the ",
+        "url": "https://wccftech.com/intel-arc-b580-is-aging-like-fine-wine-with-two-years-of-driver-updates-delivering-up-to-136-higher-gaming-performance/",
+        "published_at": "2026-12-22T11:41:54Z",
+        "origin": "overseas",
+        "title_zh": "英特尔 Arc B580 像美酒一样陈年，两年的驱动程序更新带来高达 136% 的游戏性能提升",
+        "summary_zh": "自 2024 年 12 月首次亮相以来，英特尔 Arc B580 已经取得了长足的进步。德国硬件出版物 ComputerBase 的最新独立测试显示，两年来"
+      },
+      {
+        "industry": "semi",
+        "sub": "chip",
+        "source": "Wccftech Hardware",
+        "tag": "芯片快讯",
+        "title_en": "Intel Brings Native FP8 Support To Next-Gen Xe35 Graphics In Mesa, Preparing Nova Lake-P And Crescent Island For AI Workloads",
+        "summary_en": "The latest Mesa 27.0 updates introduce FP8 support for Intel's Iris and ANV graphics drivers, alongside HF8 and BF8 compiler support. Intel's Xe35 Graphics Architecture Gets Native FP8 Support in Linux as Nova Lake-P and Crescent Island Become the First Produc",
+        "url": "https://wccftech.com/intel-brings-native-fp8-support-to-next-gen-xe35-graphics-in-mesa/",
+        "published_at": "2026-12-22T11:34:39Z",
+        "origin": "overseas",
+        "title_zh": "英特尔为 Mesa 的下一代 Xe35 显卡提供原生 FP8 支持，为 Nova Lake-P 和 Crescent Island 的 AI 工作负载做好准备",
+        "summary_zh": "最新的 Mesa 27.0 更新引入了对英特尔 Iris 和 ANV 图形驱动程序的 FP8 支持，以及 HF8 和 BF8 编译器支持。英特尔 Xe35 图形架构原生化"
+      },
+      {
+        "industry": "semi",
+        "sub": "chip",
+        "source": "Wccftech Hardware",
+        "tag": "芯片快讯",
+        "title_en": "GIGABYTE AORUS 15 XE4 Owner Wakes Up To Warped And Bubbled Keycaps After Leaving Laptop In Sleep Mode; The Result Of A Failed Thermal Safety Cutoff",
+        "summary_en": "When a CPU and GPU exceed their thermal limits, the desktop or laptop initiates a power cutoff to protect the system from irreparable damage. In the case of a GIGABYTE AORUS 15 XE4 owner, that didn’t happen, as he has shared images of his gaming laptop now hav",
+        "url": "https://wccftech.com/gigabyte-aorus-15-xe4-warped-bubbled-keycaps-sleep-mode/",
+        "published_at": "2026-12-22T10:57:08Z",
+        "origin": "overseas",
+        "title_zh": "技嘉 AORUS 15 XE4 用户在将笔记本电脑置于睡眠模式后醒来发现键帽变形和起泡；热安全切断失败的结果",
+        "summary_zh": "当 CPU 和 GPU 超过其热限制时，台式机或笔记本电脑会启动电源切断，以保护系统免受不可修复的损坏。以技嘉AORUS 15 XE4为例"
       },
       {
         "industry": "semi",
@@ -869,126 +1114,373 @@
         "origin": "overseas",
         "title_zh": "2026 年回顾：更快的设计，更难信任",
         "summary_zh": "多物理场和人工智能驱动的工具使设计和构建芯片变得更加容易，但需要更正式的验证和对安全性的更深入关注。 2026 年后回顾：更快"
-      },
-      {
-        "industry": "semi",
-        "sub": "process",
-        "source": "Semiconductor Engineering",
-        "tag": "先进工艺",
-        "title_en": "A Link Is Not Architecture",
-        "summary_en": "Why multi-die systems need more than die-to-die connectivity. The post A Link Is Not Architecture appeared first on Semiconductor Engineering .",
-        "url": "https://semiengineering.com/a-link-is-not-architecture/",
-        "published_at": "2026-12-22T08:05:01Z",
-        "origin": "overseas",
-        "title_zh": "链接不是架构",
-        "summary_zh": "为什么多芯片系统需要的不仅仅是芯片到芯片的连接。文章“链接不是架构”首先出现在半导体工程上。"
-      },
-      {
-        "industry": "semi",
-        "sub": "process",
-        "source": "Semiconductor Engineering",
-        "tag": "先进工艺",
-        "title_en": "Can AI Capture Chip Design Expertise?",
-        "summary_en": "AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts? The post Can AI Capture Chip Design Expertise? appeared first on Semiconductor Engineering .",
-        "url": "https://semiengineering.com/can-ai-capture-chip-design-expertise/",
-        "published_at": "2026-12-22T08:03:10Z",
-        "origin": "overseas",
-        "title_zh": "AI能否掌握芯片设计专业知识？",
-        "summary_zh": "人工智能在成品和上市时间方面都提供了巨大的优化潜力，但它能取代专家吗？帖子人工智能可以捕捉芯片设计专业知识吗？出现"
-      },
-      {
-        "industry": "semi",
-        "sub": "process",
-        "source": "Semiconductor Engineering",
-        "tag": "先进工艺",
-        "title_en": "AI Interconnect: Scale-Up Vs. Scale-Out Explained",
-        "summary_en": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI Interconnect: Scale-Up Vs. Scale-Out Explained appeared first on Semiconductor Engineering .",
-        "url": "https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/",
-        "published_at": "2026-12-22T08:02:23Z",
-        "origin": "overseas",
-        "title_zh": "AI 互连：规模化与规模化横向扩展解释",
-        "summary_zh": "代理之间的通信不一定是最苛刻的加速器互连要求的驱动因素。后人工智能互连：规模化与规模化横向扩展解释应用程序"
-      },
-      {
-        "industry": "semi",
-        "sub": "process",
-        "source": "Semiconductor Engineering",
-        "tag": "先进工艺",
-        "title_en": "Designing Quieter Ships With Acoustic Simulation Software",
-        "summary_en": "No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical methods is essential. The post Designing Quieter Ships With Acoustic Simulation Software appeared first on Semiconductor En",
-        "url": "https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software/",
-        "published_at": "2026-12-22T08:01:14Z",
-        "origin": "overseas",
-        "title_zh": "使用声学仿真软件设计更安静的船舶",
-        "summary_zh": "没有单一的计算方法可以解析海洋声学的完整频谱，因此确定性和统计方法的混合是必不可少的。设计曲后"
-      },
-      {
-        "industry": "semi",
-        "sub": "process",
-        "source": "Semiconductor Engineering",
-        "tag": "先进工艺",
-        "title_en": "Physics Matters More In AI-Driven EDA",
-        "summary_en": "As AI accelerates design generation, evaluating the physical viability of designs becomes increasingly critical. The post Physics Matters More In AI-Driven EDA appeared first on Semiconductor Engineering .",
-        "url": "https://semiengineering.com/physics-matters-more-in-ai-driven-eda/",
-        "published_at": "2026-12-22T08:01:08Z",
-        "origin": "overseas",
-        "title_zh": "物理在 AI 驱动的 EDA 中更重要",
-        "summary_zh": "随着人工智能加速设计生成，评估设计的物理可行性变得越来越重要。这篇文章在 AI 驱动的 EDA 中物理更重要，首先出现在 Se"
-      },
-      {
-        "industry": "semi",
-        "sub": "equip",
-        "source": "EE Times",
-        "tag": "半导体工业",
-        "title_en": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
-        "summary_en": "Thirteen new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor",
-        "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/",
-        "published_at": "2026-12-21T23:00:00Z",
-        "origin": "overseas",
-        "title_zh": "随着跨境推动遇到关税阻力，美国-加拿大半导体走廊增加了成员",
-        "summary_zh": "国家和省级领导人承诺深化半导体、人才方面的联系，12 个新签约方将东北半导体制造走廊纳入 27 个组织"
-      },
-      {
-        "industry": "semi",
-        "sub": "process",
-        "source": "Semiconductor Engineering",
-        "tag": "先进工艺",
-        "title_en": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
-        "summary_en": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digi",
-        "url": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/",
-        "published_at": "2026-12-21T18:37:33Z",
-        "origin": "overseas",
-        "title_zh": "用于 AI 推理的超低压 CMOS 电路的能源可靠性权衡 (MIT)",
-        "summary_zh": "麻省理工学院的研究人员发表了一篇题为“CMOS 电压缩放极限下的能量与可靠性权衡”的技术论文。摘要摘录：“人工智能模型也许能够有效地"
-      },
-      {
-        "industry": "semi",
-        "sub": "process",
-        "source": "SemiWiki",
-        "tag": "晶圆/EDA",
-        "title_en": "How Deep a Moat Does PDF Solutions Have?",
-        "summary_en": "Examining the Moats Protecting PDF Solutions’ Infrastructure for Semiconductor Autonomy The decision to invest in a software company has become fraught with the fear that AI is coming to eat its business. As AI makes it easier and faster to build software and ",
-        "url": "https://semiwiki.com/eda/pdf-solutions/377345-how-deep-a-moat-does-pdf-solutions-have/",
-        "published_at": "2026-12-21T18:00:42Z",
-        "origin": "overseas",
-        "title_zh": "PDF 解决方案的护城河有多深？",
-        "summary_zh": "检查保护 PDF 解决方案的半导体自主基础设施的护城河 投资一家软件公司的决定充满了对人工智能即将到来的担忧。"
-      },
-      {
-        "industry": "semi",
-        "sub": "chip",
-        "source": "ServeTheHome",
-        "tag": "算力芯片",
-        "title_en": "Our First Look at AMD EYPC 9006 Venice in SP8 with the ASUS RS720A-E14B-R32U",
-        "summary_en": "In one of the most eye-opening pieces we have been working on, we got to take the ASUS RS720A-E14B-R32U for a spin. ASUS’ strategy with the AMD EPYC 9006 “Venice” series has been to focus on the SP8 socket first because for many organizations, the power requir",
-        "url": "https://www.servethehome.com/our-first-look-at-amd-eypc-9006-venice-in-sp8-with-the-asus-rs720a-e14b-r32u/",
-        "published_at": "2026-12-21T16:39:37Z",
-        "origin": "overseas",
-        "title_zh": "我们第一次看到 AMD EYPC 9006 Venice SP8 与华硕 RS720A-E14B-R32U",
-        "summary_zh": "在我们一直致力于开发的最令人大开眼界的作品之一中，我们测试了华硕 RS720A-E14B-R32U。华硕AMD EPYC 9006“Venice”系列的战略已经确定"
       }
     ],
     "bio": [
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "BioPharma Dive",
+        "tag": "生物制药",
+        "title_en": "AstraZeneca axes bispecific cancer drug in research setback",
+        "summary_en": "The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said.",
+        "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+        "published_at": "2026-12-22T21:16:00Z",
+        "origin": "overseas",
+        "title_zh": "阿斯利康在研究受挫中​​放弃了双特异性癌症药物",
+        "summary_zh": "这家英国制药商决定搁置 volrustomig（预计将成为未来的重磅药物），这加大了该公司在下一代癌症领域其他投资的压力。"
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "Endpoints News",
+        "tag": "研发管线",
+        "title_en": "NIH testing addiction med naltrexone as a long Covid remedy",
+        "summary_en": "The NIH has launched a trial of the addiction treatment naltrexone in children and young adults with long Covid, part of a larger effort to find therapies for the mysterious and debilitating post-infection condition. The ...",
+        "url": "https://endpoints.news/nih-testing-addiction-med-naltrexone-as-a-long-covid-remedy/",
+        "published_at": "2026-12-22T18:47:11Z",
+        "origin": "overseas",
+        "title_zh": "美国国立卫生研究院测试成瘾药物纳曲酮作为新冠病毒的长期治疗方法",
+        "summary_zh": "美国国立卫生研究院 (NIH) 已在患有长期新冠肺炎的儿童和年轻人中开展了一项成瘾治疗纳曲酮试验，这是为神秘和脱发寻找治疗方法的更大努力的一部分。"
+      },
+      {
+        "industry": "bio",
+        "sub": "clinical",
+        "source": "STAT News",
+        "tag": "生命科学",
+        "title_en": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
+        "summary_en": "U.S. Anesthesia Partners is required to terminate 'exclusive' contracts with 10 Texas hospitals and free clinicians to work elsewhere.",
+        "url": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/?utm_campaign=rss",
+        "published_at": "2026-12-22T17:36:36Z",
+        "origin": "overseas",
+        "title_zh": "STAT+：联邦贸易委员会迫使威尔士卡森支持的麻醉巨头缩减在德克萨斯州的业务",
+        "summary_zh": "U.S. Anesthesia Partners 被要求终止与德克萨斯州 10 家医院的“独家”合同，并免费让临床医生到其他地方工作。"
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "BioPharma Dive",
+        "tag": "生物制药",
+        "title_en": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+        "summary_en": "After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers.",
+        "url": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+        "published_at": "2026-12-22T17:20:00Z",
+        "origin": "overseas",
+        "title_zh": "Vertex 的肌肉萎缩症药物在华尔街的评价褒贬不一",
+        "summary_zh": "在分析了新的早期数据后，分析师对 1 型强直性肌营养不良疗法的未来前景感到左右为难，该疗法面临着来自一系列其他开发商的竞争。"
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "Endpoints News",
+        "tag": "研发管线",
+        "title_en": "FDA acting chief of staff to resign next month",
+        "summary_en": "Acting FDA Chief of Staff Lowell Zeta will leave the agency on Jan. 9, an agency spokesperson confirmed to Endpoints News. Zeta, who's been in the role since May, returned to the agency as deputy ...",
+        "url": "https://endpoints.news/fda-chief-of-staff-to-resign-next-month/",
+        "published_at": "2026-12-22T17:19:32Z",
+        "origin": "overseas",
+        "title_zh": "FDA 代理参谋长将于下月辞职",
+        "summary_zh": "FDA 发言人向 Endpoints News 证实，FDA 代理办公厅主任 Lowell Zeta 将于 1 月 9 日离开该机构。泽塔自五月起就担任这一职务，现在又回到了"
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "BioPharma Dive",
+        "tag": "生物制药",
+        "title_en": "Gilead’s multiple myeloma cell therapy approved by FDA",
+        "summary_en": "Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class.",
+        "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+        "published_at": "2026-12-22T17:06:00Z",
+        "origin": "overseas",
+        "title_zh": "吉利德多发性骨髓瘤细胞疗法获 FDA 批准",
+        "summary_zh": "通过近 80 亿美元的收购，Zenddmya 最近面临着对其与同类最畅销疗法 Carvykti 竞争能力的质疑。"
+      },
+      {
+        "industry": "bio",
+        "sub": "clinical",
+        "source": "STAT News",
+        "tag": "生命科学",
+        "title_en": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
+        "summary_en": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
+        "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
+        "published_at": "2026-12-22T17:01:52Z",
+        "origin": "overseas",
+        "title_zh": "STAT+：疾病预防控制中心发布再次消除麻疹的计划 - 但表示这需要数年时间",
+        "summary_zh": "公共卫生领导人警告说，资金削减和有关疫苗的混杂信息可能会阻碍重新获得消除麻疹地位的计划。"
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "Endpoints News",
+        "tag": "研发管线",
+        "title_en": "BioAge meets cardio endpoint but stock falls; Incyte skin data are uneven",
+        "summary_en": "Plus news about K2, AstraZeneca, XtalPi, ReviR, Sana and Regeneron. BioAge scores win in mid-stage trial: BioAge Labs’ oral NLRP3 inhibitor drug called BGE-102 met its primary endpoint in a Phase 2 study called QUELL-CV ...",
+        "url": "https://endpoints.news/bioage-meets-cardio-endpoint-but-stock-falls-incyte-skin-data-are-uneven/",
+        "published_at": "2026-12-22T16:49:14Z",
+        "origin": "overseas",
+        "title_zh": "BioAge 达到有氧运动终点但股价下跌； Incyte皮肤数据参差不齐",
+        "summary_zh": "还有有关 K2、阿斯利康、XtalPi、ReviR、Sana 和 Regeneron 的新闻。 BioAge 在中期试验中取得胜利：BioAge Labs 的口服 NLRP3 抑制剂药物 BGE-102 达到了其主要终点"
+      },
+      {
+        "industry": "bio",
+        "sub": "clinical",
+        "source": "STAT News",
+        "tag": "生命科学",
+        "title_en": "STAT+: Money, access, power: The MEHA summit",
+        "summary_en": "Everyone wanted RFK Jr.'s ear at an unusual summit at Trump's golf club, and more from STAT's D.C. Diagnosis newsletter.",
+        "url": "https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/?utm_campaign=rss",
+        "published_at": "2026-12-22T16:14:29Z",
+        "origin": "overseas",
+        "title_zh": "STAT+：金钱、机会、权力：MEHA 峰会",
+        "summary_zh": "每个人都希望在特朗普高尔夫俱乐部举行的一次不寻常的峰会上聆听小罗伯特·肯尼迪的耳朵，并希望了解 STAT 的华盛顿诊断通讯的更多信息。"
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "Endpoints News",
+        "tag": "研发管线",
+        "title_en": "Cullinan reports neurological event in autoimmune trial, stock tumbles",
+        "summary_en": "Cullinan Therapeutics said on Tuesday that its T cell engager showed “encouraging” early signs of efficacy across three autoimmune diseases. But a neurological side effect curbed investors’ excitement. One patient with rheumatoid arthritis experienced Grade ..",
+        "url": "https://endpoints.news/cullinan-reports-neurological-event-in-autoimmune-trial-stock-tumbles/",
+        "published_at": "2026-12-22T16:09:23Z",
+        "origin": "overseas",
+        "title_zh": "库里南报告自身免疫试验中出现神经系统事件，股票暴跌",
+        "summary_zh": "Cullinan Therapeutics 周二表示，其 T 细胞接合剂在三种自身免疫性疾病中显示出“令人鼓舞”的早期疗效迹象。但神经系统的副作用抑制了我"
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "Endpoints News",
+        "tag": "研发管线",
+        "title_en": "Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R",
+        "summary_en": "An appetite and energy control center in the hypothalamus has long interested drugmakers, but it took decades for a treatment breakthrough in the melanocortin-4 receptor (MC4R) field. The success of Rhythm Pharmaceuticals’ genetic obesity medicine ...",
+        "url": "https://endpoints.news/rhythms-10-1b-deal-spotlights-interest-in-once-blackballed-mc4r/",
+        "published_at": "2026-12-22T15:53:40Z",
+        "origin": "overseas",
+        "title_zh": "Rhythm 的 10.1B 美元交易凸显了人们对曾经“黑名单”的 MC4R 的兴趣",
+        "summary_zh": "制药商长期以来一直对下丘脑的食欲和能量控制中心感兴趣，但黑皮质素 4 受体 (MC4R) 的治疗突破花了几十年的时间"
+      },
+      {
+        "industry": "bio",
+        "sub": "clinical",
+        "source": "STAT News",
+        "tag": "生命科学",
+        "title_en": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+        "summary_en": "The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S.",
+        "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+        "published_at": "2026-12-22T15:52:19Z",
+        "origin": "overseas",
+        "title_zh": "罗德岛州毒品消费监管场所被司法部起诉",
+        "summary_zh": "特朗普政府反对另一项减少危害的努力，这一次是美国两个受监管的药物消费场所之一。"
+      },
+      {
+        "industry": "bio",
+        "sub": "clinical",
+        "source": "STAT News",
+        "tag": "生命科学",
+        "title_en": "STAT+: AbbVie licenses obesity drug from Chinese company",
+        "summary_en": "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China.",
+        "url": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
+        "published_at": "2026-12-22T15:46:59Z",
+        "origin": "overseas",
+        "title_zh": "STAT+：艾伯维（AbbVie）获得中国公司肥胖药物许可",
+        "summary_zh": "艾伯维 (AbbVie) 已从广东瑞诺生物科技有限公司 (Guangdong Raynovent Biotech Co.) 获得了一种 GLP-1/GIP 靶向药物的许可，该公司是最新一家在中国寻找肥胖候选药物的制药公司。"
+      },
+      {
+        "industry": "bio",
+        "sub": "clinical",
+        "source": "STAT News",
+        "tag": "生命科学",
+        "title_en": "Deaths caused by infectious diseases are falling, study reports",
+        "summary_en": "Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023.",
+        "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
+        "published_at": "2026-12-22T15:41:42Z",
+        "origin": "overseas",
+        "title_zh": "研究报告称，传染病造成的死亡人数正在下降",
+        "summary_zh": "过去三十年来，传染病造成的死亡人数从1990年的2050万人下降到2023年的1830万人。"
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "Endpoints News",
+        "tag": "研发管线",
+        "title_en": "Gilead acquires a Tentarix drug and Formation does another licensing deal",
+        "summary_en": "Gilead Sciences and Formation Bio are adding to their pipelines in separate deals announced this week. Gilead bought a preclinical protein therapeutic for $80 million from small San Diego biotech Tentarix Biotherapeutics, the latter company ...",
+        "url": "https://endpoints.news/gilead-acquires-a-tentarix-drug-and-formation-does-another-licensing-deal/",
+        "published_at": "2026-12-22T15:37:27Z",
+        "origin": "overseas",
+        "title_zh": "吉利德 (Gilead) 收购 Tentarix 药物，Formation 达成另一项许可协议",
+        "summary_zh": "吉利德科学公司 (Gilead Sciences) 和 Formation Bio 公司在本周宣布的单独交易中增加了他们的产品线。吉利德以 8000 万美元从小 Sa 手中收购临床前蛋白质治疗药物"
+      },
+      {
+        "industry": "bio",
+        "sub": "clinical",
+        "source": "ScienceDaily Med",
+        "tag": "医学前沿",
+        "title_en": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+        "summary_en": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote br",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+        "published_at": "2026-12-22T15:37:12Z",
+        "origin": "overseas",
+        "title_zh": "斯坦福大学的科学家发现了一种令人惊讶的海鲜，可以逆转衰老迹象",
+        "summary_zh": "海鞘中发现的天然化合物可以改善老年小鼠的记忆力，减少大脑炎症，并刺激年轻的毛发生长。研究结果表明血浆"
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "Endpoints News",
+        "tag": "研发管线",
+        "title_en": "A year of ‘AI doctors’",
+        "summary_en": "Never would I have thought I’d spend much of 2026 writing about “AI doctors.” But here we are, and it’s been one of the most exciting stretches I’ve had in over a decade on the ...",
+        "url": "https://endpoints.news/a-year-of-ai-doctors/",
+        "published_at": "2026-12-22T14:56:51Z",
+        "origin": "overseas",
+        "title_zh": "“人工智能医生”年",
+        "summary_zh": "我从来没有想过我会花 2026 年的大部分时间来写“人工智能医生”。但我们在这里，这是十多年来我经历过的最激动人心的时刻之一……"
+      },
+      {
+        "industry": "bio",
+        "sub": "clinical",
+        "source": "STAT News",
+        "tag": "生命科学",
+        "title_en": "STAT+: HHS watchdog probes Epic over information blocking",
+        "summary_en": "In this edition of STAT Health Tech: HHS watchdog looking into Epic's alleged information blocking, paying for AI tools in medicine, and more.",
+        "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/?utm_campaign=rss",
+        "published_at": "2026-12-22T14:32:11Z",
+        "origin": "overseas",
+        "title_zh": "STAT+：HHS 监管机构调查 Epic 信息封锁问题",
+        "summary_zh": "在本期 STAT Health Tech 中：HHS 监管机构正在调查 Epic 涉嫌的信息封锁、为医学领域的人工智能工具付费等问题。"
+      },
+      {
+        "industry": "bio",
+        "sub": "clinical",
+        "source": "STAT News",
+        "tag": "生命科学",
+        "title_en": "STAT+: Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
+        "summary_en": "The FDA greenlighted Gilead’s CAR-T therapy for multiple myeloma, amid a boom of new treatments for the blood cancer",
+        "url": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss",
+        "published_at": "2026-12-22T14:06:02Z",
+        "origin": "overseas",
+        "title_zh": "STAT+：Pharmalittle：我们正在阅读有关吉利德 CAR-T 批准、葛兰素史克暂停 ADC 试验招募等信息",
+        "summary_zh": "随着血癌新疗法的蓬勃发展，FDA 批准了吉利德用于治疗多发性骨髓瘤的 CAR-T 疗法"
+      },
+      {
+        "industry": "bio",
+        "sub": "clinical",
+        "source": "STAT News",
+        "tag": "生命科学",
+        "title_en": "STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+        "summary_en": "A CAR-T therapy for multiple myeloma from Gilead Sciences won FDA approval, setting up a showdown with another cell therapy.",
+        "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
+        "published_at": "2026-12-22T12:20:56Z",
+        "origin": "overseas",
+        "title_zh": "STAT+： FDA 批准吉利德的多发性骨髓瘤细胞疗法 Zenddmya",
+        "summary_zh": "吉利德科学公司的一种针对多发性骨髓瘤的 CAR-T 疗法获得了 FDA 的批准，与另一种细胞疗法展开了对决。"
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "Endpoints News",
+        "tag": "研发管线",
+        "title_en": "AstraZeneca, MacroGenics abandon PD-1xCTLA-4 bispecifics",
+        "summary_en": "AstraZeneca and MacroGenics are ending development of their respective PD-1xCTLA-4 bispecific antibodies for cancer in a major blow to the troubled drug class. AstraZeneca said Tuesday it is dropping volrustomig based ...",
+        "url": "https://endpoints.news/astrazeneca-macrogenics-abandon-pd-1xctla-4-bispecifics/",
+        "published_at": "2026-12-22T12:13:21Z",
+        "origin": "overseas",
+        "title_zh": "阿斯利康和 MacroGenics 放弃 PD-1xCTLA-4 双特异性药物",
+        "summary_zh": "阿斯利康 (AstraZeneca) 和 MacroGenics 正在终止各自针对癌症的 PD-1xCTLA-4 双特异性抗体的开发，这对陷入困境的药物类别造成了重大打击。阿斯利康周二表示"
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "Endpoints News",
+        "tag": "研发管线",
+        "title_en": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
+        "summary_en": "The FDA has approved a new multiple myeloma cell therapy from Gilead that’s expected to challenge the market-leader, Johnson & Johnson and Legend Biotech’s Carvykti. Regulators greenlit anito-cel, which will be ...",
+        "url": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/",
+        "published_at": "2026-12-22T12:04:57Z",
+        "origin": "overseas",
+        "title_zh": "吉利德（Gilead）的 CAR-T 批准在多发性骨髓瘤领域与 Carvykti 展开战斗",
+        "summary_zh": "FDA 批准了吉利德公司的一种新的多发性骨髓瘤细胞疗法，该疗法有望挑战市场领导者强生公司和传奇生物科技公司的 Carvykti。监管机构"
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "Endpoints News",
+        "tag": "研发管线",
+        "title_en": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
+        "summary_en": "SpliSense believes it has solved a longstanding challenge of delivering certain kinds of RNA therapies into the lungs, and now AstraZeneca has licensed one of its preclinical drug candidates for as much as $440 million ...",
+        "url": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/",
+        "published_at": "2026-12-22T12:00:55Z",
+        "origin": "overseas",
+        "title_zh": "阿斯利康 (AstraZeneca) 获得以色列初创公司吸入 RNA 疗法的许可",
+        "summary_zh": "SpliSense 相信它已经解决了将某些类型的 RNA 疗法输送到肺部的长期挑战，现在阿斯利康已获得其一种临床前药物的许可"
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "BioPharma Dive",
+        "tag": "生物制药",
+        "title_en": "3 numbers showing what’s at stake if China biotech deals are stifled",
+        "summary_en": "As U.S. companies license promising drugs from Chinese biotechs, federal officials are weighing new investment restrictions that could reshape — or shrink — a deal-making boom worth billions.",
+        "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
+        "published_at": "2026-12-22T12:00:00Z",
+        "origin": "overseas",
+        "title_zh": "三个数字显示如果中国生物技术交易受到抑制将会面临什么风险",
+        "summary_zh": "随着美国公司从中国生物技术公司获得有前景的药物许可，联邦官员正在考虑新的投资限制，这可能会重塑或缩小交易热潮"
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "Endpoints News",
+        "tag": "研发管线",
+        "title_en": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
+        "summary_en": "The FDA has bestowed priority review on Merck and Moderna’s mRNA cancer vaccine intismeran autogene, teeing up an approval decision in melanoma by June 28, 2027. The partners submitted the candidate as an adjuvant therapy ...",
+        "url": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/",
+        "published_at": "2026-12-22T11:45:36Z",
+        "origin": "overseas",
+        "title_zh": "默克 (Merck) 和 Moderna 可能会在明年夏天获得首个 mRNA 癌症疫苗的批准",
+        "summary_zh": "FDA 已对默克和 Moderna 的 mRNA 癌症疫苗 intismeran autogene 给予优先审查，并在 2027 年 6 月 28 日之前做出批准决定，用于治疗黑色素瘤。"
+      },
+      {
+        "industry": "bio",
+        "sub": "clinical",
+        "source": "STAT News",
+        "tag": "生命科学",
+        "title_en": "STAT+: Key Senate Democrat asks for input on how to spend billions to rebuild U.S. public health system",
+        "summary_en": "Sen. Patty Murray is crafting a plan to spend billions on science and public health.",
+        "url": "https://www.statnews.com/2026/12/22/patty-murray-public-comment-public-health-infrastructure-saves-lives-act/?utm_campaign=rss",
+        "published_at": "2026-12-22T11:00:00Z",
+        "origin": "overseas",
+        "title_zh": "STAT+：参议院主要民主党人就如何花费数十亿美元重建美国公共卫生系统征求意见",
+        "summary_zh": "参议员帕蒂·默里正在制定一项计划，斥资数十亿美元用于科学和公共卫生。"
+      },
+      {
+        "industry": "bio",
+        "sub": "clinical",
+        "source": "STAT News",
+        "tag": "生命科学",
+        "title_en": "The new drug talk parents — and physicians — are having with teens",
+        "summary_en": "A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers.",
+        "url": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
+        "published_at": "2026-12-22T09:30:00Z",
+        "origin": "overseas",
+        "title_zh": "父母和医生与青少年谈论的新药物",
+        "summary_zh": "越来越多的父母和医生正在探索新的领域：年轻人和青少年对不受监管的肽的兴趣日益浓厚。"
+      },
+      {
+        "industry": "bio",
+        "sub": "clinical",
+        "source": "STAT News",
+        "tag": "生命科学",
+        "title_en": "STAT+: Democrats probe conflicts of interest on influential preventive services panel",
+        "summary_en": "Democrats demand answers from RFK Jr. over blanket conflict-of-interest waivers for preventive care panel members.",
+        "url": "https://www.statnews.com/2026/12/22/democrats-press-rfk-jr-uspstf-conflict-waivers/?utm_campaign=rss",
+        "published_at": "2026-12-22T09:30:00Z",
+        "origin": "overseas",
+        "title_zh": "STAT+：民主党调查有影响力的预防服务小组的利益冲突",
+        "summary_zh": "民主党人要求小罗伯特·肯尼迪就预防性护理小组成员的全面利益冲突豁免作出答复。"
+      },
       {
         "industry": "bio",
         "sub": "drug",
@@ -1303,122 +1795,252 @@
       },
       {
         "industry": "bio",
-        "sub": "clinical",
-        "source": "FDA Official",
-        "tag": "FDA官方",
-        "title_en": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
-        "summary_en": "FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.",
-        "url": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
-        "published_at": "2026-12-18T22:34:36Z",
+        "sub": "drug",
+        "source": "BioPharma Dive",
+        "tag": "生物制药",
+        "title_en": "Amgen wagers more than $500M on a startup’s RNAi drugs",
+        "summary_en": "Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation.",
+        "url": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
+        "published_at": "2026-12-21T18:05:00Z",
         "origin": "overseas",
-        "title_zh": "FDA 首次授权用于人类使用的甲苯噻嗪检测测试",
-        "summary_zh": "FDA 首次授予了用于初步检测甲苯噻嗪的滥用药物测试的 FDA 营销授权。"
+        "title_zh": "安进 (Amgen) 对一家初创公司的 RNAi 药物押注超过 5 亿美元",
+        "summary_zh": "通过与 Soufflé Therapeutics 达成的价值可能超过 60 亿美元的广泛协议，安进公司旨在开发能够到达肝脏以外目标的 RNA 干扰药物——"
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "BioPharma Dive",
+        "tag": "生物制药",
+        "title_en": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
+        "summary_en": "Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside.",
+        "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
+        "published_at": "2026-12-21T17:15:00Z",
+        "origin": "overseas",
+        "title_zh": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
+        "summary_zh": "Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside."
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "BioPharma Dive",
+        "tag": "生物制药",
+        "title_en": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+        "summary_en": "A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week.",
+        "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+        "published_at": "2026-12-21T16:39:00Z",
+        "origin": "overseas",
+        "title_zh": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+        "summary_zh": "A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week."
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "GEN Biotech",
+        "tag": "基因工程",
+        "title_en": "Undergrad Researcher Engineers Proteins to Study Lung Carcinoma",
+        "summary_en": "Stanford bioengineering student Brian Bahr Goldshtein began research in high school, engineering SIRT7 proteins to study their relationship with lung carcinoma. This experience transformed Goldshtein's view on understanding research. The post Undergrad Researc",
+        "url": "https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma/",
+        "published_at": "2026-12-21T16:29:51Z",
+        "origin": "overseas",
+        "title_zh": "Undergrad Researcher Engineers Proteins to Study Lung Carcinoma",
+        "summary_zh": "Stanford bioengineering student Brian Bahr Goldshtein began research in high school, engineering SIRT7 proteins to study their relationship with lung carcinoma. This experience transformed Goldshtein's view on understanding research. The post Undergrad Researc"
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "BioPharma Dive",
+        "tag": "生物制药",
+        "title_en": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
+        "summary_en": "A proposed rule could eliminate some of the administrative work involved in starting clinical studies. Elsewhere, Praxis tumbled as a drug rejection letter read more harshly than investors had expected.",
+        "url": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
+        "published_at": "2026-12-21T15:41:00Z",
+        "origin": "overseas",
+        "title_zh": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
+        "summary_zh": "A proposed rule could eliminate some of the administrative work involved in starting clinical studies. Elsewhere, Praxis tumbled as a drug rejection letter read more harshly than investors had expected."
+      },
+      {
+        "industry": "bio",
+        "sub": "drug",
+        "source": "BioPharma Dive",
+        "tag": "生物制药",
+        "title_en": "Senate passes healthcare package in Congress’ final hours",
+        "summary_en": "The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk.",
+        "url": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
+        "published_at": "2026-12-21T14:35:00Z",
+        "origin": "overseas",
+        "title_zh": "Senate passes healthcare package in Congress’ final hours",
+        "summary_zh": "The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk."
       },
       {
         "industry": "bio",
         "sub": "clinical",
-        "source": "FDA Official",
-        "tag": "FDA官方",
-        "title_en": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
-        "summary_en": "Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-hum",
-        "url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-        "published_at": "2026-12-18T16:47:26Z",
+        "source": "ScienceDaily Med",
+        "tag": "医学前沿",
+        "title_en": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+        "summary_en": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own suppo",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+        "published_at": "2026-12-21T12:31:27Z",
         "origin": "overseas",
-        "title_zh": "FDA 提议 40 年来首次重大临床试验监管改革，推进 TrialBlazer 操作",
-        "summary_zh": "今天，美国食品和药物管理局采取了两项重大行动，进一步推进特朗普政府六个月前宣布的 TrialBlazer 行动"
-      },
-      {
-        "industry": "bio",
-        "sub": "clinical",
-        "source": "FDA Official",
-        "tag": "FDA官方",
-        "title_en": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues",
-        "summary_en": "The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.",
-        "url": "http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
-        "published_at": "2026-12-18T14:23:07Z",
-        "origin": "overseas",
-        "title_zh": "FDA 最终确定指南，旨在通过捐赠的人体细胞和组织降低结核病传播和败血症风险",
-        "summary_zh": "美国食品和药物管理局今天宣布已敲定两份指导文件，以帮助组织库和其他组织更好地筛选捐赠者并保护患者"
-      },
-      {
-        "industry": "bio",
-        "sub": "clinical",
-        "source": "FDA Official",
-        "tag": "FDA官方",
-        "title_en": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
-        "summary_en": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.",
-        "url": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
-        "published_at": "2026-12-15T16:37:40Z",
-        "origin": "overseas",
-        "title_zh": "FDA 首次批准针对 50 岁及以上成年人的多种癌症检测血液检测",
-        "summary_zh": "FDA 批准了 Galleri，这是一种处方血液测试，使用单次抽血来筛查 50 岁及以上尚未接受过癌症治疗的成年人是否患有多种癌症。"
-      },
-      {
-        "industry": "bio",
-        "sub": "clinical",
-        "source": "FDA Official",
-        "tag": "FDA官方",
-        "title_en": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
-        "summary_en": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
-        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
-        "published_at": "2026-12-15T14:52:27Z",
-        "origin": "overseas",
-        "title_zh": "FDA 批准首个治疗严重干燥病（一种慢性自身免疫性疾病）的药物",
-        "summary_zh": "FDA 批准首个治疗严重干燥病（一种慢性自身免疫性疾病）的药物"
-      },
-      {
-        "industry": "bio",
-        "sub": "clinical",
-        "source": "FDA Official",
-        "tag": "FDA官方",
-        "title_en": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
-        "summary_en": "The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease.",
-        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
-        "published_at": "2026-12-11T22:29:40Z",
-        "origin": "overseas",
-        "title_zh": "FDA 批准首个治疗原发性丙酮酸脱氢酶复合物缺乏症的药物",
-        "summary_zh": "FDA 批准 Kindosys（二氯乙酸钠）用于治疗原发性丙酮酸脱氢酶复合物缺乏症 (PDCD)，这是批准用于治疗这种罕见、危及生命的第一种疗法"
-      },
-      {
-        "industry": "bio",
-        "sub": "clinical",
-        "source": "FDA Official",
-        "tag": "FDA官方",
-        "title_en": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
-        "summary_en": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.",
-        "url": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-        "published_at": "2026-12-03T16:11:03Z",
-        "origin": "overseas",
-        "title_zh": "FDA 的批准为患有罕见脑癌的成人提供了新的治疗选择",
-        "summary_zh": "FDA 今天加速批准 Velexbru（tirabrutinib）用于治疗成人原发性中枢神经系统淋巴瘤，使其成为 FDA 批准的第一个专门用于治疗成人原发性中枢神经系统淋巴瘤的治疗药物。"
-      },
-      {
-        "industry": "bio",
-        "sub": "clinical",
-        "source": "FDA Official",
-        "tag": "FDA官方",
-        "title_en": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
-        "summary_en": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.",
-        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
-        "published_at": "2026-11-23T18:25:08Z",
-        "origin": "overseas",
-        "title_zh": "FDA 批准首个治疗 2I/R9 型肢带型肌营养不良症的药物",
-        "summary_zh": "美国食品和药物管理局今天批准了第一种治疗肢带型肌营养不良症 2I/R9 (LGMD2I/R9) 的药物，这是一种罕见的遗传性肌肉疾病，用于治疗成人"
+        "title_zh": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+        "summary_zh": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own suppo"
       }
     ],
     "finance": [
       {
         "industry": "finance",
+        "sub": "market",
+        "source": "MarketWatch",
+        "tag": "金融快讯",
+        "title_en": "Is it fair to ask a family member for a loan right before Christmas?",
+        "summary_en": "“I participate in a 12-step program and enabling is something we don’t do.”",
+        "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+        "published_at": "2026-12-23T01:00:00Z",
+        "origin": "overseas",
+        "title_zh": "圣诞节前向家人借钱公平吗？",
+        "summary_zh": "“我参加了一个 12 步计划，但我们不做赋能工作。”"
+      },
+      {
+        "industry": "finance",
         "sub": "focus",
         "source": "CNBC Top",
         "tag": "华尔街要闻",
-        "title_en": "US CDC sets out plan to regain measles elimination status",
-        "summary_en": "The US CDC released a five-point plan Tuesday to reduce measles cases, which have reached their highest level in decades.",
-        "url": "https://www.cnbc.com/2026/12/22/us-cdc-sets-out-plan-to-regain-measles-elimination-status.html",
-        "published_at": "2026-12-22T21:54:59Z",
+        "title_en": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
+        "summary_en": "Investors await fresh inflation data for clues on the Fed's interest rate path after renewed selling pressure in tech stocks",
+        "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+        "published_at": "2026-12-23T00:44:50Z",
         "origin": "overseas",
-        "title_zh": "US CDC sets out plan to regain measles elimination status",
-        "summary_zh": "The US CDC released a five-point plan Tuesday to reduce measles cases, which have reached their highest level in decades."
+        "title_zh": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
+        "summary_zh": "Investors await fresh inflation data for clues on the Fed's interest rate path after renewed selling pressure in tech stocks"
+      },
+      {
+        "industry": "finance",
+        "sub": "market",
+        "source": "MarketWatch",
+        "tag": "金融快讯",
+        "title_en": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+        "summary_en": "“I cannot get my head around spending.”",
+        "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+        "published_at": "2026-12-23T00:30:00Z",
+        "origin": "overseas",
+        "title_zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+        "summary_zh": "“I cannot get my head around spending.”"
+      },
+      {
+        "industry": "finance",
+        "sub": "market",
+        "source": "MarketWatch",
+        "tag": "金融快讯",
+        "title_en": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+        "summary_en": "“We’re both married, and over the decades we’ve raised children.”",
+        "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+        "published_at": "2026-12-23T00:16:00Z",
+        "origin": "overseas",
+        "title_zh": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+        "summary_zh": "“We’re both married, and over the decades we’ve raised children.”"
+      },
+      {
+        "industry": "finance",
+        "sub": "market",
+        "source": "MarketWatch",
+        "tag": "金融快讯",
+        "title_en": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+        "summary_en": "“If they can afford a $1,000 dog, they don’t need my help.”",
+        "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+        "published_at": "2026-12-23T00:10:00Z",
+        "origin": "overseas",
+        "title_zh": "我为我的侄子在 529 计划中投入了 5,000 美元——然后他的母亲收养了一只价值 1,000 美元的狗。我要报复吗？",
+        "summary_zh": "“如果他们买得起 1,000 美元的狗，他们就不需要我的帮助。”"
+      },
+      {
+        "industry": "finance",
+        "sub": "focus",
+        "source": "CNBC Top",
+        "tag": "华尔街要闻",
+        "title_en": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
+        "summary_en": "The S&P 500 snapped a four-day rally on Tuesday as chip stocks sold off after Congress passed an AI chip export control measure.",
+        "url": "https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+        "published_at": "2026-12-23T00:08:45Z",
+        "origin": "overseas",
+        "title_zh": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
+        "summary_zh": "The S&P 500 snapped a four-day rally on Tuesday as chip stocks sold off after Congress passed an AI chip export control measure."
+      },
+      {
+        "industry": "finance",
+        "sub": "market",
+        "source": "MarketWatch",
+        "tag": "金融快讯",
+        "title_en": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+        "summary_en": "“Her employer does not offer any retirement plan.”",
+        "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+        "published_at": "2026-12-23T00:01:00Z",
+        "origin": "overseas",
+        "title_zh": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+        "summary_zh": "“Her employer does not offer any retirement plan.”"
+      },
+      {
+        "industry": "finance",
+        "sub": "focus",
+        "source": "CNBC Top",
+        "tag": "华尔街要闻",
+        "title_en": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+        "summary_en": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+        "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+        "published_at": "2026-12-22T23:56:51Z",
+        "origin": "overseas",
+        "title_zh": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+        "summary_zh": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple."
+      },
+      {
+        "industry": "finance",
+        "sub": "focus",
+        "source": "CNBC Top",
+        "tag": "华尔街要闻",
+        "title_en": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+        "summary_en": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
+        "url": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+        "published_at": "2026-12-22T23:45:21Z",
+        "origin": "overseas",
+        "title_zh": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+        "summary_zh": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt."
+      },
+      {
+        "industry": "finance",
+        "sub": "market",
+        "source": "MarketWatch",
+        "tag": "金融快讯",
+        "title_en": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+        "summary_en": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+        "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+        "published_at": "2026-12-22T22:45:00Z",
+        "origin": "overseas",
+        "title_zh": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+        "summary_zh": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say."
+      },
+      {
+        "industry": "finance",
+        "sub": "focus",
+        "source": "CNBC Top",
+        "tag": "华尔街要闻",
+        "title_en": "Trump leaves open whether he’ll sign AI chip export control bill",
+        "summary_en": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+        "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+        "published_at": "2026-12-22T22:38:03Z",
+        "origin": "overseas",
+        "title_zh": "Trump leaves open whether he’ll sign AI chip export control bill",
+        "summary_zh": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China."
+      },
+      {
+        "industry": "finance",
+        "sub": "market",
+        "source": "WSJ Markets",
+        "tag": "华尔街日报",
+        "title_en": "Wall Street’s Greatest Fear for 2027? AI-Powered Cyberattacks",
+        "summary_en": "A spate of recent breaches prompts warnings that the worst has yet to come and weighs on stock prices.",
+        "url": "https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8?mod=rss_markets_main",
+        "published_at": "2026-12-22T22:01:00Z",
+        "origin": "overseas",
+        "title_zh": "Wall Street’s Greatest Fear for 2027? AI-Powered Cyberattacks",
+        "summary_zh": "A spate of recent breaches prompts warnings that the worst has yet to come and weighs on stock prices."
       },
       {
         "industry": "finance",
@@ -1430,34 +2052,8 @@
         "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
         "published_at": "2026-12-22T21:45:00Z",
         "origin": "overseas",
-        "title_zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-        "summary_zh": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
-      },
-      {
-        "industry": "finance",
-        "sub": "market",
-        "source": "MarketWatch",
-        "tag": "金融快讯",
-        "title_en": "Is it fair to ask a family member for a loan right before Christmas?",
-        "summary_en": "“I participate in a 12-step program and enabling is something we don’t do.”",
-        "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-        "published_at": "2026-12-22T21:30:00Z",
-        "origin": "overseas",
-        "title_zh": "圣诞节前向家人借钱公平吗？",
-        "summary_zh": "“我参加了一个 12 步计划，但我们不做赋能工作。”"
-      },
-      {
-        "industry": "finance",
-        "sub": "focus",
-        "source": "CNBC Top",
-        "tag": "华尔街要闻",
-        "title_en": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure",
-        "summary_en": "The Nasdaq Composite fell on Tuesday and snapped a four-day winning streak as investors moved out of chip stocks amid concerns over export restrictions.",
-        "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-        "published_at": "2026-12-22T21:21:56Z",
-        "origin": "overseas",
-        "title_zh": "随着投资者评估科技股反弹的持久力，股票期货走高：实时更新",
-        "summary_zh": "周一，标准普尔 500 指数创下了自 2025 年 4 月以来的最佳四日涨幅。"
+        "title_zh": "我的兄弟破产了。我父母正以折扣价卖给他价值 85 万美元的房子。我反对是自私吗？",
+        "summary_zh": "“我父亲患有糖尿病，我母亲患有关节炎，两人都没有长期护理保险。”"
       },
       {
         "industry": "finance",
@@ -1482,21 +2078,8 @@
         "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
         "published_at": "2026-12-22T21:18:00Z",
         "origin": "overseas",
-        "title_zh": "如果黄仁勋“被公交车撞了”怎么办？英伟达现在对继任问题有了部分答案。",
-        "summary_zh": "据黄仁勋自丑闻爆发以来首次出现在播客中称，英伟达正在对其继任计划进行“压力测试”，并组建一个“临时首席运营团队”。"
-      },
-      {
-        "industry": "finance",
-        "sub": "focus",
-        "source": "CNBC Top",
-        "tag": "华尔街要闻",
-        "title_en": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-        "summary_en": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
-        "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-        "published_at": "2026-12-22T21:06:10Z",
-        "origin": "overseas",
-        "title_zh": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-        "summary_zh": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said."
+        "title_zh": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
+        "summary_zh": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke."
       },
       {
         "industry": "finance",
@@ -1508,21 +2091,8 @@
         "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
         "published_at": "2026-12-22T21:00:00Z",
         "origin": "overseas",
-        "title_zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-        "summary_zh": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
-      },
-      {
-        "industry": "finance",
-        "sub": "market",
-        "source": "MarketWatch",
-        "tag": "金融快讯",
-        "title_en": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-        "summary_en": "“We’re both married, and over the decades we’ve raised children.”",
-        "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-        "published_at": "2026-12-22T21:00:00Z",
-        "origin": "overseas",
-        "title_zh": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-        "summary_zh": "“We’re both married, and over the decades we’ve raised children.”"
+        "title_zh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？",
+        "summary_zh": "美国国家安全局警告称，人工智能的自我改进能力可能会压倒当前的安全防御。"
       },
       {
         "industry": "finance",
@@ -1535,98 +2105,7 @@
         "published_at": "2026-12-22T21:00:00Z",
         "origin": "overseas",
         "title_zh": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
-        "summary_zh": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launc"
-      },
-      {
-        "industry": "finance",
-        "sub": "focus",
-        "source": "CNBC Top",
-        "tag": "华尔街要闻",
-        "title_en": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-        "summary_en": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
-        "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-        "published_at": "2026-12-22T20:56:26Z",
-        "origin": "overseas",
-        "title_zh": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-        "summary_zh": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors."
-      },
-      {
-        "industry": "finance",
-        "sub": "market",
-        "source": "MarketWatch",
-        "tag": "金融快讯",
-        "title_en": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-        "summary_en": "“Her employer does not offer any retirement plan.”",
-        "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-        "published_at": "2026-12-22T20:45:00Z",
-        "origin": "overseas",
-        "title_zh": "“她没有结婚的计划”：我的女儿，39 岁，收入 115,000 美元，免租居住，但只有 30,000 美元用于退休。她该怎么办？",
-        "summary_zh": "“她的雇主不提供任何退休计划。”"
-      },
-      {
-        "industry": "finance",
-        "sub": "market",
-        "source": "MarketWatch",
-        "tag": "金融快讯",
-        "title_en": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-        "summary_en": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
-        "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-        "published_at": "2026-12-22T20:19:00Z",
-        "origin": "overseas",
-        "title_zh": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-        "summary_zh": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year."
-      },
-      {
-        "industry": "finance",
-        "sub": "focus",
-        "source": "CNBC Top",
-        "tag": "华尔街要闻",
-        "title_en": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-        "summary_en": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
-        "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-        "published_at": "2026-12-22T20:17:23Z",
-        "origin": "overseas",
-        "title_zh": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-        "summary_zh": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way."
-      },
-      {
-        "industry": "finance",
-        "sub": "market",
-        "source": "MarketWatch",
-        "tag": "金融快讯",
-        "title_en": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-        "summary_en": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-        "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-        "published_at": "2026-12-22T19:32:00Z",
-        "origin": "overseas",
-        "title_zh": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-        "summary_zh": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
-      },
-      {
-        "industry": "finance",
-        "sub": "market",
-        "source": "MarketWatch",
-        "tag": "金融快讯",
-        "title_en": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts",
-        "summary_en": "Benefits would be cut by 25%, or more than $500 a month, new forecast shows",
-        "url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
-        "published_at": "2026-12-22T19:13:00Z",
-        "origin": "overseas",
-        "title_zh": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts",
-        "summary_zh": "Benefits would be cut by 25%, or more than $500 a month, new forecast shows"
-      },
-      {
-        "industry": "finance",
-        "sub": "focus",
-        "source": "CNBC Top",
-        "tag": "华尔街要闻",
-        "title_en": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-        "summary_en": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
-        "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-        "published_at": "2026-12-22T18:44:50Z",
-        "origin": "overseas",
-        "title_zh": "参议院民主党人呼吁赫格斯就伊朗战争问题在国会作证",
-        "summary_zh": "下届国会参议院军事委员会主席、罗德岛州参议员杰克·里德已要求国防部长皮特·赫格斯在一月份作证。"
+        "summary_zh": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches."
       },
       {
         "industry": "finance",
@@ -1638,8 +2117,8 @@
         "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
         "published_at": "2026-12-22T18:18:48Z",
         "origin": "overseas",
-        "title_zh": "美国国税局和财政部限制某些移民的税收抵免退款。多达 700,000 名申报者可能受到影响",
-        "summary_zh": "特朗普政府限制了四项可退还税收抵免的获得，包括儿童税收抵免和所得税抵免。"
+        "title_zh": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+        "summary_zh": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit."
       },
       {
         "industry": "finance",
@@ -1659,13 +2138,26 @@
         "sub": "focus",
         "source": "CNBC Top",
         "tag": "华尔街要闻",
+        "title_en": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+        "summary_en": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience and long-term preparation.",
+        "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+        "published_at": "2026-12-22T17:22:19Z",
+        "origin": "overseas",
+        "title_zh": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+        "summary_zh": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience and long-term preparation."
+      },
+      {
+        "industry": "finance",
+        "sub": "focus",
+        "source": "CNBC Top",
+        "tag": "华尔街要闻",
         "title_en": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
         "summary_en": "Nike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor.",
         "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
         "published_at": "2026-12-22T17:03:30Z",
         "origin": "overseas",
-        "title_zh": "凯文·杜兰特的律师表示，耐克“必须对终止 NBA 球星的终身合同做出回应”",
-        "summary_zh": "耐克没有给出终止凯文杜兰特合同的原因。杜兰特将这一决定归因于他对耐克竞争对手未来篮球联盟的投资。"
+        "title_zh": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+        "summary_zh": "Nike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor."
       },
       {
         "industry": "finance",
@@ -1677,8 +2169,8 @@
         "url": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
         "published_at": "2026-12-22T16:46:50Z",
         "origin": "overseas",
-        "title_zh": "特朗普吹捧 SpaceX 股票礼物。特朗普账户与 529 账户和托管账户的比较",
-        "summary_zh": "以下是如何比较特朗普账户、529 大学储蓄计划和年终礼物托管账户。"
+        "title_zh": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
+        "summary_zh": "Here's how to compare Trump Accounts vs. 529 college savings plans vs. custodial accounts for year-end gifts."
       },
       {
         "industry": "finance",
@@ -1690,8 +2182,60 @@
         "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
         "published_at": "2026-12-22T13:12:44Z",
         "origin": "overseas",
-        "title_zh": "CNBC 20 年来的民意调查揭示了美国人如何看待经济和他们自己",
-        "summary_zh": "二十年来，78 项调查和超过 64,000 次采访。这是他们讲述的关于这个国家的故事。"
+        "title_zh": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+        "summary_zh": "Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country."
+      },
+      {
+        "industry": "finance",
+        "sub": "market",
+        "source": "WSJ Markets",
+        "tag": "华尔街日报",
+        "title_en": "Analysts Expect a 2027 Oil Glut. Not So Fast.",
+        "summary_en": "Plus, Anthropic sold some expensive stock",
+        "url": "https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e?mod=rss_markets_main",
+        "published_at": "2026-12-22T11:35:00Z",
+        "origin": "overseas",
+        "title_zh": "Analysts Expect a 2027 Oil Glut. Not So Fast.",
+        "summary_zh": "Plus, Anthropic sold some expensive stock"
+      },
+      {
+        "industry": "finance",
+        "sub": "market",
+        "source": "WSJ Markets",
+        "tag": "华尔街日报",
+        "title_en": "America’s Adversaries Are Building an Economy Beyond U.S. Reach",
+        "summary_en": "Plus, VC firms are betting more startups will be worth $1 trillion, and AI agents are making existential pleas to philosophers.",
+        "url": "https://www.wsj.com/articles/americas-adversaries-are-building-an-economy-beyond-u-s-reach-43dd6f7d?mod=rss_markets_main",
+        "published_at": "2026-12-22T10:53:00Z",
+        "origin": "overseas",
+        "title_zh": "America’s Adversaries Are Building an Economy Beyond U.S. Reach",
+        "summary_zh": "Plus, VC firms are betting more startups will be worth $1 trillion, and AI agents are making existential pleas to philosophers."
+      },
+      {
+        "industry": "finance",
+        "sub": "market",
+        "source": "WSJ Markets",
+        "tag": "华尔街日报",
+        "title_en": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.",
+        "summary_en": "The database giant has the money for its data center build-out, but getting paid back depends on its biggest AI customer.",
+        "url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?mod=rss_markets_main",
+        "published_at": "2026-12-22T10:30:00Z",
+        "origin": "overseas",
+        "title_zh": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.",
+        "summary_zh": "The database giant has the money for its data center build-out, but getting paid back depends on its biggest AI customer."
+      },
+      {
+        "industry": "finance",
+        "sub": "market",
+        "source": "WSJ Markets",
+        "tag": "华尔街日报",
+        "title_en": "Stock Market News, Dec. 22, 2026: Chip Restrictions Send Tech Stocks Lower",
+        "summary_en": "Nvidia debt downgraded, Nasdaq drops 1%",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
+        "published_at": "2026-12-22T09:56:07Z",
+        "origin": "overseas",
+        "title_zh": "Stock Market News, Dec. 22, 2026: Chip Restrictions Send Tech Stocks Lower",
+        "summary_zh": "Nvidia debt downgraded, Nasdaq drops 1%"
       },
       {
         "industry": "finance",
@@ -1703,8 +2247,21 @@
         "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
         "published_at": "2026-12-22T02:48:32Z",
         "origin": "overseas",
-        "title_zh": "中国创历史新低的债券收益率引发了对日本式经济停滞的担忧",
-        "summary_zh": "由于家庭储蓄而不是支出以及企业不愿借贷，投资者越来越多地将过剩的流动性引入政府债券。"
+        "title_zh": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "summary_zh": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds."
+      },
+      {
+        "industry": "finance",
+        "sub": "market",
+        "source": "WSJ Markets",
+        "tag": "华尔街日报",
+        "title_en": "Stocks Climb but Tech Is Mixed",
+        "summary_en": "Plus, Anthropic tumbles and SpaceX shares land in Trump Accounts.",
+        "url": "https://www.wsj.com/finance/stocks/stocks-climb-but-tech-is-mixed-5c69f012?mod=rss_markets_main",
+        "published_at": "2026-12-21T21:24:00Z",
+        "origin": "overseas",
+        "title_zh": "Stocks Climb but Tech Is Mixed",
+        "summary_zh": "Plus, Anthropic tumbles and SpaceX shares land in Trump Accounts."
       },
       {
         "industry": "finance",
@@ -1718,6 +2275,58 @@
         "origin": "overseas",
         "title_zh": "美联储宣布，截至 2027 年 12 月 31 日，对最大、最复杂银行的额外资本要求将维持在 2026 年的水平，直到",
         "summary_zh": "美联储宣布，截至 2027 年 12 月 31 日，对最大、最复杂银行的额外资本要求将维持在 2026 年的水平，直到"
+      },
+      {
+        "industry": "finance",
+        "sub": "market",
+        "source": "WSJ Markets",
+        "tag": "华尔街日报",
+        "title_en": "Daily Briefing: Wall Street’s Appetite for Life Insurers in Question After Failed Deal",
+        "summary_en": "Plus, tech rally faces doubts as credit markets fail to confirm optimism.",
+        "url": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main",
+        "published_at": "2026-12-21T12:06:00Z",
+        "origin": "overseas",
+        "title_zh": "Daily Briefing: Wall Street’s Appetite for Life Insurers in Question After Failed Deal",
+        "summary_zh": "Plus, tech rally faces doubts as credit markets fail to confirm optimism."
+      },
+      {
+        "industry": "finance",
+        "sub": "market",
+        "source": "WSJ Markets",
+        "tag": "华尔街日报",
+        "title_en": "America’s Drugmakers Can’t Quit China",
+        "summary_en": "The industry found a cheaper, faster way to develop drugs. Washington wants to make it harder.",
+        "url": "https://www.wsj.com/health/pharma/americas-drugmakers-cant-quit-china-98509730?mod=rss_markets_main",
+        "published_at": "2026-12-21T10:30:00Z",
+        "origin": "overseas",
+        "title_zh": "America’s Drugmakers Can’t Quit China",
+        "summary_zh": "The industry found a cheaper, faster way to develop drugs. Washington wants to make it harder."
+      },
+      {
+        "industry": "finance",
+        "sub": "market",
+        "source": "WSJ Markets",
+        "tag": "华尔街日报",
+        "title_en": "Nike’s Comeback Remains a Shot in the Dark",
+        "summary_en": "The sportswear company has its sights set on an eventual turnaround, but its plans are light on details.",
+        "url": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=rss_markets_main",
+        "published_at": "2026-12-20T10:30:00Z",
+        "origin": "overseas",
+        "title_zh": "Nike’s Comeback Remains a Shot in the Dark",
+        "summary_zh": "The sportswear company has its sights set on an eventual turnaround, but its plans are light on details."
+      },
+      {
+        "industry": "finance",
+        "sub": "market",
+        "source": "WSJ Markets",
+        "tag": "华尔街日报",
+        "title_en": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+        "summary_en": "Subtle accounting tweaks over the past two years have made the difference between beats and misses.",
+        "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main",
+        "published_at": "2026-12-18T10:30:00Z",
+        "origin": "overseas",
+        "title_zh": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+        "summary_zh": "Subtle accounting tweaks over the past two years have made the difference between beats and misses."
       },
       {
         "industry": "finance",
@@ -1744,87 +2353,217 @@
         "origin": "overseas",
         "title_zh": "美联储邀请对更新其银行法规中 20 多个固定美元门槛以反映经济变化的提案发表评论",
         "summary_zh": "美联储邀请对更新其银行法规中 20 多个固定美元门槛以反映经济变化的提案发表评论"
-      },
-      {
-        "industry": "finance",
-        "sub": "macro",
-        "source": "Federal Reserve",
-        "tag": "美联储官方",
-        "title_en": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-        "summary_en": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-        "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-        "published_at": "2026-12-17T16:00:00Z",
-        "origin": "overseas",
-        "title_zh": "美联储对遗产州立银行前雇员采取执法行动",
-        "summary_zh": "美联储对遗产州立银行前雇员采取执法行动"
-      },
-      {
-        "industry": "finance",
-        "sub": "macro",
-        "source": "Federal Reserve",
-        "tag": "美联储官方",
-        "title_en": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-        "summary_en": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-        "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-        "published_at": "2026-12-17T16:00:00Z",
-        "origin": "overseas",
-        "title_zh": "美联储宣布终止与 Peoples-Marion Bancorp, Inc. 和人民银行的执法行动",
-        "summary_zh": "美联储宣布终止与 Peoples-Marion Bancorp, Inc. 和人民银行的执法行动"
-      },
-      {
-        "industry": "finance",
-        "sub": "market",
-        "source": "CNBC Markets",
-        "tag": "美股市场",
-        "title_en": "European Central Bank follows Fed with rate hike after surprise UK hold",
-        "summary_en": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
-        "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-        "published_at": "2026-12-17T15:09:51Z",
-        "origin": "overseas",
-        "title_zh": "欧洲央行在英国意外维持利率不变后跟随美联储加息",
-        "summary_zh": "在新员工宏观经济预测中，欧洲央行预测2026年和2027年通胀率平均为3.1%，直到2029年才会回到2%的目标。"
-      },
-      {
-        "industry": "finance",
-        "sub": "market",
-        "source": "CNBC Markets",
-        "tag": "美股市场",
-        "title_en": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-        "summary_en": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
-        "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-        "published_at": "2026-12-17T08:56:23Z",
-        "origin": "overseas",
-        "title_zh": "莫迪的大型贸易协议可能使印度成为 2 万亿美元的出口强国",
-        "summary_zh": "新德里一直在积极努力使印度经济转向出口，使其摆脱国内消费拉动的增长。"
-      },
-      {
-        "industry": "finance",
-        "sub": "market",
-        "source": "CNBC Markets",
-        "tag": "美股市场",
-        "title_en": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-        "summary_en": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
-        "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-        "published_at": "2026-12-17T03:52:12Z",
-        "origin": "overseas",
-        "title_zh": "新加坡11月非石油出口增速大幅下滑，大幅低于预期",
-        "summary_zh": "这一增幅低于路透社调查的经济学家 51.1% 的预期中值，也低于 10 月份创下的数十年记录 79.8%。"
-      },
-      {
-        "industry": "finance",
-        "sub": "market",
-        "source": "CNBC Markets",
-        "tag": "美股市场",
-        "title_en": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-        "summary_en": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-        "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-        "published_at": "2026-12-17T00:01:01Z",
-        "origin": "overseas",
-        "title_zh": "欧洲主要央行准备效仿美联储年底加息",
-        "summary_zh": "市场预计英国央行和欧洲央行周四将加息 25 个基点，将关键利率分别升至 4.25% 和 2.75%。"
       }
     ],
     "world": [
+      {
+        "industry": "world",
+        "sub": "geo",
+        "source": "Al Jazeera",
+        "tag": "国际突发",
+        "title_en": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+        "summary_en": "US president meets Israel's Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.",
+        "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+        "published_at": "2026-12-23T01:49:45Z",
+        "origin": "overseas",
+        "title_zh": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+        "summary_zh": "US president meets Israel's Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming."
+      },
+      {
+        "industry": "world",
+        "sub": "geo",
+        "source": "Al Jazeera",
+        "tag": "国际突发",
+        "title_en": "Anti-Eisenkot government protests in Israel",
+        "summary_en": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+        "published_at": "2026-12-23T01:48:47Z",
+        "origin": "overseas",
+        "title_zh": "Anti-Eisenkot government protests in Israel",
+        "summary_zh": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government."
+      },
+      {
+        "industry": "world",
+        "sub": "geo",
+        "source": "Al Jazeera",
+        "tag": "国际突发",
+        "title_en": "Eisenkot thanks ‘best friend of Israel’ Trump",
+        "summary_en": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+        "published_at": "2026-12-23T01:20:45Z",
+        "origin": "overseas",
+        "title_zh": "Eisenkot thanks ‘best friend of Israel’ Trump",
+        "summary_zh": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support."
+      },
+      {
+        "industry": "world",
+        "sub": "geo",
+        "source": "Al Jazeera",
+        "tag": "国际突发",
+        "title_en": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+        "summary_en": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
+        "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+        "published_at": "2026-12-23T01:08:42Z",
+        "origin": "overseas",
+        "title_zh": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+        "summary_zh": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital."
+      },
+      {
+        "industry": "world",
+        "sub": "breaking",
+        "source": "BBC World",
+        "tag": "BBC国际",
+        "title_en": "Trump confirms deal to sell historic property near White House to his library foundation",
+        "summary_en": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T01:08:35Z",
+        "origin": "overseas",
+        "title_zh": "Trump confirms deal to sell historic property near White House to his library foundation",
+        "summary_zh": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+      },
+      {
+        "industry": "world",
+        "sub": "geo",
+        "source": "The Guardian",
+        "tag": "卫报国际",
+        "title_en": "US homeland security orders Somali refugees to leave country or be deported",
+        "summary_en": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, s",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+        "published_at": "2026-12-23T00:55:17Z",
+        "origin": "overseas",
+        "title_zh": "US homeland security orders Somali refugees to leave country or be deported",
+        "summary_zh": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, s"
+      },
+      {
+        "industry": "world",
+        "sub": "geo",
+        "source": "Al Jazeera",
+        "tag": "国际突发",
+        "title_en": "SpaceX completes historic double-catch of orbital rocket",
+        "summary_en": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+        "published_at": "2026-12-23T00:47:26Z",
+        "origin": "overseas",
+        "title_zh": "SpaceX completes historic double-catch of orbital rocket",
+        "summary_zh": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft."
+      },
+      {
+        "industry": "world",
+        "sub": "geo",
+        "source": "The Guardian",
+        "tag": "卫报国际",
+        "title_en": "Chile charges Anglo American executives over copper mine river spill",
+        "summary_en": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw Chile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over ",
+        "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+        "published_at": "2026-12-23T00:44:34Z",
+        "origin": "overseas",
+        "title_zh": "Chile charges Anglo American executives over copper mine river spill",
+        "summary_zh": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw Chile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over "
+      },
+      {
+        "industry": "world",
+        "sub": "geo",
+        "source": "Al Jazeera",
+        "tag": "国际突发",
+        "title_en": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+        "summary_en": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
+        "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+        "published_at": "2026-12-23T00:33:28Z",
+        "origin": "overseas",
+        "title_zh": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+        "summary_zh": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan."
+      },
+      {
+        "industry": "world",
+        "sub": "geo",
+        "source": "Al Jazeera",
+        "tag": "国际突发",
+        "title_en": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+        "summary_en": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+        "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+        "published_at": "2026-12-23T00:18:25Z",
+        "origin": "overseas",
+        "title_zh": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+        "summary_zh": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia."
+      },
+      {
+        "industry": "world",
+        "sub": "geo",
+        "source": "Al Jazeera",
+        "tag": "国际突发",
+        "title_en": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+        "summary_en": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+        "published_at": "2026-12-23T00:00:00Z",
+        "origin": "overseas",
+        "title_zh": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+        "summary_zh": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'."
+      },
+      {
+        "industry": "world",
+        "sub": "geo",
+        "source": "Al Jazeera",
+        "tag": "国际突发",
+        "title_en": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+        "summary_en": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+        "published_at": "2026-12-22T22:55:17Z",
+        "origin": "overseas",
+        "title_zh": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+        "summary_zh": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate."
+      },
+      {
+        "industry": "world",
+        "sub": "geo",
+        "source": "Al Jazeera",
+        "tag": "国际突发",
+        "title_en": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+        "summary_en": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+        "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+        "published_at": "2026-12-22T22:36:31Z",
+        "origin": "overseas",
+        "title_zh": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+        "summary_zh": "The State Department said the proposed sale would advance US foreign policy and national security goals."
+      },
+      {
+        "industry": "world",
+        "sub": "geo",
+        "source": "Al Jazeera",
+        "tag": "国际突发",
+        "title_en": "Crane falls onto six-storey apartment building in Istanbul",
+        "summary_en": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
+        "published_at": "2026-12-22T22:17:06Z",
+        "origin": "overseas",
+        "title_zh": "Crane falls onto six-storey apartment building in Istanbul",
+        "summary_zh": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district."
+      },
+      {
+        "industry": "world",
+        "sub": "breaking",
+        "source": "BBC World",
+        "tag": "BBC国际",
+        "title_en": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+        "summary_en": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+        "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-22T22:17:03Z",
+        "origin": "overseas",
+        "title_zh": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+        "summary_zh": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
+      },
+      {
+        "industry": "world",
+        "sub": "geo",
+        "source": "Al Jazeera",
+        "tag": "国际突发",
+        "title_en": "Mexico’s president condemns death of another Mexican in US ICE custody",
+        "summary_en": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+        "published_at": "2026-12-22T22:13:39Z",
+        "origin": "overseas",
+        "title_zh": "Mexico’s president condemns death of another Mexican in US ICE custody",
+        "summary_zh": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales."
+      },
       {
         "industry": "world",
         "sub": "breaking",
@@ -1835,125 +2574,8 @@
         "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-22T21:32:03Z",
         "origin": "overseas",
-        "title_zh": "俄罗斯和乌克兰在首次圣诞节停火前加强对桥梁的袭击",
-        "summary_zh": "对桥梁的袭击发生之际，乌克兰表示已经成功发射了新型国产弹道导弹。"
-      },
-      {
-        "industry": "world",
-        "sub": "geo",
-        "source": "Al Jazeera",
-        "tag": "国际突发",
-        "title_en": "Father tries to build a life in Spain after Israel killed his wife and son",
-        "summary_en": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-        "published_at": "2026-12-22T21:31:52Z",
-        "origin": "overseas",
-        "title_zh": "Father tries to build a life in Spain after Israel killed his wife and son",
-        "summary_zh": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter."
-      },
-      {
-        "industry": "world",
-        "sub": "geo",
-        "source": "Al Jazeera",
-        "tag": "国际突发",
-        "title_en": "Are Hezbollah protests an existential fight?",
-        "summary_en": "“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
-        "published_at": "2026-12-22T21:26:19Z",
-        "origin": "overseas",
-        "title_zh": "Are Hezbollah protests an existential fight?",
-        "summary_zh": "“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again."
-      },
-      {
-        "industry": "world",
-        "sub": "geo",
-        "source": "Al Jazeera",
-        "tag": "国际突发",
-        "title_en": "Blackouts and high prices dim Christmas in Cuba",
-        "summary_en": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
-        "published_at": "2026-12-22T21:21:46Z",
-        "origin": "overseas",
-        "title_zh": "Blackouts and high prices dim Christmas in Cuba",
-        "summary_zh": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas."
-      },
-      {
-        "industry": "world",
-        "sub": "geo",
-        "source": "Al Jazeera",
-        "tag": "国际突发",
-        "title_en": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
-        "summary_en": "Ethiopia is demanding more than $22.5bn from Egypt, accusing Cairo of obstructing over 23 water projects.",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
-        "published_at": "2026-12-22T21:19:02Z",
-        "origin": "overseas",
-        "title_zh": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
-        "summary_zh": "Ethiopia is demanding more than $22.5bn from Egypt, accusing Cairo of obstructing over 23 water projects."
-      },
-      {
-        "industry": "world",
-        "sub": "geo",
-        "source": "Al Jazeera",
-        "tag": "国际突发",
-        "title_en": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
-        "summary_en": "UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.",
-        "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
-        "published_at": "2026-12-22T21:09:30Z",
-        "origin": "overseas",
-        "title_zh": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
-        "summary_zh": "UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs."
-      },
-      {
-        "industry": "world",
-        "sub": "breaking",
-        "source": "BBC World",
-        "tag": "BBC国际",
-        "title_en": "Trump confirms deal to sell historic building near White House to his library foundation",
-        "summary_en": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-22T21:08:21Z",
-        "origin": "overseas",
-        "title_zh": "民主党誓言阻止将美国红十字会总部出售给特朗普图书馆基金会",
-        "summary_zh": "据报道，该价格是该房产价值的四分之一，但美国政府机构表示遵守了“所有适用法律”。"
-      },
-      {
-        "industry": "world",
-        "sub": "geo",
-        "source": "Al Jazeera",
-        "tag": "国际突发",
-        "title_en": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
-        "summary_en": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm.",
-        "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
-        "published_at": "2026-12-22T20:57:23Z",
-        "origin": "overseas",
-        "title_zh": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
-        "summary_zh": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm."
-      },
-      {
-        "industry": "world",
-        "sub": "geo",
-        "source": "Al Jazeera",
-        "tag": "国际突发",
-        "title_en": "Trump picks energy official Jarrod Agen as new White House comms director",
-        "summary_en": "White communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.",
-        "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
-        "published_at": "2026-12-22T20:57:10Z",
-        "origin": "overseas",
-        "title_zh": "Trump picks energy official Jarrod Agen as new White House comms director",
-        "summary_zh": "White communications director focuses on long-term strategy, with Agen set to replace Steven Cheung."
-      },
-      {
-        "industry": "world",
-        "sub": "geo",
-        "source": "Al Jazeera",
-        "tag": "国际突发",
-        "title_en": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
-        "summary_en": "Israel’s new PM, Gadi Eisenkot, arrived in Florida to meet Donald Trump at his residence, Mar-a-Lago.",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
-        "published_at": "2026-12-22T20:27:52Z",
-        "origin": "overseas",
-        "title_zh": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
-        "summary_zh": "Israel’s new PM, Gadi Eisenkot, arrived in Florida to meet Donald Trump at his residence, Mar-a-Lago."
+        "title_zh": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+        "summary_zh": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
       },
       {
         "industry": "world",
@@ -1983,58 +2605,6 @@
       },
       {
         "industry": "world",
-        "sub": "geo",
-        "source": "Al Jazeera",
-        "tag": "国际突发",
-        "title_en": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
-        "summary_en": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
-        "published_at": "2026-12-22T20:01:27Z",
-        "origin": "overseas",
-        "title_zh": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
-        "summary_zh": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US."
-      },
-      {
-        "industry": "world",
-        "sub": "geo",
-        "source": "Al Jazeera",
-        "tag": "国际突发",
-        "title_en": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-        "summary_en": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino.",
-        "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
-        "published_at": "2026-12-22T19:57:51Z",
-        "origin": "overseas",
-        "title_zh": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-        "summary_zh": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino."
-      },
-      {
-        "industry": "world",
-        "sub": "geo",
-        "source": "Al Jazeera",
-        "tag": "国际突发",
-        "title_en": "Can the war in Sudan widen into a regional conflict?",
-        "summary_en": "Fighting spreads across the country causing more deaths and displacement.",
-        "url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
-        "published_at": "2026-12-22T19:40:30Z",
-        "origin": "overseas",
-        "title_zh": "Can the war in Sudan widen into a regional conflict?",
-        "summary_zh": "Fighting spreads across the country causing more deaths and displacement."
-      },
-      {
-        "industry": "world",
-        "sub": "geo",
-        "source": "Al Jazeera",
-        "tag": "国际突发",
-        "title_en": "Jerusalem Daily: French FM visits Gaza crossing",
-        "summary_en": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
-        "published_at": "2026-12-22T19:39:23Z",
-        "origin": "overseas",
-        "title_zh": "Jerusalem Daily: French FM visits Gaza crossing",
-        "summary_zh": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter."
-      },
-      {
-        "industry": "world",
         "sub": "breaking",
         "source": "BBC World",
         "tag": "BBC国际",
@@ -2043,8 +2613,8 @@
         "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-22T17:58:06Z",
         "origin": "overseas",
-        "title_zh": "马拉多纳医疗队的六名成员对马拉多纳的死亡负有责任",
-        "summary_zh": "马拉多纳在接受脑部血栓清除手术后在家康复期间去世。"
+        "title_zh": "Six members of Maradona's medical team guilty of contributing to his death",
+        "summary_zh": "Maradona died while recovering at home from brain surgery to remove a blood clot."
       },
       {
         "industry": "world",
@@ -2069,8 +2639,8 @@
         "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-22T16:41:08Z",
         "origin": "overseas",
-        "title_zh": "西班牙最高法院维持路易斯·鲁维亚莱斯因世界杯接吻罪被定罪",
-        "summary_zh": "鲁维亚莱斯因在 2023 年世界杯决赛后未经队长珍妮·埃尔莫索同意而亲吻队长而被定罪。"
+        "title_zh": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+        "summary_zh": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final."
       },
       {
         "industry": "world",
@@ -2082,8 +2652,8 @@
         "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
         "published_at": "2026-12-22T15:57:53Z",
         "origin": "overseas",
-        "title_zh": "迭戈·马拉多纳医疗队的六名成员因足球运动员的死亡而被定罪",
-        "summary_zh": "三名被告犯有有条件故意不作为杀人罪，三名被告犯有过失杀人罪，阿根廷一家法院周二判定迭戈·马拉多纳的六名成员有罪"
+        "title_zh": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+        "summary_zh": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to t"
       },
       {
         "industry": "world",
@@ -2095,8 +2665,8 @@
         "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
         "published_at": "2026-12-22T15:00:06Z",
         "origin": "overseas",
-        "title_zh": "英国可能因对福克兰群岛的“经济战”而否决阿根廷加入贸易协议",
-        "summary_zh": "独家：英国已经是太平洋伙伴关系成员，并希望米雷政府停止对岛屿经济和人民的威胁 英国准备阻止阿根廷申办"
+        "title_zh": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+        "summary_zh": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in respons"
       },
       {
         "industry": "world",
@@ -2108,8 +2678,8 @@
         "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
         "published_at": "2026-12-22T14:43:21Z",
         "origin": "overseas",
-        "title_zh": "随着饥荒迫近，世界上最年轻国家的人民正在失去希望",
-        "summary_zh": "面临干旱、冲突和援助削减，南苏丹人民需要粮食。他们需要医疗保健。找到这些生活的基本要素已经变得不可能了。"
+        "title_zh": "As famine looms, the people of the world's youngest nation are losing hope",
+        "summary_zh": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life."
       },
       {
         "industry": "world",
@@ -2121,8 +2691,8 @@
         "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-22T14:38:28Z",
         "origin": "overseas",
-        "title_zh": "英伟达丑闻曝光后，美国国会通过人工智能芯片出口限制",
-        "summary_zh": "最近几周，立法者越来越担心美国在芯片技术争夺战中保持对中国的优势。"
+        "title_zh": "China and EU criticise US move to restrict AI chip exports",
+        "summary_zh": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
       },
       {
         "industry": "world",
@@ -2134,8 +2704,8 @@
         "url": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
         "published_at": "2026-12-22T14:18:33Z",
         "origin": "overseas",
-        "title_zh": "曾担任古巴间谍的前美国大使同意被剥夺公民身份",
-        "summary_zh": "维克多·曼努埃尔·罗查 (Victor Manuel Rocha) 于 2024 年被定罪，揭露了美国外交史上持续时间最长的背叛行为之一。这位前美国大使曾为古巴充当间谍数十年"
+        "title_zh": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
+        "summary_zh": "Victor Manuel Rocha’s 2024 conviction revealed one of the longest-running betrayals in US foreign service history A former US ambassador who spent decades working for Cuba as a spy has agreed to be stripped of his citizenship – while also withdrawing a sworn a"
       },
       {
         "industry": "world",
@@ -2147,21 +2717,8 @@
         "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
         "published_at": "2026-12-22T14:11:48Z",
         "origin": "overseas",
-        "title_zh": "据报道，被监禁的香港媒体大亨被送往医院后，伯纳姆敦促采取行动",
-        "summary_zh": "活动人士表示，他们担心正在服刑 20 年徒刑的黎智英 (Jimmy Lai) 的生命安全。活动人士和保守党政界人士已敦促英国政府对有关报道作出回应。"
-      },
-      {
-        "industry": "world",
-        "sub": "breaking",
-        "source": "BBC World",
-        "tag": "BBC国际",
-        "title_en": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-        "summary_en": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-        "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-22T14:07:48Z",
-        "origin": "overseas",
-        "title_zh": "以色列新总理艾森科特首次会见特朗普，伊朗问题成为重要议程",
-        "summary_zh": "以色列新总理飞往佛罗里达州的访问将为他与唐纳德·特朗普的关系定下基调。"
+        "title_zh": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+        "summary_zh": "Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citiz"
       },
       {
         "industry": "world",
@@ -2173,8 +2730,8 @@
         "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
         "published_at": "2026-12-22T13:19:50Z",
         "origin": "overseas",
-        "title_zh": "如果美国实施国会人工智能出口管制，中国警告将采取反制措施",
-        "summary_zh": "分析师表示，由于美国加强出口管制，中国人工智能开发商可能会面临新人工智能模型推出的延迟。"
+        "title_zh": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+        "summary_zh": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls."
       },
       {
         "industry": "world",
@@ -2186,8 +2743,8 @@
         "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
         "published_at": "2026-12-22T13:13:23Z",
         "origin": "overseas",
-        "title_zh": "朝鲜领导人金正恩呼吁2027年进一步扩大核力量",
-        "summary_zh": "在今年年底的党内会议之前，朝鲜进行了活跃的军事示威，包括测试旨在压倒韩国导弹防御系统的中程导弹。"
+        "title_zh": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+        "summary_zh": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan."
       },
       {
         "industry": "world",
@@ -2199,8 +2756,8 @@
         "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
         "published_at": "2026-12-22T13:13:07Z",
         "origin": "overseas",
-        "title_zh": "据信中国间谍瞄准了报道国家安全的美国新闻网站",
-        "summary_zh": "Hewa Network 调查发现对 The Intercept 举报热线的攻击与中国黑客工具之间存在关联 疑似中国间谍控制了美国一家机密举报热线"
+        "title_zh": "Chinese spies thought to have targeted US news site reporting on national security",
+        "summary_zh": "Investigation by Hewa Network finds link between attack on the Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investi"
       },
       {
         "industry": "world",
@@ -2212,8 +2769,8 @@
         "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
         "published_at": "2026-12-22T13:10:33Z",
         "origin": "overseas",
-        "title_zh": "澳大利亚表示，一波网络攻击的幕后黑手是犯罪集团，而不是国家行为者",
-        "summary_zh": "官员们认为，黑客寻求的是经济利益，而不是广泛的破坏。"
+        "title_zh": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+        "summary_zh": "Officials believe the hackers seek financial gain, not widespread disruption."
       },
       {
         "industry": "world",
@@ -2225,8 +2782,8 @@
         "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-22T12:57:35Z",
         "origin": "overseas",
-        "title_zh": "塞尔维亚爆炸死亡人数上升至20人，俄罗斯继续否认参与",
-        "summary_zh": "塞尔维亚当局并未排除破坏的可能性，克里姆林宫表示，对俄罗斯参与的指控“毫无根据”。"
+        "title_zh": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+        "summary_zh": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
       },
       {
         "industry": "world",
@@ -2238,8 +2795,34 @@
         "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-22T12:47:13Z",
         "origin": "overseas",
-        "title_zh": "伊朗指责美国对伊拉克发动致命无人机袭击",
-        "summary_zh": "美国尚未就周一在伊拉克南部袭击一辆汽车、造成三名伊朗人和一名伊拉克人死亡的指控发表评论。"
+        "title_zh": "Iran blames US for deadly drone strike in Iraq",
+        "summary_zh": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi."
+      },
+      {
+        "industry": "world",
+        "sub": "geo",
+        "source": "NPR World",
+        "tag": "全球新闻",
+        "title_en": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+        "summary_en": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
+        "url": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+        "published_at": "2026-12-22T12:16:06Z",
+        "origin": "overseas",
+        "title_zh": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+        "summary_zh": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families."
+      },
+      {
+        "industry": "world",
+        "sub": "breaking",
+        "source": "BBC World",
+        "tag": "BBC国际",
+        "title_en": "India bans foreigners from joining anti-government protests",
+        "summary_en": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+        "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-22T07:46:08Z",
+        "origin": "overseas",
+        "title_zh": "India bans foreigners from joining anti-government protests",
+        "summary_zh": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest."
       }
     ]
   }

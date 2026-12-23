@@ -3,8 +3,8 @@ name: Update Global Overseas Intel (20m)
 on:
   workflow_dispatch:
   schedule:
-    # 每 20 分钟自动抓取欧美一手英文行业源并增量翻译成中文
-    - cron: "*/20 * * * *"
+    # 避开 GitHub 整点/20分高峰拥堵队列，错峰每 20 分钟抓取欧美一手源并翻译
+    - cron: "11,31,51 * * * *"
 
 concurrency:
   group: update-global-intel-${{ github.ref }}
@@ -27,9 +27,9 @@ jobs:
           python-version: "3.11"
 
       - name: Fetch and translate overseas industry feeds
-        run: python scripts/update_global_intel.py --output data/global-intel.json --per-industry 32 --max-translate 90
+        run: python scripts/update_global_intel.py --output data/global-intel.json --per-industry 36 --max-translate 100
 
-      - name: Commit and push updated global-intel.json
+      - name: Commit, push and purge jsDelivr CDN cache
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -41,3 +41,5 @@ jobs:
           git commit -m "chore(intel): update global overseas intel snapshot"
           git pull --rebase origin main || true
           git push origin main
+          # 主动清除 jsDelivr 边缘强缓存（否则 @main 默认缓存 12 小时）
+          curl -fsS --max-time 15 "https://purge.jsdelivr.net/gh/BYC2003/techpulse-dashboard@main/data/global-intel.json" || true

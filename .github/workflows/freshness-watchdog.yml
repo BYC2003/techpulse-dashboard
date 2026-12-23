@@ -53,3 +53,35 @@ jobs:
             --repo "$GITHUB_REPOSITORY" \
             --ref main
           echo "Dispatched Update AI News Snapshot."
+
+      - name: Check global overseas intel snapshot age
+        id: global_freshness
+        run: |
+          python - <<'PY'
+          import json, os, sys
+          from datetime import datetime, timezone
+          from pathlib import Path
+          p = Path("data/global-intel.json")
+          stale = True
+          try:
+              d = json.loads(p.read_text(encoding="utf-8"))
+              ts = datetime.fromisoformat(str(d["generated_at"]).replace("Z", "+00:00"))
+              age = (datetime.now(timezone.utc) - ts).total_seconds() / 60
+              total = int(d.get("total_items") or 0)
+              print(f"global-intel age={age:.1f}m total={total}")
+              stale = age > 35 or total < 20
+          except Exception as e:
+              print(f"global-intel check err: {e}", file=sys.stderr)
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write(f"stale={'true' if stale else 'false'}\n")
+          PY
+
+      - name: Dispatch global overseas intel when stale
+        if: ${{ inputs.force == true || steps.global_freshness.outputs.stale == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run update-global-intel.yml \
+            --repo "$GITHUB_REPOSITORY" \
+            --ref main
+          echo "Dispatched Update Global Overseas Intel."
