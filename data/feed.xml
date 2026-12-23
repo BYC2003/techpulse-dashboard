@@ -5,16 +5,8 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 23 Dec 2026 07:12:46 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 10:45:59 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
-<item>
-<title>Codex CLI 0.180.0</title>
-<link>https://developers.openai.com/codex/changelog</link>
-<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
-<description>OpenAI Codex Changelog</description>
-<category>官方更新</category>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-</item>
 <item>
 <title>An update on OpenAI’s approach to safety cases</title>
 <link>https://openai.com/index/openai-safety-cases-update</link>
@@ -88,12 +80,12 @@
 <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
-<title>AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税</title>
-<link>https://www.aibase.com/news/33060</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33060</guid>
+<title>Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费</title>
+<link>https://www.aibase.com/news/33062</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33062</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 07:12:46 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:45:59 +0000</pubDate>
 </item>
 <item>
 <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
@@ -112,20 +104,20 @@
 <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
+<title>ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单</title>
+<link>https://www.aibase.com/news/33071</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33071</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Wed, 23 Dec 2026 10:45:59 +0000</pubDate>
+</item>
+<item>
 <title>Google让Gemini重回前沿 / How we got Gemini back to the frontier</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson</guid>
 <description>Google Blog</description>
 <category>官方更新</category>
 <pubDate>Tue, 22 Dec 2026 22:23:46 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费</title>
-<link>https://www.aibase.com/news/33062</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33062</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 07:12:46 +0000</pubDate>
 </item>
 <item>
 <title>Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot</title>
@@ -144,12 +136,12 @@
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities - MiniMax Research</title>
-<link>https://www.minimax.io/blog/minimax-h3</link>
-<guid isPermaLink="true">https://www.minimax.io/blog/minimax-h3</guid>
-<description>MiniMax Blog</description>
-<category>官方更新</category>
-<pubDate>Mon, 21 Dec 2026 08:54:36 +0000</pubDate>
+<title>Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级</title>
+<link>https://www.aibase.com/news/33070</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33070</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Wed, 23 Dec 2026 10:45:59 +0000</pubDate>
 </item>
 <item>
 <title>Highlights from Git 2.98</title>
@@ -160,12 +152,20 @@
 <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
 </item>
 <item>
-<title>ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改</title>
-<link>https://www.aibase.com/news/33057</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33057</guid>
+<title>GPT-Ada is now in private preview for GitHub Copilot</title>
+<link>https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Mon, 21 Dec 2026 14:43:59 +0000</pubDate>
+</item>
+<item>
+<title>Kimi 给全体会员重置周额度，百万上下文模型敞开用</title>
+<link>https://www.aibase.com/news/33068</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33068</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 07:12:46 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:45:59 +0000</pubDate>
 </item>
 </channel>
 </rss>
