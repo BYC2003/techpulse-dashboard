@@ -5,8 +5,16 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 23 Dec 2026 17:38:02 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 20:39:23 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
+<item>
+<title>秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器 / Secret scanning adds CrowdStrike and GoDaddy detectors</title>
+<link>https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Wed, 23 Dec 2026 18:35:45 +0000</pubDate>
+</item>
 <item>
 <title>Codex CLI 0.180.0</title>
 <link>https://developers.openai.com/codex/changelog</link>
@@ -30,14 +38,6 @@
 <description>Google DeepMind</description>
 <category>官方更新</category>
 <pubDate>Tue, 22 Dec 2026 14:30:00 +0000</pubDate>
-</item>
-<item>
-<title>Secret scanning adds a detector for Confluent</title>
-<link>https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Tue, 22 Dec 2026 17:07:53 +0000</pubDate>
 </item>
 <item>
 <title>What if your data analytics agent can learn in between requests?</title>
@@ -64,28 +64,20 @@
 <pubDate>Tue, 22 Dec 2026 06:48:10 +0000</pubDate>
 </item>
 <item>
-<title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
-<link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
-<guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
-</item>
-<item>
 <title>WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争</title>
 <link>https://www.aibase.com/news/33073</link>
 <guid isPermaLink="true">https://www.aibase.com/news/33073</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 17:38:02 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 17:39:23 +0000</pubDate>
 </item>
 <item>
-<title>Public monitoring adds alerts for generic patterns</title>
-<link>https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns</guid>
+<title>Secret scanning adds a detector for Confluent</title>
+<link>https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Tue, 22 Dec 2026 17:03:34 +0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 17:07:53 +0000</pubDate>
 </item>
 <item>
 <title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
@@ -101,7 +93,23 @@
 <guid isPermaLink="true">https://www.aibase.com/news/33071</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 16:38:02 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 16:39:23 +0000</pubDate>
+</item>
+<item>
+<title>Public monitoring adds alerts for generic patterns</title>
+<link>https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Tue, 22 Dec 2026 17:03:34 +0000</pubDate>
+</item>
+<item>
+<title>Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级</title>
+<link>https://www.aibase.com/news/33070</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33070</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Wed, 23 Dec 2026 16:39:23 +0000</pubDate>
 </item>
 <item>
 <title>Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot</title>
@@ -110,14 +118,6 @@
 <description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Mon, 21 Dec 2026 22:00:36 +0000</pubDate>
-</item>
-<item>
-<title>Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级</title>
-<link>https://www.aibase.com/news/33070</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33070</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 16:38:02 +0000</pubDate>
 </item>
 <item>
 <title>Opening an OpenAI Office in Canada</title>
@@ -133,15 +133,15 @@
 <guid isPermaLink="true">https://www.aibase.com/news/33068</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 16:38:02 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 16:39:23 +0000</pubDate>
 </item>
 <item>
-<title>How we got Gemini back to the frontier</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson</guid>
-<description>Google Blog</description>
-<category>官方更新</category>
-<pubDate>Tue, 22 Dec 2026 19:47:35 +0000</pubDate>
+<title>微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件</title>
+<link>https://www.aibase.com/news/33069</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33069</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Wed, 23 Dec 2026 16:39:23 +0000</pubDate>
 </item>
 <item>
 <title>Email notification fixes on github.com</title>
@@ -152,20 +152,20 @@
 <pubDate>Mon, 21 Dec 2026 22:29:48 +0000</pubDate>
 </item>
 <item>
-<title>微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件</title>
-<link>https://www.aibase.com/news/33069</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33069</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 16:38:02 +0000</pubDate>
+<title>Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
+<link>https://github.com/erfanzar/inferrex</link>
+<guid isPermaLink="true">https://github.com/erfanzar/inferrex</guid>
+<description>Hacker News 首页</description>
+<category>多源热议</category>
+<pubDate>Wed, 23 Dec 2026 15:59:42 +0000</pubDate>
 </item>
 <item>
-<title>Issue timeline preview on by default and draft issue status</title>
-<link>https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Mon, 21 Dec 2026 18:07:50 +0000</pubDate>
+<title>百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash</title>
+<link>https://www.aibase.com/news/33066</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33066</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Wed, 23 Dec 2026 15:39:23 +0000</pubDate>
 </item>
 </channel>
 </rss>
