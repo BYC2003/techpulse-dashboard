@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T10:50:25.487253+00:00",
+  "generated_at": "2026-12-23T14:57:37.996629+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
   "item_count": 24,
-  "ok_source_count": 8,
+  "ok_source_count": 10,
   "source_count": 10,
   "sources": [
     {
@@ -13,10 +13,11 @@
       "url": "https://blog.neurips.cc/feed/",
       "kind": "conference",
       "trust": "official",
-      "ok": false,
-      "items_scanned": 0,
-      "items_kept": 0,
-      "error": "feed has no entries"
+      "ok": true,
+      "items_scanned": 10,
+      "items_kept": 4,
+      "error": "",
+      "latest_at": "2026-12-15T17:05:00+00:00"
     },
     {
       "id": "iclr_blog",
@@ -24,10 +25,10 @@
       "url": "https://blog.iclr.cc/feed/",
       "kind": "conference",
       "trust": "official",
-      "ok": false,
-      "items_scanned": 0,
+      "ok": true,
+      "items_scanned": 10,
       "items_kept": 0,
-      "error": "feed has no entries"
+      "error": ""
     },
     {
       "id": "google_research",
@@ -63,7 +64,7 @@
       "items_scanned": 50,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-12-22T20:15:00+00:00"
+      "latest_at": "2026-12-23T14:40:00+00:00"
     },
     {
       "id": "bair",
@@ -127,6 +128,21 @@
     }
   ],
   "items": [
+    {
+      "id": "ded8b49da5e7d7ef",
+      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+      "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+      "summary": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
+      "published_at": "2026-12-23T14:40:00+00:00",
+      "source_id": "mit_ai",
+      "source_name": "MIT News · AI",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
     {
       "id": "e64aa6e03946e4ae",
       "title": "MIT community members elected to the National Academy of Inventors for 2026",
@@ -323,21 +339,6 @@
       "is_opinion": true
     },
     {
-      "id": "0f1d889d4b2234ea",
-      "title": "To adapt an AI model to a small device, keep its training notes concise",
-      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
-      "published_at": "2026-12-17T21:00:00+00:00",
-      "source_id": "mit_ai",
-      "source_name": "MIT News · AI",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
-      "is_opinion": false
-    },
-    {
       "id": "3f45faeee19c1f8f",
       "title": "Building planetary resilience against disease outbreaks",
       "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
@@ -381,6 +382,21 @@
       "trust_label": "官方实验室",
       "verification": "机构官方发布，以原文为准",
       "is_opinion": true
+    },
+    {
+      "id": "4c58325b8b1641a2",
+      "title": "Our Continued Support for OpenReview",
+      "url": "https://blog.neurips.cc/2026/12/15/our-continued-support-for-openreview/",
+      "summary": "NeurIPS Foundation Board, December 15, 2026 Today, OpenReview published a letter to the AI research community outlining plans to improve the peer review process and fund OpenReview through submission fees beginning in 2027. NeurIPS shares the goal of a stronger peer review platform. OpenReview hosts the review of Neur…",
+      "published_at": "2026-12-15T17:05:00+00:00",
+      "source_id": "neurips_blog",
+      "source_name": "NeurIPS Blog",
+      "source_kind": "conference",
+      "category": "conference",
+      "trust": "official",
+      "trust_label": "会议官方",
+      "verification": "会议官方页面，具体安排以原文为准",
+      "is_opinion": false
     },
     {
       "id": "dc54c3660419c558",
@@ -428,6 +444,21 @@
       "is_opinion": false
     },
     {
+      "id": "709cdad6d628f60b",
+      "title": "NeurIPS 2026 Test of Time Paper Award",
+      "url": "https://blog.neurips.cc/2026/12/12/neurips-2026-test-of-time-paper-award/",
+      "summary": "Each year, the NeurIPS Test of Time Paper Award recognizes a paper published ten years earlier that has had a lasting impact on the field. This year, we celebrate a paper from NeurIPS 2016 that has profoundly shaped how the machine learning community thinks about fairness. The NeurIPS 2026 Test of Time Paper Award goe…",
+      "published_at": "2026-12-13T07:36:41+00:00",
+      "source_id": "neurips_blog",
+      "source_name": "NeurIPS Blog",
+      "source_kind": "conference",
+      "category": "conference",
+      "trust": "official",
+      "trust_label": "会议官方",
+      "verification": "会议官方页面，具体安排以原文为准",
+      "is_opinion": false
+    },
+    {
       "id": "dda2a39a5f8b4457",
       "title": "10 years: From a landmark paper to one million AI eye screenings",
       "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
@@ -456,36 +487,6 @@
       "trust_label": "研究机构",
       "verification": "会议官方页面，具体安排以原文为准",
       "is_opinion": false
-    },
-    {
-      "id": "037f9343acc96694",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "published_at": "2026-12-10T13:59:25+00:00",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "source_kind": "lab",
-      "category": "viewpoint",
-      "trust": "official",
-      "trust_label": "官方实验室",
-      "verification": "机构官方发布，以原文为准",
-      "is_opinion": true
-    },
-    {
-      "id": "87f11c926c7c4e52",
-      "title": "Anthropic & OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "summary": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
-      "published_at": "2026-12-02T19:23:03+00:00",
-      "source_id": "dwarkesh",
-      "source_name": "Dwarkesh Podcast",
-      "source_kind": "interview",
-      "category": "interview",
-      "trust": "interview",
-      "trust_label": "访谈观点",
-      "verification": "访谈观点，需区分事实与受访者判断",
-      "is_opinion": true
     }
   ]
 }
