@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:22:08.257727+00:00",
+  "generated_at": "2026-12-23T00:32:45.177593+00:00",
   "window_days": 90,
   "source": "Curated official labs, research institutions, conferences and interviews",
   "methodology": "仅采集白名单来源；保留原文标题、摘要和链接；观点类内容明确标注，不做二次事实断言。",
@@ -64,7 +64,7 @@
       "items_scanned": 50,
       "items_kept": 4,
       "error": "",
-      "latest_at": "2026-12-22T10:00:00+00:00"
+      "latest_at": "2026-12-22T20:15:00+00:00"
     },
     {
       "id": "bair",
@@ -97,10 +97,10 @@
       "kind": "lab",
       "trust": "official",
       "ok": true,
-      "items_scanned": 1489,
+      "items_scanned": 1490,
       "items_kept": 3,
       "error": "",
-      "latest_at": "2026-12-18T11:30:00+00:00"
+      "latest_at": "2026-12-22T12:00:00+00:00"
     },
     {
       "id": "dwarkesh",
@@ -129,6 +129,21 @@
   ],
   "items": [
     {
+      "id": "e64aa6e03946e4ae",
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+      "summary": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
+      "published_at": "2026-12-22T20:15:00+00:00",
+      "source_id": "mit_ai",
+      "source_name": "MIT News · AI",
+      "source_kind": "research",
+      "category": "viewpoint",
+      "trust": "research",
+      "trust_label": "研究机构",
+      "verification": "研究机构原文，以论文或原文为准",
+      "is_opinion": false
+    },
+    {
       "id": "c1c5a61b565134d2",
       "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
       "url": "https://www.dwarkesh.com/p/sergey-levine-2",
@@ -141,6 +156,21 @@
       "trust": "interview",
       "trust_label": "访谈观点",
       "verification": "访谈观点，需区分事实与受访者判断",
+      "is_opinion": true
+    },
+    {
+      "id": "bd15b6957570b85c",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "source_kind": "lab",
+      "category": "viewpoint",
+      "trust": "official",
+      "trust_label": "官方实验室",
+      "verification": "机构官方发布，以原文为准",
       "is_opinion": true
     },
     {
@@ -309,21 +339,6 @@
       "is_opinion": false
     },
     {
-      "id": "667163dc3c34599d",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "source_kind": "lab",
-      "category": "viewpoint",
-      "trust": "official",
-      "trust_label": "官方实验室",
-      "verification": "机构官方发布，以原文为准",
-      "is_opinion": true
-    },
-    {
       "id": "3f45faeee19c1f8f",
       "title": "Building planetary resilience against disease outbreaks",
       "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
@@ -381,21 +396,6 @@
       "trust": "official",
       "trust_label": "会议官方",
       "verification": "会议官方页面，具体安排以原文为准",
-      "is_opinion": false
-    },
-    {
-      "id": "41bc0bac7597f5b5",
-      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
-      "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
-      "published_at": "2026-12-14T18:00:00+00:00",
-      "source_id": "mit_ai",
-      "source_name": "MIT News · AI",
-      "source_kind": "research",
-      "category": "viewpoint",
-      "trust": "research",
-      "trust_label": "研究机构",
-      "verification": "研究机构原文，以论文或原文为准",
       "is_opinion": false
     },
     {
