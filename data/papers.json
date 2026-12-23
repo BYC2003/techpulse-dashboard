@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:32:49.844180+00:00",
+  "generated_at": "2026-12-23T03:28:43.138378+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -386,9 +386,9 @@
           "Jing Bai"
         ],
         "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 176,
+        "upvotes": 182,
         "comments": 7,
-        "discussion_score": 1774.9,
+        "discussion_score": 1834.9,
         "summary": "Self-managing language model agent teams that collectively organize roles and shared context outperform independent, orchestrator-led, and fixed decentralized teams and can build an SMT solver that beats competition winners.",
         "keywords": [
           "language model agents",
@@ -420,8 +420,8 @@
         ],
         "published_at": "2026-12-11T00:00:00+00:00",
         "upvotes": 168,
-        "comments": 3,
-        "discussion_score": 1686.43,
+        "comments": 4,
+        "discussion_score": 1688.42,
         "summary": "A controllable, realistic benchmark of synthesized vulnerabilities across real open-source projects evaluates LLM agents on repository-level vulnerability discovery and exposes bottlenecks in exploration, identification, and exhaustiveness.",
         "keywords": [
           "LLM agents",
@@ -451,9 +451,9 @@
           "Yijiang Li"
         ],
         "published_at": "2026-12-08T00:00:00+00:00",
-        "upvotes": 151,
+        "upvotes": 152,
         "comments": 4,
-        "discussion_score": 1518.28,
+        "discussion_score": 1528.28,
         "summary": "Systematic ablations reveal that Thinking With Images functions primarily as a learned resolution gap-filling strategy rather than a general reasoning scaffold, with gains tied to resolution mismatch and crop feedback.",
         "keywords": [
           "Thinking With Images (TWI)",
@@ -468,30 +468,6 @@
         "url": "https://arxiv.org/abs/2612.12272",
         "arxiv_url": "https://arxiv.org/abs/2612.12272",
         "discussion_url": "https://huggingface.co/papers/2612.12272",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.28817",
-        "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-        "authors": [
-          "Haoyuan Chen",
-          "Shuo Liang",
-          "Hexin Wang",
-          "Yixing Ma",
-          "Zhongjie Lao",
-          "Hongzhan Lin",
-          "Enqiao Lu",
-          "Guangyang Wu"
-        ],
-        "published_at": "2026-12-17T14:40:56+00:00",
-        "upvotes": 90,
-        "comments": 4,
-        "discussion_score": 908.74,
-        "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.28817",
-        "arxiv_url": "https://arxiv.org/abs/2612.28817",
-        "discussion_url": "https://huggingface.co/papers/2612.28817",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -569,9 +545,9 @@
           "Dmitrii Babaev"
         ],
         "published_at": "2026-12-20T00:00:00+00:00",
-        "upvotes": 75,
-        "comments": 4,
-        "discussion_score": 758.86,
+        "upvotes": 76,
+        "comments": 5,
+        "discussion_score": 770.85,
         "summary": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines.",
         "keywords": [
           "text-code embeddings",
@@ -604,7 +580,7 @@
         "published_at": "2026-12-12T00:00:00+00:00",
         "upvotes": 62,
         "comments": 2,
-        "discussion_score": 624.48,
+        "discussion_score": 624.47,
         "summary": "Post-training alone does not make video generation models learn generalizable visual reasoning; they improve only on familiar task patterns and fail on unseen or combined-rule tasks, suggesting that large-scale pretraining on visual reasoning tasks is needed.",
         "keywords": [
           "pretrained video generation models",
@@ -619,30 +595,6 @@
         "url": "https://arxiv.org/abs/2612.19990",
         "arxiv_url": "https://arxiv.org/abs/2612.19990",
         "discussion_url": "https://huggingface.co/papers/2612.19990",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.25628",
-        "title": "FEAL: The First Exam for Agentic Laboratories",
-        "authors": [
-          "Renxiong Wang",
-          "Jingxuan Fan",
-          "Xueying Ding",
-          "Harish Adsule",
-          "Summer Eunhyung Ann",
-          "Yiran Cheng",
-          "Emma Covey",
-          "Xiangfeng \"William\" Deng"
-        ],
-        "published_at": "2026-12-15T00:00:00+00:00",
-        "upvotes": 55,
-        "comments": 2,
-        "discussion_score": 554.62,
-        "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.25628",
-        "arxiv_url": "https://arxiv.org/abs/2612.25628",
-        "discussion_url": "https://huggingface.co/papers/2612.25628",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -667,6 +619,55 @@
         "url": "https://arxiv.org/abs/2612.28863",
         "arxiv_url": "https://arxiv.org/abs/2612.28863",
         "discussion_url": "https://huggingface.co/papers/2612.28863",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.34550",
+        "title": "Ichnia: From General to Medical Deep Research",
+        "authors": [
+          "The Ichnia Project Team"
+        ],
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "upvotes": 46,
+        "comments": 1,
+        "discussion_score": 462.9,
+        "summary": "Ichnia is a family of 35B-A3B agents for general and medical deep research that maintain structured research states and are trained with supervised fine-tuning and reinforcement learning to improve evidence synthesis and guideline revision.",
+        "keywords": [
+          "deep research agents",
+          "35B-A3B agents",
+          "context compression",
+          "structured research state",
+          "supervised fine-tuning",
+          "reinforcement learning",
+          "multi-step research tasks",
+          "medical evidence synthesis"
+        ],
+        "url": "https://arxiv.org/abs/2612.34550",
+        "arxiv_url": "https://arxiv.org/abs/2612.34550",
+        "discussion_url": "https://huggingface.co/papers/2612.34550",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.34577",
+        "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+        "authors": [
+          "Yuheng Liu",
+          "Yuelin Xin",
+          "Baihan Yang",
+          "Chen Wang",
+          "Xin Lin",
+          "Tiexin Li",
+          "Xinke Li"
+        ],
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "upvotes": 42,
+        "comments": 2,
+        "discussion_score": 424.9,
+        "summary": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry, assign materials, and set up lighting. It then renders the scene from the original camera viewpoints…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.34577",
+        "arxiv_url": "https://arxiv.org/abs/2612.34577",
+        "discussion_url": "https://huggingface.co/papers/2612.34577",
         "source": "Hugging Face Daily Papers"
       }
     ]

@@ -1,8 +1,137 @@
 {
-  "generated_at": "2026-12-23T00:27:33.998251Z",
+  "generated_at": "2026-12-23T03:23:29.785301Z",
   "window_hours": 48,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_728e9c1540e3",
+      "title": "Codex CLI 0.180.0",
+      "url": "https://developers.openai.com/codex/changelog",
+      "primary_url": "https://developers.openai.com/codex/changelog",
+      "source": "OpenAI Codex Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "03a22002d78d048df88a7b46eab35dedaa64de31",
+          "title": "Codex CLI 0.180.0",
+          "title_zh": null,
+          "title_en": "Codex CLI 0.180.0",
+          "title_original": "Codex CLI 0.180.0",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-23T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI Codex Changelog"
+      ],
+      "items": [
+        {
+          "id": "03a22002d78d048df88a7b46eab35dedaa64de31",
+          "title": "Codex CLI 0.180.0",
+          "title_zh": null,
+          "title_en": "Codex CLI 0.180.0",
+          "title_original": "Codex CLI 0.180.0",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "source_tier": "official",
+          "source_tier_label": "官方一手源",
+          "source_tier_rank": 0,
+          "published_at": "2026-12-23T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8574,
+      "importance": 0.8574,
+      "importance_score": 0.8574,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.9522,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T00:00:00Z",
+      "latest_at": "2026-12-23T00:00:00Z",
+      "primary_item": {
+        "id": "03a22002d78d048df88a7b46eab35dedaa64de31",
+        "title": "Codex CLI 0.180.0",
+        "title_zh": null,
+        "title_en": "Codex CLI 0.180.0",
+        "title_original": "Codex CLI 0.180.0",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://developers.openai.com/codex/changelog",
+        "source": "OpenAI Codex Changelog",
+        "source_name": "Official AI Updates",
+        "site_id": "official_ai",
+        "source_tier": "official",
+        "source_tier_label": "官方一手源"
+      },
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
+      "primary_source_url": "https://developers.openai.com/codex/changelog",
+      "official_source_present": true,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "OpenAI Codex Changelog",
+          "site_id": "official_ai",
+          "url": "https://developers.openai.com/codex/changelog",
+          "title": "Codex CLI 0.180.0",
+          "source_tier": "official",
+          "source_tier_label": "官方一手",
+          "role": "primary_source",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Codex CLI 0.180.0",
+          "claim_type": "confirmed",
+          "basis_source": "OpenAI Codex Changelog",
+          "basis_url": "https://developers.openai.com/codex/changelog",
+          "status": "source_available",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
     {
       "story_id": "story_26c053e0fe47",
       "title": "An update on OpenAI’s approach to safety cases",
@@ -97,15 +226,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8474,
-      "importance": 0.8474,
-      "importance_score": 0.8474,
+      "score": 0.8411,
+      "importance": 0.8411,
+      "importance_score": 0.8411,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8353,
+        "recency": 0.8007,
         "story_heat": 0.25
       },
       "category": "official",
@@ -277,15 +406,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8439,
-      "importance": 0.8439,
-      "importance_score": 0.8439,
+      "score": 0.8374,
+      "importance": 0.8374,
+      "importance_score": 0.8374,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8604,
+        "recency": 0.8247,
         "story_heat": 0.25
       },
       "category": "official",
@@ -417,15 +546,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8259,
-      "importance": 0.8259,
-      "importance_score": 0.8259,
+      "score": 0.8192,
+      "importance": 0.8192,
+      "importance_score": 0.8192,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8996,
+        "recency": 0.8623,
         "story_heat": 0.0
       },
       "category": "official",
@@ -493,7 +622,7 @@
     },
     {
       "story_id": "story_1e5478972e05",
-      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+      "title": "What if your data analytics agent can learn in between requests?",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
       "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
       "source": "GitHub AI & ML",
@@ -501,8 +630,8 @@
       "sources": [
         {
           "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-          "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "title_zh": null,
           "title_en": "What if your data analytics agent can learn in between requests?",
           "title_original": "What if your data analytics agent can learn in between requests?",
           "summary": null,
@@ -526,8 +655,8 @@
       "items": [
         {
           "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-          "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "title_zh": null,
           "title_en": "What if your data analytics agent can learn in between requests?",
           "title_original": "What if your data analytics agent can learn in between requests?",
           "summary": null,
@@ -546,15 +675,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8233,
-      "importance": 0.8233,
-      "importance_score": 0.8233,
+      "score": 0.8167,
+      "importance": 0.8167,
+      "importance_score": 0.8167,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.885,
+        "recency": 0.8483,
         "story_heat": 0.0
       },
       "category": "official",
@@ -567,8 +696,8 @@
       "latest_at": "2026-12-22T16:00:00Z",
       "primary_item": {
         "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-        "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-        "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
+        "title": "What if your data analytics agent can learn in between requests?",
+        "title_zh": null,
         "title_en": "What if your data analytics agent can learn in between requests?",
         "title_original": "What if your data analytics agent can learn in between requests?",
         "summary": null,
@@ -580,15 +709,15 @@
         "source_tier": "official",
         "source_tier_label": "官方一手源"
       },
-      "claim_status": "analysis",
-      "claim_status_label": "分析观点",
-      "claim_status_note": "标题包含推测、判断或评论信号，只能作为观点，不应直接写成事实。",
-      "claim_status_reason": "matched_analysis_signal",
-      "is_opinion": true,
+      "claim_status": "confirmed",
+      "claim_status_label": "已确认",
+      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
+      "claim_status_reason": "primary_item_is_official",
+      "is_opinion": false,
       "primary_source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
       "official_source_present": true,
-      "verification_level": "opinion",
-      "verification_score": 53,
+      "verification_level": "primary_confirmed",
+      "verification_score": 87,
       "review_required": true,
       "publish_ready": false,
       "source_chain": [
@@ -596,7 +725,7 @@
           "source": "GitHub AI & ML",
           "site_id": "official_ai",
           "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+          "title": "What if your data analytics agent can learn in between requests?",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -605,8 +734,8 @@
       ],
       "key_claims": [
         {
-          "claim": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-          "claim_type": "analysis",
+          "claim": "What if your data analytics agent can learn in between requests?",
+          "claim_type": "confirmed",
           "basis_source": "GitHub AI & ML",
           "basis_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
           "status": "source_available",
@@ -622,7 +751,7 @@
     },
     {
       "story_id": "story_b04e3d65ab19",
-      "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "primary_url": "https://openai.com/index/chatgpt-financial-services-updates",
       "source": "OpenAI News",
@@ -630,8 +759,8 @@
       "sources": [
         {
           "id": "8b0dc8253468a5c87de48667624451b7851db458",
-          "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "title_zh": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能",
+          "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "title_zh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
           "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "title_original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "summary": null,
@@ -655,8 +784,8 @@
       "items": [
         {
           "id": "8b0dc8253468a5c87de48667624451b7851db458",
-          "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "title_zh": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能",
+          "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "title_zh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
           "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "title_original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "summary": null,
@@ -675,15 +804,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8464,
-      "importance": 0.8464,
-      "importance_score": 0.8464,
+      "score": 0.8395,
+      "importance": 0.8395,
+      "importance_score": 0.8395,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9242,
+        "recency": 0.8859,
         "story_heat": 0.0
       },
       "category": "official",
@@ -696,8 +825,8 @@
       "latest_at": "2026-12-22T19:00:00Z",
       "primary_item": {
         "id": "8b0dc8253468a5c87de48667624451b7851db458",
-        "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-        "title_zh": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能",
+        "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "title_zh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
         "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
         "title_original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
         "summary": null,
@@ -725,7 +854,7 @@
           "source": "OpenAI News",
           "site_id": "official_ai",
           "url": "https://openai.com/index/chatgpt-financial-services-updates",
-          "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -734,7 +863,7 @@
       ],
       "key_claims": [
         {
-          "claim": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "claim": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "claim_type": "confirmed",
           "basis_source": "OpenAI News",
           "basis_url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -804,15 +933,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8095,
-      "importance": 0.8095,
-      "importance_score": 0.8095,
+      "score": 0.8037,
+      "importance": 0.8037,
+      "importance_score": 0.8037,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.9,
-        "recency": 0.7749,
+        "recency": 0.7428,
         "story_heat": 0.0
       },
       "category": "official",
@@ -933,15 +1062,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8025,
-      "importance": 0.8025,
-      "importance_score": 0.8025,
+      "score": 0.7978,
+      "importance": 0.7978,
+      "importance_score": 0.7978,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.99,
-        "recency": 0.6362,
+        "recency": 0.6099,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1009,7 +1138,7 @@
     },
     {
       "story_id": "story_98b72ab5bebf",
-      "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+      "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
       "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
       "primary_url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
       "source": "GitHub Changelog",
@@ -1017,8 +1146,8 @@
       "sources": [
         {
           "id": "007b703168f18081473512740aeb2e83cf1676a0",
-          "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-          "title_zh": "公共监控增加了针对通用模式的警报",
+          "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+          "title_zh": "公共监控添加了针对通用模式的警报",
           "title_en": "Public monitoring adds alerts for generic patterns",
           "title_original": "Public monitoring adds alerts for generic patterns",
           "summary": null,
@@ -1042,8 +1171,8 @@
       "items": [
         {
           "id": "007b703168f18081473512740aeb2e83cf1676a0",
-          "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-          "title_zh": "公共监控增加了针对通用模式的警报",
+          "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+          "title_zh": "公共监控添加了针对通用模式的警报",
           "title_en": "Public monitoring adds alerts for generic patterns",
           "title_original": "Public monitoring adds alerts for generic patterns",
           "summary": null,
@@ -1062,15 +1191,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8258,
-      "importance": 0.8258,
-      "importance_score": 0.8258,
+      "score": 0.8191,
+      "importance": 0.8191,
+      "importance_score": 0.8191,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8987,
+        "recency": 0.8614,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1083,8 +1212,8 @@
       "latest_at": "2026-12-22T17:03:34Z",
       "primary_item": {
         "id": "007b703168f18081473512740aeb2e83cf1676a0",
-        "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-        "title_zh": "公共监控增加了针对通用模式的警报",
+        "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+        "title_zh": "公共监控添加了针对通用模式的警报",
         "title_en": "Public monitoring adds alerts for generic patterns",
         "title_original": "Public monitoring adds alerts for generic patterns",
         "summary": null,
@@ -1112,7 +1241,7 @@
           "source": "GitHub Changelog",
           "site_id": "official_ai",
           "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-          "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+          "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
           "source_tier": "official",
           "source_tier_label": "官方一手",
           "role": "primary_source",
@@ -1121,7 +1250,7 @@
       ],
       "key_claims": [
         {
-          "claim": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+          "claim": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
           "claim_type": "confirmed",
           "basis_source": "GitHub Changelog",
           "basis_url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
@@ -1191,15 +1320,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7846,
-      "importance": 0.7846,
-      "importance_score": 0.7846,
+      "score": 0.78,
+      "importance": 0.78,
+      "importance_score": 0.78,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.6258,
+        "recency": 0.5999,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1266,6 +1395,135 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_81bee497220e",
+      "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+      "url": "https://www.aibase.com/news/33060",
+      "primary_url": "https://www.aibase.com/news/33060",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "2d267593cd8848317e511907defc51709ae69b2a",
+          "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "title_en": null,
+          "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33060",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-23T03:23:29.785301Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "2d267593cd8848317e511907defc51709ae69b2a",
+          "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "title_en": null,
+          "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33060",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-23T03:23:29.785301Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T03:23:29.785301Z",
+      "latest_at": "2026-12-23T03:23:29.785301Z",
+      "primary_item": {
+        "id": "2d267593cd8848317e511907defc51709ae69b2a",
+        "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+        "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+        "title_en": null,
+        "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33060",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/33060",
+          "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/33060",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_4d0e90f71a43",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -1320,15 +1578,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7963,
-      "importance": 0.7963,
-      "importance_score": 0.7963,
+      "score": 0.7915,
+      "importance": 0.7915,
+      "importance_score": 0.7915,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.6461,
+        "recency": 0.6193,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1566,15 +1824,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.7575,
-      "importance": 0.7575,
-      "importance_score": 0.7575,
+      "score": 0.7506,
+      "importance": 0.7506,
+      "importance_score": 0.7506,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 1.0,
         "ai_relevance": 0.71,
-        "recency": 0.9286,
+        "recency": 0.8901,
         "story_heat": 0.75
       },
       "category": "official",
@@ -1725,15 +1983,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7846,
-      "importance": 0.7846,
-      "importance_score": 0.7846,
+      "score": 0.78,
+      "importance": 0.78,
+      "importance_score": 0.78,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.6258,
+        "recency": 0.5999,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1800,135 +2058,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_f1b90911c081",
-      "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-      "url": "https://www.aibase.com/news/33050",
-      "primary_url": "https://www.aibase.com/news/33050",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "292e722062124dee65469e289474ed6ecfa773b7",
-          "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-          "title_zh": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-          "title_en": null,
-          "title_original": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33050",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-22T18:27:33.998251Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "292e722062124dee65469e289474ed6ecfa773b7",
-          "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-          "title_zh": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-          "title_en": null,
-          "title_original": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33050",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-22T18:27:33.998251Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.917,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T18:27:33.998251Z",
-      "latest_at": "2026-12-22T18:27:33.998251Z",
-      "primary_item": {
-        "id": "292e722062124dee65469e289474ed6ecfa773b7",
-        "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-        "title_zh": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-        "title_en": null,
-        "title_original": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33050",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/33050",
-          "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/33050",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_4cfd93707643",
       "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
@@ -1983,15 +2112,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8029,
-      "importance": 0.8029,
-      "importance_score": 0.8029,
+      "score": 0.7978,
+      "importance": 0.7978,
+      "importance_score": 0.7978,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.6825,
+        "recency": 0.6542,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2058,6 +2187,135 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_efcfb8e10af3",
+      "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+      "url": "https://www.aibase.com/news/33057",
+      "primary_url": "https://www.aibase.com/news/33057",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "92098ef4a93c22bd75ee830741e4433bb5085242",
+          "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "title_zh": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "title_en": null,
+          "title_original": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33057",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-23T03:23:29.785301Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "92098ef4a93c22bd75ee830741e4433bb5085242",
+          "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "title_zh": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "title_en": null,
+          "title_original": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33057",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-23T03:23:29.785301Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T03:23:29.785301Z",
+      "latest_at": "2026-12-23T03:23:29.785301Z",
+      "primary_item": {
+        "id": "92098ef4a93c22bd75ee830741e4433bb5085242",
+        "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+        "title_zh": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+        "title_en": null,
+        "title_original": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33057",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/33057",
+          "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/33057",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_a2556cc715c6",
       "title": "Opening an OpenAI Office in Canada",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -2112,15 +2370,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7984,
-      "importance": 0.7984,
-      "importance_score": 0.7984,
+      "score": 0.7932,
+      "importance": 0.7932,
+      "importance_score": 0.7932,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7024,
+        "recency": 0.6733,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2241,15 +2499,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7657,
-      "importance": 0.7657,
-      "importance_score": 0.7657,
+      "score": 0.7615,
+      "importance": 0.7615,
+      "importance_score": 0.7615,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.5649,
+        "recency": 0.5415,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2317,135 +2575,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_deb6c7b1aeaf",
-      "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-      "url": "https://www.aibase.com/news/33049",
-      "primary_url": "https://www.aibase.com/news/33049",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "35c5e469cd8e6fb955dd1ed9d325d2adca7cef9d",
-          "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-          "title_zh": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-          "title_en": null,
-          "title_original": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33049",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-22T17:27:33.998251Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "35c5e469cd8e6fb955dd1ed9d325d2adca7cef9d",
-          "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-          "title_zh": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-          "title_en": null,
-          "title_original": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33049",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-22T17:27:33.998251Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7503,
-      "importance": 0.7503,
-      "importance_score": 0.7503,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9039,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T17:27:33.998251Z",
-      "latest_at": "2026-12-22T17:27:33.998251Z",
-      "primary_item": {
-        "id": "35c5e469cd8e6fb955dd1ed9d325d2adca7cef9d",
-        "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-        "title_zh": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-        "title_en": null,
-        "title_original": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33049",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/33049",
-          "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/33049",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_574ed171a578",
       "title": "Highlights from Git 2.98",
       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
@@ -2500,15 +2629,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7791,
-      "importance": 0.7791,
-      "importance_score": 0.7791,
+      "score": 0.7743,
+      "importance": 0.7743,
+      "importance_score": 0.7743,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6395,
+        "recency": 0.613,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2575,257 +2704,128 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_7bed55c7e254",
-      "title": "Introducing MiniMax Code Mini App",
-      "url": "https://www.minimax.io/blog/minimax-code-mini-app-1792650729",
-      "primary_url": "https://www.minimax.io/blog/minimax-code-mini-app-1792650729",
-      "source": "MiniMax Blog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_ff892fb51e9e",
+      "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+      "url": "https://www.aibase.com/news/33054",
+      "primary_url": "https://www.aibase.com/news/33054",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "d2f217bc90cd071e7b09697b2940bbfe1b2e2bf2",
-          "title": "Introducing MiniMax Code Mini App",
-          "title_zh": null,
-          "title_en": "Introducing MiniMax Code Mini App",
-          "title_original": "Introducing MiniMax Code Mini App",
+          "id": "09b9880f0bff68f4c0ee83194032cfff9202b8a1",
+          "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+          "title_zh": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+          "title_en": null,
+          "title_original": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.minimax.io/blog/minimax-code-mini-app-1792650729",
-          "source": "MiniMax Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T08:34:30.650000Z",
+          "url": "https://www.aibase.com/news/33054",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-23T03:23:29.785301Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "MiniMax Blog"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "d2f217bc90cd071e7b09697b2940bbfe1b2e2bf2",
-          "title": "Introducing MiniMax Code Mini App",
-          "title_zh": null,
-          "title_en": "Introducing MiniMax Code Mini App",
-          "title_original": "Introducing MiniMax Code Mini App",
+          "id": "09b9880f0bff68f4c0ee83194032cfff9202b8a1",
+          "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+          "title_zh": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+          "title_en": null,
+          "title_original": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.minimax.io/blog/minimax-code-mini-app-1792650729",
-          "source": "MiniMax Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T08:34:30.650000Z",
+          "url": "https://www.aibase.com/news/33054",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-23T03:23:29.785301Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7652,
-      "importance": 0.7652,
-      "importance_score": 0.7652,
-      "importance_label": "官方更新",
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.5622,
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-21T08:34:30.650000Z",
-      "latest_at": "2026-12-21T08:34:30.650000Z",
+      "earliest_at": "2026-12-23T03:23:29.785301Z",
+      "latest_at": "2026-12-23T03:23:29.785301Z",
       "primary_item": {
-        "id": "d2f217bc90cd071e7b09697b2940bbfe1b2e2bf2",
-        "title": "Introducing MiniMax Code Mini App",
-        "title_zh": null,
-        "title_en": "Introducing MiniMax Code Mini App",
-        "title_original": "Introducing MiniMax Code Mini App",
+        "id": "09b9880f0bff68f4c0ee83194032cfff9202b8a1",
+        "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+        "title_zh": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+        "title_en": null,
+        "title_original": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.minimax.io/blog/minimax-code-mini-app-1792650729",
-        "source": "MiniMax Blog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
+        "url": "https://www.aibase.com/news/33054",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
       },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
       "is_opinion": false,
-      "primary_source_url": "https://www.minimax.io/blog/minimax-code-mini-app-1792650729",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
       "review_required": true,
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "MiniMax Blog",
-          "site_id": "official_ai",
-          "url": "https://www.minimax.io/blog/minimax-code-mini-app-1792650729",
-          "title": "Introducing MiniMax Code Mini App",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/33054",
+          "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
           "is_aggregator": false
         }
       ],
       "key_claims": [
         {
-          "claim": "Introducing MiniMax Code Mini App",
-          "claim_type": "confirmed",
-          "basis_source": "MiniMax Blog",
-          "basis_url": "https://www.minimax.io/blog/minimax-code-mini-app-1792650729",
-          "status": "source_available",
+          "claim": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/33054",
+          "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_0fd2b8b9d616",
-      "title": "GPT-Ada is now in private preview for GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-      "primary_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
-          "title": "GPT-Ada is now in private preview for GitHub Copilot",
-          "title_zh": null,
-          "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
-          "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T14:43:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
-          "title": "GPT-Ada is now in private preview for GitHub Copilot",
-          "title_zh": null,
-          "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
-          "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "source_tier": "official",
-          "source_tier_label": "官方一手源",
-          "source_tier_rank": 0,
-          "published_at": "2026-12-21T14:43:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7906,
-      "importance": 0.7906,
-      "importance_score": 0.7906,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.6144,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T14:43:59Z",
-      "latest_at": "2026-12-21T14:43:59Z",
-      "primary_item": {
-        "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
-        "title": "GPT-Ada is now in private preview for GitHub Copilot",
-        "title_zh": null,
-        "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
-        "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "site_id": "official_ai",
-        "source_tier": "official",
-        "source_tier_label": "官方一手源"
-      },
-      "claim_status": "confirmed",
-      "claim_status_label": "已确认",
-      "claim_status_note": "主条目来自官方一手发布，仍未替代人工阅读原文。",
-      "claim_status_reason": "primary_item_is_official",
-      "is_opinion": false,
-      "primary_source_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-      "official_source_present": true,
-      "verification_level": "primary_confirmed",
-      "verification_score": 87,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "GitHub Changelog",
-          "site_id": "official_ai",
-          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-          "title": "GPT-Ada is now in private preview for GitHub Copilot",
-          "source_tier": "official",
-          "source_tier_label": "官方一手",
-          "role": "primary_source",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "GPT-Ada is now in private preview for GitHub Copilot",
-          "claim_type": "confirmed",
-          "basis_source": "GitHub Changelog",
-          "basis_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-          "status": "source_available",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
       "independent_source_count": 1,
