@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 23 Dec 2026 03:23:29 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 07:12:46 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>Codex CLI 0.180.0</title>
@@ -32,7 +32,7 @@
 <pubDate>Tue, 22 Dec 2026 14:30:00 +0000</pubDate>
 </item>
 <item>
-<title>秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent</title>
+<title>Secret scanning adds a detector for Confluent</title>
 <link>https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent</guid>
 <description>GitHub Changelog</description>
@@ -72,7 +72,7 @@
 <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
 </item>
 <item>
-<title>公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns</title>
+<title>Public monitoring adds alerts for generic patterns</title>
 <link>https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns</guid>
 <description>GitHub Changelog</description>
@@ -93,7 +93,7 @@
 <guid isPermaLink="true">https://www.aibase.com/news/33060</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 03:23:29 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 07:12:46 +0000</pubDate>
 </item>
 <item>
 <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
@@ -104,14 +104,6 @@
 <pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
 </item>
 <item>
-<title>Google让Gemini重回前沿 / How we got Gemini back to the frontier</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson</guid>
-<description>Google Blog</description>
-<category>官方更新</category>
-<pubDate>Tue, 22 Dec 2026 22:23:46 +0000</pubDate>
-</item>
-<item>
 <title>These are the Copilot skills GitHub employees use every day</title>
 <link>https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day</link>
 <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day</guid>
@@ -120,20 +112,28 @@
 <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Google让Gemini重回前沿 / How we got Gemini back to the frontier</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson</guid>
+<description>Google Blog</description>
+<category>官方更新</category>
+<pubDate>Tue, 22 Dec 2026 22:23:46 +0000</pubDate>
+</item>
+<item>
+<title>Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费</title>
+<link>https://www.aibase.com/news/33062</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33062</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Wed, 23 Dec 2026 07:12:46 +0000</pubDate>
+</item>
+<item>
 <title>Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot</title>
 <link>https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Mon, 21 Dec 2026 22:00:36 +0000</pubDate>
-</item>
-<item>
-<title>ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改</title>
-<link>https://www.aibase.com/news/33057</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33057</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 03:23:29 +0000</pubDate>
 </item>
 <item>
 <title>Opening an OpenAI Office in Canada</title>
@@ -160,12 +160,12 @@
 <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
 </item>
 <item>
-<title>Claude 苹果端能自己填密码了，Passkey 逐次把关</title>
-<link>https://www.aibase.com/news/33054</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33054</guid>
+<title>ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改</title>
+<link>https://www.aibase.com/news/33057</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33057</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 03:23:29 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 07:12:46 +0000</pubDate>
 </item>
 </channel>
 </rss>

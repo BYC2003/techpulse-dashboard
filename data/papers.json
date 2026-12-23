@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:28:43.138378+00:00",
+  "generated_at": "2026-12-23T07:17:41.182002+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -386,9 +386,9 @@
           "Jing Bai"
         ],
         "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 182,
+        "upvotes": 193,
         "comments": 7,
-        "discussion_score": 1834.9,
+        "discussion_score": 1944.89,
         "summary": "Self-managing language model agent teams that collectively organize roles and shared context outperform independent, orchestrator-led, and fixed decentralized teams and can build an SMT solver that beats competition winners.",
         "keywords": [
           "language model agents",
@@ -421,7 +421,7 @@
         "published_at": "2026-12-11T00:00:00+00:00",
         "upvotes": 168,
         "comments": 4,
-        "discussion_score": 1688.42,
+        "discussion_score": 1688.41,
         "summary": "A controllable, realistic benchmark of synthesized vulnerabilities across real open-source projects evaluates LLM agents on repository-level vulnerability discovery and exposes bottlenecks in exploration, identification, and exhaustiveness.",
         "keywords": [
           "LLM agents",
@@ -439,104 +439,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.12272",
-        "title": "Demystifying Thinking With Images",
-        "authors": [
-          "Bingyang Wang",
-          "Xinyan Velocity Yu",
-          "Yunjie Tian",
-          "Haozheng Luo",
-          "Di Fu",
-          "Nuno Vasconcelos",
-          "Yijiang Li"
-        ],
-        "published_at": "2026-12-08T00:00:00+00:00",
-        "upvotes": 152,
-        "comments": 4,
-        "discussion_score": 1528.28,
-        "summary": "Systematic ablations reveal that Thinking With Images functions primarily as a learned resolution gap-filling strategy rather than a general reasoning scaffold, with gains tied to resolution mismatch and crop feedback.",
-        "keywords": [
-          "Thinking With Images (TWI)",
-          "multimodal intelligence",
-          "supervised fine-tuning (SFT)",
-          "reinforcement learning (RL)",
-          "Thyme SFT",
-          "DeepEyes",
-          "Chain-of-Focus",
-          "HART"
-        ],
-        "url": "https://arxiv.org/abs/2612.12272",
-        "arxiv_url": "https://arxiv.org/abs/2612.12272",
-        "discussion_url": "https://huggingface.co/papers/2612.12272",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.31363",
-        "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-        "authors": [
-          "Yang Liu",
-          "Zhenwei Wang",
-          "Yijia Guo",
-          "Pengfei Wang",
-          "Chenjie Cao",
-          "Junta Wu",
-          "Penghao Zhao",
-          "Jinhao Zhang"
-        ],
-        "published_at": "2026-12-18T00:00:00+00:00",
-        "upvotes": 84,
-        "comments": 3,
-        "discussion_score": 846.76,
-        "summary": "Delta3R uses frame-wise delta attention and anchored sliding-window attention to perform streaming 3D reconstruction with bounded memory, improving pose and geometry accuracy on SpatialBench Dense.",
-        "keywords": [
-          "Delta3R",
-          "Frame-wise Delta Attention",
-          "FDA",
-          "recurrent state",
-          "content-adaptive write strengths",
-          "frame-wise delta rule",
-          "bidirectional intra-frame interaction",
-          "cross-frame causality"
-        ],
-        "url": "https://arxiv.org/abs/2612.31363",
-        "arxiv_url": "https://arxiv.org/abs/2612.31363",
-        "discussion_url": "https://huggingface.co/papers/2612.31363",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.10994",
-        "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
-        "authors": [
-          "Derek Li",
-          "Shaopeng Guo",
-          "Chen Zhong",
-          "Zhenhang Weng",
-          "Siyu Qi",
-          "Qianyi Sun",
-          "Kaiyang Guo",
-          "Longfei Li"
-        ],
-        "published_at": "2026-12-07T12:52:03+00:00",
-        "upvotes": 77,
-        "comments": 2,
-        "discussion_score": 774.26,
-        "summary": "A recursive task-evolution method uses an agent's failed attempts and intermediate states to generate new training tasks, improving terminal-agent performance on Terminal-Bench 2.1.",
-        "keywords": [
-          "Recursive Task Evolution",
-          "terminal agents",
-          "skill grafting",
-          "state grafting",
-          "Environment Builder",
-          "Verifier Author",
-          "supervised fine-tuning",
-          "pass@1"
-        ],
-        "url": "https://arxiv.org/abs/2612.10994",
-        "arxiv_url": "https://arxiv.org/abs/2612.10994",
-        "discussion_url": "https://huggingface.co/papers/2612.10994",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.33656",
         "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
         "authors": [
@@ -545,9 +447,9 @@
           "Dmitrii Babaev"
         ],
         "published_at": "2026-12-20T00:00:00+00:00",
-        "upvotes": 76,
+        "upvotes": 83,
         "comments": 5,
-        "discussion_score": 770.85,
+        "discussion_score": 840.84,
         "summary": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines.",
         "keywords": [
           "text-code embeddings",
@@ -578,9 +480,9 @@
           "Zile Wang"
         ],
         "published_at": "2026-12-12T00:00:00+00:00",
-        "upvotes": 62,
+        "upvotes": 63,
         "comments": 2,
-        "discussion_score": 624.47,
+        "discussion_score": 634.46,
         "summary": "Post-training alone does not make video generation models learn generalizable visual reasoning; they improve only on familiar task patterns and fail on unseen or combined-rule tasks, suggesting that large-scale pretraining on visual reasoning tasks is needed.",
         "keywords": [
           "pretrained video generation models",
@@ -598,27 +500,25 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.28863",
-        "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+        "id": "2612.35593",
+        "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
         "authors": [
-          "Hengjie Zhu",
-          "Yongxin Wang",
-          "Dayan Wu",
-          "Jingxuan Yu",
-          "Sijia Yao",
-          "Siyuan Liu",
-          "Peng Fu",
-          "Zheng Lin"
+          "Chang Nie",
+          "Xiaoyu Liu",
+          "Yuhao Ji",
+          "Shaoqi Dong",
+          "Yuxuan Du",
+          "Chaoyou Fu"
         ],
-        "published_at": "2026-12-17T00:00:00+00:00",
-        "upvotes": 47,
-        "comments": 5,
-        "discussion_score": 480.71,
-        "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers,…",
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "upvotes": 58,
+        "comments": 2,
+        "discussion_score": 584.89,
+        "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. Firs…",
         "keywords": [],
-        "url": "https://arxiv.org/abs/2612.28863",
-        "arxiv_url": "https://arxiv.org/abs/2612.28863",
-        "discussion_url": "https://huggingface.co/papers/2612.28863",
+        "url": "https://arxiv.org/abs/2612.35593",
+        "arxiv_url": "https://arxiv.org/abs/2612.35593",
+        "discussion_url": "https://huggingface.co/papers/2612.35593",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -628,9 +528,9 @@
           "The Ichnia Project Team"
         ],
         "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 46,
+        "upvotes": 50,
         "comments": 1,
-        "discussion_score": 462.9,
+        "discussion_score": 502.89,
         "summary": "Ichnia is a family of 35B-A3B agents for general and medical deep research that maintain structured research states and are trained with supervised fine-tuning and reinforcement learning to improve evidence synthesis and guideline revision.",
         "keywords": [
           "deep research agents",
@@ -648,6 +548,39 @@
         "source": "Hugging Face Daily Papers"
       },
       {
+        "id": "2612.36899",
+        "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+        "authors": [
+          "DreamX Team",
+          "Yong Wang",
+          "Xiangxiang Chu",
+          "Ziyu Ma",
+          "Bin He",
+          "Xuecai Hu",
+          "Renda Li",
+          "Yiming Hu"
+        ],
+        "published_at": "2026-12-22T00:00:00+00:00",
+        "upvotes": 47,
+        "comments": 1,
+        "discussion_score": 472.94,
+        "summary": "WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding while preserving moderate task performance.",
+        "keywords": [
+          "desktop agents",
+          "on-device models",
+          "cloud inference",
+          "long-horizon tasks",
+          "hybrid inference",
+          "cloud-only inference",
+          "model-specific working contexts",
+          "shared execution history"
+        ],
+        "url": "https://arxiv.org/abs/2612.36899",
+        "arxiv_url": "https://arxiv.org/abs/2612.36899",
+        "discussion_url": "https://huggingface.co/papers/2612.36899",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2612.34577",
         "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
         "authors": [
@@ -660,14 +593,64 @@
           "Xinke Li"
         ],
         "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 42,
+        "upvotes": 43,
         "comments": 2,
-        "discussion_score": 424.9,
+        "discussion_score": 434.89,
         "summary": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry, assign materials, and set up lighting. It then renders the scene from the original camera viewpoints…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.34577",
         "arxiv_url": "https://arxiv.org/abs/2612.34577",
         "discussion_url": "https://huggingface.co/papers/2612.34577",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.35234",
+        "title": "Keep Moving, Robot",
+        "authors": [
+          "Shihua Zhang",
+          "Zhenxiong Tan",
+          "Shizun Wang",
+          "Qiuhong Shen",
+          "Xinchao Wang"
+        ],
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "upvotes": 41,
+        "comments": 2,
+        "discussion_score": 414.89,
+        "summary": "AsyncRUA is an asynchronous framework for vision-language robot-use agents that uses speculative forecasting, command correction, and motion blending to improve motion continuity and smoothness while maintaining comparable success rates.",
+        "keywords": [
+          "vision-language models (VLMs)",
+          "native robot-use agents (RUAs)",
+          "end-effector (EEF) command",
+          "synchronous loop",
+          "asynchronous framework",
+          "Speculative Forecasting",
+          "Command Correction",
+          "speculative decoding"
+        ],
+        "url": "https://arxiv.org/abs/2612.35234",
+        "arxiv_url": "https://arxiv.org/abs/2612.35234",
+        "discussion_url": "https://huggingface.co/papers/2612.35234",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.35514",
+        "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+        "authors": [
+          "Runpei Dong",
+          "Xialin He",
+          "Saurabh Gupta",
+          "C. Karen Liu"
+        ],
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "upvotes": 41,
+        "comments": 1,
+        "discussion_score": 412.89,
+        "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON,…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.35514",
+        "arxiv_url": "https://arxiv.org/abs/2612.35514",
+        "discussion_url": "https://huggingface.co/papers/2612.35514",
         "source": "Hugging Face Daily Papers"
       }
     ]
