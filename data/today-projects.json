@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:43:25.487432Z",
+  "generated_at": "2026-12-23T22:20:13.184633Z",
   "date": "2026-12-24",
   "total_items": 4,
   "items": [
@@ -15,49 +15,49 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-23T20:39:23.835042Z"
+      "observed_at": "2026-12-23T22:16:12.386176Z"
     },
     {
-      "id": "project_ec413ad029a6",
-      "project_name": "Playyy",
-      "url": "https://www.producthunt.com/products/playyy",
-      "summary": "Create editable designs, decks & sites on one AI canvas",
+      "id": "project_9538a58bb092",
+      "project_name": "Bob",
+      "url": "https://www.producthunt.com/products/bob-6",
+      "summary": "Open-source 3D engine your AI agent can drive",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Create editable designs, decks & sites on one AI canvas」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Create editable designs, decks & sites on one AI canvas\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-22T07:01:36Z",
-      "updated_at": "2026-12-23T20:34:29Z",
+      "recommend_reason_zh": "体验它主打的「Open-source 3D engine your AI agent can drive」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Open-source 3D engine your AI agent can drive\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-22T21:58:17Z",
+      "updated_at": "2026-12-23T21:32:43Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-23T20:43:14.717571Z"
+      "observed_at": "2026-12-23T22:20:02.572448Z"
     },
     {
-      "id": "project_876f4401e17e",
-      "project_name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "summary": "Agent Skills for Google products and technologies",
+      "id": "project_46def5ec6933",
+      "project_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "site_id": "github_trending",
       "site_name": "GitHub Trending",
-      "recommend_reason_zh": "看看这个开源项目的「Agent Skills for Google products and technologies」能力，判断能否用到你手头的任务中。",
-      "recommend_reason_en": "Take a look at what this open-source project offers (\"Agent Skills for Google products and technologies\") and judge whether it fits a task you have on hand.",
+      "recommend_reason_zh": "看看这个开源项目的「Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode」能力，判断能否用到你手头的任务中。",
+      "recommend_reason_en": "Take a look at what this open-source project offers (\"Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode\") and judge whether it fits a task you have on hand.",
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-23T20:39:23.835042Z"
+      "observed_at": "2026-12-23T22:16:12.386176Z"
     },
     {
-      "id": "project_799d7395d3f7",
-      "project_name": "Claude 3D Builds",
-      "url": "https://www.producthunt.com/products/claude",
-      "summary": "Describe an object and get a 3D model you can print",
+      "id": "project_34fe779a1c8d",
+      "project_name": "Muse Glimmer 1.5",
+      "url": "https://www.producthunt.com/products/muse-by-meta",
+      "summary": "Open-weight 30B AI for local coding and agents",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Describe an object and get a 3D model you can print」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Describe an object and get a 3D model you can print\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-22T06:55:12Z",
-      "updated_at": "2026-12-23T20:35:13Z",
+      "recommend_reason_zh": "体验它主打的「Open-weight 30B AI for local coding and agents」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Open-weight 30B AI for local coding and agents\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-19T13:15:18Z",
+      "updated_at": "2026-12-23T21:55:31Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-23T20:43:14.717571Z"
+      "observed_at": "2026-12-23T22:20:02.572448Z"
     }
   ],
   "sources": [
@@ -65,8 +65,8 @@
       "site_id": "github_trending",
       "site_name": "GitHub Trending",
       "ok": true,
-      "item_count": 19,
-      "duration_ms": 342,
+      "item_count": 21,
+      "duration_ms": 346,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 49,
-      "duration_ms": 284,
+      "duration_ms": 256,
       "error": null
     }
   ]
