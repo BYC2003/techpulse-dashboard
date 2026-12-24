@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:32:39.307997Z",
+  "generated_at": "2026-12-24T21:42:15.971129Z",
   "date": "2026-12-25",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-24T16:28:18.522403Z"
+      "observed_at": "2026-12-24T21:38:09.930431Z"
     },
     {
-      "id": "project_f6f0b21aa3e6",
-      "project_name": "ChatGPT Dot for Meetings",
-      "url": "https://www.producthunt.com/products/openai",
-      "summary": "An AI meeting assistant that acts on your next steps",
+      "id": "project_fb93d2a84feb",
+      "project_name": "PlainReq",
+      "url": "https://www.producthunt.com/products/plainreq",
+      "summary": "Local Git-native .http API client for VS Code & Cursor",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「An AI meeting assistant that acts on your next steps」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"An AI meeting assistant that acts on your next steps\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-23T05:49:32Z",
-      "updated_at": "2026-12-24T16:30:11Z",
+      "recommend_reason_zh": "体验它主打的「Local Git-native .http API client for VS Code & Cursor」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Local Git-native .http API client for VS Code & Cursor\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-24T01:44:01Z",
+      "updated_at": "2026-12-24T20:24:20Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-24T16:32:27.957735Z"
+      "observed_at": "2026-12-24T21:42:05.323221Z"
     },
     {
       "id": "project_8ce43c5a1e76",
@@ -43,7 +43,7 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-24T16:28:18.522403Z"
+      "observed_at": "2026-12-24T21:38:09.930431Z"
     },
     {
       "id": "project_42769fb9c785",
@@ -55,9 +55,9 @@
       "recommend_reason_zh": "体验它主打的「Give every coding agent its own copy of your cloud stack」，看看是否解决你当前的问题。",
       "recommend_reason_en": "Try what it promises (\"Give every coding agent its own copy of your cloud stack\") and see whether it solves a problem you have right now.",
       "published_at": "2026-12-23T18:20:09Z",
-      "updated_at": "2026-12-24T16:14:46Z",
+      "updated_at": "2026-12-24T20:36:05Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-24T16:32:27.957735Z"
+      "observed_at": "2026-12-24T21:42:05.323221Z"
     }
   ],
   "sources": [
@@ -66,15 +66,15 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 18,
-      "duration_ms": 271,
+      "duration_ms": 174,
       "error": null
     },
     {
       "site_id": "producthunt",
       "site_name": "Product Hunt",
       "ok": true,
-      "item_count": 48,
-      "duration_ms": 134,
+      "item_count": 47,
+      "duration_ms": 217,
       "error": null
     }
   ]
