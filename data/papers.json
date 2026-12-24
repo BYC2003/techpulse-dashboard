@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:42:58.827230+00:00",
+  "generated_at": "2026-12-24T22:03:44.194284+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -389,8 +389,8 @@
         ],
         "published_at": "2026-12-23T00:00:00+00:00",
         "upvotes": 192,
-        "comments": 6,
-        "discussion_score": 1932.91,
+        "comments": 7,
+        "discussion_score": 1934.91,
         "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, mul…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.39766",
@@ -412,9 +412,9 @@
           "Dong Li"
         ],
         "published_at": "2026-12-22T00:00:00+00:00",
-        "upvotes": 161,
-        "comments": 4,
-        "discussion_score": 1618.86,
+        "upvotes": 165,
+        "comments": 5,
+        "discussion_score": 1660.86,
         "summary": "MemoraX W1 memory-writing models use two-stage supervised and reinforcement learning with quality and length rewards to produce structured memories, while an Efficient Writer reduces serialized memory tokens and offline distillation enables mode switching.",
         "keywords": [
           "long-term memory systems",
@@ -600,9 +600,9 @@
           "Zhangxuan Gu"
         ],
         "published_at": "2026-12-23T00:00:00+00:00",
-        "upvotes": 52,
+        "upvotes": 53,
         "comments": 1,
-        "discussion_score": 522.91,
+        "discussion_score": 532.91,
         "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.39625",
