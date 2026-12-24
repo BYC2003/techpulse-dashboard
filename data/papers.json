@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:48:42.106696+00:00",
+  "generated_at": "2026-12-24T08:53:36.521536+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -375,65 +375,6 @@
     "source_url": "https://huggingface.co/papers",
     "items": [
       {
-        "id": "2612.34628",
-        "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-        "authors": [
-          "Xinglang Zhang",
-          "Hang Li",
-          "Donglin Bai",
-          "Yiqiu Guo",
-          "Xueting Han",
-          "Jing Bai"
-        ],
-        "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 201,
-        "comments": 11,
-        "discussion_score": 2032.85,
-        "summary": "Self-managing language model agent teams that collectively organize roles and shared context outperform independent, orchestrator-led, and fixed decentralized teams and can build an SMT solver that beats competition winners.",
-        "keywords": [
-          "language model agents",
-          "multi-agent systems",
-          "self-managing agent teams",
-          "orchestrator-led teams",
-          "fixed-size decentralized teams",
-          "shared context",
-          "ProgramBench",
-          "SWE-sweep"
-        ],
-        "url": "https://arxiv.org/abs/2612.34628",
-        "arxiv_url": "https://arxiv.org/abs/2612.34628",
-        "discussion_url": "https://huggingface.co/papers/2612.34628",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.33656",
-        "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-        "authors": [
-          "Maria Ivanova",
-          "Vitaly Kadulin",
-          "Dmitrii Babaev"
-        ],
-        "published_at": "2026-12-20T00:00:00+00:00",
-        "upvotes": 100,
-        "comments": 5,
-        "discussion_score": 1010.8,
-        "summary": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines.",
-        "keywords": [
-          "text-code embeddings",
-          "code retrieval benchmarks",
-          "LLM judge",
-          "LLM-supervised reranker",
-          "MegaCode",
-          "code search",
-          "positive (text",
-          "code) pairs"
-        ],
-        "url": "https://arxiv.org/abs/2612.33656",
-        "arxiv_url": "https://arxiv.org/abs/2612.33656",
-        "discussion_url": "https://huggingface.co/papers/2612.33656",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.36899",
         "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
         "authors": [
@@ -449,7 +390,7 @@
         "published_at": "2026-12-22T00:00:00+00:00",
         "upvotes": 97,
         "comments": 2,
-        "discussion_score": 974.9,
+        "discussion_score": 974.89,
         "summary": "WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding while preserving moderate task performance.",
         "keywords": [
           "desktop agents",
@@ -478,14 +419,47 @@
           "Chaoyou Fu"
         ],
         "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 87,
-        "comments": 4,
-        "discussion_score": 878.85,
+        "upvotes": 88,
+        "comments": 5,
+        "discussion_score": 890.84,
         "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. Firs…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.35593",
         "arxiv_url": "https://arxiv.org/abs/2612.35593",
         "discussion_url": "https://huggingface.co/papers/2612.35593",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.37536",
+        "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+        "authors": [
+          "Heng You",
+          "Jinyi Liu",
+          "Haoran Li",
+          "Yuanliang Zhu",
+          "Hao Wei",
+          "Xiaoyong Chen",
+          "Qiyu Wu",
+          "Dong Li"
+        ],
+        "published_at": "2026-12-22T00:00:00+00:00",
+        "upvotes": 81,
+        "comments": 3,
+        "discussion_score": 816.89,
+        "summary": "MemoraX W1 memory-writing models use two-stage supervised and reinforcement learning with quality and length rewards to produce structured memories, while an Efficient Writer reduces serialized memory tokens and offline distillation enables mode switching.",
+        "keywords": [
+          "long-term memory systems",
+          "memory writers",
+          "LLM",
+          "MemoraX-Text-Writer-1.0",
+          "MemoraX W1",
+          "Qwen3.5-9B",
+          "EvalFramework",
+          "MemoraX-MemBench"
+        ],
+        "url": "https://arxiv.org/abs/2612.37536",
+        "arxiv_url": "https://arxiv.org/abs/2612.37536",
+        "discussion_url": "https://huggingface.co/papers/2612.37536",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -500,7 +474,7 @@
         "published_at": "2026-12-21T00:00:00+00:00",
         "upvotes": 78,
         "comments": 2,
-        "discussion_score": 784.85,
+        "discussion_score": 784.84,
         "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON,…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.35514",
@@ -522,7 +496,7 @@
         "published_at": "2026-12-18T00:00:00+00:00",
         "upvotes": 56,
         "comments": 2,
-        "discussion_score": 564.71,
+        "discussion_score": 564.7,
         "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.30173",
@@ -531,80 +505,27 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.34577",
-        "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+        "id": "2612.39625",
+        "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
         "authors": [
-          "Yuheng Liu",
-          "Yuelin Xin",
-          "Baihan Yang",
-          "Chen Wang",
-          "Xin Lin",
-          "Tiexin Li",
-          "Xinke Li"
+          "Venus Team",
+          "Weizhi Chen",
+          "Sunhao Dai",
+          "Yong Deng",
+          "Jigang Ding",
+          "Changlong Gao",
+          "Xuanang Gao",
+          "Zhangxuan Gu"
         ],
-        "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 45,
-        "comments": 2,
-        "discussion_score": 454.85,
-        "summary": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry, assign materials, and set up lighting. It then renders the scene from the original camera viewpoints…",
+        "published_at": "2026-12-23T00:00:00+00:00",
+        "upvotes": 47,
+        "comments": 1,
+        "discussion_score": 472.93,
+        "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety…",
         "keywords": [],
-        "url": "https://arxiv.org/abs/2612.34577",
-        "arxiv_url": "https://arxiv.org/abs/2612.34577",
-        "discussion_url": "https://huggingface.co/papers/2612.34577",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.35234",
-        "title": "Keep Moving, Robot",
-        "authors": [
-          "Shihua Zhang",
-          "Zhenxiong Tan",
-          "Shizun Wang",
-          "Qiuhong Shen",
-          "Xinchao Wang"
-        ],
-        "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 43,
-        "comments": 3,
-        "discussion_score": 436.85,
-        "summary": "AsyncRUA is an asynchronous framework for vision-language robot-use agents that uses speculative forecasting, command correction, and motion blending to improve motion continuity and smoothness while maintaining comparable success rates.",
-        "keywords": [
-          "vision-language models (VLMs)",
-          "native robot-use agents (RUAs)",
-          "end-effector (EEF) command",
-          "synchronous loop",
-          "asynchronous framework",
-          "Speculative Forecasting",
-          "Command Correction",
-          "speculative decoding"
-        ],
-        "url": "https://arxiv.org/abs/2612.35234",
-        "arxiv_url": "https://arxiv.org/abs/2612.35234",
-        "discussion_url": "https://huggingface.co/papers/2612.35234",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.31362",
-        "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-        "authors": [
-          "Shengqiong Wu",
-          "Yu Zhao",
-          "Tianjie Ju",
-          "Jundong Xu",
-          "Bobo Li",
-          "Jingkang Yang",
-          "Shulin Tian",
-          "Daoan Zhang"
-        ],
-        "published_at": "2026-12-18T00:00:00+00:00",
-        "upvotes": 41,
-        "comments": 2,
-        "discussion_score": 414.71,
-        "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.31362",
-        "arxiv_url": "https://arxiv.org/abs/2612.31362",
-        "discussion_url": "https://huggingface.co/papers/2612.31362",
+        "url": "https://arxiv.org/abs/2612.39625",
+        "arxiv_url": "https://arxiv.org/abs/2612.39625",
+        "discussion_url": "https://huggingface.co/papers/2612.39625",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -620,14 +541,95 @@
           "Tao Chen"
         ],
         "published_at": "2026-12-22T00:00:00+00:00",
-        "upvotes": 39,
+        "upvotes": 41,
         "comments": 2,
-        "discussion_score": 394.9,
+        "discussion_score": 414.89,
         "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.37744",
         "arxiv_url": "https://arxiv.org/abs/2612.37744",
         "discussion_url": "https://huggingface.co/papers/2612.37744",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.36998",
+        "title": "Looping Can Improve LLM Self-Assessment",
+        "authors": [
+          "Shiyu Ni",
+          "Minghao Tang",
+          "Sunhao Dai",
+          "Jiafeng Guo",
+          "Keping Bi"
+        ],
+        "published_at": "2026-12-22T00:00:00+00:00",
+        "upvotes": 37,
+        "comments": 2,
+        "discussion_score": 374.89,
+        "summary": "Increasing recurrent computation in looped large language models improves confidence calibration and discrimination more cost-effectively than extending explicit reasoning, although overconfidence remains.",
+        "keywords": [
+          "large language models",
+          "self-assessment",
+          "overconfidence",
+          "explicit reasoning",
+          "looped LLMs",
+          "recurrent depth",
+          "recurrent computation",
+          "confidence calibration"
+        ],
+        "url": "https://arxiv.org/abs/2612.36998",
+        "arxiv_url": "https://arxiv.org/abs/2612.36998",
+        "discussion_url": "https://huggingface.co/papers/2612.36998",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.35410",
+        "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+        "authors": [
+          "Xintian Li",
+          "Zhishuai Zhang",
+          "Lu Jie"
+        ],
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "upvotes": 36,
+        "comments": 3,
+        "discussion_score": 366.84,
+        "summary": "A new benchmark evaluates LLM-generated analog circuit layouts beyond basic verification, showing that most passing layouts still degrade under physical stress tests, while concise guidelines reduce these losses more effectively than visual feedback or in-loop diagnostics.",
+        "keywords": [
+          "LLM-generated analog IC layouts",
+          "LLM agents",
+          "frontier models",
+          "non-frontier models",
+          "test-time interventions",
+          "visual feedback",
+          "in-loop stress diagnostics"
+        ],
+        "url": "https://arxiv.org/abs/2612.35410",
+        "arxiv_url": "https://arxiv.org/abs/2612.35410",
+        "discussion_url": "https://huggingface.co/papers/2612.35410",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.35428",
+        "title": "Intellect-4",
+        "authors": [
+          "Prime Intellect Team",
+          "Konstantin Ntounas",
+          "Mika Senghaas",
+          "Daniel Auras",
+          "Phi Nguyen",
+          "Fares Obeid",
+          "Garrett Goon",
+          "Florian Brand"
+        ],
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "upvotes": 36,
+        "comments": 3,
+        "discussion_score": 366.84,
+        "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: pri…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.35428",
+        "arxiv_url": "https://arxiv.org/abs/2612.35428",
+        "discussion_url": "https://huggingface.co/papers/2612.35428",
         "source": "Hugging Face Daily Papers"
       }
     ]
