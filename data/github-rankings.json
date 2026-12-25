@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:59:41.946713+00:00",
+  "generated_at": "2026-12-25T02:37:09.268461+00:00",
   "source": "GitHub Trending",
   "methodology": "抓取 GitHub 官方 Trending 页面，读取页面展示的周期新增 Star 与仓库信息。",
   "periods": {
@@ -15,7 +15,7 @@
           "url": "https://github.com/Leonxlnx/cinetic",
           "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
           "language": "TypeScript",
-          "total_stars": 12352,
+          "total_stars": 12376,
           "period_stars": 9476,
           "period_label": "本周新增 Star",
           "period_text": "9,476 stars this week"
@@ -28,7 +28,7 @@
           "url": "https://github.com/deepseek-ai/3FS",
           "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
           "language": "C++",
-          "total_stars": 12704,
+          "total_stars": 12707,
           "period_stars": 2094,
           "period_label": "本周新增 Star",
           "period_text": "2,094 stars this week"
@@ -41,7 +41,7 @@
           "url": "https://github.com/fastrepl/anarlog",
           "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
           "language": "Rust",
-          "total_stars": 14202,
+          "total_stars": 14220,
           "period_stars": 3757,
           "period_label": "本周新增 Star",
           "period_text": "3,757 stars this week"
@@ -54,7 +54,7 @@
           "url": "https://github.com/shanraisshan/claude-code-best-practice",
           "description": "from vibe coding to agentic engineering - practice makes claude perfect",
           "language": "HTML",
-          "total_stars": 75695,
+          "total_stars": 75700,
           "period_stars": 3798,
           "period_label": "本周新增 Star",
           "period_text": "3,798 stars this week"
@@ -67,7 +67,7 @@
           "url": "https://github.com/kalil0321/reverse-api-engineer",
           "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
           "language": "Python",
-          "total_stars": 10091,
+          "total_stars": 10153,
           "period_stars": 3416,
           "period_label": "本周新增 Star",
           "period_text": "3,416 stars this week"
@@ -80,7 +80,7 @@
           "url": "https://github.com/google-gemini/gemini-skills",
           "description": "Skills for the Gemini API, SDK and model/agent interactions",
           "language": "Python",
-          "total_stars": 8059,
+          "total_stars": 8063,
           "period_stars": 2406,
           "period_label": "本周新增 Star",
           "period_text": "2,406 stars this week"
@@ -93,7 +93,7 @@
           "url": "https://github.com/openai/plugins",
           "description": "OpenAI Plugins",
           "language": "JavaScript",
-          "total_stars": 13078,
+          "total_stars": 13081,
           "period_stars": 2416,
           "period_label": "本周新增 Star",
           "period_text": "2,416 stars this week"
@@ -106,7 +106,7 @@
           "url": "https://github.com/Ray-lea/Argus",
           "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
           "language": "Rust",
-          "total_stars": 36199,
+          "total_stars": 36245,
           "period_stars": 11887,
           "period_label": "本周新增 Star",
           "period_text": "11,887 stars this week"
@@ -119,7 +119,7 @@
           "url": "https://github.com/HKUDS/Vibe-Trading",
           "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
           "language": "Python",
-          "total_stars": 43443,
+          "total_stars": 43459,
           "period_stars": 3183,
           "period_label": "本周新增 Star",
           "period_text": "3,183 stars this week"
@@ -132,7 +132,7 @@
           "url": "https://github.com/sickn33/agentic-awesome-skills",
           "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
           "language": "Python",
-          "total_stars": 54921,
+          "total_stars": 54923,
           "period_stars": 3231,
           "period_label": "本周新增 Star",
           "period_text": "3,231 stars this week"
@@ -151,7 +151,7 @@
           "url": "https://github.com/BaaRai/ARTEX",
           "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
           "language": "Go",
-          "total_stars": 51720,
+          "total_stars": 51746,
           "period_stars": 33170,
           "period_label": "本月新增 Star",
           "period_text": "33,170 stars this month"
@@ -164,7 +164,7 @@
           "url": "https://github.com/p-e-w/heretic",
           "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
           "language": "Python",
-          "total_stars": 49842,
+          "total_stars": 49843,
           "period_stars": 7115,
           "period_label": "本月新增 Star",
           "period_text": "7,115 stars this month"
@@ -177,7 +177,7 @@
           "url": "https://github.com/openai/plugins",
           "description": "OpenAI Plugins",
           "language": "JavaScript",
-          "total_stars": 13078,
+          "total_stars": 13081,
           "period_stars": 4845,
           "period_label": "本月新增 Star",
           "period_text": "4,845 stars this month"
@@ -190,7 +190,7 @@
           "url": "https://github.com/stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
           "language": "TypeScript",
-          "total_stars": 210978,
+          "total_stars": 211085,
           "period_stars": 75633,
           "period_label": "本月新增 Star",
           "period_text": "75,633 stars this month"
@@ -203,7 +203,7 @@
           "url": "https://github.com/langbot-app/LangBot",
           "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Ge",
           "language": "Python",
-          "total_stars": 26939,
+          "total_stars": 26941,
           "period_stars": 7830,
           "period_label": "本月新增 Star",
           "period_text": "7,830 stars this month"
@@ -216,7 +216,7 @@
           "url": "https://github.com/mvanhorn/last30days-skill",
           "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
           "language": "Python",
-          "total_stars": 87375,
+          "total_stars": 87381,
           "period_stars": 13821,
           "period_label": "本月新增 Star",
           "period_text": "13,821 stars this month"
@@ -229,7 +229,7 @@
           "url": "https://github.com/VoltAgent/awesome-design-md",
           "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
           "language": "",
-          "total_stars": 145843,
+          "total_stars": 145861,
           "period_stars": 17222,
           "period_label": "本月新增 Star",
           "period_text": "17,222 stars this month"
@@ -242,7 +242,7 @@
           "url": "https://github.com/google-gemini/gemini-skills",
           "description": "Skills for the Gemini API, SDK and model/agent interactions",
           "language": "Python",
-          "total_stars": 8059,
+          "total_stars": 8063,
           "period_stars": 3352,
           "period_label": "本月新增 Star",
           "period_text": "3,352 stars this month"
@@ -255,7 +255,7 @@
           "url": "https://github.com/elementalsouls/Claude-BugHunter",
           "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
           "language": "Python",
-          "total_stars": 40773,
+          "total_stars": 40776,
           "period_stars": 20419,
           "period_label": "本月新增 Star",
           "period_text": "20,419 stars this month"
@@ -268,7 +268,7 @@
           "url": "https://github.com/MengTo/Skills",
           "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
           "language": "HTML",
-          "total_stars": 13903,
+          "total_stars": 13908,
           "period_stars": 5720,
           "period_label": "本月新增 Star",
           "period_text": "5,720 stars this month"
