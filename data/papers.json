@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:49:27.492094+00:00",
+  "generated_at": "2026-12-25T21:35:54.611467+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -390,7 +390,7 @@
         "published_at": "2026-12-23T00:00:00+00:00",
         "upvotes": 224,
         "comments": 11,
-        "discussion_score": 2262.87,
+        "discussion_score": 2262.86,
         "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, mul…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.39766",
@@ -414,7 +414,7 @@
         "published_at": "2026-12-22T00:00:00+00:00",
         "upvotes": 214,
         "comments": 7,
-        "discussion_score": 2154.82,
+        "discussion_score": 2154.81,
         "summary": "MemoraX W1 memory-writing models use two-stage supervised and reinforcement learning with quality and length rewards to produce structured memories, while an Efficient Writer reduces serialized memory tokens and offline distillation enables mode switching.",
         "keywords": [
           "long-term memory systems",
@@ -429,6 +429,63 @@
         "url": "https://arxiv.org/abs/2612.37536",
         "arxiv_url": "https://arxiv.org/abs/2612.37536",
         "discussion_url": "https://huggingface.co/papers/2612.37536",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.41450",
+        "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "authors": [
+          "Yuxuan Zhang",
+          "Haoxiang Cao",
+          "Weicheng Gu",
+          "Weichu Xie",
+          "Hao Zhang",
+          "Yiwen Xie",
+          "Zhishang Xiang",
+          "Junwen Miao"
+        ],
+        "published_at": "2026-12-24T00:00:00+00:00",
+        "upvotes": 100,
+        "comments": 1,
+        "discussion_score": 1002.91,
+        "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
+        "keywords": [
+          "recursive self-improvement",
+          "agent harnesses",
+          "language models",
+          "model weights",
+          "task trajectories",
+          "harness revision",
+          "held-out tasks",
+          "RSI lift"
+        ],
+        "url": "https://arxiv.org/abs/2612.41450",
+        "arxiv_url": "https://arxiv.org/abs/2612.41450",
+        "discussion_url": "https://huggingface.co/papers/2612.41450",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.41291",
+        "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+        "authors": [
+          "Yuanhang Xiao",
+          "Weijia Zhang",
+          "Qiyi Wang",
+          "Dongming Zhang",
+          "Zetao Lian",
+          "Ruiqi Chen",
+          "Yuhang Tian",
+          "Haozhe Wang"
+        ],
+        "published_at": "2026-12-24T00:00:00+00:00",
+        "upvotes": 95,
+        "comments": 1,
+        "discussion_score": 952.91,
+        "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.41291",
+        "arxiv_url": "https://arxiv.org/abs/2612.41291",
+        "discussion_url": "https://huggingface.co/papers/2612.41291",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -447,36 +504,12 @@
         "published_at": "2026-12-22T00:00:00+00:00",
         "upvotes": 94,
         "comments": 2,
-        "discussion_score": 944.82,
+        "discussion_score": 944.81,
         "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.37079",
         "arxiv_url": "https://arxiv.org/abs/2612.37079",
         "discussion_url": "https://huggingface.co/papers/2612.37079",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.41291",
-        "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-        "authors": [
-          "Yuanhang Xiao",
-          "Weijia Zhang",
-          "Qiyi Wang",
-          "Dongming Zhang",
-          "Zetao Lian",
-          "Ruiqi Chen",
-          "Yuhang Tian",
-          "Haozhe Wang"
-        ],
-        "published_at": "2026-12-24T00:00:00+00:00",
-        "upvotes": 91,
-        "comments": 1,
-        "discussion_score": 912.92,
-        "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.41291",
-        "arxiv_url": "https://arxiv.org/abs/2612.41291",
-        "discussion_url": "https://huggingface.co/papers/2612.41291",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -495,7 +528,7 @@
         "published_at": "2026-12-24T00:00:00+00:00",
         "upvotes": 77,
         "comments": 1,
-        "discussion_score": 772.92,
+        "discussion_score": 772.91,
         "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
         "keywords": [
           "foundation models",
@@ -525,7 +558,7 @@
         "published_at": "2026-12-19T00:00:00+00:00",
         "upvotes": 71,
         "comments": 1,
-        "discussion_score": 712.68,
+        "discussion_score": 712.67,
         "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an evi…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.32186",
@@ -572,7 +605,7 @@
         "published_at": "2026-12-19T00:00:00+00:00",
         "upvotes": 65,
         "comments": 4,
-        "discussion_score": 658.68,
+        "discussion_score": 658.67,
         "summary": "A gradient-projection method for LoRA-based multimodal continual instruction tuning reduces catastrophic forgetting by attenuating update components aligned with dominant recent gradient directions.",
         "keywords": [
           "Multimodal Large Language Models (MLLMs)",
@@ -605,36 +638,12 @@
         "published_at": "2026-12-23T00:00:00+00:00",
         "upvotes": 56,
         "comments": 3,
-        "discussion_score": 566.87,
+        "discussion_score": 566.86,
         "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.39625",
         "arxiv_url": "https://arxiv.org/abs/2612.39625",
         "discussion_url": "https://huggingface.co/papers/2612.39625",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.39353",
-        "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-        "authors": [
-          "Guanxu Chen",
-          "Qihao Lin",
-          "Jingyi Yang",
-          "Xiaoya Lu",
-          "Xuhao Hu",
-          "Bo Zhang",
-          "Xia Hu",
-          "Zhuan Shi"
-        ],
-        "published_at": "2026-12-23T00:00:00+00:00",
-        "upvotes": 47,
-        "comments": 1,
-        "discussion_score": 472.87,
-        "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.39353",
-        "arxiv_url": "https://arxiv.org/abs/2612.39353",
-        "discussion_url": "https://huggingface.co/papers/2612.39353",
         "source": "Hugging Face Daily Papers"
       }
     ]
