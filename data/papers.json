@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:37:16.684075+00:00",
+  "generated_at": "2026-12-25T08:57:44.735109+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Tianlin Qu"
         ],
         "published_at": "2026-12-23T00:00:00+00:00",
-        "upvotes": 199,
+        "upvotes": 212,
         "comments": 10,
-        "discussion_score": 2010.9,
+        "discussion_score": 2140.89,
         "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, mul…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.39766",
@@ -412,9 +412,9 @@
           "Dong Li"
         ],
         "published_at": "2026-12-22T00:00:00+00:00",
-        "upvotes": 189,
+        "upvotes": 212,
         "comments": 6,
-        "discussion_score": 1902.85,
+        "discussion_score": 2132.84,
         "summary": "MemoraX W1 memory-writing models use two-stage supervised and reinforcement learning with quality and length rewards to produce structured memories, while an Efficient Writer reduces serialized memory tokens and offline distillation enables mode switching.",
         "keywords": [
           "long-term memory systems",
@@ -432,39 +432,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.36899",
-        "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-        "authors": [
-          "DreamX Team",
-          "Yong Wang",
-          "Xiangxiang Chu",
-          "Ziyu Ma",
-          "Bin He",
-          "Xuecai Hu",
-          "Renda Li",
-          "Yiming Hu"
-        ],
-        "published_at": "2026-12-22T00:00:00+00:00",
-        "upvotes": 100,
-        "comments": 2,
-        "discussion_score": 1004.85,
-        "summary": "WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding while preserving moderate task performance.",
-        "keywords": [
-          "desktop agents",
-          "on-device models",
-          "cloud inference",
-          "long-horizon tasks",
-          "hybrid inference",
-          "cloud-only inference",
-          "model-specific working contexts",
-          "shared execution history"
-        ],
-        "url": "https://arxiv.org/abs/2612.36899",
-        "arxiv_url": "https://arxiv.org/abs/2612.36899",
-        "discussion_url": "https://huggingface.co/papers/2612.36899",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.37079",
         "title": "Parallelizing Flows for One-Pass Action Generation",
         "authors": [
@@ -478,36 +445,14 @@
           "Yuan Meng"
         ],
         "published_at": "2026-12-22T00:00:00+00:00",
-        "upvotes": 92,
+        "upvotes": 93,
         "comments": 2,
-        "discussion_score": 924.85,
+        "discussion_score": 934.84,
         "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.37079",
         "arxiv_url": "https://arxiv.org/abs/2612.37079",
         "discussion_url": "https://huggingface.co/papers/2612.37079",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.35593",
-        "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-        "authors": [
-          "Chang Nie",
-          "Xiaoyu Liu",
-          "Yuhao Ji",
-          "Shaoqi Dong",
-          "Yuxuan Du",
-          "Chaoyou Fu"
-        ],
-        "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 91,
-        "comments": 5,
-        "discussion_score": 920.8,
-        "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. Firs…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.35593",
-        "arxiv_url": "https://arxiv.org/abs/2612.35593",
-        "discussion_url": "https://huggingface.co/papers/2612.35593",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -524,9 +469,9 @@
           "Qi Duan"
         ],
         "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 65,
+        "upvotes": 67,
         "comments": 2,
-        "discussion_score": 654.8,
+        "discussion_score": 674.79,
         "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for c…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.35112",
@@ -547,9 +492,9 @@
           "Piotr Koniusz"
         ],
         "published_at": "2026-12-19T00:00:00+00:00",
-        "upvotes": 62,
+        "upvotes": 64,
         "comments": 4,
-        "discussion_score": 628.71,
+        "discussion_score": 648.7,
         "summary": "A gradient-projection method for LoRA-based multimodal continual instruction tuning reduces catastrophic forgetting by attenuating update components aligned with dominant recent gradient directions.",
         "keywords": [
           "Multimodal Large Language Models (MLLMs)",
@@ -567,26 +512,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.35514",
-        "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-        "authors": [
-          "Runpei Dong",
-          "Xialin He",
-          "Saurabh Gupta",
-          "C. Karen Liu"
-        ],
-        "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 60,
-        "comments": 2,
-        "discussion_score": 604.8,
-        "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON,…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.35514",
-        "arxiv_url": "https://arxiv.org/abs/2612.35514",
-        "discussion_url": "https://huggingface.co/papers/2612.35514",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.39625",
         "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
         "authors": [
@@ -600,9 +525,9 @@
           "Zhangxuan Gu"
         ],
         "published_at": "2026-12-23T00:00:00+00:00",
-        "upvotes": 54,
+        "upvotes": 55,
         "comments": 3,
-        "discussion_score": 546.9,
+        "discussion_score": 556.89,
         "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.39625",
@@ -611,25 +536,105 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.30173",
-        "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+        "id": "2612.32186",
+        "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
         "authors": [
-          "Wei Wang",
-          "Xinchen Yu",
-          "Junchen Zhu",
-          "Chunze Lin",
-          "Qing Luan",
-          "Li Yi"
+          "Mingfei Lu",
+          "Xixuan Hao",
+          "Zinuo Li",
+          "Xichong Zhang",
+          "Zhuo Cai"
         ],
-        "published_at": "2026-12-18T00:00:00+00:00",
-        "upvotes": 45,
-        "comments": 2,
-        "discussion_score": 454.66,
-        "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors…",
+        "published_at": "2026-12-19T00:00:00+00:00",
+        "upvotes": 52,
+        "comments": 1,
+        "discussion_score": 522.7,
+        "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an evi…",
         "keywords": [],
-        "url": "https://arxiv.org/abs/2612.30173",
-        "arxiv_url": "https://arxiv.org/abs/2612.30173",
-        "discussion_url": "https://huggingface.co/papers/2612.30173",
+        "url": "https://arxiv.org/abs/2612.32186",
+        "arxiv_url": "https://arxiv.org/abs/2612.32186",
+        "discussion_url": "https://huggingface.co/papers/2612.32186",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.31967",
+        "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+        "authors": [
+          "Cheng Yang",
+          "Youjin Wang",
+          "Kun Liu",
+          "Haiyuan Wan",
+          "Xiang Liu",
+          "Yufei Lu",
+          "Taiheng Pan",
+          "Jieheng Zhang"
+        ],
+        "published_at": "2026-12-24T00:00:00+00:00",
+        "upvotes": 51,
+        "comments": 1,
+        "discussion_score": 512.93,
+        "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
+        "keywords": [
+          "foundation models",
+          "prompted agents",
+          "multi-agent systems",
+          "agent organization",
+          "Organizational AGI",
+          "organizational work levels",
+          "maturity framework",
+          "organizational autonomy"
+        ],
+        "url": "https://arxiv.org/abs/2612.31967",
+        "arxiv_url": "https://arxiv.org/abs/2612.31967",
+        "discussion_url": "https://huggingface.co/papers/2612.31967",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.39353",
+        "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+        "authors": [
+          "Guanxu Chen",
+          "Qihao Lin",
+          "Jingyi Yang",
+          "Xiaoya Lu",
+          "Xuhao Hu",
+          "Bo Zhang",
+          "Xia Hu",
+          "Zhuan Shi"
+        ],
+        "published_at": "2026-12-23T00:00:00+00:00",
+        "upvotes": 44,
+        "comments": 1,
+        "discussion_score": 442.89,
+        "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.39353",
+        "arxiv_url": "https://arxiv.org/abs/2612.39353",
+        "discussion_url": "https://huggingface.co/papers/2612.39353",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.34004",
+        "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+        "authors": [
+          "Heqing Yang",
+          "Yang Yi",
+          "Zitong Bai",
+          "Xuanyu Yin",
+          "Fengjiao Chen",
+          "Zhe Tang",
+          "Qi Lv",
+          "Minzhe Niu"
+        ],
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "upvotes": 39,
+        "comments": 2,
+        "discussion_score": 394.79,
+        "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work tasks (EmbodiGrade-…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.34004",
+        "arxiv_url": "https://arxiv.org/abs/2612.34004",
+        "discussion_url": "https://huggingface.co/papers/2612.34004",
         "source": "Hugging Face Daily Papers"
       }
     ]
