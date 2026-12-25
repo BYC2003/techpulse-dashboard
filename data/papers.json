@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:35:54.611467+00:00",
+  "generated_at": "2026-12-25T22:55:20.586199+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -478,9 +478,9 @@
           "Haozhe Wang"
         ],
         "published_at": "2026-12-24T00:00:00+00:00",
-        "upvotes": 95,
+        "upvotes": 96,
         "comments": 1,
-        "discussion_score": 952.91,
+        "discussion_score": 962.91,
         "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.41291",
@@ -556,9 +556,9 @@
           "Zhuo Cai"
         ],
         "published_at": "2026-12-19T00:00:00+00:00",
-        "upvotes": 71,
+        "upvotes": 72,
         "comments": 1,
-        "discussion_score": 712.67,
+        "discussion_score": 722.67,
         "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an evi…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.32186",
@@ -580,9 +580,9 @@
           "Qi Duan"
         ],
         "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 67,
+        "upvotes": 68,
         "comments": 2,
-        "discussion_score": 674.77,
+        "discussion_score": 684.76,
         "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for c…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.35112",
