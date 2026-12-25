@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:31:10.762024+00:00",
+  "generated_at": "2026-12-25T16:32:17.841493+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Tianlin Qu"
         ],
         "published_at": "2026-12-23T00:00:00+00:00",
-        "upvotes": 215,
+        "upvotes": 224,
         "comments": 10,
-        "discussion_score": 2170.88,
+        "discussion_score": 2260.87,
         "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, mul…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.39766",
@@ -412,9 +412,9 @@
           "Dong Li"
         ],
         "published_at": "2026-12-22T00:00:00+00:00",
-        "upvotes": 213,
-        "comments": 6,
-        "discussion_score": 2142.84,
+        "upvotes": 214,
+        "comments": 7,
+        "discussion_score": 2154.82,
         "summary": "MemoraX W1 memory-writing models use two-stage supervised and reinforcement learning with quality and length rewards to produce structured memories, while an Efficient Writer reduces serialized memory tokens and offline distillation enables mode switching.",
         "keywords": [
           "long-term memory systems",
@@ -445,9 +445,9 @@
           "Yuan Meng"
         ],
         "published_at": "2026-12-22T00:00:00+00:00",
-        "upvotes": 93,
+        "upvotes": 94,
         "comments": 2,
-        "discussion_score": 934.84,
+        "discussion_score": 944.82,
         "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.37079",
@@ -456,59 +456,27 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.35112",
-        "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+        "id": "2612.41291",
+        "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
         "authors": [
-          "Huihui Xu",
-          "Lei Chen",
-          "Pengcheng Chen",
-          "Yirong Chen",
-          "Zhongxing Chen",
-          "Ziyang Chen",
-          "Ye Du",
-          "Qi Duan"
+          "Yuanhang Xiao",
+          "Weijia Zhang",
+          "Qiyi Wang",
+          "Dongming Zhang",
+          "Zetao Lian",
+          "Ruiqi Chen",
+          "Yuhang Tian",
+          "Haozhe Wang"
         ],
-        "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 67,
-        "comments": 2,
-        "discussion_score": 674.79,
-        "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for c…",
+        "published_at": "2026-12-24T00:00:00+00:00",
+        "upvotes": 86,
+        "comments": 1,
+        "discussion_score": 862.92,
+        "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We…",
         "keywords": [],
-        "url": "https://arxiv.org/abs/2612.35112",
-        "arxiv_url": "https://arxiv.org/abs/2612.35112",
-        "discussion_url": "https://huggingface.co/papers/2612.35112",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.32044",
-        "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-        "authors": [
-          "Chengxiang Huang",
-          "Haopeng Zhang",
-          "Yuzhe Han",
-          "Rui Dai",
-          "Kaikui Liu",
-          "Xiangxiang Chu",
-          "Piotr Koniusz"
-        ],
-        "published_at": "2026-12-19T00:00:00+00:00",
-        "upvotes": 64,
-        "comments": 4,
-        "discussion_score": 648.69,
-        "summary": "A gradient-projection method for LoRA-based multimodal continual instruction tuning reduces catastrophic forgetting by attenuating update components aligned with dominant recent gradient directions.",
-        "keywords": [
-          "Multimodal Large Language Models (MLLMs)",
-          "catastrophic forgetting",
-          "LoRA-based multimodal continual instruction tuning",
-          "diagonal Fisher information",
-          "LoRA parameters",
-          "shared high-sensitivity parameters",
-          "concentration of updates",
-          "dominant directions of recent gradients"
-        ],
-        "url": "https://arxiv.org/abs/2612.32044",
-        "arxiv_url": "https://arxiv.org/abs/2612.32044",
-        "discussion_url": "https://huggingface.co/papers/2612.32044",
+        "url": "https://arxiv.org/abs/2612.41291",
+        "arxiv_url": "https://arxiv.org/abs/2612.41291",
+        "discussion_url": "https://huggingface.co/papers/2612.41291",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -525,9 +493,9 @@
           "Jieheng Zhang"
         ],
         "published_at": "2026-12-24T00:00:00+00:00",
-        "upvotes": 63,
+        "upvotes": 76,
         "comments": 1,
-        "discussion_score": 632.93,
+        "discussion_score": 762.92,
         "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
         "keywords": [
           "foundation models",
@@ -555,14 +523,70 @@
           "Zhuo Cai"
         ],
         "published_at": "2026-12-19T00:00:00+00:00",
-        "upvotes": 57,
+        "upvotes": 71,
         "comments": 1,
-        "discussion_score": 572.69,
+        "discussion_score": 712.68,
         "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an evi…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.32186",
         "arxiv_url": "https://arxiv.org/abs/2612.32186",
         "discussion_url": "https://huggingface.co/papers/2612.32186",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.35112",
+        "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+        "authors": [
+          "Huihui Xu",
+          "Lei Chen",
+          "Pengcheng Chen",
+          "Yirong Chen",
+          "Zhongxing Chen",
+          "Ziyang Chen",
+          "Ye Du",
+          "Qi Duan"
+        ],
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "upvotes": 67,
+        "comments": 2,
+        "discussion_score": 674.78,
+        "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for c…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.35112",
+        "arxiv_url": "https://arxiv.org/abs/2612.35112",
+        "discussion_url": "https://huggingface.co/papers/2612.35112",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.32044",
+        "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+        "authors": [
+          "Chengxiang Huang",
+          "Haopeng Zhang",
+          "Yuzhe Han",
+          "Rui Dai",
+          "Kaikui Liu",
+          "Xiangxiang Chu",
+          "Piotr Koniusz"
+        ],
+        "published_at": "2026-12-19T00:00:00+00:00",
+        "upvotes": 65,
+        "comments": 4,
+        "discussion_score": 658.68,
+        "summary": "A gradient-projection method for LoRA-based multimodal continual instruction tuning reduces catastrophic forgetting by attenuating update components aligned with dominant recent gradient directions.",
+        "keywords": [
+          "Multimodal Large Language Models (MLLMs)",
+          "catastrophic forgetting",
+          "LoRA-based multimodal continual instruction tuning",
+          "diagonal Fisher information",
+          "LoRA parameters",
+          "shared high-sensitivity parameters",
+          "concentration of updates",
+          "dominant directions of recent gradients"
+        ],
+        "url": "https://arxiv.org/abs/2612.32044",
+        "arxiv_url": "https://arxiv.org/abs/2612.32044",
+        "discussion_url": "https://huggingface.co/papers/2612.32044",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -581,7 +605,7 @@
         "published_at": "2026-12-23T00:00:00+00:00",
         "upvotes": 56,
         "comments": 3,
-        "discussion_score": 566.88,
+        "discussion_score": 566.87,
         "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.39625",
@@ -603,38 +627,14 @@
           "Zhuan Shi"
         ],
         "published_at": "2026-12-23T00:00:00+00:00",
-        "upvotes": 45,
+        "upvotes": 47,
         "comments": 1,
-        "discussion_score": 452.88,
+        "discussion_score": 472.87,
         "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.39353",
         "arxiv_url": "https://arxiv.org/abs/2612.39353",
         "discussion_url": "https://huggingface.co/papers/2612.39353",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.34004",
-        "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-        "authors": [
-          "Heqing Yang",
-          "Yang Yi",
-          "Zitong Bai",
-          "Xuanyu Yin",
-          "Fengjiao Chen",
-          "Zhe Tang",
-          "Qi Lv",
-          "Minzhe Niu"
-        ],
-        "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 39,
-        "comments": 2,
-        "discussion_score": 394.79,
-        "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work tasks (EmbodiGrade-…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.34004",
-        "arxiv_url": "https://arxiv.org/abs/2612.34004",
-        "discussion_url": "https://huggingface.co/papers/2612.34004",
         "source": "Hugging Face Daily Papers"
       }
     ]
