@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:51:59.201144+00:00",
+  "generated_at": "2026-12-26T09:58:18.531004+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Tianlin Qu"
         ],
         "published_at": "2026-12-23T00:00:00+00:00",
-        "upvotes": 227,
+        "upvotes": 230,
         "comments": 11,
-        "discussion_score": 2292.84,
+        "discussion_score": 2322.84,
         "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, mul…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.39766",
@@ -445,9 +445,9 @@
           "Haozhe Wang"
         ],
         "published_at": "2026-12-24T00:00:00+00:00",
-        "upvotes": 135,
+        "upvotes": 136,
         "comments": 2,
-        "discussion_score": 1354.89,
+        "discussion_score": 1364.88,
         "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.41291",
@@ -469,9 +469,9 @@
           "Junwen Miao"
         ],
         "published_at": "2026-12-24T00:00:00+00:00",
-        "upvotes": 105,
+        "upvotes": 110,
         "comments": 2,
-        "discussion_score": 1054.89,
+        "discussion_score": 1104.88,
         "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
         "keywords": [
           "recursive self-improvement",
@@ -528,7 +528,7 @@
         "published_at": "2026-12-24T00:00:00+00:00",
         "upvotes": 79,
         "comments": 2,
-        "discussion_score": 794.89,
+        "discussion_score": 794.88,
         "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
         "keywords": [
           "foundation models",
@@ -556,9 +556,9 @@
           "Zhuo Cai"
         ],
         "published_at": "2026-12-19T00:00:00+00:00",
-        "upvotes": 73,
+        "upvotes": 75,
         "comments": 2,
-        "discussion_score": 734.65,
+        "discussion_score": 754.65,
         "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an evi…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.32186",
@@ -580,9 +580,9 @@
           "Qi Duan"
         ],
         "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 68,
+        "upvotes": 69,
         "comments": 2,
-        "discussion_score": 684.75,
+        "discussion_score": 694.74,
         "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for c…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.35112",
@@ -623,27 +623,24 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.39625",
-        "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+        "id": "2612.35524",
+        "title": "Omni-Agent: Harnessing Agents for Any Modality",
         "authors": [
-          "Venus Team",
-          "Weizhi Chen",
-          "Sunhao Dai",
-          "Yong Deng",
-          "Jigang Ding",
-          "Changlong Gao",
-          "Xuanang Gao",
-          "Zhangxuan Gu"
+          "Hao Fei",
+          "Mingyang Hao",
+          "Tianjie Ju",
+          "Bobo Li",
+          "Shengqiong Wu"
         ],
-        "published_at": "2026-12-23T00:00:00+00:00",
-        "upvotes": 56,
-        "comments": 3,
-        "discussion_score": 566.84,
-        "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety…",
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "upvotes": 58,
+        "comments": 1,
+        "discussion_score": 582.74,
+        "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation:…",
         "keywords": [],
-        "url": "https://arxiv.org/abs/2612.39625",
-        "arxiv_url": "https://arxiv.org/abs/2612.39625",
-        "discussion_url": "https://huggingface.co/papers/2612.39625",
+        "url": "https://arxiv.org/abs/2612.35524",
+        "arxiv_url": "https://arxiv.org/abs/2612.35524",
+        "discussion_url": "https://huggingface.co/papers/2612.35524",
         "source": "Hugging Face Daily Papers"
       }
     ]
