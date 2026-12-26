@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:55:14.234739+00:00",
+  "generated_at": "2026-12-26T01:40:04.970509+00:00",
   "source": "GitHub Trending",
   "methodology": "抓取 GitHub 官方 Trending 页面，读取页面展示的周期新增 Star 与仓库信息。",
   "periods": {
@@ -15,10 +15,10 @@
           "url": "https://github.com/Leonxlnx/cinetic",
           "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
           "language": "TypeScript",
-          "total_stars": 12871,
-          "period_stars": 9476,
+          "total_stars": 12958,
+          "period_stars": 9306,
           "period_label": "本周新增 Star",
-          "period_text": "9,476 stars this week"
+          "period_text": "9,306 stars this week"
         },
         {
           "rank": 2,
@@ -28,10 +28,10 @@
           "url": "https://github.com/deepseek-ai/3FS",
           "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
           "language": "C++",
-          "total_stars": 12806,
-          "period_stars": 2094,
+          "total_stars": 12809,
+          "period_stars": 2137,
           "period_label": "本周新增 Star",
-          "period_text": "2,094 stars this week"
+          "period_text": "2,137 stars this week"
         },
         {
           "rank": 3,
@@ -41,10 +41,10 @@
           "url": "https://github.com/kalil0321/reverse-api-engineer",
           "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
           "language": "Python",
-          "total_stars": 11435,
-          "period_stars": 3416,
+          "total_stars": 11581,
+          "period_stars": 4978,
           "period_label": "本周新增 Star",
-          "period_text": "3,416 stars this week"
+          "period_text": "4,978 stars this week"
         },
         {
           "rank": 4,
@@ -54,10 +54,10 @@
           "url": "https://github.com/fastrepl/anarlog",
           "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
           "language": "Rust",
-          "total_stars": 14450,
-          "period_stars": 3757,
+          "total_stars": 14465,
+          "period_stars": 4169,
           "period_label": "本周新增 Star",
-          "period_text": "3,757 stars this week"
+          "period_text": "4,169 stars this week"
         },
         {
           "rank": 5,
@@ -67,10 +67,10 @@
           "url": "https://github.com/shanraisshan/claude-code-best-practice",
           "description": "from vibe coding to agentic engineering - practice makes claude perfect",
           "language": "HTML",
-          "total_stars": 75884,
-          "period_stars": 3798,
+          "total_stars": 75911,
+          "period_stars": 2788,
           "period_label": "本周新增 Star",
-          "period_text": "3,798 stars this week"
+          "period_text": "2,788 stars this week"
         },
         {
           "rank": 6,
@@ -80,10 +80,10 @@
           "url": "https://github.com/NVIDIA/garak",
           "description": "the LLM vulnerability scanner",
           "language": "Python",
-          "total_stars": 13225,
-          "period_stars": 2487,
+          "total_stars": 13247,
+          "period_stars": 2675,
           "period_label": "本周新增 Star",
-          "period_text": "2,487 stars this week"
+          "period_text": "2,675 stars this week"
         },
         {
           "rank": 7,
@@ -93,49 +93,49 @@
           "url": "https://github.com/HKUDS/Vibe-Trading",
           "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
           "language": "Python",
-          "total_stars": 43720,
-          "period_stars": 3183,
+          "total_stars": 43739,
+          "period_stars": 3482,
           "period_label": "本周新增 Star",
-          "period_text": "3,183 stars this week"
+          "period_text": "3,482 stars this week"
         },
         {
           "rank": 8,
+          "full_name": "sickn33/agentic-awesome-skills",
+          "owner": "sickn33",
+          "repo": "agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "language": "Python",
+          "total_stars": 55065,
+          "period_stars": 3351,
+          "period_label": "本周新增 Star",
+          "period_text": "3,351 stars this week"
+        },
+        {
+          "rank": 9,
           "full_name": "Ray-lea/Argus",
           "owner": "Ray-lea",
           "repo": "Argus",
           "url": "https://github.com/Ray-lea/Argus",
           "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
           "language": "Rust",
-          "total_stars": 37291,
-          "period_stars": 11887,
+          "total_stars": 37382,
+          "period_stars": 11506,
           "period_label": "本周新增 Star",
-          "period_text": "11,887 stars this week"
+          "period_text": "11,506 stars this week"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "full_name": "immich-app/immich",
           "owner": "immich-app",
           "repo": "immich",
           "url": "https://github.com/immich-app/immich",
           "description": "High performance self-hosted photo and video management solution.",
           "language": "TypeScript",
-          "total_stars": 124092,
-          "period_stars": 2210,
+          "total_stars": 124119,
+          "period_stars": 2295,
           "period_label": "本周新增 Star",
-          "period_text": "2,210 stars this week"
-        },
-        {
-          "rank": 10,
-          "full_name": "anomalyco/rune",
-          "owner": "anomalyco",
-          "repo": "rune",
-          "url": "https://github.com/anomalyco/rune",
-          "description": "Rune: Native UI framework",
-          "language": "Rust",
-          "total_stars": 14663,
-          "period_stars": 3444,
-          "period_label": "本周新增 Star",
-          "period_text": "3,444 stars this week"
+          "period_text": "2,295 stars this week"
         }
       ]
     },
@@ -151,10 +151,10 @@
           "url": "https://github.com/BaaRai/ARTEX",
           "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
           "language": "Go",
-          "total_stars": 52773,
-          "period_stars": 33170,
+          "total_stars": 52859,
+          "period_stars": 32473,
           "period_label": "本月新增 Star",
-          "period_text": "33,170 stars this month"
+          "period_text": "32,473 stars this month"
         },
         {
           "rank": 2,
@@ -164,10 +164,10 @@
           "url": "https://github.com/jesdga95/basalt",
           "description": "Local inference engine optimized for NVIDIA Blackwell",
           "language": "C++",
-          "total_stars": 10007,
-          "period_stars": 7833,
+          "total_stars": 10036,
+          "period_stars": 7891,
           "period_label": "本月新增 Star",
-          "period_text": "7,833 stars this month"
+          "period_text": "7,891 stars this month"
         },
         {
           "rank": 3,
@@ -177,10 +177,10 @@
           "url": "https://github.com/p-e-w/heretic",
           "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
           "language": "Python",
-          "total_stars": 49919,
-          "period_stars": 7115,
+          "total_stars": 49925,
+          "period_stars": 6998,
           "period_label": "本月新增 Star",
-          "period_text": "7,115 stars this month"
+          "period_text": "6,998 stars this month"
         },
         {
           "rank": 4,
@@ -190,10 +190,10 @@
           "url": "https://github.com/openai/plugins",
           "description": "OpenAI Plugins",
           "language": "JavaScript",
-          "total_stars": 13169,
-          "period_stars": 4845,
+          "total_stars": 13177,
+          "period_stars": 4910,
           "period_label": "本月新增 Star",
-          "period_text": "4,845 stars this month"
+          "period_text": "4,910 stars this month"
         },
         {
           "rank": 5,
@@ -203,10 +203,10 @@
           "url": "https://github.com/stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
           "language": "TypeScript",
-          "total_stars": 213286,
-          "period_stars": 75633,
+          "total_stars": 213427,
+          "period_stars": 76589,
           "period_label": "本月新增 Star",
-          "period_text": "75,633 stars this month"
+          "period_text": "76,589 stars this month"
         },
         {
           "rank": 6,
@@ -216,10 +216,10 @@
           "url": "https://github.com/langbot-app/LangBot",
           "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Ge",
           "language": "Python",
-          "total_stars": 27111,
-          "period_stars": 7830,
+          "total_stars": 27129,
+          "period_stars": 7999,
           "period_label": "本月新增 Star",
-          "period_text": "7,830 stars this month"
+          "period_text": "7,999 stars this month"
         },
         {
           "rank": 7,
@@ -229,10 +229,10 @@
           "url": "https://github.com/MengTo/Skills",
           "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
           "language": "HTML",
-          "total_stars": 14035,
-          "period_stars": 5720,
+          "total_stars": 14049,
+          "period_stars": 5758,
           "period_label": "本月新增 Star",
-          "period_text": "5,720 stars this month"
+          "period_text": "5,758 stars this month"
         },
         {
           "rank": 8,
@@ -242,10 +242,10 @@
           "url": "https://github.com/VoltAgent/awesome-design-md",
           "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
           "language": "",
-          "total_stars": 146298,
-          "period_stars": 17222,
+          "total_stars": 146340,
+          "period_stars": 17655,
           "period_label": "本月新增 Star",
-          "period_text": "17,222 stars this month"
+          "period_text": "17,655 stars this month"
         },
         {
           "rank": 9,
@@ -255,10 +255,10 @@
           "url": "https://github.com/google-gemini/gemini-skills",
           "description": "Skills for the Gemini API, SDK and model/agent interactions",
           "language": "Python",
-          "total_stars": 8199,
-          "period_stars": 3352,
+          "total_stars": 8212,
+          "period_stars": 3447,
           "period_label": "本月新增 Star",
-          "period_text": "3,352 stars this month"
+          "period_text": "3,447 stars this month"
         },
         {
           "rank": 10,
@@ -268,10 +268,10 @@
           "url": "https://github.com/mksglu/context-mode",
           "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
           "language": "JavaScript",
-          "total_stars": 44487,
-          "period_stars": 10117,
+          "total_stars": 44496,
+          "period_stars": 10252,
           "period_label": "本月新增 Star",
-          "period_text": "10,117 stars this month"
+          "period_text": "10,252 stars this month"
         }
       ]
     }
