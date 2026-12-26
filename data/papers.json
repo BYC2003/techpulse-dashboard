@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:08:38.816306+00:00",
+  "generated_at": "2026-12-26T20:56:06.237343+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -447,7 +447,7 @@
         "published_at": "2026-12-24T00:00:00+00:00",
         "upvotes": 180,
         "comments": 5,
-        "discussion_score": 1810.87,
+        "discussion_score": 1810.86,
         "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
         "keywords": [
           "recursive self-improvement",
@@ -478,9 +478,9 @@
           "Haozhe Wang"
         ],
         "published_at": "2026-12-24T00:00:00+00:00",
-        "upvotes": 141,
-        "comments": 3,
-        "discussion_score": 1416.87,
+        "upvotes": 142,
+        "comments": 4,
+        "discussion_score": 1428.86,
         "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.41291",
@@ -600,9 +600,9 @@
           "Shengqiong Wu"
         ],
         "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 64,
+        "upvotes": 65,
         "comments": 1,
-        "discussion_score": 642.72,
+        "discussion_score": 652.72,
         "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation:…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.35524",
@@ -626,7 +626,7 @@
         "published_at": "2026-12-24T00:00:00+00:00",
         "upvotes": 59,
         "comments": 2,
-        "discussion_score": 594.87,
+        "discussion_score": 594.86,
         "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
         "keywords": [
           "foundation models",
