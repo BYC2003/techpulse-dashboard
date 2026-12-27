@@ -1,16 +1,16 @@
 {
   "schema": "global-intel-v1",
-  "generated_at": "2026-12-27T01:57:34Z",
+  "generated_at": "2026-12-27T01:57:55Z",
   "total_items": 180,
   "translated_new": 0,
-  "sources_ok": 25,
+  "sources_ok": 26,
   "sources_total": 27,
   "source_status": [
     {
       "source": "Google DeepMind",
       "industry": "ai",
-      "ok": false,
-      "error": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 12
     },
     {
       "source": "Hacker News",
