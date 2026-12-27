@@ -1,16 +1,16 @@
 {
   "schema": "global-intel-v1",
-  "generated_at": "2026-12-27T08:37:39Z",
+  "generated_at": "2026-12-27T08:42:54Z",
   "total_items": 180,
-  "translated_new": 28,
-  "sources_ok": 25,
+  "translated_new": 0,
+  "sources_ok": 26,
   "sources_total": 27,
   "source_status": [
     {
       "source": "Google DeepMind",
       "industry": "ai",
-      "ok": false,
-      "error": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 12
     },
     {
       "source": "Hacker News",
@@ -2066,6 +2066,19 @@
       },
       {
         "industry": "world",
+        "sub": "geo",
+        "source": "Al Jazeera",
+        "tag": "国际突发",
+        "title_en": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+        "summary_en": "UN migration agency says 5,000 people flee the town in a single day.",
+        "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+        "published_at": "2026-12-27T08:23:42Z",
+        "origin": "overseas",
+        "title_zh": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+        "summary_zh": "UN migration agency says 5,000 people flee the town in a single day."
+      },
+      {
+        "industry": "world",
         "sub": "breaking",
         "source": "BBC World",
         "tag": "BBC国际",
@@ -2271,19 +2284,6 @@
         "origin": "overseas",
         "title_zh": "以色列有针对性的袭击杀死贝鲁特附近真主党参谋长",
         "summary_zh": "以色列军方表示，对比拉尔·阿布·伊萨的袭击是为了“消除眼前的威胁”。"
-      },
-      {
-        "industry": "world",
-        "sub": "geo",
-        "source": "Al Jazeera",
-        "tag": "国际突发",
-        "title_en": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
-        "summary_en": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
-        "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
-        "published_at": "2026-12-27T02:30:37Z",
-        "origin": "overseas",
-        "title_zh": "苏丹东部战线是否会将埃塞俄比亚拖入更广泛的冲突？",
-        "summary_zh": "边境冲突引发了人们的担忧，即苏丹的战争可能会使埃塞俄比亚和其他地区大国陷入更广泛的对抗。"
       },
       {
         "industry": "world",
