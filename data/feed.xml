@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 27 Dec 2026 01:57:53 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 07:10:37 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors</title>
@@ -16,6 +16,54 @@
 <pubDate>Sat, 26 Dec 2026 20:43:11 +0000</pubDate>
 </item>
 <item>
+<title>何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知</title>
+<link>https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52</link>
+<guid isPermaLink="true">https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52</guid>
+<description>Daily Digest</description>
+<category>行业动态</category>
+<pubDate>Sun, 27 Dec 2026 03:33:35 +0000</pubDate>
+</item>
+<item>
+<title>OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You</title>
+<link>https://osaidefense.org</link>
+<guid isPermaLink="true">https://osaidefense.org</guid>
+<description>Hacker News 首页</description>
+<category>值得关注</category>
+<pubDate>Sun, 27 Dec 2026 04:16:32 +0000</pubDate>
+</item>
+<item>
+<title>google-gemini/demolab — 用于构建和重现 Gemini 模型演示的技能、提示和脚本 / google-gemini/demolab — Skills, prompts, and scripts used to build and reproduce Gemini model demos</title>
+<link>https://github.com/google-gemini/demolab</link>
+<guid isPermaLink="true">https://github.com/google-gemini/demolab</guid>
+<description>Skills, prompts, and scripts used to build and reproduce Gemini model demos（GitHub Trending）</description>
+<category>值得关注</category>
+<pubDate>Sun, 27 Dec 2026 07:10:37 +0000</pubDate>
+</item>
+<item>
+<title>AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor</title>
+<link>https://www.producthunt.com/products/second-brain-cloudflare</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/second-brain-cloudflare</guid>
+<description>One open-source memory for Claude, ChatGPT and Cursor（Product Hunt）</description>
+<category>值得关注</category>
+<pubDate>Sun, 27 Dec 2026 07:05:03 +0000</pubDate>
+</item>
+<item>
+<title>人类学/克劳德代码行动 / anthropics/claude-code-action</title>
+<link>https://github.com/anthropics/claude-code-action</link>
+<guid isPermaLink="true">https://github.com/anthropics/claude-code-action</guid>
+<description>GitHub Trending</description>
+<category>值得关注</category>
+<pubDate>Sun, 27 Dec 2026 07:10:37 +0000</pubDate>
+</item>
+<item>
+<title>GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries</title>
+<link>https://www.producthunt.com/products/openai</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/openai</guid>
+<description>OpenAI's security model for exploits, patches and binaries（Product Hunt）</description>
+<category>值得关注</category>
+<pubDate>Sun, 27 Dec 2026 07:02:03 +0000</pubDate>
+</item>
+<item>
 <title>约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 / Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
 <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
 <guid isPermaLink="true">https://epoch.ai/data-insights/laptop-open-models-eci-gap</guid>
@@ -24,36 +72,12 @@
 <pubDate>Sat, 26 Dec 2026 17:19:49 +0000</pubDate>
 </item>
 <item>
-<title>AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor</title>
-<link>https://www.producthunt.com/products/second-brain-cloudflare</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/second-brain-cloudflare</guid>
-<description>One open-source memory for Claude, ChatGPT and Cursor（Product Hunt）</description>
-<category>值得关注</category>
-<pubDate>Sun, 27 Dec 2026 01:56:59 +0000</pubDate>
-</item>
-<item>
-<title>google-gemini/demolab — 用于构建和重现 Gemini 模型演示的技能、提示和脚本 / google-gemini/demolab — Skills, prompts, and scripts used to build and reproduce Gemini model demos</title>
-<link>https://github.com/google-gemini/demolab</link>
-<guid isPermaLink="true">https://github.com/google-gemini/demolab</guid>
-<description>Skills, prompts, and scripts used to build and reproduce Gemini model demos（GitHub Trending）</description>
-<category>值得关注</category>
-<pubDate>Sun, 27 Dec 2026 01:57:53 +0000</pubDate>
-</item>
-<item>
-<title>美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models</title>
+<title>美国法案拟要求下载某些AI模型时进行身份核验</title>
 <link>https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models</link>
 <guid isPermaLink="true">https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models</guid>
-<description>Hacker News 首页</description>
+<description>www.biometricupdate.com</description>
 <category>值得关注</category>
-<pubDate>Sat, 26 Dec 2026 23:38:35 +0000</pubDate>
-</item>
-<item>
-<title>人类学/克劳德代码行动 / anthropics/claude-code-action</title>
-<link>https://github.com/anthropics/claude-code-action</link>
-<guid isPermaLink="true">https://github.com/anthropics/claude-code-action</guid>
-<description>GitHub Trending</description>
-<category>值得关注</category>
-<pubDate>Sun, 27 Dec 2026 01:57:53 +0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 02:55:38 +0000</pubDate>
 </item>
 <item>
 <title>Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT</title>
@@ -61,31 +85,7 @@
 <guid isPermaLink="true">https://www.producthunt.com/products/figma</guid>
 <description>Design, spec and hand off to code without leaving ChatGPT（Product Hunt）</description>
 <category>值得关注</category>
-<pubDate>Sun, 27 Dec 2026 01:37:05 +0000</pubDate>
-</item>
-<item>
-<title>GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries</title>
-<link>https://www.producthunt.com/products/openai</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/openai</guid>
-<description>OpenAI's security model for exploits, patches and binaries（Product Hunt）</description>
-<category>值得关注</category>
-<pubDate>Sun, 27 Dec 2026 01:37:05 +0000</pubDate>
-</item>
-<item>
-<title>原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道</title>
-<link>https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</link>
-<guid isPermaLink="true">https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</guid>
-<description>futurism.com</description>
-<category>值得关注</category>
-<pubDate>Sat, 26 Dec 2026 16:32:15 +0000</pubDate>
-</item>
-<item>
-<title>法学硕士在患者抵制下放弃安全医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance</title>
-<link>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</link>
-<guid isPermaLink="true">https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</guid>
-<description>Hacker News 首页</description>
-<category>值得关注</category>
-<pubDate>Sat, 26 Dec 2026 06:21:09 +0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 07:02:03 +0000</pubDate>
 </item>
 </channel>
 </rss>
