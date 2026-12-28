@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:57:31.446414Z",
+  "generated_at": "2026-12-28T06:22:01.893339Z",
   "window_hours": 48,
   "total_items": 20,
   "items": [
@@ -97,15 +97,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8417,
-      "importance": 0.8417,
-      "importance_score": 0.8417,
+      "score": 0.8408,
+      "importance": 0.8408,
+      "importance_score": 0.8408,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8039,
+        "recency": 0.7992,
         "story_heat": 0.25
       },
       "category": "official",
@@ -237,15 +237,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7834,
-      "importance": 0.7834,
-      "importance_score": 0.7834,
+      "score": 0.7827,
+      "importance": 0.7827,
+      "importance_score": 0.7827,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.6188,
+        "recency": 0.6152,
         "story_heat": 0.0
       },
       "category": "official",
@@ -312,6 +312,136 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_c652b8848018",
+      "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+      "url": "https://www.aibase.com/news/43134",
+      "primary_url": "https://www.aibase.com/news/43134",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "a16c5d61211b0be7b8c5a758fb955f830140bdf9",
+          "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "title_zh": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "title_en": null,
+          "title_original": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43134",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-28T06:22:01.893339Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "a16c5d61211b0be7b8c5a758fb955f830140bdf9",
+          "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "title_zh": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "title_en": null,
+          "title_original": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43134",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-28T06:22:01.893339Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T06:22:01.893339Z",
+      "latest_at": "2026-12-28T06:22:01.893339Z",
+      "primary_item": {
+        "id": "a16c5d61211b0be7b8c5a758fb955f830140bdf9",
+        "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+        "title_zh": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+        "title_en": null,
+        "title_original": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43134",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/43134",
+          "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/43134",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_98caaf248b10",
       "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
       "url": "https://www.aibase.com/news/43128",
@@ -334,7 +464,7 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-28T05:57:31.446414Z",
+          "published_at": "2026-12-28T06:22:01.893339Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -359,7 +489,7 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-28T05:57:31.446414Z",
+          "published_at": "2026-12-28T06:22:01.893339Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -382,8 +512,8 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-28T05:57:31.446414Z",
-      "latest_at": "2026-12-28T05:57:31.446414Z",
+      "earliest_at": "2026-12-28T06:22:01.893339Z",
+      "latest_at": "2026-12-28T06:22:01.893339Z",
       "primary_item": {
         "id": "e3cd095b20bdffccdf74abe795462e5f12f60067",
         "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
@@ -464,7 +594,7 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-28T05:57:31.446414Z",
+          "published_at": "2026-12-28T06:22:01.893339Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -489,7 +619,7 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-28T05:57:31.446414Z",
+          "published_at": "2026-12-28T06:22:01.893339Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -512,8 +642,8 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-28T05:57:31.446414Z",
-      "latest_at": "2026-12-28T05:57:31.446414Z",
+      "earliest_at": "2026-12-28T06:22:01.893339Z",
+      "latest_at": "2026-12-28T06:22:01.893339Z",
       "primary_item": {
         "id": "36e10a0fc9a0d9212b83e8df77846df1919de122",
         "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
@@ -558,135 +688,6 @@
           "claim_type": "reported",
           "basis_source": "AIbase",
           "basis_url": "https://www.aibase.com/news/43127",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_a00d04f47c3b",
-      "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
-      "url": "https://www.aibase.com/news/43123",
-      "primary_url": "https://www.aibase.com/news/43123",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
-          "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
-          "title_zh": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
-          "title_en": null,
-          "title_original": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43123",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-28T05:57:31.446414Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
-          "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
-          "title_zh": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
-          "title_en": null,
-          "title_original": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43123",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-28T05:57:31.446414Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-28T05:57:31.446414Z",
-      "latest_at": "2026-12-28T05:57:31.446414Z",
-      "primary_item": {
-        "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
-        "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
-        "title_zh": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
-        "title_en": null,
-        "title_original": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43123",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/43123",
-          "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/43123",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -910,15 +911,15 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.6938,
-      "importance": 0.6938,
-      "importance_score": 0.6938,
+      "score": 0.6929,
+      "importance": 0.6929,
+      "importance_score": 0.6929,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.54,
         "ai_relevance": 0.75,
-        "recency": 0.9057,
+        "recency": 0.9004,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -1025,6 +1026,135 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_a00d04f47c3b",
+      "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+      "url": "https://www.aibase.com/news/43123",
+      "primary_url": "https://www.aibase.com/news/43123",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
+          "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "title_zh": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "title_en": null,
+          "title_original": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43123",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-28T06:22:01.893339Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
+          "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "title_zh": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "title_en": null,
+          "title_original": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43123",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-28T06:22:01.893339Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T06:22:01.893339Z",
+      "latest_at": "2026-12-28T06:22:01.893339Z",
+      "primary_item": {
+        "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
+        "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+        "title_zh": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+        "title_en": null,
+        "title_original": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43123",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/43123",
+          "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/43123",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_c2f1e52aef5f",
       "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
       "url": "https://www.aibase.com/news/43124",
@@ -1047,7 +1177,7 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-28T05:57:31.446414Z",
+          "published_at": "2026-12-28T06:22:01.893339Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1072,7 +1202,7 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-28T05:57:31.446414Z",
+          "published_at": "2026-12-28T06:22:01.893339Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1095,8 +1225,8 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-28T05:57:31.446414Z",
-      "latest_at": "2026-12-28T05:57:31.446414Z",
+      "earliest_at": "2026-12-28T06:22:01.893339Z",
+      "latest_at": "2026-12-28T06:22:01.893339Z",
       "primary_item": {
         "id": "9202f741144636d53fe27b8604468159975b46e7",
         "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
@@ -1146,137 +1276,6 @@
         }
       ],
       "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_7be6223c7a73",
-      "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
-      "url": "https://www.aibase.com/news/43126",
-      "primary_url": "https://www.aibase.com/news/43126",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "d9280bdcdaa5b6e8d0ed518a99e9b35d92ff33c4",
-          "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
-          "title_zh": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
-          "title_en": null,
-          "title_original": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43126",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-28T05:57:31.446414Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "d9280bdcdaa5b6e8d0ed518a99e9b35d92ff33c4",
-          "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
-          "title_zh": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
-          "title_en": null,
-          "title_original": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43126",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-28T05:57:31.446414Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-28T05:57:31.446414Z",
-      "latest_at": "2026-12-28T05:57:31.446414Z",
-      "primary_item": {
-        "id": "d9280bdcdaa5b6e8d0ed518a99e9b35d92ff33c4",
-        "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
-        "title_zh": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
-        "title_en": null,
-        "title_original": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43126",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/43126",
-          "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/43126",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "监管、法律或政策口径需核对适用地区、生效日期和原文。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
@@ -1378,15 +1377,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6361,
-      "importance": 0.6361,
-      "importance_score": 0.6361,
+      "score": 0.6352,
+      "importance": 0.6352,
+      "importance_score": 0.6352,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5688,
         "source_tier": 0.58,
         "ai_relevance": 0.79,
-        "recency": 0.8603,
+        "recency": 0.8553,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1594,15 +1593,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6521,
-      "importance": 0.6521,
-      "importance_score": 0.6521,
+      "score": 0.6511,
+      "importance": 0.6511,
+      "importance_score": 0.6511,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.54,
         "ai_relevance": 0.75,
-        "recency": 0.9518,
+        "recency": 0.9462,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1689,29 +1688,29 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_3ac6c00f571d",
-      "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
-      "url": "https://www.aibase.com/news/43131",
-      "primary_url": "https://www.aibase.com/news/43131",
+      "story_id": "story_7be6223c7a73",
+      "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+      "url": "https://www.aibase.com/news/43126",
+      "primary_url": "https://www.aibase.com/news/43126",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "dd977330b33aa2f9adb3d4fa4b54e3be6fab4232",
-          "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
-          "title_zh": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+          "id": "d9280bdcdaa5b6e8d0ed518a99e9b35d92ff33c4",
+          "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+          "title_zh": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
           "title_en": null,
-          "title_original": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+          "title_original": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43131",
+          "url": "https://www.aibase.com/news/43126",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-28T05:57:31.446414Z",
+          "published_at": "2026-12-28T06:22:01.893339Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1722,21 +1721,21 @@
       ],
       "items": [
         {
-          "id": "dd977330b33aa2f9adb3d4fa4b54e3be6fab4232",
-          "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
-          "title_zh": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+          "id": "d9280bdcdaa5b6e8d0ed518a99e9b35d92ff33c4",
+          "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+          "title_zh": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
           "title_en": null,
-          "title_original": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+          "title_original": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43131",
+          "url": "https://www.aibase.com/news/43126",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-28T05:57:31.446414Z",
+          "published_at": "2026-12-28T06:22:01.893339Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1759,17 +1758,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-28T05:57:31.446414Z",
-      "latest_at": "2026-12-28T05:57:31.446414Z",
+      "earliest_at": "2026-12-28T06:22:01.893339Z",
+      "latest_at": "2026-12-28T06:22:01.893339Z",
       "primary_item": {
-        "id": "dd977330b33aa2f9adb3d4fa4b54e3be6fab4232",
-        "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
-        "title_zh": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+        "id": "d9280bdcdaa5b6e8d0ed518a99e9b35d92ff33c4",
+        "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+        "title_zh": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
         "title_en": null,
-        "title_original": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+        "title_original": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43131",
+        "url": "https://www.aibase.com/news/43126",
         "source": "AIbase",
         "source_name": "AIbase",
         "site_id": "aibase",
@@ -1791,8 +1790,8 @@
         {
           "source": "AIbase",
           "site_id": "aibase",
-          "url": "https://www.aibase.com/news/43131",
-          "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+          "url": "https://www.aibase.com/news/43126",
+          "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI 垂直源",
           "role": "primary_report",
@@ -1801,15 +1800,16 @@
       ],
       "key_claims": [
         {
-          "claim": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+          "claim": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
           "claim_type": "reported",
           "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/43131",
+          "basis_url": "https://www.aibase.com/news/43126",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
         "监管、法律或政策口径需核对适用地区、生效日期和原文。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
@@ -1860,7 +1860,7 @@
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-12-28T06:04:38.911000Z",
+          "published_at": "2026-12-28T06:26:33.632000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1905,7 +1905,7 @@
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-12-28T06:04:38.911000Z",
+          "published_at": "2026-12-28T06:26:33.632000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1927,8 +1927,8 @@
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-28T05:57:31.446414Z",
-      "latest_at": "2026-12-28T06:04:38.911000Z",
+      "earliest_at": "2026-12-28T06:22:01.893339Z",
+      "latest_at": "2026-12-28T06:26:33.632000Z",
       "primary_item": {
         "id": "cd3f8eb50d8d891b2f8e478186708b4b4bbd532e",
         "title": "google-gemini/demolab — 用于构建和重现 Gemini 模型演示的技能、提示和脚本 / google-gemini/demolab — Skills, prompts, and scripts used to build and reproduce Gemini model demos",
@@ -2005,29 +2005,29 @@
       "summary_missing": false
     },
     {
-      "story_id": "story_8de7665f2990",
-      "title": "我国人工智能法草案今日提请审议",
-      "url": "https://www.aibase.com/news/43132",
-      "primary_url": "https://www.aibase.com/news/43132",
+      "story_id": "story_3ac6c00f571d",
+      "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+      "url": "https://www.aibase.com/news/43131",
+      "primary_url": "https://www.aibase.com/news/43131",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "400e1172a476238c2a8b8c53d78d165cc3a7139e",
-          "title": "我国人工智能法草案今日提请审议",
-          "title_zh": "我国人工智能法草案今日提请审议",
+          "id": "dd977330b33aa2f9adb3d4fa4b54e3be6fab4232",
+          "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+          "title_zh": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
           "title_en": null,
-          "title_original": "我国人工智能法草案今日提请审议",
+          "title_original": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43132",
+          "url": "https://www.aibase.com/news/43131",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-28T05:57:31.446414Z",
+          "published_at": "2026-12-28T06:22:01.893339Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2038,21 +2038,21 @@
       ],
       "items": [
         {
-          "id": "400e1172a476238c2a8b8c53d78d165cc3a7139e",
-          "title": "我国人工智能法草案今日提请审议",
-          "title_zh": "我国人工智能法草案今日提请审议",
+          "id": "dd977330b33aa2f9adb3d4fa4b54e3be6fab4232",
+          "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+          "title_zh": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
           "title_en": null,
-          "title_original": "我国人工智能法草案今日提请审议",
+          "title_original": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43132",
+          "url": "https://www.aibase.com/news/43131",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-28T05:57:31.446414Z",
+          "published_at": "2026-12-28T06:22:01.893339Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2075,17 +2075,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-28T05:57:31.446414Z",
-      "latest_at": "2026-12-28T05:57:31.446414Z",
+      "earliest_at": "2026-12-28T06:22:01.893339Z",
+      "latest_at": "2026-12-28T06:22:01.893339Z",
       "primary_item": {
-        "id": "400e1172a476238c2a8b8c53d78d165cc3a7139e",
-        "title": "我国人工智能法草案今日提请审议",
-        "title_zh": "我国人工智能法草案今日提请审议",
+        "id": "dd977330b33aa2f9adb3d4fa4b54e3be6fab4232",
+        "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+        "title_zh": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
         "title_en": null,
-        "title_original": "我国人工智能法草案今日提请审议",
+        "title_original": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43132",
+        "url": "https://www.aibase.com/news/43131",
         "source": "AIbase",
         "source_name": "AIbase",
         "site_id": "aibase",
@@ -2107,8 +2107,8 @@
         {
           "source": "AIbase",
           "site_id": "aibase",
-          "url": "https://www.aibase.com/news/43132",
-          "title": "我国人工智能法草案今日提请审议",
+          "url": "https://www.aibase.com/news/43131",
+          "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI 垂直源",
           "role": "primary_report",
@@ -2117,15 +2117,16 @@
       ],
       "key_claims": [
         {
-          "claim": "我国人工智能法草案今日提请审议",
+          "claim": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
           "claim_type": "reported",
           "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/43132",
+          "basis_url": "https://www.aibase.com/news/43131",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
+        "监管、法律或政策口径需核对适用地区、生效日期和原文。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
@@ -2175,7 +2176,7 @@
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-12-28T06:04:38.911000Z",
+          "published_at": "2026-12-28T06:26:33.632000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2220,7 +2221,7 @@
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-12-28T06:04:38.911000Z",
+          "published_at": "2026-12-28T06:26:33.632000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2242,8 +2243,8 @@
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-28T05:57:31.446414Z",
-      "latest_at": "2026-12-28T06:04:38.911000Z",
+      "earliest_at": "2026-12-28T06:22:01.893339Z",
+      "latest_at": "2026-12-28T06:26:33.632000Z",
       "primary_item": {
         "id": "1f6b936d63d1a3a32e81d17374643ede6bbaf1ea",
         "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
@@ -2327,29 +2328,29 @@
       "summary_missing": false
     },
     {
-      "story_id": "story_cf9c5b11e828",
-      "title": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
-      "url": "https://www.aibase.com/news/43133",
-      "primary_url": "https://www.aibase.com/news/43133",
+      "story_id": "story_8de7665f2990",
+      "title": "我国人工智能法草案今日提请审议",
+      "url": "https://www.aibase.com/news/43132",
+      "primary_url": "https://www.aibase.com/news/43132",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "9013bb26b926d38d223f41d28f1f4c857dc4e4c2",
-          "title": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
-          "title_zh": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
+          "id": "400e1172a476238c2a8b8c53d78d165cc3a7139e",
+          "title": "我国人工智能法草案今日提请审议",
+          "title_zh": "我国人工智能法草案今日提请审议",
           "title_en": null,
-          "title_original": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
+          "title_original": "我国人工智能法草案今日提请审议",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43133",
+          "url": "https://www.aibase.com/news/43132",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-28T05:57:31.446414Z",
+          "published_at": "2026-12-28T06:22:01.893339Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2360,21 +2361,21 @@
       ],
       "items": [
         {
-          "id": "9013bb26b926d38d223f41d28f1f4c857dc4e4c2",
-          "title": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
-          "title_zh": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
+          "id": "400e1172a476238c2a8b8c53d78d165cc3a7139e",
+          "title": "我国人工智能法草案今日提请审议",
+          "title_zh": "我国人工智能法草案今日提请审议",
           "title_en": null,
-          "title_original": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
+          "title_original": "我国人工智能法草案今日提请审议",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43133",
+          "url": "https://www.aibase.com/news/43132",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-28T05:57:31.446414Z",
+          "published_at": "2026-12-28T06:22:01.893339Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2397,17 +2398,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-28T05:57:31.446414Z",
-      "latest_at": "2026-12-28T05:57:31.446414Z",
+      "earliest_at": "2026-12-28T06:22:01.893339Z",
+      "latest_at": "2026-12-28T06:22:01.893339Z",
       "primary_item": {
-        "id": "9013bb26b926d38d223f41d28f1f4c857dc4e4c2",
-        "title": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
-        "title_zh": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
+        "id": "400e1172a476238c2a8b8c53d78d165cc3a7139e",
+        "title": "我国人工智能法草案今日提请审议",
+        "title_zh": "我国人工智能法草案今日提请审议",
         "title_en": null,
-        "title_original": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
+        "title_original": "我国人工智能法草案今日提请审议",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43133",
+        "url": "https://www.aibase.com/news/43132",
         "source": "AIbase",
         "source_name": "AIbase",
         "site_id": "aibase",
@@ -2429,8 +2430,8 @@
         {
           "source": "AIbase",
           "site_id": "aibase",
-          "url": "https://www.aibase.com/news/43133",
-          "title": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
+          "url": "https://www.aibase.com/news/43132",
+          "title": "我国人工智能法草案今日提请审议",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI 垂直源",
           "role": "primary_report",
@@ -2439,16 +2440,15 @@
       ],
       "key_claims": [
         {
-          "claim": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
+          "claim": "我国人工智能法草案今日提请审议",
           "claim_type": "reported",
           "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/43133",
+          "basis_url": "https://www.aibase.com/news/43132",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
@@ -2550,15 +2550,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6018,
-      "importance": 0.6018,
-      "importance_score": 0.6018,
+      "score": 0.6008,
+      "importance": 0.6008,
+      "importance_score": 0.6008,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.54,
         "ai_relevance": 0.71,
-        "recency": 0.9034,
+        "recency": 0.8981,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2768,15 +2768,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5391,
-      "importance": 0.5391,
-      "importance_score": 0.5391,
+      "score": 0.5382,
+      "importance": 0.5382,
+      "importance_score": 0.5382,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8238,
+        "recency": 0.819,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2956,15 +2956,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5388,
-      "importance": 0.5388,
-      "importance_score": 0.5388,
+      "score": 0.5377,
+      "importance": 0.5377,
+      "importance_score": 0.5377,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9609,
+        "recency": 0.9553,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -3134,15 +3134,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5388,
-      "importance": 0.5388,
-      "importance_score": 0.5388,
+      "score": 0.5377,
+      "importance": 0.5377,
+      "importance_score": 0.5377,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9609,
+        "recency": 0.9553,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -3220,130 +3220,130 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_6cf91f35383d",
-      "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
-      "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-      "primary_url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
+      "story_id": "story_0803ea6a2b9d",
+      "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+      "url": "https://github.com/openai/whisper",
+      "primary_url": "https://github.com/openai/whisper",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
       "sources": [
         {
-          "id": "ab63d3452e617fac104bf905eff191932749d745",
-          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
-          "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
-          "title_en": null,
-          "title_original": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
-          "summary": null,
+          "id": "dfa12f3929dbc9a9296694e8eaaf0b361f9a254b",
+          "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "title_zh": "openai/whisper — 通过大规模弱监督的鲁棒语音识别",
+          "title_en": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "title_original": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
           "recommend_reason_zh": null,
-          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "source_tier_rank": 5,
-          "published_at": "2026-12-28T01:35:35.643000Z",
+          "url": "https://github.com/openai/whisper",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "source_tier": "community",
+          "source_tier_label": "开源项目",
+          "source_tier_rank": 2,
+          "published_at": null,
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "dad880b73a992afc20e3a6c6c4edcce873afac0f",
-          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider / The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
-          "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
-          "title_en": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
-          "title_original": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "id": "3cf75e23e36354f4e251a6c122fb6988324311f0",
+          "title": "openai /      whisper",
+          "title_zh": null,
+          "title_en": "openai /      whisper",
+          "title_original": "openai /      whisper",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "url": "https://github.com/openai/whisper",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-12-27T16:54:40Z",
+          "published_at": "2026-12-28T06:26:33.632000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
+        "GitHub Trending",
+        "github"
       ],
       "items": [
         {
-          "id": "ab63d3452e617fac104bf905eff191932749d745",
-          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
-          "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
-          "title_en": null,
-          "title_original": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
-          "summary": null,
+          "id": "dfa12f3929dbc9a9296694e8eaaf0b361f9a254b",
+          "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "title_zh": "openai/whisper — 通过大规模弱监督的鲁棒语音识别",
+          "title_en": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "title_original": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
           "recommend_reason_zh": null,
-          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "source_tier_rank": 5,
-          "published_at": "2026-12-28T01:35:35.643000Z",
+          "url": "https://github.com/openai/whisper",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "source_tier": "community",
+          "source_tier_label": "开源项目",
+          "source_tier_rank": 2,
+          "published_at": null,
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "dad880b73a992afc20e3a6c6c4edcce873afac0f",
-          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider / The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
-          "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
-          "title_en": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
-          "title_original": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "id": "3cf75e23e36354f4e251a6c122fb6988324311f0",
+          "title": "openai /      whisper",
+          "title_zh": null,
+          "title_en": "openai /      whisper",
+          "title_original": "openai /      whisper",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "url": "https://github.com/openai/whisper",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "source_tier_rank": 5,
-          "published_at": "2026-12-27T16:54:40Z",
+          "published_at": "2026-12-28T06:26:33.632000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5348,
-      "importance": 0.5348,
-      "importance_score": 0.5348,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
-        "source_tier": 0.32,
+        "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9389,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T16:54:40Z",
-      "latest_at": "2026-12-28T01:35:35.643000Z",
+      "earliest_at": "2026-12-28T06:22:01.893339Z",
+      "latest_at": "2026-12-28T06:26:33.632000Z",
       "primary_item": {
-        "id": "ab63d3452e617fac104bf905eff191932749d745",
-        "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
-        "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
-        "title_en": null,
-        "title_original": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
-        "summary": null,
+        "id": "dfa12f3929dbc9a9296694e8eaaf0b361f9a254b",
+        "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+        "title_zh": "openai/whisper — 通过大规模弱监督的鲁棒语音识别",
+        "title_en": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+        "title_original": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+        "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
         "recommend_reason_zh": null,
-        "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-        "source": "www.businessinsider.com",
-        "source_name": "Buzzing",
-        "site_id": "buzzing",
-        "source_tier": "discussion",
-        "source_tier_label": "热议参考"
+        "url": "https://github.com/openai/whisper",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending",
+        "site_id": "github_trending",
+        "source_tier": "community",
+        "source_tier_label": "开源项目"
       },
       "claim_status": "reported",
       "claim_status_label": "媒体报道",
@@ -3353,25 +3353,25 @@
       "primary_source_url": null,
       "official_source_present": false,
       "verification_level": "single_report",
-      "verification_score": 43,
+      "verification_score": 48,
       "review_required": true,
       "publish_ready": false,
       "source_chain": [
         {
-          "source": "www.businessinsider.com",
-          "site_id": "buzzing",
-          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
-          "source_tier": "discussion",
-          "source_tier_label": "热议参考",
-          "role": "aggregator",
-          "is_aggregator": true
+          "source": "GitHub Trending",
+          "site_id": "github_trending",
+          "url": "https://github.com/openai/whisper",
+          "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "source_tier": "community",
+          "source_tier_label": "社区发现",
+          "role": "primary_report",
+          "is_aggregator": false
         },
         {
-          "source": "Business Insider",
-          "site_id": "techurls",
-          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider / The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "source": "github",
+          "site_id": "newsnow",
+          "url": "https://github.com/openai/whisper",
+          "title": "openai /      whisper",
           "source_tier": "discussion",
           "source_tier_label": "热议参考",
           "role": "aggregator",
@@ -3380,22 +3380,29 @@
       ],
       "key_claims": [
         {
-          "claim": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "claim": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
           "claim_type": "reported",
-          "basis_source": "www.businessinsider.com",
-          "basis_url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "basis_source": "GitHub Trending",
+          "basis_url": "https://github.com/openai/whisper",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        },
+        {
+          "claim": "Robust Speech Recognition via Large-Scale Weak Supervision",
+          "claim_type": "reported",
+          "basis_source": "GitHub Trending",
+          "basis_url": "https://github.com/openai/whisper",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
         "社区榜单或产品发现页不等于官方发布，不能直接当成已确认新闻。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。"
       ],
       "independent_source_count": 1,
       "repost_count": 1,
-      "summary_missing": true
+      "summary_missing": false
     }
   ]
 }
