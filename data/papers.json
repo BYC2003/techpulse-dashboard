@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:21:25.424332+00:00",
+  "generated_at": "2026-12-28T17:50:08.379602+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -390,7 +390,7 @@
         "published_at": "2026-12-24T00:00:00+00:00",
         "upvotes": 240,
         "comments": 8,
-        "discussion_score": 2416.78,
+        "discussion_score": 2416.77,
         "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.41291",
@@ -471,7 +471,7 @@
         "published_at": "2026-12-24T00:00:00+00:00",
         "upvotes": 192,
         "comments": 10,
-        "discussion_score": 1940.78,
+        "discussion_score": 1940.77,
         "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
         "keywords": [
           "recursive self-improvement",
@@ -526,9 +526,9 @@
           "Xiang Bai"
         ],
         "published_at": "2026-12-24T00:00:00+00:00",
-        "upvotes": 81,
+        "upvotes": 82,
         "comments": 2,
-        "discussion_score": 814.78,
+        "discussion_score": 824.77,
         "summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder called StreamLink.",
         "keywords": [
           "multimodal large language models (MLLMs)",
@@ -635,7 +635,7 @@
         "published_at": "2026-12-24T00:00:00+00:00",
         "upvotes": 62,
         "comments": 3,
-        "discussion_score": 626.78,
+        "discussion_score": 626.77,
         "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
         "keywords": [
           "foundation models",
