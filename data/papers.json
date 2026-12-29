@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:04:53.424478+00:00",
+  "generated_at": "2026-12-29T22:12:53.307031+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -388,9 +388,9 @@
           "Haozhe Wang"
         ],
         "published_at": "2026-12-27T00:00:00+00:00",
-        "upvotes": 252,
+        "upvotes": 253,
         "comments": 8,
-        "discussion_score": 2536.87,
+        "discussion_score": 2546.86,
         "summary": "Coding agents now build playable 3D games over many turns of dialogue, where users add new requirements and revise or withdraw earlier ones. When a feature disappears, the agent may have followed a request to remove it or broken it while adding something else. Testing only the latest request can miss the loss. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. We track when each requiremen…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.41291",
@@ -412,9 +412,9 @@
           "Junwen Miao"
         ],
         "published_at": "2026-12-24T00:00:00+00:00",
-        "upvotes": 200,
+        "upvotes": 201,
         "comments": 11,
-        "discussion_score": 2022.73,
+        "discussion_score": 2032.72,
         "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
         "keywords": [
           "recursive self-improvement",
@@ -447,7 +447,7 @@
         "published_at": "2026-12-24T00:00:00+00:00",
         "upvotes": 96,
         "comments": 3,
-        "discussion_score": 966.73,
+        "discussion_score": 966.72,
         "summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder called StreamLink.",
         "keywords": [
           "multimodal large language models (MLLMs)",
@@ -475,9 +475,9 @@
           "Zhuo Cai"
         ],
         "published_at": "2026-12-19T00:00:00+00:00",
-        "upvotes": 84,
+        "upvotes": 85,
         "comments": 2,
-        "discussion_score": 844.49,
+        "discussion_score": 854.48,
         "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an evi…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.32186",
@@ -496,9 +496,9 @@
           "Shengqiong Wu"
         ],
         "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 74,
+        "upvotes": 75,
         "comments": 3,
-        "discussion_score": 746.58,
+        "discussion_score": 756.57,
         "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation:…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.35524",
@@ -520,9 +520,9 @@
           "Jieheng Zhang"
         ],
         "published_at": "2026-12-24T00:00:00+00:00",
-        "upvotes": 64,
+        "upvotes": 65,
         "comments": 3,
-        "discussion_score": 646.73,
+        "discussion_score": 656.72,
         "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
         "keywords": [
           "foundation models",
@@ -540,6 +540,30 @@
         "source": "Hugging Face Daily Papers"
       },
       {
+        "id": "2612.44721",
+        "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+        "authors": [
+          "Haoxing Chen",
+          "Kun Chen",
+          "Xueyi Chen",
+          "Zhiyu Cui",
+          "Jinjie Gu",
+          "Zhangxuan Gu",
+          "Yuge Huang",
+          "Yilei Jiang"
+        ],
+        "published_at": "2026-12-28T00:00:00+00:00",
+        "upvotes": 62,
+        "comments": 1,
+        "discussion_score": 622.91,
+        "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.44721",
+        "arxiv_url": "https://arxiv.org/abs/2612.44721",
+        "discussion_url": "https://huggingface.co/papers/2612.44721",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2612.34357",
         "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
         "authors": [
@@ -553,7 +577,7 @@
         "published_at": "2026-12-21T00:00:00+00:00",
         "upvotes": 60,
         "comments": 2,
-        "discussion_score": 604.58,
+        "discussion_score": 604.57,
         "summary": "Angle-Scheduled Muon replaces Muon's implicit step decay with an explicit angular-step schedule that scales updates relative to current weight norms, improving language modeling and image classification with minimal overhead.",
         "keywords": [
           "Muon",
@@ -568,30 +592,6 @@
         "url": "https://arxiv.org/abs/2612.34357",
         "arxiv_url": "https://arxiv.org/abs/2612.34357",
         "discussion_url": "https://huggingface.co/papers/2612.34357",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.44721",
-        "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
-        "authors": [
-          "Haoxing Chen",
-          "Kun Chen",
-          "Xueyi Chen",
-          "Zhiyu Cui",
-          "Jinjie Gu",
-          "Zhangxuan Gu",
-          "Yuge Huang",
-          "Yilei Jiang"
-        ],
-        "published_at": "2026-12-28T00:00:00+00:00",
-        "upvotes": 59,
-        "comments": 1,
-        "discussion_score": 592.92,
-        "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.44721",
-        "arxiv_url": "https://arxiv.org/abs/2612.44721",
-        "discussion_url": "https://huggingface.co/papers/2612.44721",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -610,7 +610,7 @@
         "published_at": "2026-12-23T00:00:00+00:00",
         "upvotes": 50,
         "comments": 2,
-        "discussion_score": 504.68,
+        "discussion_score": 504.67,
         "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.39353",
@@ -634,7 +634,7 @@
         "published_at": "2026-12-24T00:00:00+00:00",
         "upvotes": 38,
         "comments": 2,
-        "discussion_score": 384.73,
+        "discussion_score": 384.72,
         "summary": "PixRenderer is a VAE-free streaming generative renderer that uses structure conditioning and direct feature-to-pixel decoding to achieve faster, lower-memory, controllable photorealistic rendering without sacrificing quality.",
         "keywords": [
           "generative reference renderers",
