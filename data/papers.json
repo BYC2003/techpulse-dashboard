@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:56:22.621711+00:00",
+  "generated_at": "2026-12-29T07:48:38.525049+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -387,11 +387,11 @@
           "Yuhang Tian",
           "Haozhe Wang"
         ],
-        "published_at": "2026-12-24T00:00:00+00:00",
-        "upvotes": 240,
+        "published_at": "2026-12-27T00:00:00+00:00",
+        "upvotes": 243,
         "comments": 8,
-        "discussion_score": 2416.76,
-        "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We…",
+        "discussion_score": 2446.89,
+        "summary": "Coding agents now build playable 3D games over many turns of dialogue, where users add new requirements and revise or withdraw earlier ones. When a feature disappears, the agent may have followed a request to remove it or broken it while adding something else. Testing only the latest request can miss the loss. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. We track when each requiremen…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.41291",
         "arxiv_url": "https://arxiv.org/abs/2612.41291",
@@ -414,45 +414,12 @@
         "published_at": "2026-12-23T00:00:00+00:00",
         "upvotes": 237,
         "comments": 12,
-        "discussion_score": 2394.71,
+        "discussion_score": 2394.7,
         "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, mul…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.39766",
         "arxiv_url": "https://arxiv.org/abs/2612.39766",
         "discussion_url": "https://huggingface.co/papers/2612.39766",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.37536",
-        "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-        "authors": [
-          "Heng You",
-          "Jinyi Liu",
-          "Haoran Li",
-          "Yuanliang Zhu",
-          "Hao Wei",
-          "Xiaoyong Chen",
-          "Qiyu Wu",
-          "Dong Li"
-        ],
-        "published_at": "2026-12-22T00:00:00+00:00",
-        "upvotes": 224,
-        "comments": 11,
-        "discussion_score": 2262.66,
-        "summary": "MemoraX W1 memory-writing models use two-stage supervised and reinforcement learning with quality and length rewards to produce structured memories, while an Efficient Writer reduces serialized memory tokens and offline distillation enables mode switching.",
-        "keywords": [
-          "long-term memory systems",
-          "memory writers",
-          "LLM",
-          "MemoraX-Text-Writer-1.0",
-          "MemoraX W1",
-          "Qwen3.5-9B",
-          "EvalFramework",
-          "MemoraX-MemBench"
-        ],
-        "url": "https://arxiv.org/abs/2612.37536",
-        "arxiv_url": "https://arxiv.org/abs/2612.37536",
-        "discussion_url": "https://huggingface.co/papers/2612.37536",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -469,9 +436,9 @@
           "Junwen Miao"
         ],
         "published_at": "2026-12-24T00:00:00+00:00",
-        "upvotes": 193,
-        "comments": 10,
-        "discussion_score": 1950.76,
+        "upvotes": 194,
+        "comments": 11,
+        "discussion_score": 1962.75,
         "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
         "keywords": [
           "recursive self-improvement",
@@ -486,6 +453,39 @@
         "url": "https://arxiv.org/abs/2612.41450",
         "arxiv_url": "https://arxiv.org/abs/2612.41450",
         "discussion_url": "https://huggingface.co/papers/2612.41450",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.41456",
+        "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+        "authors": [
+          "Yiran Guan",
+          "Cheng Wang",
+          "Yuhan Liu",
+          "Pei Fu",
+          "Zhenbo Luo",
+          "Jian Luan",
+          "Dingkang Liang",
+          "Xiang Bai"
+        ],
+        "published_at": "2026-12-24T00:00:00+00:00",
+        "upvotes": 91,
+        "comments": 3,
+        "discussion_score": 916.75,
+        "summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder called StreamLink.",
+        "keywords": [
+          "multimodal large language models (MLLMs)",
+          "3D reconstruction",
+          "streaming spatial reasoning",
+          "prediction heads",
+          "dense depth",
+          "camera pose",
+          "hidden states",
+          "causal pass"
+        ],
+        "url": "https://arxiv.org/abs/2612.41456",
+        "arxiv_url": "https://arxiv.org/abs/2612.41456",
+        "discussion_url": "https://huggingface.co/papers/2612.41456",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -504,45 +504,12 @@
         "published_at": "2026-12-22T00:00:00+00:00",
         "upvotes": 91,
         "comments": 2,
-        "discussion_score": 914.66,
+        "discussion_score": 914.65,
         "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.37079",
         "arxiv_url": "https://arxiv.org/abs/2612.37079",
         "discussion_url": "https://huggingface.co/papers/2612.37079",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.41456",
-        "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-        "authors": [
-          "Yiran Guan",
-          "Cheng Wang",
-          "Yuhan Liu",
-          "Pei Fu",
-          "Zhenbo Luo",
-          "Jian Luan",
-          "Dingkang Liang",
-          "Xiang Bai"
-        ],
-        "published_at": "2026-12-24T00:00:00+00:00",
-        "upvotes": 85,
-        "comments": 3,
-        "discussion_score": 856.76,
-        "summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder called StreamLink.",
-        "keywords": [
-          "multimodal large language models (MLLMs)",
-          "3D reconstruction",
-          "streaming spatial reasoning",
-          "prediction heads",
-          "dense depth",
-          "camera pose",
-          "hidden states",
-          "causal pass"
-        ],
-        "url": "https://arxiv.org/abs/2612.41456",
-        "arxiv_url": "https://arxiv.org/abs/2612.41456",
-        "discussion_url": "https://huggingface.co/papers/2612.41456",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -558,7 +525,7 @@
         "published_at": "2026-12-19T00:00:00+00:00",
         "upvotes": 81,
         "comments": 2,
-        "discussion_score": 814.52,
+        "discussion_score": 814.51,
         "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an evi…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.32186",
@@ -577,9 +544,9 @@
           "Shengqiong Wu"
         ],
         "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 70,
+        "upvotes": 73,
         "comments": 3,
-        "discussion_score": 706.62,
+        "discussion_score": 736.6,
         "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation:…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.35524",
@@ -602,7 +569,7 @@
         "published_at": "2026-12-19T00:00:00+00:00",
         "upvotes": 65,
         "comments": 4,
-        "discussion_score": 658.52,
+        "discussion_score": 658.51,
         "summary": "A gradient-projection method for LoRA-based multimodal continual instruction tuning reduces catastrophic forgetting by attenuating update components aligned with dominant recent gradient directions.",
         "keywords": [
           "Multimodal Large Language Models (MLLMs)",
@@ -635,7 +602,7 @@
         "published_at": "2026-12-24T00:00:00+00:00",
         "upvotes": 63,
         "comments": 3,
-        "discussion_score": 636.76,
+        "discussion_score": 636.75,
         "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
         "keywords": [
           "foundation models",
@@ -650,6 +617,37 @@
         "url": "https://arxiv.org/abs/2612.31967",
         "arxiv_url": "https://arxiv.org/abs/2612.31967",
         "discussion_url": "https://huggingface.co/papers/2612.31967",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.34357",
+        "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+        "authors": [
+          "Chengxiang Huang",
+          "Haopeng Zhang",
+          "Rui Dai",
+          "Kaikui Liu",
+          "Xiangxiang Chu",
+          "Piotr Koniusz"
+        ],
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "upvotes": 56,
+        "comments": 2,
+        "discussion_score": 564.6,
+        "summary": "Angle-Scheduled Muon replaces Muon's implicit step decay with an explicit angular-step schedule that scales updates relative to current weight norms, improving language modeling and image classification with minimal overhead.",
+        "keywords": [
+          "Muon",
+          "orthogonalized momentum",
+          "matrix update",
+          "learning rate",
+          "weight norms",
+          "update norms",
+          "implicit step decay",
+          "angular step"
+        ],
+        "url": "https://arxiv.org/abs/2612.34357",
+        "arxiv_url": "https://arxiv.org/abs/2612.34357",
+        "discussion_url": "https://huggingface.co/papers/2612.34357",
         "source": "Hugging Face Daily Papers"
       }
     ]
