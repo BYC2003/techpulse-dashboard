@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:23:00.156099+00:00",
+  "generated_at": "2026-12-30T10:04:00.250366+00:00",
   "source": "GitHub Trending",
   "methodology": "抓取 GitHub 官方 Trending 页面，读取页面展示的周期新增 Star 与仓库信息。",
   "periods": {
@@ -15,7 +15,7 @@
           "url": "https://github.com/Thysrael/Horizon",
           "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
           "language": "Python",
-          "total_stars": 24091,
+          "total_stars": 24306,
           "period_stars": 7285,
           "period_label": "本周新增 Star",
           "period_text": "7,285 stars this week"
@@ -28,7 +28,7 @@
           "url": "https://github.com/NVIDIA/NOCA",
           "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
           "language": "Python",
-          "total_stars": 14631,
+          "total_stars": 14746,
           "period_stars": 7007,
           "period_label": "本周新增 Star",
           "period_text": "7,007 stars this week"
@@ -41,7 +41,7 @@
           "url": "https://github.com/kalil0321/reverse-api-engineer",
           "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
           "language": "Python",
-          "total_stars": 15570,
+          "total_stars": 15668,
           "period_stars": 8120,
           "period_label": "本周新增 Star",
           "period_text": "8,120 stars this week"
@@ -54,7 +54,7 @@
           "url": "https://github.com/0x0funky/agent-sprite-forge",
           "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
           "language": "Python",
-          "total_stars": 13642,
+          "total_stars": 14122,
           "period_stars": 5225,
           "period_label": "本周新增 Star",
           "period_text": "5,225 stars this week"
@@ -67,7 +67,7 @@
           "url": "https://github.com/hacksider/Deep-Live-Cam",
           "description": "real time face swap and one-click video deepfake with only a single image",
           "language": "Python",
-          "total_stars": 103311,
+          "total_stars": 103420,
           "period_stars": 2906,
           "period_label": "本周新增 Star",
           "period_text": "2,906 stars this week"
@@ -80,7 +80,7 @@
           "url": "https://github.com/Leonxlnx/cinetic",
           "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
           "language": "TypeScript",
-          "total_stars": 15925,
+          "total_stars": 16054,
           "period_stars": 5743,
           "period_label": "本周新增 Star",
           "period_text": "5,743 stars this week"
@@ -93,7 +93,7 @@
           "url": "https://github.com/google/GNM",
           "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
           "language": "Python",
-          "total_stars": 11468,
+          "total_stars": 11524,
           "period_stars": 3589,
           "period_label": "本周新增 Star",
           "period_text": "3,589 stars this week"
@@ -106,7 +106,7 @@
           "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
           "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
           "language": "Python",
-          "total_stars": 176020,
+          "total_stars": 176175,
           "period_stars": 8920,
           "period_label": "本周新增 Star",
           "period_text": "8,920 stars this week"
@@ -119,7 +119,7 @@
           "url": "https://github.com/mlflow/mlflow",
           "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
           "language": "Python",
-          "total_stars": 30889,
+          "total_stars": 30901,
           "period_stars": 1505,
           "period_label": "本周新增 Star",
           "period_text": "1,505 stars this week"
@@ -132,7 +132,7 @@
           "url": "https://github.com/fastrepl/anarlog",
           "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
           "language": "Rust",
-          "total_stars": 15383,
+          "total_stars": 15406,
           "period_stars": 2379,
           "period_label": "本周新增 Star",
           "period_text": "2,379 stars this week"
@@ -151,7 +151,7 @@
           "url": "https://github.com/BitterSecurity/Decepticon",
           "description": "Autonomous Hacking Agent for Red Team",
           "language": "Python",
-          "total_stars": 30826,
+          "total_stars": 31129,
           "period_stars": 22629,
           "period_label": "本月新增 Star",
           "period_text": "22,629 stars this month"
@@ -164,7 +164,7 @@
           "url": "https://github.com/google-gemini/demolab",
           "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
           "language": "JavaScript",
-          "total_stars": 11945,
+          "total_stars": 11987,
           "period_stars": 9343,
           "period_label": "本月新增 Star",
           "period_text": "9,343 stars this month"
@@ -177,7 +177,7 @@
           "url": "https://github.com/jesdga95/basalt",
           "description": "Local inference engine optimized for NVIDIA Blackwell",
           "language": "C++",
-          "total_stars": 11067,
+          "total_stars": 11102,
           "period_stars": 8607,
           "period_label": "本月新增 Star",
           "period_text": "8,607 stars this month"
@@ -190,7 +190,7 @@
           "url": "https://github.com/BaaRai/ARTEX",
           "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
           "language": "Go",
-          "total_stars": 58598,
+          "total_stars": 58892,
           "period_stars": 32580,
           "period_label": "本月新增 Star",
           "period_text": "32,580 stars this month"
@@ -203,7 +203,7 @@
           "url": "https://github.com/stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
           "language": "TypeScript",
-          "total_stars": 223915,
+          "total_stars": 224604,
           "period_stars": 78849,
           "period_label": "本月新增 Star",
           "period_text": "78,849 stars this month"
@@ -216,7 +216,7 @@
           "url": "https://github.com/langbot-app/LangBot",
           "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Ge",
           "language": "Python",
-          "total_stars": 27957,
+          "total_stars": 27998,
           "period_stars": 8715,
           "period_label": "本月新增 Star",
           "period_text": "8,715 stars this month"
@@ -229,7 +229,7 @@
           "url": "https://github.com/openai/plugins",
           "description": "OpenAI Plugins",
           "language": "JavaScript",
-          "total_stars": 13596,
+          "total_stars": 13615,
           "period_stars": 5229,
           "period_label": "本月新增 Star",
           "period_text": "5,229 stars this month"
@@ -242,7 +242,7 @@
           "url": "https://github.com/VoltAgent/awesome-design-md",
           "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
           "language": "",
-          "total_stars": 148971,
+          "total_stars": 149090,
           "period_stars": 19330,
           "period_label": "本月新增 Star",
           "period_text": "19,330 stars this month"
@@ -255,7 +255,7 @@
           "url": "https://github.com/google-gemini/gemini-skills",
           "description": "Skills for the Gemini API, SDK and model/agent interactions",
           "language": "Python",
-          "total_stars": 8690,
+          "total_stars": 8708,
           "period_stars": 3807,
           "period_label": "本月新增 Star",
           "period_text": "3,807 stars this month"
@@ -268,7 +268,7 @@
           "url": "https://github.com/mksglu/context-mode",
           "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
           "language": "JavaScript",
-          "total_stars": 45251,
+          "total_stars": 45272,
           "period_stars": 10840,
           "period_label": "本月新增 Star",
           "period_text": "10,840 stars this month"
