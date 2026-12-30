@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:25:32.727239+00:00",
+  "generated_at": "2026-12-30T23:00:18.340887+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -421,9 +421,9 @@
           "Zhiyue Zhao"
         ],
         "published_at": "2026-12-28T00:00:00+00:00",
-        "upvotes": 131,
+        "upvotes": 147,
         "comments": 1,
-        "discussion_score": 1312.86,
+        "discussion_score": 1472.86,
         "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based p…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.45408",
@@ -478,9 +478,9 @@
           "Yunqiao Yang"
         ],
         "published_at": "2026-12-28T00:00:00+00:00",
-        "upvotes": 87,
+        "upvotes": 88,
         "comments": 1,
-        "discussion_score": 872.86,
+        "discussion_score": 882.86,
         "summary": "A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.",
         "keywords": [
           "interactive video generation",
@@ -507,9 +507,9 @@
           "Tiancheng Zhao"
         ],
         "published_at": "2026-12-28T00:00:00+00:00",
-        "upvotes": 84,
+        "upvotes": 86,
         "comments": 3,
-        "discussion_score": 846.86,
+        "discussion_score": 866.86,
         "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fix…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.44245",
