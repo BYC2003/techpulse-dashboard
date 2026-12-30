@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:10:07.026201+00:00",
+  "generated_at": "2026-12-30T17:39:45.612188+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -441,27 +441,36 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.44721",
-        "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+        "id": "2612.45409",
+        "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
         "authors": [
-          "Haoxing Chen",
-          "Kun Chen",
-          "Xueyi Chen",
-          "Zhiyu Cui",
-          "Jinjie Gu",
-          "Zhangxuan Gu",
-          "Yuge Huang",
-          "Yilei Jiang"
+          "Yanghao Wang",
+          "Hongrui Wang",
+          "Dong Liang",
+          "Yiling Kuang",
+          "Bowen Dong",
+          "Rongjin Guo",
+          "Leung Ka Chun",
+          "Yunqiao Yang"
         ],
         "published_at": "2026-12-28T00:00:00+00:00",
-        "upvotes": 78,
+        "upvotes": 85,
         "comments": 1,
-        "discussion_score": 782.87,
-        "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.44721",
-        "arxiv_url": "https://arxiv.org/abs/2612.44721",
-        "discussion_url": "https://huggingface.co/papers/2612.44721",
+        "discussion_score": 852.87,
+        "summary": "A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.",
+        "keywords": [
+          "interactive video generation",
+          "multimodal conditioning",
+          "real-time generation",
+          "audiovisual avatar generation",
+          "synchronized speech and video",
+          "bidirectional MiniMax-H3 backbone",
+          "causal autoregressive generation",
+          "teacher forcing"
+        ],
+        "url": "https://arxiv.org/abs/2612.45409",
+        "arxiv_url": "https://arxiv.org/abs/2612.45409",
+        "discussion_url": "https://huggingface.co/papers/2612.45409",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -474,9 +483,9 @@
           "Tiancheng Zhao"
         ],
         "published_at": "2026-12-28T00:00:00+00:00",
-        "upvotes": 76,
+        "upvotes": 83,
         "comments": 2,
-        "discussion_score": 764.87,
+        "discussion_score": 834.87,
         "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fix…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.44245",
@@ -498,14 +507,38 @@
           "Zhiyue Zhao"
         ],
         "published_at": "2026-12-28T00:00:00+00:00",
-        "upvotes": 75,
+        "upvotes": 81,
         "comments": 1,
-        "discussion_score": 752.87,
+        "discussion_score": 812.87,
         "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based p…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.45408",
         "arxiv_url": "https://arxiv.org/abs/2612.45408",
         "discussion_url": "https://huggingface.co/papers/2612.45408",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.44721",
+        "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+        "authors": [
+          "Haoxing Chen",
+          "Kun Chen",
+          "Xueyi Chen",
+          "Zhiyu Cui",
+          "Jinjie Gu",
+          "Zhangxuan Gu",
+          "Yuge Huang",
+          "Yilei Jiang"
+        ],
+        "published_at": "2026-12-28T00:00:00+00:00",
+        "upvotes": 79,
+        "comments": 1,
+        "discussion_score": 792.87,
+        "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.44721",
+        "arxiv_url": "https://arxiv.org/abs/2612.44721",
+        "discussion_url": "https://huggingface.co/papers/2612.44721",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -540,39 +573,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.45409",
-        "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-        "authors": [
-          "Yanghao Wang",
-          "Hongrui Wang",
-          "Dong Liang",
-          "Yiling Kuang",
-          "Bowen Dong",
-          "Rongjin Guo",
-          "Leung Ka Chun",
-          "Yunqiao Yang"
-        ],
-        "published_at": "2026-12-28T00:00:00+00:00",
-        "upvotes": 59,
-        "comments": 1,
-        "discussion_score": 592.87,
-        "summary": "A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.",
-        "keywords": [
-          "interactive video generation",
-          "multimodal conditioning",
-          "real-time generation",
-          "audiovisual avatar generation",
-          "synchronized speech and video",
-          "bidirectional MiniMax-H3 backbone",
-          "causal autoregressive generation",
-          "teacher forcing"
-        ],
-        "url": "https://arxiv.org/abs/2612.45409",
-        "arxiv_url": "https://arxiv.org/abs/2612.45409",
-        "discussion_url": "https://huggingface.co/papers/2612.45409",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.43788",
         "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
         "authors": [
@@ -587,7 +587,7 @@
         "published_at": "2026-12-27T00:00:00+00:00",
         "upvotes": 44,
         "comments": 2,
-        "discussion_score": 444.83,
+        "discussion_score": 444.82,
         "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.43788",
@@ -643,7 +643,7 @@
         "published_at": "2026-12-23T00:00:00+00:00",
         "upvotes": 33,
         "comments": 3,
-        "discussion_score": 336.64,
+        "discussion_score": 336.63,
         "summary": "Talk2Switch and SHINE let robots respond to spoken task revisions without resetting the environment, using shared scene memory and self-improvement to raise instruction and interaction success.",
         "keywords": [
           "vision-language-action (VLA)",
