@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:39:14.865833+00:00",
+  "generated_at": "2026-12-30T02:51:11.547639+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -390,7 +390,7 @@
         "published_at": "2026-12-27T00:00:00+00:00",
         "upvotes": 253,
         "comments": 8,
-        "discussion_score": 2546.86,
+        "discussion_score": 2546.85,
         "summary": "Coding agents now build playable 3D games over many turns of dialogue, where users add new requirements and revise or withdraw earlier ones. When a feature disappears, the agent may have followed a request to remove it or broken it while adding something else. Testing only the latest request can miss the loss. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. We track when each requiremen…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.41291",
@@ -445,9 +445,9 @@
           "Xiang Bai"
         ],
         "published_at": "2026-12-24T00:00:00+00:00",
-        "upvotes": 96,
+        "upvotes": 97,
         "comments": 3,
-        "discussion_score": 966.71,
+        "discussion_score": 976.71,
         "summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder called StreamLink.",
         "keywords": [
           "multimodal large language models (MLLMs)",
@@ -462,48 +462,6 @@
         "url": "https://arxiv.org/abs/2612.41456",
         "arxiv_url": "https://arxiv.org/abs/2612.41456",
         "discussion_url": "https://huggingface.co/papers/2612.41456",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.32186",
-        "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-        "authors": [
-          "Mingfei Lu",
-          "Xixuan Hao",
-          "Zinuo Li",
-          "Xichong Zhang",
-          "Zhuo Cai"
-        ],
-        "published_at": "2026-12-19T00:00:00+00:00",
-        "upvotes": 85,
-        "comments": 2,
-        "discussion_score": 854.48,
-        "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an evi…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.32186",
-        "arxiv_url": "https://arxiv.org/abs/2612.32186",
-        "discussion_url": "https://huggingface.co/papers/2612.32186",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.35524",
-        "title": "Omni-Agent: Harnessing Agents for Any Modality",
-        "authors": [
-          "Hao Fei",
-          "Mingyang Hao",
-          "Tianjie Ju",
-          "Bobo Li",
-          "Shengqiong Wu"
-        ],
-        "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 75,
-        "comments": 3,
-        "discussion_score": 756.57,
-        "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation:…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.35524",
-        "arxiv_url": "https://arxiv.org/abs/2612.35524",
-        "discussion_url": "https://huggingface.co/papers/2612.35524",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -553,9 +511,9 @@
           "Yilei Jiang"
         ],
         "published_at": "2026-12-28T00:00:00+00:00",
-        "upvotes": 63,
+        "upvotes": 65,
         "comments": 1,
-        "discussion_score": 632.91,
+        "discussion_score": 652.9,
         "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.44721",
@@ -610,7 +568,7 @@
         "published_at": "2026-12-23T00:00:00+00:00",
         "upvotes": 50,
         "comments": 2,
-        "discussion_score": 504.67,
+        "discussion_score": 504.66,
         "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.39353",
@@ -649,6 +607,63 @@
         "url": "https://arxiv.org/abs/2612.41443",
         "arxiv_url": "https://arxiv.org/abs/2612.41443",
         "discussion_url": "https://huggingface.co/papers/2612.41443",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.41368",
+        "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+        "authors": [
+          "Yingxin Li",
+          "Mingqiao Liu",
+          "Kaiyu Jiang",
+          "Yiyang Fan",
+          "Muxi Diao",
+          "Lele Yang",
+          "Chunyang Li",
+          "Xikai Liu"
+        ],
+        "published_at": "2026-12-24T00:00:00+00:00",
+        "upvotes": 34,
+        "comments": 6,
+        "discussion_score": 352.71,
+        "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool,…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.41368",
+        "arxiv_url": "https://arxiv.org/abs/2612.41368",
+        "discussion_url": "https://huggingface.co/papers/2612.41368",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.37610",
+        "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+        "authors": [
+          "Geyi Fan",
+          "Yuji Wang",
+          "Yi Su",
+          "Tong Zhang",
+          "Shilin Ma",
+          "Mu Lin",
+          "Peilang Zou",
+          "Yansong Tang"
+        ],
+        "published_at": "2026-12-23T00:00:00+00:00",
+        "upvotes": 33,
+        "comments": 3,
+        "discussion_score": 336.66,
+        "summary": "Talk2Switch and SHINE let robots respond to spoken task revisions without resetting the environment, using shared scene memory and self-improvement to raise instruction and interaction success.",
+        "keywords": [
+          "vision-language-action (VLA)",
+          "task-switching",
+          "audio-conditioned robotic systems",
+          "LIBERO-Goal-Switch",
+          "Audio-Switch",
+          "Instruction Success Rate",
+          "Interaction Success Rate",
+          "SHINE"
+        ],
+        "url": "https://arxiv.org/abs/2612.37610",
+        "arxiv_url": "https://arxiv.org/abs/2612.37610",
+        "discussion_url": "https://huggingface.co/papers/2612.37610",
         "source": "Hugging Face Daily Papers"
       }
     ]
