@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:00:18.340887+00:00",
+  "generated_at": "2026-12-31T03:40:13.533073+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -375,39 +375,6 @@
     "source_url": "https://huggingface.co/papers",
     "items": [
       {
-        "id": "2612.41450",
-        "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-        "authors": [
-          "Yuxuan Zhang",
-          "Haoxiang Cao",
-          "Weicheng Gu",
-          "Weichu Xie",
-          "Hao Zhang",
-          "Yiwen Xie",
-          "Zhishang Xiang",
-          "Junwen Miao"
-        ],
-        "published_at": "2026-12-24T00:00:00+00:00",
-        "upvotes": 204,
-        "comments": 12,
-        "discussion_score": 2064.67,
-        "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
-        "keywords": [
-          "recursive self-improvement",
-          "agent harnesses",
-          "language models",
-          "model weights",
-          "task trajectories",
-          "harness revision",
-          "held-out tasks",
-          "RSI lift"
-        ],
-        "url": "https://arxiv.org/abs/2612.41450",
-        "arxiv_url": "https://arxiv.org/abs/2612.41450",
-        "discussion_url": "https://huggingface.co/papers/2612.41450",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.45408",
         "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
         "authors": [
@@ -421,47 +388,14 @@
           "Zhiyue Zhao"
         ],
         "published_at": "2026-12-28T00:00:00+00:00",
-        "upvotes": 147,
-        "comments": 1,
-        "discussion_score": 1472.86,
+        "upvotes": 213,
+        "comments": 2,
+        "discussion_score": 2134.85,
         "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based p…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.45408",
         "arxiv_url": "https://arxiv.org/abs/2612.45408",
         "discussion_url": "https://huggingface.co/papers/2612.45408",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.41456",
-        "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-        "authors": [
-          "Yiran Guan",
-          "Cheng Wang",
-          "Yuhan Liu",
-          "Pei Fu",
-          "Zhenbo Luo",
-          "Jian Luan",
-          "Dingkang Liang",
-          "Xiang Bai"
-        ],
-        "published_at": "2026-12-24T00:00:00+00:00",
-        "upvotes": 100,
-        "comments": 3,
-        "discussion_score": 1006.67,
-        "summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder called StreamLink.",
-        "keywords": [
-          "multimodal large language models (MLLMs)",
-          "3D reconstruction",
-          "streaming spatial reasoning",
-          "prediction heads",
-          "dense depth",
-          "camera pose",
-          "hidden states",
-          "causal pass"
-        ],
-        "url": "https://arxiv.org/abs/2612.41456",
-        "arxiv_url": "https://arxiv.org/abs/2612.41456",
-        "discussion_url": "https://huggingface.co/papers/2612.41456",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -478,9 +412,9 @@
           "Yunqiao Yang"
         ],
         "published_at": "2026-12-28T00:00:00+00:00",
-        "upvotes": 88,
-        "comments": 1,
-        "discussion_score": 882.86,
+        "upvotes": 98,
+        "comments": 2,
+        "discussion_score": 984.85,
         "summary": "A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.",
         "keywords": [
           "interactive video generation",
@@ -507,9 +441,9 @@
           "Tiancheng Zhao"
         ],
         "published_at": "2026-12-28T00:00:00+00:00",
-        "upvotes": 86,
-        "comments": 3,
-        "discussion_score": 866.86,
+        "upvotes": 89,
+        "comments": 4,
+        "discussion_score": 898.85,
         "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fix…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.44245",
@@ -532,44 +466,13 @@
         ],
         "published_at": "2026-12-28T00:00:00+00:00",
         "upvotes": 79,
-        "comments": 1,
-        "discussion_score": 792.86,
+        "comments": 2,
+        "discussion_score": 794.85,
         "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.44721",
         "arxiv_url": "https://arxiv.org/abs/2612.44721",
         "discussion_url": "https://huggingface.co/papers/2612.44721",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.34357",
-        "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
-        "authors": [
-          "Chengxiang Huang",
-          "Haopeng Zhang",
-          "Rui Dai",
-          "Kaikui Liu",
-          "Xiangxiang Chu",
-          "Piotr Koniusz"
-        ],
-        "published_at": "2026-12-21T00:00:00+00:00",
-        "upvotes": 61,
-        "comments": 2,
-        "discussion_score": 614.53,
-        "summary": "Angle-Scheduled Muon replaces Muon's implicit step decay with an explicit angular-step schedule that scales updates relative to current weight norms, improving language modeling and image classification with minimal overhead.",
-        "keywords": [
-          "Muon",
-          "orthogonalized momentum",
-          "matrix update",
-          "learning rate",
-          "weight norms",
-          "update norms",
-          "implicit step decay",
-          "angular step"
-        ],
-        "url": "https://arxiv.org/abs/2612.34357",
-        "arxiv_url": "https://arxiv.org/abs/2612.34357",
-        "discussion_url": "https://huggingface.co/papers/2612.34357",
         "source": "Hugging Face Daily Papers"
       },
       {
@@ -585,9 +488,9 @@
           "Chuxu Zhang"
         ],
         "published_at": "2026-12-27T00:00:00+00:00",
-        "upvotes": 45,
-        "comments": 2,
-        "discussion_score": 454.81,
+        "upvotes": 48,
+        "comments": 3,
+        "discussion_score": 486.8,
         "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.43788",
@@ -609,8 +512,8 @@
         ],
         "published_at": "2026-12-28T00:00:00+00:00",
         "upvotes": 36,
-        "comments": 2,
-        "discussion_score": 364.86,
+        "comments": 3,
+        "discussion_score": 366.85,
         "summary": "A multi-robot manipulation framework separates coordination from control using a shared predictive Brain that aligns with future multi-view 3D features and guides independently adapted single-robot Action Experts, achieving high success while preserving modularity.",
         "keywords": [
           "multi-robot manipulation",
@@ -628,6 +531,32 @@
         "source": "Hugging Face Daily Papers"
       },
       {
+        "id": "2612.43893",
+        "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+        "authors": [
+          "NAVER CLOUD HyperCLOVA X Team"
+        ],
+        "published_at": "2026-12-29T00:00:00+00:00",
+        "upvotes": 36,
+        "comments": 2,
+        "discussion_score": 364.9,
+        "summary": "HyperCLOVA X OMNI is a cost-efficient multimodal agent that processes text, images, video, and audio, returns text and tool calls, and performs strongly on Korean web-agent and tool-use benchmarks while improving policy adherence through system-level control.",
+        "keywords": [
+          "multimodal model",
+          "multimodal agent",
+          "tool calls",
+          "mixture-of-experts architecture",
+          "vision-based input",
+          "web agent benchmark",
+          "tool-use benchmarks",
+          "policy in prompt"
+        ],
+        "url": "https://arxiv.org/abs/2612.43893",
+        "arxiv_url": "https://arxiv.org/abs/2612.43893",
+        "discussion_url": "https://huggingface.co/papers/2612.43893",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2612.45443",
         "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
         "authors": [
@@ -640,8 +569,8 @@
         ],
         "published_at": "2026-12-28T00:00:00+00:00",
         "upvotes": 34,
-        "comments": 2,
-        "discussion_score": 344.86,
+        "comments": 3,
+        "discussion_score": 346.85,
         "summary": "HandCrafter reconstructs 3D hand motion from monocular hand-object interaction videos by generating complementary viewpoints with a geometry foundation model and video diffusion, then decoding MANO parameters from multi-view diffusion representations under mixed multi-view and monocular supervision.",
         "keywords": [
           "generative multi-view framework",
@@ -656,6 +585,63 @@
         "url": "https://arxiv.org/abs/2612.45443",
         "arxiv_url": "https://arxiv.org/abs/2612.45443",
         "discussion_url": "https://huggingface.co/papers/2612.45443",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.37610",
+        "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+        "authors": [
+          "Geyi Fan",
+          "Yuji Wang",
+          "Yi Su",
+          "Tong Zhang",
+          "Shilin Ma",
+          "Mu Lin",
+          "Peilang Zou",
+          "Yansong Tang"
+        ],
+        "published_at": "2026-12-23T00:00:00+00:00",
+        "upvotes": 33,
+        "comments": 3,
+        "discussion_score": 336.61,
+        "summary": "Talk2Switch and SHINE let robots respond to spoken task revisions without resetting the environment, using shared scene memory and self-improvement to raise instruction and interaction success.",
+        "keywords": [
+          "vision-language-action (VLA)",
+          "task-switching",
+          "audio-conditioned robotic systems",
+          "LIBERO-Goal-Switch",
+          "Audio-Switch",
+          "Instruction Success Rate",
+          "Interaction Success Rate",
+          "SHINE"
+        ],
+        "url": "https://arxiv.org/abs/2612.37610",
+        "arxiv_url": "https://arxiv.org/abs/2612.37610",
+        "discussion_url": "https://huggingface.co/papers/2612.37610",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.42213",
+        "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+        "authors": [
+          "Yuning Gong",
+          "Chenjie Cao",
+          "Tengfei Wang",
+          "Yisu Zhang",
+          "Xuhui Zuo",
+          "Junta Wu",
+          "Zhenwei Wang",
+          "Yuanyuan Gao"
+        ],
+        "published_at": "2026-12-25T00:00:00+00:00",
+        "upvotes": 30,
+        "comments": 2,
+        "discussion_score": 304.71,
+        "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cro…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.42213",
+        "arxiv_url": "https://arxiv.org/abs/2612.42213",
+        "discussion_url": "https://huggingface.co/papers/2612.42213",
         "source": "Hugging Face Daily Papers"
       }
     ]
