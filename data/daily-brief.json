@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:15:19.444127Z",
+  "generated_at": "2027-01-01T00:30:52.461121Z",
   "window_hours": 48,
   "total_items": 20,
   "items": [
@@ -58,15 +58,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8032,
-      "importance": 0.8032,
-      "importance_score": 0.8032,
+      "score": 0.8027,
+      "importance": 0.8027,
+      "importance_score": 0.8027,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7735,
+        "recency": 0.7707,
         "story_heat": 0.0
       },
       "category": "official",
@@ -188,15 +188,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.777,
-      "importance": 0.777,
-      "importance_score": 0.777,
+      "score": 0.7766,
+      "importance": 0.7766,
+      "importance_score": 0.7766,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6276,
+        "recency": 0.6253,
         "story_heat": 0.0
       },
       "category": "official",
@@ -317,15 +317,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7982,
-      "importance": 0.7982,
-      "importance_score": 0.7982,
+      "score": 0.7977,
+      "importance": 0.7977,
+      "importance_score": 0.7977,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7454,
+        "recency": 0.7426,
         "story_heat": 0.0
       },
       "category": "official",
@@ -392,266 +392,6 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_77a80dc8cc23",
-      "title": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
-      "url": "https://www.aibase.com/news/43216",
-      "primary_url": "https://www.aibase.com/news/43216",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "81c2bc5f1ab0a1cafd690226e52d4b27cc1e5320",
-          "title": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
-          "title_zh": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
-          "title_en": null,
-          "title_original": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43216",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-31T17:15:19.444127Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "81c2bc5f1ab0a1cafd690226e52d4b27cc1e5320",
-          "title": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
-          "title_zh": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
-          "title_en": null,
-          "title_original": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43216",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-31T17:15:19.444127Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7503,
-      "importance": 0.7503,
-      "importance_score": 0.7503,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9039,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-31T17:15:19.444127Z",
-      "latest_at": "2026-12-31T17:15:19.444127Z",
-      "primary_item": {
-        "id": "81c2bc5f1ab0a1cafd690226e52d4b27cc1e5320",
-        "title": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
-        "title_zh": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
-        "title_en": null,
-        "title_original": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43216",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/43216",
-          "title": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/43216",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_33d49590f189",
-      "title": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
-      "url": "https://www.aibase.com/news/43215",
-      "primary_url": "https://www.aibase.com/news/43215",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "40abe530697d62864da3175501a78c78e681e76b",
-          "title": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
-          "title_zh": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
-          "title_en": null,
-          "title_original": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43215",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-31T17:15:19.444127Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "40abe530697d62864da3175501a78c78e681e76b",
-          "title": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
-          "title_zh": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
-          "title_en": null,
-          "title_original": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43215",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-31T17:15:19.444127Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7503,
-      "importance": 0.7503,
-      "importance_score": 0.7503,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9039,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-31T17:15:19.444127Z",
-      "latest_at": "2026-12-31T17:15:19.444127Z",
-      "primary_item": {
-        "id": "40abe530697d62864da3175501a78c78e681e76b",
-        "title": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
-        "title_zh": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
-        "title_en": null,
-        "title_original": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43215",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/43215",
-          "title": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/43215",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
-      "summary_missing": true
-    },
-    {
       "story_id": "story_290ef930edb6",
       "title": "黄仁勋宣布NVIDIA进军顶尖AI大模型研发，2027年初推Nemotron4Supe",
       "url": "https://www.aibase.com/news/43217",
@@ -674,7 +414,7 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-31T17:15:19.444127Z",
+          "published_at": "2026-12-31T17:30:52.461121Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -699,7 +439,7 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-31T17:15:19.444127Z",
+          "published_at": "2026-12-31T17:30:52.461121Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -722,8 +462,8 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-31T17:15:19.444127Z",
-      "latest_at": "2026-12-31T17:15:19.444127Z",
+      "earliest_at": "2026-12-31T17:30:52.461121Z",
+      "latest_at": "2026-12-31T17:30:52.461121Z",
       "primary_item": {
         "id": "3219ff35701a4c94b838dc29d97bcb28d89cca13",
         "title": "黄仁勋宣布NVIDIA进军顶尖AI大模型研发，2027年初推Nemotron4Supe",
@@ -782,6 +522,135 @@
       "summary_missing": true
     },
     {
+      "story_id": "story_77a80dc8cc23",
+      "title": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
+      "url": "https://www.aibase.com/news/43216",
+      "primary_url": "https://www.aibase.com/news/43216",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "81c2bc5f1ab0a1cafd690226e52d4b27cc1e5320",
+          "title": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
+          "title_zh": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
+          "title_en": null,
+          "title_original": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43216",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-31T16:30:52.461121Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "81c2bc5f1ab0a1cafd690226e52d4b27cc1e5320",
+          "title": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
+          "title_zh": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
+          "title_en": null,
+          "title_original": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43216",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-31T16:30:52.461121Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.748,
+      "importance": 0.748,
+      "importance_score": 0.748,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8909,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-31T16:30:52.461121Z",
+      "latest_at": "2026-12-31T16:30:52.461121Z",
+      "primary_item": {
+        "id": "81c2bc5f1ab0a1cafd690226e52d4b27cc1e5320",
+        "title": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
+        "title_zh": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
+        "title_en": null,
+        "title_original": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43216",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/43216",
+          "title": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/43216",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
       "story_id": "story_cddf32e352b6",
       "title": "桌宠变“间谍”？Anthropic 悄悄收集电脑信息引众怒后紧急停用",
       "url": "https://www.aibase.com/news/43214",
@@ -804,7 +673,7 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-31T16:15:19.444127Z",
+          "published_at": "2026-12-31T16:30:52.461121Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -829,7 +698,7 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-31T16:15:19.444127Z",
+          "published_at": "2026-12-31T16:30:52.461121Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -851,8 +720,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-31T16:15:19.444127Z",
-      "latest_at": "2026-12-31T16:15:19.444127Z",
+      "earliest_at": "2026-12-31T16:30:52.461121Z",
+      "latest_at": "2026-12-31T16:30:52.461121Z",
       "primary_item": {
         "id": "2d20151c348d39a350443cbda1bf3baf10745c77",
         "title": "桌宠变“间谍”？Anthropic 悄悄收集电脑信息引众怒后紧急停用",
@@ -897,6 +766,134 @@
           "claim_type": "reported",
           "basis_source": "AIbase",
           "basis_url": "https://www.aibase.com/news/43214",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_403fbbe396bc",
+      "title": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+      "url": "https://www.aibase.com/news/43213",
+      "primary_url": "https://www.aibase.com/news/43213",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "664c88f1ea87580b111ba43cd2c6a5cdca8b16f8",
+          "title": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+          "title_zh": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+          "title_en": null,
+          "title_original": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43213",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-31T16:30:52.461121Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "664c88f1ea87580b111ba43cd2c6a5cdca8b16f8",
+          "title": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+          "title_zh": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+          "title_en": null,
+          "title_original": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43213",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-31T16:30:52.461121Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.748,
+      "importance": 0.748,
+      "importance_score": 0.748,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8909,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-31T16:30:52.461121Z",
+      "latest_at": "2026-12-31T16:30:52.461121Z",
+      "primary_item": {
+        "id": "664c88f1ea87580b111ba43cd2c6a5cdca8b16f8",
+        "title": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+        "title_zh": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+        "title_en": null,
+        "title_original": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43213",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/43213",
+          "title": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/43213",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
@@ -1042,15 +1039,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6364,
-      "importance": 0.6364,
-      "importance_score": 0.6364,
+      "score": 0.6358,
+      "importance": 0.6358,
+      "importance_score": 0.6358,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.54,
         "ai_relevance": 0.71,
-        "recency": 0.957,
+        "recency": 0.9534,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1137,29 +1134,29 @@
       "summary_missing": true
     },
     {
-      "story_id": "story_403fbbe396bc",
-      "title": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
-      "url": "https://www.aibase.com/news/43213",
-      "primary_url": "https://www.aibase.com/news/43213",
+      "story_id": "story_33d49590f189",
+      "title": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
+      "url": "https://www.aibase.com/news/43215",
+      "primary_url": "https://www.aibase.com/news/43215",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "664c88f1ea87580b111ba43cd2c6a5cdca8b16f8",
-          "title": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
-          "title_zh": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+          "id": "40abe530697d62864da3175501a78c78e681e76b",
+          "title": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
+          "title_zh": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
           "title_en": null,
-          "title_original": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+          "title_original": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43213",
+          "url": "https://www.aibase.com/news/43215",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-31T16:15:19.444127Z",
+          "published_at": "2026-12-31T16:30:52.461121Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1170,21 +1167,21 @@
       ],
       "items": [
         {
-          "id": "664c88f1ea87580b111ba43cd2c6a5cdca8b16f8",
-          "title": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
-          "title_zh": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+          "id": "40abe530697d62864da3175501a78c78e681e76b",
+          "title": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
+          "title_zh": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
           "title_en": null,
-          "title_original": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+          "title_original": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43213",
+          "url": "https://www.aibase.com/news/43215",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-31T16:15:19.444127Z",
+          "published_at": "2026-12-31T16:30:52.461121Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1206,17 +1203,17 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-31T16:15:19.444127Z",
-      "latest_at": "2026-12-31T16:15:19.444127Z",
+      "earliest_at": "2026-12-31T16:30:52.461121Z",
+      "latest_at": "2026-12-31T16:30:52.461121Z",
       "primary_item": {
-        "id": "664c88f1ea87580b111ba43cd2c6a5cdca8b16f8",
-        "title": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
-        "title_zh": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+        "id": "40abe530697d62864da3175501a78c78e681e76b",
+        "title": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
+        "title_zh": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
         "title_en": null,
-        "title_original": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+        "title_original": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43213",
+        "url": "https://www.aibase.com/news/43215",
         "source": "AIbase",
         "source_name": "AIbase",
         "site_id": "aibase",
@@ -1238,8 +1235,8 @@
         {
           "source": "AIbase",
           "site_id": "aibase",
-          "url": "https://www.aibase.com/news/43213",
-          "title": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+          "url": "https://www.aibase.com/news/43215",
+          "title": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI 垂直源",
           "role": "primary_report",
@@ -1248,15 +1245,16 @@
       ],
       "key_claims": [
         {
-          "claim": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+          "claim": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
           "claim_type": "reported",
           "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/43213",
+          "basis_url": "https://www.aibase.com/news/43215",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
@@ -1358,15 +1356,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6208,
-      "importance": 0.6208,
-      "importance_score": 0.6208,
+      "score": 0.6202,
+      "importance": 0.6202,
+      "importance_score": 0.6202,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5472,
         "source_tier": 0.58,
         "ai_relevance": 0.76,
-        "recency": 0.8446,
+        "recency": 0.8414,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1464,7 +1462,7 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-31T15:15:19.444127Z",
+          "published_at": "2026-12-31T15:30:52.461121Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1489,7 +1487,7 @@
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-31T15:15:19.444127Z",
+          "published_at": "2026-12-31T15:30:52.461121Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1511,8 +1509,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-31T15:15:19.444127Z",
-      "latest_at": "2026-12-31T15:15:19.444127Z",
+      "earliest_at": "2026-12-31T15:30:52.461121Z",
+      "latest_at": "2026-12-31T15:30:52.461121Z",
       "primary_item": {
         "id": "e9370cb90392c34803d9e3bba057c8c8371002f4",
         "title": "三款大模型集体限免，腾讯 WorkBuddy 加码抢占办公入口",
@@ -1703,15 +1701,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6217,
-      "importance": 0.6217,
-      "importance_score": 0.6217,
+      "score": 0.6211,
+      "importance": 0.6211,
+      "importance_score": 0.6211,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.54,
         "ai_relevance": 0.71,
-        "recency": 0.8752,
+        "recency": 0.8719,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1890,15 +1888,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5761,
-      "importance": 0.5761,
-      "importance_score": 0.5761,
+      "score": 0.5755,
+      "importance": 0.5755,
+      "importance_score": 0.5755,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8993,
+        "recency": 0.8959,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1982,29 +1980,29 @@
       "summary_missing": false
     },
     {
-      "story_id": "story_b5d7d82fc4ad",
-      "title": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
-      "url": "https://www.aibase.com/news/43211",
-      "primary_url": "https://www.aibase.com/news/43211",
+      "story_id": "story_7741993bc9a0",
+      "title": "两周限免来了!WorkBuddy 同步上线 DeepSeek 与智谱 Flash 新模型",
+      "url": "https://www.aibase.com/news/43209",
+      "primary_url": "https://www.aibase.com/news/43209",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "b1e78cbe525d7b7400fae57592cb26f4c8423fc3",
-          "title": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
-          "title_zh": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+          "id": "b89a50c4704e14ba00904ac07d9f23d64aba46a8",
+          "title": "两周限免来了!WorkBuddy 同步上线 DeepSeek 与智谱 Flash 新模型",
+          "title_zh": "两周限免来了!WorkBuddy 同步上线 DeepSeek 与智谱 Flash 新模型",
           "title_en": null,
-          "title_original": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+          "title_original": "两周限免来了!WorkBuddy 同步上线 DeepSeek 与智谱 Flash 新模型",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43211",
+          "url": "https://www.aibase.com/news/43209",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-31T15:15:19.444127Z",
+          "published_at": "2026-12-31T14:30:52.461121Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2015,53 +2013,53 @@
       ],
       "items": [
         {
-          "id": "b1e78cbe525d7b7400fae57592cb26f4c8423fc3",
-          "title": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
-          "title_zh": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+          "id": "b89a50c4704e14ba00904ac07d9f23d64aba46a8",
+          "title": "两周限免来了!WorkBuddy 同步上线 DeepSeek 与智谱 Flash 新模型",
+          "title_zh": "两周限免来了!WorkBuddy 同步上线 DeepSeek 与智谱 Flash 新模型",
           "title_en": null,
-          "title_original": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+          "title_original": "两周限免来了!WorkBuddy 同步上线 DeepSeek 与智谱 Flash 新模型",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43211",
+          "url": "https://www.aibase.com/news/43209",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI垂直源",
           "source_tier_rank": 1,
-          "published_at": "2026-12-31T15:15:19.444127Z",
+          "published_at": "2026-12-31T14:30:52.461121Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.7434,
+      "importance": 0.7434,
+      "importance_score": 0.7434,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8781,
+        "recency": 0.8655,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-31T15:15:19.444127Z",
-      "latest_at": "2026-12-31T15:15:19.444127Z",
+      "earliest_at": "2026-12-31T14:30:52.461121Z",
+      "latest_at": "2026-12-31T14:30:52.461121Z",
       "primary_item": {
-        "id": "b1e78cbe525d7b7400fae57592cb26f4c8423fc3",
-        "title": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
-        "title_zh": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+        "id": "b89a50c4704e14ba00904ac07d9f23d64aba46a8",
+        "title": "两周限免来了!WorkBuddy 同步上线 DeepSeek 与智谱 Flash 新模型",
+        "title_zh": "两周限免来了!WorkBuddy 同步上线 DeepSeek 与智谱 Flash 新模型",
         "title_en": null,
-        "title_original": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+        "title_original": "两周限免来了!WorkBuddy 同步上线 DeepSeek 与智谱 Flash 新模型",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43211",
+        "url": "https://www.aibase.com/news/43209",
         "source": "AIbase",
         "source_name": "AIbase",
         "site_id": "aibase",
@@ -2083,8 +2081,8 @@
         {
           "source": "AIbase",
           "site_id": "aibase",
-          "url": "https://www.aibase.com/news/43211",
-          "title": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+          "url": "https://www.aibase.com/news/43209",
+          "title": "两周限免来了!WorkBuddy 同步上线 DeepSeek 与智谱 Flash 新模型",
           "source_tier": "ai_vertical",
           "source_tier_label": "AI 垂直源",
           "role": "primary_report",
@@ -2093,15 +2091,17 @@
       ],
       "key_claims": [
         {
-          "claim": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+          "claim": "两周限免来了!WorkBuddy 同步上线 DeepSeek 与智谱 Flash 新模型",
           "claim_type": "reported",
           "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/43211",
+          "basis_url": "https://www.aibase.com/news/43209",
           "status": "needs_primary_source",
           "note": "标题或摘要级声明，须回原文逐句核验。"
         }
       ],
       "limits": [
+        "可用地区、账号资格、版本和灰度范围可能有额外限制。",
+        "模型能力、版本与权限需核对官方模型卡、发布页或技术报告。",
         "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
         "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
       ],
@@ -2203,15 +2203,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6136,
-      "importance": 0.6136,
-      "importance_score": 0.6136,
+      "score": 0.613,
+      "importance": 0.613,
+      "importance_score": 0.613,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.54,
         "ai_relevance": 0.71,
-        "recency": 0.9691,
+        "recency": 0.9655,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2285,134 +2285,6 @@
       ],
       "independent_source_count": 1,
       "repost_count": 1,
-      "summary_missing": true
-    },
-    {
-      "story_id": "story_649d1803c00e",
-      "title": "春节多放一天凑出 10 天假，去哪儿 CEO 喊话 AI 难替真实体验",
-      "url": "https://www.aibase.com/news/43210",
-      "primary_url": "https://www.aibase.com/news/43210",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "bd9ed2ba2ae822dfb806b1fac26936593b3cde36",
-          "title": "春节多放一天凑出 10 天假，去哪儿 CEO 喊话 AI 难替真实体验",
-          "title_zh": "春节多放一天凑出 10 天假，去哪儿 CEO 喊话 AI 难替真实体验",
-          "title_en": null,
-          "title_original": "春节多放一天凑出 10 天假，去哪儿 CEO 喊话 AI 难替真实体验",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43210",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-31T15:15:19.444127Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "bd9ed2ba2ae822dfb806b1fac26936593b3cde36",
-          "title": "春节多放一天凑出 10 天假，去哪儿 CEO 喊话 AI 难替真实体验",
-          "title_zh": "春节多放一天凑出 10 天假，去哪儿 CEO 喊话 AI 难替真实体验",
-          "title_en": null,
-          "title_original": "春节多放一天凑出 10 天假，去哪儿 CEO 喊话 AI 难替真实体验",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43210",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI垂直源",
-          "source_tier_rank": 1,
-          "published_at": "2026-12-31T15:15:19.444127Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8781,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-31T15:15:19.444127Z",
-      "latest_at": "2026-12-31T15:15:19.444127Z",
-      "primary_item": {
-        "id": "bd9ed2ba2ae822dfb806b1fac26936593b3cde36",
-        "title": "春节多放一天凑出 10 天假，去哪儿 CEO 喊话 AI 难替真实体验",
-        "title_zh": "春节多放一天凑出 10 天假，去哪儿 CEO 喊话 AI 难替真实体验",
-        "title_en": null,
-        "title_original": "春节多放一天凑出 10 天假，去哪儿 CEO 喊话 AI 难替真实体验",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43210",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "site_id": "aibase",
-        "source_tier": "ai_vertical",
-        "source_tier_label": "AI垂直源"
-      },
-      "claim_status": "reported",
-      "claim_status_label": "媒体报道",
-      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
-      "claim_status_reason": "primary_item_is_not_official",
-      "is_opinion": false,
-      "primary_source_url": null,
-      "official_source_present": false,
-      "verification_level": "single_report",
-      "verification_score": 43,
-      "review_required": true,
-      "publish_ready": false,
-      "source_chain": [
-        {
-          "source": "AIbase",
-          "site_id": "aibase",
-          "url": "https://www.aibase.com/news/43210",
-          "title": "春节多放一天凑出 10 天假，去哪儿 CEO 喊话 AI 难替真实体验",
-          "source_tier": "ai_vertical",
-          "source_tier_label": "AI 垂直源",
-          "role": "primary_report",
-          "is_aggregator": false
-        }
-      ],
-      "key_claims": [
-        {
-          "claim": "春节多放一天凑出 10 天假，去哪儿 CEO 喊话 AI 难替真实体验",
-          "claim_type": "reported",
-          "basis_source": "AIbase",
-          "basis_url": "https://www.aibase.com/news/43210",
-          "status": "needs_primary_source",
-          "note": "标题或摘要级声明，须回原文逐句核验。"
-        }
-      ],
-      "limits": [
-        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
-        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
-      ],
-      "independent_source_count": 1,
-      "repost_count": 0,
       "summary_missing": true
     },
     {
@@ -2509,15 +2381,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5343,
-      "importance": 0.5343,
-      "importance_score": 0.5343,
+      "score": 0.5337,
+      "importance": 0.5337,
+      "importance_score": 0.5337,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9361,
+        "recency": 0.9326,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2592,6 +2464,134 @@
       ],
       "independent_source_count": 1,
       "repost_count": 1,
+      "summary_missing": true
+    },
+    {
+      "story_id": "story_b5d7d82fc4ad",
+      "title": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+      "url": "https://www.aibase.com/news/43211",
+      "primary_url": "https://www.aibase.com/news/43211",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "b1e78cbe525d7b7400fae57592cb26f4c8423fc3",
+          "title": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+          "title_zh": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+          "title_en": null,
+          "title_original": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43211",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-31T14:30:52.461121Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "b1e78cbe525d7b7400fae57592cb26f4c8423fc3",
+          "title": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+          "title_zh": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+          "title_en": null,
+          "title_original": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43211",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI垂直源",
+          "source_tier_rank": 1,
+          "published_at": "2026-12-31T14:30:52.461121Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7434,
+      "importance": 0.7434,
+      "importance_score": 0.7434,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8655,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-31T14:30:52.461121Z",
+      "latest_at": "2026-12-31T14:30:52.461121Z",
+      "primary_item": {
+        "id": "b1e78cbe525d7b7400fae57592cb26f4c8423fc3",
+        "title": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+        "title_zh": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+        "title_en": null,
+        "title_original": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43211",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "site_id": "aibase",
+        "source_tier": "ai_vertical",
+        "source_tier_label": "AI垂直源"
+      },
+      "claim_status": "reported",
+      "claim_status_label": "媒体报道",
+      "claim_status_note": "当前主要是媒体或聚合源转述，关键数字与结论需回到一手原文。",
+      "claim_status_reason": "primary_item_is_not_official",
+      "is_opinion": false,
+      "primary_source_url": null,
+      "official_source_present": false,
+      "verification_level": "single_report",
+      "verification_score": 43,
+      "review_required": true,
+      "publish_ready": false,
+      "source_chain": [
+        {
+          "source": "AIbase",
+          "site_id": "aibase",
+          "url": "https://www.aibase.com/news/43211",
+          "title": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+          "source_tier": "ai_vertical",
+          "source_tier_label": "AI 垂直源",
+          "role": "primary_report",
+          "is_aggregator": false
+        }
+      ],
+      "key_claims": [
+        {
+          "claim": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+          "claim_type": "reported",
+          "basis_source": "AIbase",
+          "basis_url": "https://www.aibase.com/news/43211",
+          "status": "needs_primary_source",
+          "note": "标题或摘要级声明，须回原文逐句核验。"
+        }
+      ],
+      "limits": [
+        "当前未在同一事件中找到官方原文或论文页，正式写稿前必须补一手来源。",
+        "当前条目只有标题和链接，标题中的数字、范围和因果关系均需打开原文复核。"
+      ],
+      "independent_source_count": 1,
+      "repost_count": 0,
       "summary_missing": true
     },
     {
@@ -2688,15 +2688,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5336,
-      "importance": 0.5336,
-      "importance_score": 0.5336,
+      "score": 0.533,
+      "importance": 0.533,
+      "importance_score": 0.533,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9324,
+        "recency": 0.9289,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2866,15 +2866,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5286,
-      "importance": 0.5286,
-      "importance_score": 0.5286,
+      "score": 0.528,
+      "importance": 0.528,
+      "importance_score": 0.528,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9044,
+        "recency": 0.901,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -3044,15 +3044,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5998,
-      "importance": 0.5998,
-      "importance_score": 0.5998,
+      "score": 0.5992,
+      "importance": 0.5992,
+      "importance_score": 0.5992,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.54,
         "ai_relevance": 0.71,
-        "recency": 0.8924,
+        "recency": 0.8891,
         "story_heat": 0.25
       },
       "category": "watch",
