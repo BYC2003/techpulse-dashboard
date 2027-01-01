@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:20:40.813220+00:00",
+  "generated_at": "2027-01-01T15:51:33.172746+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -375,63 +375,6 @@
     "source_url": "https://huggingface.co/papers",
     "items": [
       {
-        "id": "2612.45408",
-        "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-        "authors": [
-          "Dianyi Wang",
-          "Leheyi De",
-          "Shu Yao",
-          "Wenhan Wang",
-          "Wenhao Fan",
-          "Xiangzhao Hao",
-          "Xiaotian Yang",
-          "Zhiyue Zhao"
-        ],
-        "published_at": "2026-12-28T00:00:00+00:00",
-        "upvotes": 341,
-        "comments": 2,
-        "discussion_score": 3414.79,
-        "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based p…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.45408",
-        "arxiv_url": "https://arxiv.org/abs/2612.45408",
-        "discussion_url": "https://huggingface.co/papers/2612.45408",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.45409",
-        "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-        "authors": [
-          "Yanghao Wang",
-          "Hongrui Wang",
-          "Dong Liang",
-          "Yiling Kuang",
-          "Bowen Dong",
-          "Rongjin Guo",
-          "Leung Ka Chun",
-          "Yunqiao Yang"
-        ],
-        "published_at": "2026-12-28T00:00:00+00:00",
-        "upvotes": 112,
-        "comments": 2,
-        "discussion_score": 1124.79,
-        "summary": "A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.",
-        "keywords": [
-          "interactive video generation",
-          "multimodal conditioning",
-          "real-time generation",
-          "audiovisual avatar generation",
-          "synchronized speech and video",
-          "bidirectional MiniMax-H3 backbone",
-          "causal autoregressive generation",
-          "teacher forcing"
-        ],
-        "url": "https://arxiv.org/abs/2612.45409",
-        "arxiv_url": "https://arxiv.org/abs/2612.45409",
-        "discussion_url": "https://huggingface.co/papers/2612.45409",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.47164",
         "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
         "authors": [
@@ -445,9 +388,9 @@
           "Junsu Kim"
         ],
         "published_at": "2026-12-29T00:00:00+00:00",
-        "upvotes": 108,
+        "upvotes": 111,
         "comments": 3,
-        "discussion_score": 1086.84,
+        "discussion_score": 1116.83,
         "summary": "A compact 9B vision-language model trained in simulation achieves high robot-control success by remembering, reasoning, and acting via Adaptive Keypose while using far less training compute than PEAR.",
         "keywords": [
           "vision-language models",
@@ -478,9 +421,9 @@
           "Jiaming Wang"
         ],
         "published_at": "2026-12-30T00:00:00+00:00",
-        "upvotes": 94,
+        "upvotes": 95,
         "comments": 2,
-        "discussion_score": 944.89,
+        "discussion_score": 954.87,
         "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omn…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.48994",
@@ -500,7 +443,7 @@
         "published_at": "2026-12-28T00:00:00+00:00",
         "upvotes": 91,
         "comments": 4,
-        "discussion_score": 918.79,
+        "discussion_score": 918.78,
         "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fix…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.44245",
@@ -524,7 +467,7 @@
         "published_at": "2026-12-28T00:00:00+00:00",
         "upvotes": 79,
         "comments": 3,
-        "discussion_score": 796.79,
+        "discussion_score": 796.78,
         "summary": "Reelvolve is a recursively self-evolving code-video agent framework that uses controlled experiments and hierarchical program evolution to improve spatiotemporal control and video quality, with a new benchmark CVRSI-Bench.",
         "keywords": [
           "code-video agents",
@@ -548,9 +491,9 @@
           "The LYNIC Project Team"
         ],
         "published_at": "2026-12-30T00:00:00+00:00",
-        "upvotes": 68,
+        "upvotes": 71,
         "comments": 2,
-        "discussion_score": 684.89,
+        "discussion_score": 714.87,
         "summary": "LYNIC is a medical world model pretrained on large-scale inpatient clinical event data that learns unified patient representations via self-supervised prediction of next-event timing and embeddings, enabling generalizable clinical prediction, retrieval, and search across tasks.",
         "keywords": [
           "medical world model",
@@ -568,29 +511,6 @@
         "source": "Hugging Face Daily Papers"
       },
       {
-        "id": "2612.43788",
-        "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
-        "authors": [
-          "Ziming Li",
-          "Jiatan Huang",
-          "Xiaoguang Guo",
-          "Xiao-ming Wu",
-          "Zehong Wang",
-          "Yanfang Ye",
-          "Chuxu Zhang"
-        ],
-        "published_at": "2026-12-27T00:00:00+00:00",
-        "upvotes": 51,
-        "comments": 3,
-        "discussion_score": 516.75,
-        "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in…",
-        "keywords": [],
-        "url": "https://arxiv.org/abs/2612.43788",
-        "arxiv_url": "https://arxiv.org/abs/2612.43788",
-        "discussion_url": "https://huggingface.co/papers/2612.43788",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
         "id": "2612.48821",
         "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
         "authors": [
@@ -604,9 +524,9 @@
           "Guannan Zhang"
         ],
         "published_at": "2026-12-30T00:00:00+00:00",
-        "upvotes": 51,
+        "upvotes": 59,
         "comments": 2,
-        "discussion_score": 514.89,
+        "discussion_score": 594.87,
         "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.48821",
@@ -628,14 +548,95 @@
           "Tianfan Xue"
         ],
         "published_at": "2026-12-29T00:00:00+00:00",
-        "upvotes": 46,
+        "upvotes": 48,
         "comments": 3,
-        "discussion_score": 466.84,
+        "discussion_score": 486.83,
         "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tow…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.47191",
         "arxiv_url": "https://arxiv.org/abs/2612.47191",
         "discussion_url": "https://huggingface.co/papers/2612.47191",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.48633",
+        "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+        "authors": [
+          "Zhixiang Wei",
+          "Yongxiang Hua",
+          "Yunhang Shen",
+          "Zhangquan Chen",
+          "Mingkong Tang",
+          "Haodong Lin",
+          "Zewen Ding",
+          "Zhouyang Jiang"
+        ],
+        "published_at": "2026-12-30T00:00:00+00:00",
+        "upvotes": 46,
+        "comments": 4,
+        "discussion_score": 468.87,
+        "summary": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: CLI-oriented agents act through shells, scripts, and command-line tools, whereas GUI-oriented agents perceive the screen and act with a mouse and keyboard. We pursue the GUI route because it requires…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.48633",
+        "arxiv_url": "https://arxiv.org/abs/2612.48633",
+        "discussion_url": "https://huggingface.co/papers/2612.48633",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.43893",
+        "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+        "authors": [
+          "NAVER CLOUD HyperCLOVA X Team"
+        ],
+        "published_at": "2026-12-29T00:00:00+00:00",
+        "upvotes": 40,
+        "comments": 2,
+        "discussion_score": 404.83,
+        "summary": "HyperCLOVA X OMNI is a cost-efficient multimodal agent that processes text, images, video, and audio, returns text and tool calls, and performs strongly on Korean web-agent and tool-use benchmarks while improving policy adherence through system-level control.",
+        "keywords": [
+          "multimodal model",
+          "multimodal agent",
+          "tool calls",
+          "mixture-of-experts architecture",
+          "vision-based input",
+          "web agent benchmark",
+          "tool-use benchmarks",
+          "policy in prompt"
+        ],
+        "url": "https://arxiv.org/abs/2612.43893",
+        "arxiv_url": "https://arxiv.org/abs/2612.43893",
+        "discussion_url": "https://huggingface.co/papers/2612.43893",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
+        "id": "2612.45443",
+        "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+        "authors": [
+          "Zimu Zhang",
+          "Chenghong Li",
+          "Ziming Quan",
+          "Lingwei Dang",
+          "Wei Min",
+          "Yebin Liu"
+        ],
+        "published_at": "2026-12-28T00:00:00+00:00",
+        "upvotes": 36,
+        "comments": 3,
+        "discussion_score": 366.78,
+        "summary": "HandCrafter reconstructs 3D hand motion from monocular hand-object interaction videos by generating complementary viewpoints with a geometry foundation model and video diffusion, then decoding MANO parameters from multi-view diffusion representations under mixed multi-view and monocular supervision.",
+        "keywords": [
+          "generative multi-view framework",
+          "geometry foundation model",
+          "video diffusion model",
+          "multi-view diffusion representations",
+          "cross-view diffusion representations",
+          "sparse 2D joint anchors",
+          "MANO parameters",
+          "crop-free 3D hand motion reconstruction"
+        ],
+        "url": "https://arxiv.org/abs/2612.45443",
+        "arxiv_url": "https://arxiv.org/abs/2612.45443",
+        "discussion_url": "https://huggingface.co/papers/2612.45443",
         "source": "Hugging Face Daily Papers"
       }
     ]
