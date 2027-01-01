@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:49:04.331700+00:00",
+  "generated_at": "2027-01-01T00:20:42.148671+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -390,7 +390,7 @@
         "published_at": "2026-12-28T00:00:00+00:00",
         "upvotes": 341,
         "comments": 2,
-        "discussion_score": 3414.82,
+        "discussion_score": 3414.81,
         "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based p…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.45408",
@@ -414,7 +414,7 @@
         "published_at": "2026-12-28T00:00:00+00:00",
         "upvotes": 112,
         "comments": 2,
-        "discussion_score": 1124.82,
+        "discussion_score": 1124.81,
         "summary": "A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.",
         "keywords": [
           "interactive video generation",
@@ -445,9 +445,9 @@
           "Junsu Kim"
         ],
         "published_at": "2026-12-29T00:00:00+00:00",
-        "upvotes": 105,
+        "upvotes": 107,
         "comments": 2,
-        "discussion_score": 1054.87,
+        "discussion_score": 1074.86,
         "summary": "A compact 9B vision-language model trained in simulation achieves high robot-control success by remembering, reasoning, and acting via Adaptive Keypose while using far less training compute than PEAR.",
         "keywords": [
           "vision-language models",
@@ -478,9 +478,9 @@
           "Jiaming Wang"
         ],
         "published_at": "2026-12-30T00:00:00+00:00",
-        "upvotes": 92,
+        "upvotes": 93,
         "comments": 1,
-        "discussion_score": 922.92,
+        "discussion_score": 932.9,
         "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omn…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.48994",
@@ -500,7 +500,7 @@
         "published_at": "2026-12-28T00:00:00+00:00",
         "upvotes": 91,
         "comments": 4,
-        "discussion_score": 918.82,
+        "discussion_score": 918.81,
         "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fix…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.44245",
@@ -522,9 +522,9 @@
           "Xi Chen"
         ],
         "published_at": "2026-12-28T00:00:00+00:00",
-        "upvotes": 77,
+        "upvotes": 78,
         "comments": 2,
-        "discussion_score": 774.82,
+        "discussion_score": 784.81,
         "summary": "Reelvolve is a recursively self-evolving code-video agent framework that uses controlled experiments and hierarchical program evolution to improve spatiotemporal control and video quality, with a new benchmark CVRSI-Bench.",
         "keywords": [
           "code-video agents",
@@ -550,7 +550,7 @@
         "published_at": "2026-12-30T00:00:00+00:00",
         "upvotes": 67,
         "comments": 1,
-        "discussion_score": 672.92,
+        "discussion_score": 672.9,
         "summary": "LYNIC is a medical world model pretrained on large-scale inpatient clinical event data that learns unified patient representations via self-supervised prediction of next-event timing and embeddings, enabling generalizable clinical prediction, retrieval, and search across tasks.",
         "keywords": [
           "medical world model",
@@ -582,7 +582,7 @@
         "published_at": "2026-12-27T00:00:00+00:00",
         "upvotes": 50,
         "comments": 3,
-        "discussion_score": 506.77,
+        "discussion_score": 506.76,
         "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.43788",
@@ -604,9 +604,9 @@
           "Guannan Zhang"
         ],
         "published_at": "2026-12-30T00:00:00+00:00",
-        "upvotes": 47,
+        "upvotes": 50,
         "comments": 1,
-        "discussion_score": 472.92,
+        "discussion_score": 502.9,
         "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.48821",
@@ -630,7 +630,7 @@
         "published_at": "2026-12-29T00:00:00+00:00",
         "upvotes": 46,
         "comments": 2,
-        "discussion_score": 464.87,
+        "discussion_score": 464.86,
         "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tow…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.47191",
