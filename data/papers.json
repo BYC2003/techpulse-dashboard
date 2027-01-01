@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:12:12.437311+00:00",
+  "generated_at": "2027-01-01T08:20:40.813220+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -390,7 +390,7 @@
         "published_at": "2026-12-28T00:00:00+00:00",
         "upvotes": 341,
         "comments": 2,
-        "discussion_score": 3414.8,
+        "discussion_score": 3414.79,
         "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based p…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.45408",
@@ -414,7 +414,7 @@
         "published_at": "2026-12-28T00:00:00+00:00",
         "upvotes": 112,
         "comments": 2,
-        "discussion_score": 1124.8,
+        "discussion_score": 1124.79,
         "summary": "A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.",
         "keywords": [
           "interactive video generation",
@@ -500,7 +500,7 @@
         "published_at": "2026-12-28T00:00:00+00:00",
         "upvotes": 91,
         "comments": 4,
-        "discussion_score": 918.8,
+        "discussion_score": 918.79,
         "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fix…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.44245",
@@ -524,7 +524,7 @@
         "published_at": "2026-12-28T00:00:00+00:00",
         "upvotes": 79,
         "comments": 3,
-        "discussion_score": 796.8,
+        "discussion_score": 796.79,
         "summary": "Reelvolve is a recursively self-evolving code-video agent framework that uses controlled experiments and hierarchical program evolution to improve spatiotemporal control and video quality, with a new benchmark CVRSI-Bench.",
         "keywords": [
           "code-video agents",
