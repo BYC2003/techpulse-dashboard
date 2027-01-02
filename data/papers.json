@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:22:00.886358+00:00",
+  "generated_at": "2027-01-02T03:33:08.527459+00:00",
   "authoritative": {
     "count": 40,
     "selection": "editorial-landmarks",
@@ -443,7 +443,7 @@
         "published_at": "2026-12-28T00:00:00+00:00",
         "upvotes": 99,
         "comments": 4,
-        "discussion_score": 998.76,
+        "discussion_score": 998.75,
         "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fix…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.44245",
@@ -465,9 +465,9 @@
           "Guannan Zhang"
         ],
         "published_at": "2026-12-30T00:00:00+00:00",
-        "upvotes": 85,
-        "comments": 3,
-        "discussion_score": 856.85,
+        "upvotes": 87,
+        "comments": 4,
+        "discussion_score": 878.85,
         "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without…",
         "keywords": [],
         "url": "https://arxiv.org/abs/2612.48821",
@@ -491,7 +491,7 @@
         "published_at": "2026-12-28T00:00:00+00:00",
         "upvotes": 79,
         "comments": 3,
-        "discussion_score": 796.76,
+        "discussion_score": 796.75,
         "summary": "Reelvolve is a recursively self-evolving code-video agent framework that uses controlled experiments and hierarchical program evolution to improve spatiotemporal control and video quality, with a new benchmark CVRSI-Bench.",
         "keywords": [
           "code-video agents",
@@ -583,6 +583,28 @@
         "source": "Hugging Face Daily Papers"
       },
       {
+        "id": "2612.39189",
+        "title": "MetaEnv: Learning to Build an Agent-Native World",
+        "authors": [
+          "Zihao Li",
+          "Sirui Chen",
+          "Xuying Ning",
+          "Tianxin Wei",
+          "Xiyuan Yang",
+          "Jingrui He"
+        ],
+        "published_at": "2026-12-23T00:00:00+00:00",
+        "upvotes": 42,
+        "comments": 2,
+        "discussion_score": 424.52,
+        "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented enviro…",
+        "keywords": [],
+        "url": "https://arxiv.org/abs/2612.39189",
+        "arxiv_url": "https://arxiv.org/abs/2612.39189",
+        "discussion_url": "https://huggingface.co/papers/2612.39189",
+        "source": "Hugging Face Daily Papers"
+      },
+      {
         "id": "2612.43893",
         "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
         "authors": [
@@ -606,39 +628,6 @@
         "url": "https://arxiv.org/abs/2612.43893",
         "arxiv_url": "https://arxiv.org/abs/2612.43893",
         "discussion_url": "https://huggingface.co/papers/2612.43893",
-        "source": "Hugging Face Daily Papers"
-      },
-      {
-        "id": "2612.51192",
-        "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
-        "authors": [
-          "Junyu Zhang",
-          "Mingtong Zhang",
-          "Runpei Dong",
-          "Xialin He",
-          "Edison Zhu",
-          "Yuchen Zhou",
-          "Saurabh Gupta",
-          "C. Karen Liu"
-        ],
-        "published_at": "2026-12-31T00:00:00+00:00",
-        "upvotes": 36,
-        "comments": 3,
-        "discussion_score": 366.9,
-        "summary": "A test-time self-improvement framework uses video generation and understanding from world-action models to imagine and select successful future videos for finetuning, improving robotic action generalization to unseen tasks without extra action demonstrations.",
-        "keywords": [
-          "world-action models",
-          "WAMs",
-          "video generation",
-          "video understanding",
-          "language grounding",
-          "multimodal understanding",
-          "self-rewarded video dreaming",
-          "test-time self-improvement"
-        ],
-        "url": "https://arxiv.org/abs/2612.51192",
-        "arxiv_url": "https://arxiv.org/abs/2612.51192",
-        "discussion_url": "https://huggingface.co/papers/2612.51192",
         "source": "Hugging Face Daily Papers"
       }
     ]
